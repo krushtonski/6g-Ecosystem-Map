@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-26",
+ "generated": "2026-11-30",
  "nodes": [
   {
    "id": "vt-iac",
@@ -278,7 +278,7 @@
    "short": "NTIA",
    "category": "Government & funders",
    "region": "Washington DC & Maryland",
-   "description": "Runs the Public Wireless Supply Chain Innovation Fund, which funded the $42M ACCoRD O-RAN project and Virginia Tech O-RAN research. Supports SpectrumX.",
+   "description": "Runs the Public Wireless Supply Chain Innovation Fund, which funded the $42M ACCoRD O-RAN project and Virginia Tech O-RAN research. Supports SpectrumX. Leads federal spectrum studies for 6G, including the 2.7 GHz relocation plan (April 2026) and the 7.125 to 7.4 GHz study, due for release at its December 10, 2026 Spectrum Policy Symposium.",
    "role": "",
    "org": null,
    "address": "Herbert C. Hoover Building, 1401 Constitution Ave NW, Washington, DC",
@@ -288,7 +288,9 @@
    "sources": [
     "https://news.vt.edu/articles/2024/02/cci-vt-role-in-wireless-project.html",
     "https://cyberinitiative.org/about/cci-and-the-ntia.html",
-    "https://www.fierce-network.com/tech/nsf-establishes-spectrumx-first-u-s-center-for-wireless-spectrum-research"
+    "https://www.fierce-network.com/tech/nsf-establishes-spectrumx-first-u-s-center-for-wireless-spectrum-research",
+    "https://www.ntia.gov/press-release/2026/plan-repurpose-27-ghz-band-clears-key-milestone-fueling-us-6g-leadership",
+    "https://broadbandbreakfast.com/ntia-to-release-7-ghz-study-at-dec-10-event-in-washington/"
    ]
   },
   {
@@ -314,7 +316,7 @@
    "short": "",
    "category": "Government & funders",
    "region": "Washington DC & Maryland",
-   "description": "Supports the NSF Spectrum Innovation Initiative behind SpectrumX.",
+   "description": "US communications regulator, chaired by Brendan Carr. Supports the NSF Spectrum Innovation Initiative behind SpectrumX. In November 2026 it set April 27, 2027 as the start of the upper C-band auction: 160 MHz at 3.98 to 4.14 GHz, with short-form applications due January 20, 2027.",
    "role": "",
    "org": null,
    "address": "45 L St NE, Washington, DC",
@@ -322,7 +324,8 @@
    "lng": -77.008,
    "precision": "Street address",
    "sources": [
-    "https://www.fierce-network.com/tech/nsf-establishes-spectrumx-first-u-s-center-for-wireless-spectrum-research"
+    "https://www.fierce-network.com/tech/nsf-establishes-spectrumx-first-u-s-center-for-wireless-spectrum-research",
+    "https://broadbandbreakfast.com/fcc-sets-upper-c-band-auction-schedule/"
    ]
   },
   {
@@ -26814,6 +26817,63 @@
    "sources": [
     "https://fiberbroadband.org/2025/12/18/fiber-broadband-association-announces-2026-board-of-directors-election-results/"
    ]
+  },
+  {
+   "id": "ntia-sps-2026",
+   "name": "NTIA 2026 Spectrum Policy Symposium",
+   "short": "",
+   "category": "Events",
+   "region": "Washington DC & Maryland",
+   "description": "NTIA's annual spectrum policy symposium, December 10, 2026, 9:30 am to 1:00 pm at the National Press Club in Washington, DC. NTIA plans to release its study of the 7.125 to 7.4 GHz band there, including how much spectrum can be made available for commercial use, access timelines and federal relocation costs. The White House wants the band identified for 6G by the end of 2026.",
+   "role": "",
+   "org": null,
+   "address": "National Press Club, 529 14th Street NW, 13th Floor, Washington, DC 20045",
+   "lat": 38.8968,
+   "lng": -77.0317,
+   "precision": "Street address",
+   "sources": [
+    "https://broadbandbreakfast.com/ntia-to-release-7-ghz-study-at-dec-10-event-in-washington/",
+    "https://www.benton.org/event/2026-spectrum-policy-symposium"
+   ],
+   "hub": [
+    "Convener",
+    "Policy and analysis"
+   ]
+  },
+  {
+   "id": "brendan-carr",
+   "name": "Brendan Carr",
+   "short": "",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Chairman of the Federal Communications Commission. In November 2026 the FCC set April 27, 2027 as the start of the upper C-band auction (160 MHz at 3.98 to 4.14 GHz); Carr expects proceeds of $30 to $60 billion.",
+   "role": "Chairman, FCC",
+   "org": "fcc",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://broadbandbreakfast.com/fcc-sets-upper-c-band-auction-schedule/"
+   ]
+  },
+  {
+   "id": "charles-cooper",
+   "name": "Charles Cooper",
+   "short": "",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Associate Administrator of NTIA's Office of Spectrum Management. Gives the opening remarks at the NTIA 2026 Spectrum Policy Symposium on December 10, 2026.",
+   "role": "Associate Administrator, NTIA Office of Spectrum Management",
+   "org": "ntia-osm",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://www.benton.org/event/2026-spectrum-policy-symposium",
+    "https://www.ntia.doc.gov/office/OSM"
+   ]
   }
  ],
  "edges": [
@@ -41474,6 +41534,41 @@
    "type": "Role",
    "label": "Board Chair",
    "source": "https://fiberbroadband.org/2025/12/18/fiber-broadband-association-announces-2026-board-of-directors-election-results/"
+  },
+  {
+   "from": "brendan-carr",
+   "to": "fcc",
+   "type": "Role",
+   "label": "Chairman",
+   "source": "https://broadbandbreakfast.com/fcc-sets-upper-c-band-auction-schedule/"
+  },
+  {
+   "from": "charles-cooper",
+   "to": "ntia-osm",
+   "type": "Role",
+   "label": "Associate Administrator",
+   "source": "https://www.benton.org/event/2026-spectrum-policy-symposium"
+  },
+  {
+   "from": "ntia",
+   "to": "ntia-sps-2026",
+   "type": "Event participation",
+   "label": "Host",
+   "source": "https://broadbandbreakfast.com/ntia-to-release-7-ghz-study-at-dec-10-event-in-washington/"
+  },
+  {
+   "from": "arielle-roth",
+   "to": "ntia-sps-2026",
+   "type": "Event participation",
+   "label": "Speaker: Keynote",
+   "source": "https://www.benton.org/event/2026-spectrum-policy-symposium"
+  },
+  {
+   "from": "charles-cooper",
+   "to": "ntia-sps-2026",
+   "type": "Event participation",
+   "label": "Speaker: Opening remarks",
+   "source": "https://www.benton.org/event/2026-spectrum-policy-symposium"
   }
  ]
 }
