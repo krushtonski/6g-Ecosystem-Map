@@ -26874,6 +26874,44 @@
     "https://www.benton.org/event/2026-spectrum-policy-symposium",
     "https://www.ntia.doc.gov/office/OSM"
    ]
+  },
+  {
+   "id": "adelaide-university",
+   "name": "Adelaide University",
+   "short": "",
+   "category": "Academic & research",
+   "region": "Rest of US & global",
+   "description": "Australian university (formerly the University of Adelaide). Its School of Electrical and Mechanical Engineering led a November 2026 Nanophotonics study on suspended thin-film lithium niobate chips, with Brillouin frequency shifts above 15 GHz, nearly double previous records. The work aims to simplify microwave photonic hardware for 6G, for example to keep huge crowds at events connected.",
+   "role": "",
+   "org": null,
+   "address": "Ingkarni Wardli, North Terrace, Adelaide SA 5005, Australia",
+   "lat": -34.9195,
+   "lng": 138.604,
+   "precision": "Campus",
+   "sources": [
+    "https://techxplore.com/news/2026-11-taylor-swiftsize-crowds-stay-6g.html",
+    "https://doi.org/10.1002/nap2.70338",
+    "https://adelaide.edu.au/people/andy.boes"
+   ]
+  },
+  {
+   "id": "andy-boes",
+   "name": "Andy Boes",
+   "short": "",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Associate Professor and Academic Lead for Research and Innovation in Adelaide University's School of Electrical and Mechanical Engineering. Works on thin-film lithium niobate integrated photonics. Senior author of the November 2026 Nanophotonics study on 6G microwave photonic chips.",
+   "role": "Associate Professor; Academic Lead, Research and Innovation, School of Electrical and Mechanical Engineering, Adelaide University",
+   "org": "adelaide-university",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://adelaide.edu.au/people/andy.boes",
+    "https://academicjobs.com/professor-ratings/andy-boes",
+    "https://doi.org/10.1002/nap2.70338"
+   ]
   }
  ],
  "edges": [
@@ -41569,6 +41607,13 @@
    "type": "Event participation",
    "label": "Speaker: Opening remarks",
    "source": "https://www.benton.org/event/2026-spectrum-policy-symposium"
+  },
+  {
+   "from": "andy-boes",
+   "to": "adelaide-university",
+   "type": "Role",
+   "label": "Associate Professor; Academic Lead, Research and Innovation",
+   "source": "https://adelaide.edu.au/people/andy.boes"
   }
  ]
 }
