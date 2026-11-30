@@ -15673,11 +15673,12 @@
    "lat": 24.777,
    "lng": 121.044,
    "precision": "Campus",
-   "description": "ITRI's 6G initiative covering AI-RAN, chip development and end-to-end testbeds, with a 6G trial network at its Hsinchu campus as a hub for international collaboration. Work spans non-terrestrial networks, integrated sensing and communication, and RIS.",
+   "description": "ITRI's shared 6G testbed at its Hsinchu campus, launched in November 2026 to help companies develop and validate 6G technology for commercial deployment. 18 partners from industry, academia and research in Taiwan and overseas, including VIAVI and the University of Málaga; has supported testing for 20 companies. Covers ISAC, energy efficiency, intelligent networks, 3GPP NTN and multi-orbit satellite. Joint trials: drone detection with a 6G ISAC base station, and end-to-end NTN satellite communications. Being linked to the UK's JOINER (with the University of Bristol) and Spain's Victoria Network (with Keysight).",
    "sources": [
     "https://iconnect007.com/article/146034/itri-advances-taiwans-6g-global-partnerships-in-the-eu-and-the-uk/146031/ein",
     "https://www.eucnc.eu/?p=1135",
-    "https://6g-formosa.tw/About/itri"
+    "https://6g-formosa.tw/About/itri",
+    "https://www.itri.org.tw/english/ListStyle.aspx?DisplayStyle=01_content&SiteID=1&MmmID=617731531241750114&MGID=1346123013011153614"
    ]
   },
   {
@@ -15994,10 +15995,11 @@
    "lat": null,
    "lng": null,
    "precision": null,
-   "description": "Leads ITRI's communications research, including 6G-FORMOSA and its links with Europe's 6G-SANDBOX.",
+   "description": "Leads ITRI's communications research, including 6G-FORMOSA and its links with Europe's 6G-SANDBOX. At the November 2026 launch of the 6G-FORMOSA shared testbed, said 6G is moving into system integration, standardisation and real-world testing.",
    "sources": [
     "https://apps.digitimes.com/news/a20250905PD207.html",
-    "https://www.microwavejournal.com/articles/41109-keysight-unites-europe-and-asia-for-6g-research"
+    "https://www.microwavejournal.com/articles/41109-keysight-unites-europe-and-asia-for-6g-research",
+    "https://www.itri.org.tw/english/ListStyle.aspx?DisplayStyle=01_content&SiteID=1&MmmID=617731531241750114&MGID=1346123013011153614"
    ]
   },
   {
@@ -26911,6 +26913,42 @@
     "https://adelaide.edu.au/people/andy.boes",
     "https://academicjobs.com/professor-ratings/andy-boes",
     "https://doi.org/10.1002/nap2.70338"
+   ]
+  },
+  {
+   "id": "uma",
+   "name": "University of Málaga",
+   "short": "UMA",
+   "category": "Academic & research",
+   "region": "Rest of US & global",
+   "description": "Spanish university. Its ITIS institute (MORSE group) is a 6G-SANDBOX partner. Partner in ITRI's 6G-FORMOSA shared testbed (2026), bringing international testing expertise.",
+   "role": "",
+   "org": null,
+   "address": "Teatinos campus, Málaga, Spain",
+   "lat": 36.7157,
+   "lng": -4.4776,
+   "precision": "Campus",
+   "sources": [
+    "https://itis.uma.es/en/6g-sandbox-signs-a-memorandum-of-understanding-with-itri-to-investigate-6g/",
+    "https://www.itri.org.tw/english/ListStyle.aspx?DisplayStyle=01_content&SiteID=1&MmmID=617731531241750114&MGID=1346123013011153614"
+   ]
+  },
+  {
+   "id": "victoria-network",
+   "name": "Victoria Network",
+   "short": "",
+   "category": "Programs & testbeds",
+   "region": "Rest of US & global",
+   "description": "6G testbed in Málaga, Spain, under the EU's 6G-SANDBOX project. ITRI is working with Keysight to link it to Taiwan's 6G-FORMOSA (2026).",
+   "role": "",
+   "org": null,
+   "address": "Málaga, Spain",
+   "lat": 36.7213,
+   "lng": -4.4214,
+   "precision": "City",
+   "sources": [
+    "https://www.victoria-network.eu",
+    "https://www.itri.org.tw/english/ListStyle.aspx?DisplayStyle=01_content&SiteID=1&MmmID=617731531241750114&MGID=1346123013011153614"
    ]
   }
  ],
@@ -41614,6 +41652,69 @@
    "type": "Role",
    "label": "Associate Professor; Academic Lead, Research and Innovation",
    "source": "https://adelaide.edu.au/people/andy.boes"
+  },
+  {
+   "from": "viavi",
+   "to": "6g-formosa",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "6G-FORMOSA partner (2026)",
+   "source": "https://www.itri.org.tw/english/ListStyle.aspx?DisplayStyle=01_content&SiteID=1&MmmID=617731531241750114&MGID=1346123013011153614"
+  },
+  {
+   "from": "uma",
+   "to": "6g-formosa",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "6G-FORMOSA partner (2026)",
+   "source": "https://www.itri.org.tw/english/ListStyle.aspx?DisplayStyle=01_content&SiteID=1&MmmID=617731531241750114&MGID=1346123013011153614"
+  },
+  {
+   "from": "uma",
+   "to": "6g-sandbox",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "6G-SANDBOX partner (ITIS, MORSE group)",
+   "source": "https://itis.uma.es/en/6g-sandbox-signs-a-memorandum-of-understanding-with-itri-to-investigate-6g/"
+  },
+  {
+   "from": "6g-formosa",
+   "to": "joiner",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Being linked to JOINER with the University of Bristol (2026)",
+   "source": "https://www.itri.org.tw/english/ListStyle.aspx?DisplayStyle=01_content&SiteID=1&MmmID=617731531241750114&MGID=1346123013011153614"
+  },
+  {
+   "from": "bristol",
+   "to": "6g-formosa",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Linking 6G-FORMOSA to JOINER (2026)",
+   "source": "https://www.itri.org.tw/english/ListStyle.aspx?DisplayStyle=01_content&SiteID=1&MmmID=617731531241750114&MGID=1346123013011153614"
+  },
+  {
+   "from": "6g-formosa",
+   "to": "victoria-network",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Being linked to the Victoria Network with Keysight (2026)",
+   "source": "https://www.itri.org.tw/english/ListStyle.aspx?DisplayStyle=01_content&SiteID=1&MmmID=617731531241750114&MGID=1346123013011153614"
+  },
+  {
+   "from": "keysight",
+   "to": "6g-formosa",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Linking 6G-FORMOSA to the Victoria Network (2026)",
+   "source": "https://www.itri.org.tw/english/ListStyle.aspx?DisplayStyle=01_content&SiteID=1&MmmID=617731531241750114&MGID=1346123013011153614"
+  },
+  {
+   "from": "victoria-network",
+   "to": "6g-sandbox",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "6G-SANDBOX testbed",
+   "source": "https://www.victoria-network.eu"
+  },
+  {
+   "from": "itri",
+   "to": "titan",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Deepening cooperation (2026)",
+   "source": "https://www.itri.org.tw/english/ListStyle.aspx?DisplayStyle=01_content&SiteID=1&MmmID=617731531241750114&MGID=1346123013011153614"
   }
  ]
 }
