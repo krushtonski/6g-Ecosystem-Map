@@ -19122,7 +19122,7 @@
    "lat": 38.9072,
    "lng": -77.0369,
    "precision": "City",
-   "description": "Direct-to-device satellite operator formed when Lynk Global and Omnispace completed their merger on 14 August 2026. Combines Lynk's LEO smallsat technology with Omnispace's 60 MHz of global S-band spectrum. SES is a strategic shareholder. Plans 320 LEO satellites, with services from early 2028.",
+   "description": "Direct-to-device satellite operator formed when Lynk Global and Omnispace (previously based in Tysons) completed their merger on 14 August 2026. Combines Lynk's LEO smallsat technology with Omnispace's 60 MHz of global S-band spectrum. SES is a strategic shareholder. Plans 320 LEO satellites, with services from early 2028.",
    "sources": [
     "https://www.telecomtv.com/content/access-evolution/lynk-and-omnispace-complete-merger-to-launch-d2d-satellite-challenger-56092/amp/",
     "https://www.criticalcommunicationsreview.com/video/news/119496/lynk-and-omnispace-launch-elveo-mobile-to-deliver-resilient-next-generation-connectivity",
@@ -20827,10 +20827,11 @@
    "lat": 48.8245,
    "lng": 2.2737,
    "precision": "City",
-   "description": "Operates the OneWeb LEO constellation. With ESA, Airbus, MediaTek, Sharp, ITRI and Rohde & Schwarz it made the first 3GPP Rel-19 5G-Advanced NR-NTN connection with conditional handover over OneWeb satellites at ESTEC (late 2025).",
+   "description": "Operates the OneWeb LEO constellation. With ESA, Airbus, MediaTek, Sharp, ITRI and Rohde & Schwarz it made the first 3GPP Rel-19 5G-Advanced NR-NTN connection with conditional handover over OneWeb satellites at ESTEC (late 2025). Has a US office in McLean, Virginia.",
    "sources": [
     "https://www.mediatek.com/press-room/esa-mediatek-eutelsat-airbus-sharp-itri-and-rs-announce-worlds-first-rel-19-5g-advanced-nr-ntn-connection-over-oneweb-leo-satellites",
-    "https://connectivity.esa.int/?p=25249"
+    "https://connectivity.esa.int/?p=25249",
+    "https://midatlantic.sspi.org/companies/oneweb"
    ]
   },
   {
@@ -20859,10 +20860,11 @@
    "lat": 38.9339,
    "lng": -77.1773,
    "precision": "City",
-   "description": "McLean-based operator of 66 cross-linked LEO satellites. Activated Iridium NTN Direct, a 3GPP standards-based NB-IoT and direct-to-device service, in November 2026, after 3GPP accepted its NB-IoT NTN enhancement as a Release 19 work item. Nordic Semiconductor's nRF9151 was the first certified module.",
+   "description": "McLean-based operator of 66 cross-linked LEO satellites. Activated Iridium NTN Direct, a 3GPP standards-based NB-IoT and direct-to-device service, in November 2026, after 3GPP accepted its NB-IoT NTN enhancement as a Release 19 work item. Nordic Semiconductor's nRF9151 was the first certified module. Bought Reston-based Satelles in 2024; its Satellite Time and Location (STL) service is now Iridium's assured PNT business.",
    "sources": [
     "https://finviz.com/news/423847/iridium-activates-iridium-ntn-direct-worlds-first-standards-based-nb-iot-and-d2d-service-with-truly-global-coverage",
-    "https://www.prnewswire.com/in/news-releases/iridium-accelerates-direct-to-device-service-with-acceptance-into-3gpp-standards-announces-iridium-ntn-direct-302257878.html"
+    "https://www.prnewswire.com/in/news-releases/iridium-accelerates-direct-to-device-service-with-acceptance-into-3gpp-standards-announces-iridium-ntn-direct-302257878.html",
+    "https://virginiabusiness.com/?p=90519"
    ],
    "hub": [
     "Anchor employer"
@@ -27098,6 +27100,215 @@
    "sources": [
     "https://commercialspace.org/people/mat-dunn/",
     "https://commercialspace.org/?p=2471"
+   ]
+  },
+  {
+   "id": "blacksky",
+   "name": "BlackSky",
+   "short": "BlackSky",
+   "category": "Equipment & tech vendors",
+   "region": "Northern Virginia",
+   "address": "Herndon, VA",
+   "lat": 38.9584,
+   "lng": -77.4049,
+   "precision": "City",
+   "description": "Herndon-based space intelligence company (NYSE: BKSY) running a LEO constellation of high-revisit Earth observation satellites, with AI-driven imagery analytics for defense and government customers. Its Gen-3 satellites are driving growth; record Q3 2026 revenue of $43 million.",
+   "sources": [
+    "https://www.morningstar.com/news/business-wire/20261105968484/blacksky-reports-third-quarter-2026-results",
+    "https://secure.businesswire.com/news/home/20260806116227/en/BlackSky-Reports-Second-Quarter-2026-Results"
+   ]
+  },
+  {
+   "id": "spire-global",
+   "name": "Spire Global",
+   "short": "Spire",
+   "category": "Equipment & tech vendors",
+   "region": "Northern Virginia",
+   "address": "8000 Towers Crescent Drive, Suite 1100, Vienna, VA 22182",
+   "lat": 38.9178,
+   "lng": -77.2226,
+   "precision": "Street address",
+   "description": "Space-based data and space services company (NYSE: SPIR) headquartered in Vienna, Virginia. Designs, builds and operates its own small satellites for weather, maritime and aviation data, and demonstrated single-satellite RF geolocation in 2026.",
+   "sources": [
+    "https://ir.spire.com/sec-filings/all-sec-filings/content/0001193125-26-116169/0001193125-26-116169.pdf",
+    "https://www.businesswire.com/news/home/20260324840673/en/"
+   ]
+  },
+  {
+   "id": "umbra",
+   "name": "Umbra",
+   "short": "Umbra",
+   "category": "Equipment & tech vendors",
+   "region": "Northern Virginia",
+   "address": "Arlington, VA",
+   "lat": 38.879,
+   "lng": -77.1,
+   "precision": "City",
+   "description": "Arlington-based space company operating a commercial synthetic aperture radar (SAR) satellite constellation. Three units: Remote Sensing, Space Systems and Mission Solutions. Announced a $6.75 million, 100-job Reston office in February 2026; also has a California site.",
+   "sources": [
+    "https://virginiabusiness.com/umbra-6-75m-investment-100-jobs-fairfax",
+    "https://jobs.workable.com/jobs/0e2bcadf-d8c3-4054-9716-695b84a0fa17.md"
+   ]
+  },
+  {
+   "id": "aac-spacequest",
+   "name": "AAC SpaceQuest",
+   "short": "SpaceQuest",
+   "category": "Equipment & tech vendors",
+   "region": "Northern Virginia",
+   "address": "3554 Chain Bridge Road, Suite 400, Fairfax, VA 22030",
+   "lat": 38.8496,
+   "lng": -77.306,
+   "precision": "Street address",
+   "description": "Fairfax small-satellite company founded in 1994 and part of Sweden's AAC Clyde Space since 2020. Builds microsatellites and satellite components and runs its own satellite and ground station network for AIS and M2M data services.",
+   "sources": [
+    "https://www.aac-clyde.space/who-we-are/our-brands/aac-spacequest",
+    "https://en.wikipedia.org/wiki/SpaceQuest",
+    "https://www.cbinsights.com/company/spacequest"
+   ]
+  },
+  {
+   "id": "boeing",
+   "name": "Boeing",
+   "short": "Boeing",
+   "category": "Defence & integrators",
+   "region": "Northern Virginia",
+   "address": "929 Long Bridge Drive, Arlington, VA 22202",
+   "lat": 38.8597,
+   "lng": -77.051,
+   "precision": "Street address",
+   "description": "Aerospace and defense company with its global headquarters in Arlington (Crystal City) since 2022. Builds military and commercial spacecraft and satellites. In February 2026 it moved its Defense, Space & Security unit headquarters back to St. Louis, keeping a Virginia presence.",
+   "sources": [
+    "https://finance.yahoo.com/sectors/technology/articles/where-boeings-headquarters-major-hubs-161700822.html",
+    "https://www.defenseone.com/business/2026/02/boeing-moves-its-defense-hq-back-st-louis/411521/"
+   ]
+  },
+  {
+   "id": "general-dynamics",
+   "name": "General Dynamics",
+   "short": "General Dynamics",
+   "category": "Defence & integrators",
+   "region": "Northern Virginia",
+   "address": "11011 Sunset Hills Road, Reston, VA 20190",
+   "lat": 38.95,
+   "lng": -77.337,
+   "precision": "Street address",
+   "description": "Aerospace and defense company headquartered in Reston. Its Technologies group, including General Dynamics Mission Systems, works on satellite ground systems and secure communications.",
+   "sources": [
+    "https://www.gd.com/careers/manager-facilities-reston-va-us-1273-gdchq-opportunity",
+    "https://clay.com/dossier/general-dynamics-headquarters-office-locations"
+   ]
+  },
+  {
+   "id": "airbus-us-space-defense",
+   "name": "Airbus U.S. Space & Defense",
+   "short": "Airbus US S&D",
+   "category": "Defence & integrators",
+   "region": "Northern Virginia",
+   "address": "1525 Wilson Blvd, Suite 500, Arlington, VA 22209",
+   "lat": 38.8955,
+   "lng": -77.0716,
+   "precision": "Street address",
+   "description": "Airbus's US government business, headquartered in Arlington and operating under a Special Security Agreement with the DoD. Supplies satellites, space systems, geospatial intelligence, secure communications and military aircraft to US defense, intelligence and NASA customers.",
+   "sources": [
+    "https://airbusus.com/?p=26057",
+    "https://www.idga.org/events-militaryflighttrainingusa/sponsors/airbus"
+   ]
+  },
+  {
+   "id": "safran-dsi",
+   "name": "Safran Defense & Space, Inc.",
+   "short": "Safran DSI",
+   "category": "Defence & integrators",
+   "region": "Northern Virginia",
+   "address": "4501 N. Fairfax Drive, Arlington, VA",
+   "lat": 38.8812,
+   "lng": -77.1105,
+   "precision": "Street address",
+   "description": "US subsidiary of Safran, headquartered in Arlington since April 2025. Business units cover optronics, space solutions (satellite ground stations and modems, small-satellite radios), testing and telemetry, geospatial AI and assured positioning, navigation and timing (PNT).",
+   "sources": [
+    "https://safran-dsi.com/uploads/Safran-DSI-Press-Release-April-28-2025-2.pdf",
+    "https://jobs.recruiter.com/jobs/12473052778-nasa-business-development-director-and-kam"
+   ]
+  },
+  {
+   "id": "ses-space-defense",
+   "name": "SES Space & Defense",
+   "short": "SES S&D",
+   "category": "Network operators",
+   "region": "Northern Virginia",
+   "address": "11790 Sunrise Valley Drive, Suite 300, Reston, VA 20191",
+   "lat": 38.9475,
+   "lng": -77.3415,
+   "precision": "Street address",
+   "description": "Reston-based, wholly owned SES subsidiary serving the US government with multi-orbit satellite networks, ground infrastructure and managed SATCOM services. Won a five-year US Space Force managed satellite services BPA in July 2026.",
+   "sources": [
+    "https://www.telecomtv.com/content/access-evolution/ses-space-defense-wins-bpa-to-deliver-flexible-satellite-connections-55832/",
+    "https://www.cbinsights.com/company/ses-space-defense"
+   ]
+  },
+  {
+   "id": "ses-mclean",
+   "name": "SES North America (former Intelsat), McLean",
+   "short": "SES McLean",
+   "category": "Network operators",
+   "region": "Northern Virginia",
+   "address": "McLean, VA",
+   "lat": 38.9241,
+   "lng": -77.2235,
+   "precision": "City",
+   "description": "SES's North American main office in McLean, the former Intelsat headquarters. SES completed its $3.1 billion acquisition of Intelsat in July 2025, creating a fleet of about 120 GEO and MEO satellites.",
+   "sources": [
+    "https://virginiabusiness.com/ses-completes-3-1b-intelsat-purchase/",
+    "https://www.businesswire.com/news/home/20250716562973/en/SES-Completes-Acquisition-of-Intelsat-Creating-Global-Multi-Orbit-Connectivity-Powerhouse"
+   ]
+  },
+  {
+   "id": "inmarsat-government",
+   "name": "Inmarsat Government",
+   "short": "Inmarsat Gov",
+   "category": "Network operators",
+   "region": "Northern Virginia",
+   "address": "Reston, VA 20191",
+   "lat": 38.9586,
+   "lng": -77.357,
+   "precision": "City",
+   "description": "Viasat subsidiary in Reston providing secure multi-band satellite communications to US government and military customers. Won the US Marine Corps MECS2 contract (ceiling $307 million) in 2026.",
+   "sources": [
+    "https://satnews.com/2026/09/23/viasat-awarded-42-million-task-order-under-307-million-u-s-marine-corps-satcom-enterprise-contract/",
+    "https://www.highergov.com/contract/HC101322A0006-HC101326F0007/"
+   ]
+  },
+  {
+   "id": "optimal-satcom",
+   "name": "Optimal Satcom",
+   "short": "Optimal Satcom",
+   "category": "Equipment & tech vendors",
+   "region": "Northern Virginia",
+   "address": "Herndon, VA",
+   "lat": 38.9696,
+   "lng": -77.3861,
+   "precision": "City",
+   "description": "Northern Virginia software company providing enterprise systems for satellite capacity planning and management and SATCOM network design for operators, service providers and MILSATCOM programs. Over 100 enterprise customers (2025).",
+   "sources": [
+    "https://www.cbinsights.com/investor/optimal-satcom",
+    "https://www.businesswire.com/news/home/20250110267089/en"
+   ]
+  },
+  {
+   "id": "st-engineering-idirect",
+   "name": "ST Engineering iDirect",
+   "short": "iDirect",
+   "category": "Equipment & tech vendors",
+   "region": "Northern Virginia",
+   "address": "Herndon, VA",
+   "lat": 38.954,
+   "lng": -77.394,
+   "precision": "City",
+   "description": "Herndon-based satellite ground systems company (Intuition platform). Demonstrated native 3GPP 5G NR non-terrestrial network (NTN) connectivity at Satellite 2026 and works with Capgemini on 5G NTN. iDirect Government serves US defense customers.",
+   "sources": [
+    "https://www.idirect.net/news",
+    "https://briefglance.com/companies/st-engineering-idirect-inc"
    ]
   }
  ],
@@ -37936,7 +38147,7 @@
    "to": "elveo-mobile",
    "type": "Funding",
    "label": "Expanded strategic investment and D2D collaboration (Aug 2026)",
-   "source": "https://www.cbinsights.com/investor/elveo"
+   "source": "https://www.telecomtv.com/content/access-evolution/lynk-and-omnispace-complete-merger-to-launch-d2d-satellite-challenger-56092/amp/"
   },
   {
    "from": "ses",
@@ -41899,6 +42110,41 @@
    "type": "Role",
    "label": "VP, Government Affairs",
    "source": "https://commercialspace.org/people/mat-dunn/"
+  },
+  {
+   "from": "airbus-us-space-defense",
+   "to": "airbus-ds",
+   "type": "Membership",
+   "label": "US subsidiary of Airbus",
+   "source": "https://airbusus.com/?p=26057"
+  },
+  {
+   "from": "ses-space-defense",
+   "to": "ses",
+   "type": "Membership",
+   "label": "Wholly owned SES subsidiary",
+   "source": "https://www.cbinsights.com/company/ses-space-defense"
+  },
+  {
+   "from": "ses-mclean",
+   "to": "ses",
+   "type": "Membership",
+   "label": "SES North American main office (former Intelsat HQ)",
+   "source": "https://virginiabusiness.com/ses-completes-3-1b-intelsat-purchase/"
+  },
+  {
+   "from": "inmarsat-government",
+   "to": "viasat",
+   "type": "Membership",
+   "label": "Viasat subsidiary",
+   "source": "https://satnews.com/2026/09/23/viasat-awarded-42-million-task-order-under-307-million-u-s-marine-corps-satcom-enterprise-contract/"
+  },
+  {
+   "from": "general-dynamics",
+   "to": "gdms",
+   "type": "Membership",
+   "label": "Parent company of GD Mission Systems",
+   "source": "https://www.gd.com/careers/manager-facilities-reston-va-us-1273-gdchq-opportunity"
   }
  ]
 }
