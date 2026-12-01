@@ -489,7 +489,7 @@
    "short": "",
    "category": "Equipment & tech vendors",
    "region": "Rest of US & global",
-   "description": "Next G Alliance founding member and RINGS partner. Headquartered in San Diego. Plans 6G commercialisation in 2029, with a technology demonstration at the 2028 Los Angeles Olympics.",
+   "description": "Next G Alliance founding member and RINGS partner. Headquartered in San Diego. Plans 6G commercialisation in 2029, with a technology demonstration at the 2028 Los Angeles Olympics. Its SVP of government affairs, Nate Tibbits, said in March 2026 that the US government asked for three commercial 6G devices ready for the Games; Qualcomm itself describes these as pre-commercial.",
    "role": "",
    "org": null,
    "address": "San Diego, CA",
@@ -755,7 +755,7 @@
    "short": "",
    "category": "Network operators",
    "region": "Rest of US & global",
-   "description": "Next G Alliance founding member, ACCoRD co-lead, Open Generation Consortium member.",
+   "description": "Next G Alliance founding member, ACCoRD co-lead, Open Generation Consortium member. Runs a 6G Lab in Los Angeles and leads the Verizon 6G Innovation Forum. Calls the LA 2028 Olympics the ultimate interim proving ground on the road to commercial 6G in 2030, with planned demos of ISAC, AI wearables, digital twins and vRAN.",
    "role": "",
    "org": null,
    "address": "New York, NY",
@@ -765,7 +765,9 @@
    "sources": [
     "https://ansi.org/standards-news/member-updates/2020/10/10-22-20-atis-launches-next-g-alliance-for-north-american-leadership-in-6g-technology",
     "https://news.vt.edu/articles/2024/02/cci-vt-role-in-wireless-project.html",
-    "https://news.vt.edu/articles/2020/11/research-open-gen-consortium-5g.html"
+    "https://news.vt.edu/articles/2020/11/research-open-gen-consortium-5g.html",
+    "https://rcrwireless.com/20260915/carriers/verizon-uplink-spectrum-6g",
+    "https://www.telecomtv.com/content/ai/verizon-advances-its-ai-native-6g-plans-56244/"
    ]
   },
   {
@@ -774,7 +776,7 @@
    "short": "",
    "category": "Network operators",
    "region": "Rest of US & global",
-   "description": "Next G Alliance founding member.",
+   "description": "Next G Alliance founding member. T-Mobile for Business is the Official Telecommunications Services Provider of the LA28 Olympic and Paralympic Games (announced September 2025), connecting venues, the International Broadcast Center and 15,000+ staff over its 5G network.",
    "role": "",
    "org": null,
    "address": "Bellevue, WA",
@@ -782,7 +784,9 @@
    "lng": -122.2015,
    "precision": "City",
    "sources": [
-    "https://ansi.org/standards-news/member-updates/2020/10/10-22-20-atis-launches-next-g-alliance-for-north-american-leadership-in-6g-technology"
+    "https://ansi.org/standards-news/member-updates/2020/10/10-22-20-atis-launches-next-g-alliance-for-north-american-leadership-in-6g-technology",
+    "https://www.t-mobile.com/news/business/la28-olympic-and-paralympic-games-selects-t-mobile-for-business-as-its-official-telecommunications-services-provider",
+    "https://www.sportsvideo.org/2025/09/11/la28-olympic-and-paralympic-games-selects-t%E2%80%91mobile-for-business-as-its-official-telecommunications-services-provider/"
    ]
   },
   {
@@ -23129,9 +23133,11 @@
    "lat": 37.3382,
    "lng": -121.8863,
    "precision": "City",
-   "description": "Networking equipment and software vendor. Staff spoke at Network X Americas 2026.",
+   "description": "Networking equipment and software vendor. Official Network Equipment Partner of the LA28 Olympic and Paralympic Games, deploying networks across 40+ venues. Joined the Verizon 6G Innovation Forum in 2026. Staff spoke at Network X Americas 2026.",
    "sources": [
-    "https://tmt.knect365.com/network-x-americas/speakers/"
+    "https://tmt.knect365.com/network-x-americas/speakers/",
+    "https://www.cisco.com/site/us/en/solutions/industries/sports-media-entertainment/la28/index.html",
+    "https://technologymagazine.com/news/nine-tech-firms-join-verizon-to-design-bottom-up-6g-for-ai"
    ]
   },
   {
@@ -27331,6 +27337,91 @@
     "https://briefglance.com/companies/st-engineering-idirect-inc"
    ],
    "website": "https://www.idirect.net"
+  },
+  {
+   "id": "dsa",
+   "name": "Dynamic Spectrum Alliance (DSA)",
+   "short": "DSA",
+   "category": "Associations & alliances",
+   "region": "Northern Virginia",
+   "address": "2611 S Clark Street, Suite 600, Arlington, VA 22202",
+   "lat": 38.8545,
+   "lng": -77.0497,
+   "precision": "Street address",
+   "description": "Global, cross-industry alliance advocating for spectrum sharing and licence-exempt, dynamic spectrum access, under the goal of \"spectrum abundance for all\". US office in Arlington (Crystal City), plus an office in Singapore. Charter members are Amazon, Apple, Broadcom, Cisco and Meta; promoters are Charter, Comcast, HPE and Intel. Works with regional regulators' groups (CITEL, CEPT, APT, ATU and others) and runs an annual Global Summit (London, October 2026).",
+   "sources": [
+    "https://www.dynamicspectrumalliance.org/about-us/",
+    "https://www.dynamicspectrumalliance.org/members/",
+    "https://www.dynamicspectrumalliance.org/?p=374"
+   ]
+  },
+  {
+   "id": "martha-suarez",
+   "name": "Martha Suárez",
+   "short": "Martha Suárez",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "President, Dynamic Spectrum Alliance",
+   "org": "dsa",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "President of the Dynamic Spectrum Alliance, with over 20 years in telecoms. Speaks widely on spectrum sharing and licence-exempt access, including the RCR Wi-Fi Forum and Abrint Global Congress in 2026.",
+   "sources": [
+    "https://www.dynamicspectrumalliance.org/about-us/",
+    "https://dynamicspectrumalliance.org/2026/DSAPressRelease-FCC.pdf"
+   ]
+  },
+  {
+   "id": "antonio-soler",
+   "name": "Antonio Soler",
+   "short": "Antonio Soler",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Chief Operating Officer, Dynamic Spectrum Alliance",
+   "org": "dsa",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Chief Operating Officer of the Dynamic Spectrum Alliance.",
+   "sources": [
+    "https://www.dynamicspectrumalliance.org/about-us/"
+   ]
+  },
+  {
+   "id": "yongseok-seo",
+   "name": "Yongseok Seo",
+   "short": "Yongseok Seo",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Expert Advisor, Dynamic Spectrum Alliance",
+   "org": "dsa",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Expert Advisor to the Dynamic Spectrum Alliance. Specialist in spectrum policy, radio regulation and wireless standards, including emerging 6G technologies.",
+   "sources": [
+    "https://www.dynamicspectrumalliance.org/about-us/"
+   ]
+  },
+  {
+   "id": "mission-6g-28",
+   "name": "Mission 6G 28 (LA28 Olympics 6G showcase)",
+   "short": "LA28 6G",
+   "category": "Programs & testbeds",
+   "region": "Rest of US & global",
+   "address": "Los Angeles, CA",
+   "lat": 34.0522,
+   "lng": -118.2437,
+   "precision": "City",
+   "description": "NTIA-convened, industry-led project (previously called Mission LA 2028) to demonstrate early 6G technologies at the Los Angeles 2028 Olympic and Paralympic Games. Announced October 2025. Industry plans and funds the demos; NTIA convenes, eases regulatory barriers and facilitates spectrum, favouring the 2.7 GHz, Upper C-Band, 4 GHz and 7 GHz bands. Phase I drew 28 letters of intent. Spectrum pre-coordination is due in the first half of 2027, with a public demo space planned for the Games' middle weekend. Linked companies include Verizon, Qualcomm, T-Mobile and Cisco.",
+   "sources": [
+    "https://www.ntia.gov/programs-and-initiatives/mission-la-2028",
+    "https://phandroid.com/2026/03/19/the-us-government-just-set-a-very-ambitious-6g-deadline/"
+   ]
   }
  ],
  "edges": [
@@ -42166,6 +42257,139 @@
    "type": "Membership",
    "label": "Parent company of GD Mission Systems",
    "source": "https://www.gd.com/careers/manager-facilities-reston-va-us-1273-gdchq-opportunity"
+  },
+  {
+   "from": "martha-suarez",
+   "to": "dsa",
+   "type": "Role",
+   "label": "President, Dynamic Spectrum Alliance",
+   "source": "https://www.dynamicspectrumalliance.org/about-us/"
+  },
+  {
+   "from": "antonio-soler",
+   "to": "dsa",
+   "type": "Role",
+   "label": "Chief Operating Officer, Dynamic Spectrum Alliance",
+   "source": "https://www.dynamicspectrumalliance.org/about-us/"
+  },
+  {
+   "from": "yongseok-seo",
+   "to": "dsa",
+   "type": "Role",
+   "label": "Expert Advisor, Dynamic Spectrum Alliance",
+   "source": "https://www.dynamicspectrumalliance.org/about-us/"
+  },
+  {
+   "from": "amazon",
+   "to": "dsa",
+   "type": "Membership",
+   "label": "Charter member",
+   "source": "https://www.dynamicspectrumalliance.org/members/"
+  },
+  {
+   "from": "apple",
+   "to": "dsa",
+   "type": "Membership",
+   "label": "Charter member",
+   "source": "https://www.dynamicspectrumalliance.org/members/"
+  },
+  {
+   "from": "cisco",
+   "to": "dsa",
+   "type": "Membership",
+   "label": "Charter member",
+   "source": "https://www.dynamicspectrumalliance.org/members/"
+  },
+  {
+   "from": "charter",
+   "to": "dsa",
+   "type": "Membership",
+   "label": "Promoter member",
+   "source": "https://www.dynamicspectrumalliance.org/members/"
+  },
+  {
+   "from": "comcast",
+   "to": "dsa",
+   "type": "Membership",
+   "label": "Promoter member",
+   "source": "https://www.dynamicspectrumalliance.org/members/"
+  },
+  {
+   "from": "hpe",
+   "to": "dsa",
+   "type": "Membership",
+   "label": "Promoter member",
+   "source": "https://www.dynamicspectrumalliance.org/members/"
+  },
+  {
+   "from": "intel",
+   "to": "dsa",
+   "type": "Membership",
+   "label": "Promoter member",
+   "source": "https://www.dynamicspectrumalliance.org/members/"
+  },
+  {
+   "from": "tarana",
+   "to": "dsa",
+   "type": "Membership",
+   "label": "Advisor member",
+   "source": "https://www.dynamicspectrumalliance.org/members/"
+  },
+  {
+   "from": "kaust",
+   "to": "dsa",
+   "type": "Membership",
+   "label": "Observer member",
+   "source": "https://www.dynamicspectrumalliance.org/members/"
+  },
+  {
+   "from": "ieee",
+   "to": "dsa",
+   "type": "Membership",
+   "label": "Observer member (IEEE)",
+   "source": "https://www.dynamicspectrumalliance.org/members/"
+  },
+  {
+   "from": "ntia",
+   "to": "mission-6g-28",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Convener of Mission 6G 28",
+   "source": "https://www.ntia.gov/programs-and-initiatives/mission-la-2028"
+  },
+  {
+   "from": "verizon",
+   "to": "mission-6g-28",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Plans 6G demos at LA28; calls it the ultimate interim proving ground",
+   "source": "https://rcrwireless.com/20260915/carriers/verizon-uplink-spectrum-6g"
+  },
+  {
+   "from": "qualcomm",
+   "to": "mission-6g-28",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "US government asked for three 6G devices ready for LA28",
+   "source": "https://www.fierce-network.com/wireless/trump-admin-wants-6g-devices-olympics-qualcomm-says"
+  },
+  {
+   "from": "tmobile",
+   "to": "mission-6g-28",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Official Telecommunications Services Provider of LA28",
+   "source": "https://www.t-mobile.com/news/business/la28-olympic-and-paralympic-games-selects-t-mobile-for-business-as-its-official-telecommunications-services-provider"
+  },
+  {
+   "from": "cisco",
+   "to": "mission-6g-28",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Official Network Equipment Partner of LA28",
+   "source": "https://www.cisco.com/site/us/en/solutions/industries/sports-media-entertainment/la28/index.html"
+  },
+  {
+   "from": "john-smee",
+   "to": "mission-6g-28",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Targets pre-commercial 6G trials at LA28",
+   "source": "https://www.fierce-network.com/wireless/qa-6g-coming-qualcomms-john-smee-ai-connectivity-and-future-everything"
   }
  ]
 }
