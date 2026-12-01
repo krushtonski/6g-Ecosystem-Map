@@ -13465,10 +13465,13 @@
    "lat": null,
    "lng": null,
    "precision": null,
-   "description": "Leads Starlink. Launched the Starlink Mobile brand and its second-generation direct-to-cell plans at MWC 2026.",
+   "description": "Leads Starlink engineering and operations, including the broadband and Starlink Mobile (direct-to-cell) systems. Launched the Starlink Mobile brand and second-generation direct-to-cell plans at MWC 2026. Also became president of xAI in April 2026 and took over SpaceX's AI data center operations in September 2026.",
    "sources": [
     "https://www.datacenterdynamics.com/en/news/starlink-targets-25m-users-by-year-end-as-gen2-satellite-plan-promises-100x-data-density/",
-    "https://www.fierce-network.com/wireless/mwc-starlink-mobile-unveils-plans-v2-satellites-and-more"
+    "https://www.fierce-network.com/wireless/mwc-starlink-mobile-unveils-plans-v2-satellites-and-more",
+    "https://www.mwcbarcelona.com/agenda/speakers/17555-michael-nicolls",
+    "https://aiweekly.co/alerts/starlink-veteran-nicolls-takes-over-xai-to-chase-claude-parity",
+    "https://www.mitrade.com/insights/news/live-news/article-3-2050633-20260902"
    ]
   },
   {
@@ -27058,6 +27061,43 @@
    ],
    "hub": [
     "Funder or investor"
+   ]
+  },
+  {
+   "id": "david-goldman-spacex",
+   "name": "David Goldman",
+   "short": "",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Vice President of Satellite Policy at SpaceX. Leads an international team on spectrum and broadband policy and engages the FCC on satellite licensing and space rules. Joined SpaceX in 2018 from the House Energy & Commerce Committee; earlier at the FCC, including the Wireless Telecommunications Bureau.",
+   "role": "VP, Satellite Policy, SpaceX",
+   "org": "spacex",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://www.mwcbarcelona.com/agenda/speakers/18169-david-goldman",
+    "https://communicationsdaily.com/news/2025/06/26/spacex-regulation-surpassing-launch-cost-as-largest-hurdle-to-space-2506250034",
+    "https://siliconflatirons.org/?p=68456"
+   ]
+  },
+  {
+   "id": "mat-dunn",
+   "name": "Mat Dunn",
+   "short": "",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Vice President of Government Affairs at SpaceX, based in Washington, DC. Coordinates federal legislative and executive agency affairs, leads global government affairs for Starlink, and manages state and local government relations. With SpaceX since 2011.",
+   "role": "VP, Government Affairs, SpaceX",
+   "org": "spacex",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://commercialspace.org/people/mat-dunn/",
+    "https://commercialspace.org/?p=2471"
    ]
   }
  ],
@@ -41838,6 +41878,27 @@
    "type": "Funding",
    "label": "Investor",
    "source": "https://washingtontechnology.com/companies/2022/09/razors-edge-closes-340m-raise-new-fund/377403/"
+  },
+  {
+   "from": "michael-nicolls",
+   "to": "spacexai",
+   "type": "Role",
+   "label": "President, xAI (from April 2026)",
+   "source": "https://aiweekly.co/alerts/starlink-veteran-nicolls-takes-over-xai-to-chase-claude-parity"
+  },
+  {
+   "from": "david-goldman-spacex",
+   "to": "spacex",
+   "type": "Role",
+   "label": "VP, Satellite Policy",
+   "source": "https://www.mwcbarcelona.com/agenda/speakers/18169-david-goldman"
+  },
+  {
+   "from": "mat-dunn",
+   "to": "spacex",
+   "type": "Role",
+   "label": "VP, Government Affairs",
+   "source": "https://commercialspace.org/people/mat-dunn/"
   }
  ]
 }
