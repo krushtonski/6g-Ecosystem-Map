@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-01",
  "nodes": [
   {
    "id": "vt-iac",
@@ -26900,7 +26900,8 @@
     "https://techxplore.com/news/2026-11-taylor-swiftsize-crowds-stay-6g.html",
     "https://doi.org/10.1002/nap2.70338",
     "https://adelaide.edu.au/people/andy.boes"
-   ]
+   ],
+   "website": "https://adelaideuni.edu.au"
   },
   {
    "id": "andy-boes",
@@ -26937,7 +26938,8 @@
    "sources": [
     "https://itis.uma.es/en/6g-sandbox-signs-a-memorandum-of-understanding-with-itri-to-investigate-6g/",
     "https://www.itri.org.tw/english/ListStyle.aspx?DisplayStyle=01_content&SiteID=1&MmmID=617731531241750114&MGID=1346123013011153614"
-   ]
+   ],
+   "website": "https://www.uma.es"
   },
   {
    "id": "victoria-network",
@@ -26955,7 +26957,8 @@
    "sources": [
     "https://www.victoria-network.eu",
     "https://www.itri.org.tw/english/ListStyle.aspx?DisplayStyle=01_content&SiteID=1&MmmID=617731531241750114&MGID=1346123013011153614"
-   ]
+   ],
+   "website": "https://www.victoria-network.eu"
   },
   {
    "id": "columbia-capital",
@@ -26977,7 +26980,8 @@
    ],
    "hub": [
     "Funder or investor"
-   ]
+   ],
+   "website": "https://colcap.com"
   },
   {
    "id": "nea",
@@ -26998,7 +27002,8 @@
    ],
    "hub": [
     "Funder or investor"
-   ]
+   ],
+   "website": "https://www.nea.com"
   },
   {
    "id": "americas-frontier-fund",
@@ -27020,7 +27025,8 @@
    ],
    "hub": [
     "Funder or investor"
-   ]
+   ],
+   "website": "https://americasfrontier.org"
   },
   {
    "id": "sinewave-ventures",
@@ -27042,7 +27048,8 @@
    ],
    "hub": [
     "Funder or investor"
-   ]
+   ],
+   "website": "https://www.sinewave.vc"
   },
   {
    "id": "razors-edge",
@@ -27063,7 +27070,8 @@
    ],
    "hub": [
     "Funder or investor"
-   ]
+   ],
+   "website": "https://www.razorsedgevc.com"
   },
   {
    "id": "david-goldman-spacex",
@@ -27116,7 +27124,8 @@
    "sources": [
     "https://www.morningstar.com/news/business-wire/20261105968484/blacksky-reports-third-quarter-2026-results",
     "https://secure.businesswire.com/news/home/20260806116227/en/BlackSky-Reports-Second-Quarter-2026-Results"
-   ]
+   ],
+   "website": "https://blacksky.com"
   },
   {
    "id": "spire-global",
@@ -27132,7 +27141,8 @@
    "sources": [
     "https://ir.spire.com/sec-filings/all-sec-filings/content/0001193125-26-116169/0001193125-26-116169.pdf",
     "https://www.businesswire.com/news/home/20260324840673/en/"
-   ]
+   ],
+   "website": "https://spire.com"
   },
   {
    "id": "umbra",
@@ -27148,7 +27158,8 @@
    "sources": [
     "https://virginiabusiness.com/umbra-6-75m-investment-100-jobs-fairfax",
     "https://jobs.workable.com/jobs/0e2bcadf-d8c3-4054-9716-695b84a0fa17.md"
-   ]
+   ],
+   "website": "https://umbra.space"
   },
   {
    "id": "aac-spacequest",
@@ -27165,7 +27176,8 @@
     "https://www.aac-clyde.space/who-we-are/our-brands/aac-spacequest",
     "https://en.wikipedia.org/wiki/SpaceQuest",
     "https://www.cbinsights.com/company/spacequest"
-   ]
+   ],
+   "website": "https://www.spacequest.com"
   },
   {
    "id": "boeing",
@@ -27181,7 +27193,8 @@
    "sources": [
     "https://finance.yahoo.com/sectors/technology/articles/where-boeings-headquarters-major-hubs-161700822.html",
     "https://www.defenseone.com/business/2026/02/boeing-moves-its-defense-hq-back-st-louis/411521/"
-   ]
+   ],
+   "website": "https://www.boeing.com"
   },
   {
    "id": "general-dynamics",
@@ -27197,7 +27210,8 @@
    "sources": [
     "https://www.gd.com/careers/manager-facilities-reston-va-us-1273-gdchq-opportunity",
     "https://clay.com/dossier/general-dynamics-headquarters-office-locations"
-   ]
+   ],
+   "website": "https://www.gd.com"
   },
   {
    "id": "airbus-us-space-defense",
@@ -27213,7 +27227,8 @@
    "sources": [
     "https://airbusus.com/?p=26057",
     "https://www.idga.org/events-militaryflighttrainingusa/sponsors/airbus"
-   ]
+   ],
+   "website": "https://airbusus.com"
   },
   {
    "id": "safran-dsi",
@@ -27229,7 +27244,8 @@
    "sources": [
     "https://safran-dsi.com/uploads/Safran-DSI-Press-Release-April-28-2025-2.pdf",
     "https://jobs.recruiter.com/jobs/12473052778-nasa-business-development-director-and-kam"
-   ]
+   ],
+   "website": "https://www.safran-dsi.com"
   },
   {
    "id": "ses-space-defense",
@@ -27245,7 +27261,8 @@
    "sources": [
     "https://www.telecomtv.com/content/access-evolution/ses-space-defense-wins-bpa-to-deliver-flexible-satellite-connections-55832/",
     "https://www.cbinsights.com/company/ses-space-defense"
-   ]
+   ],
+   "website": "https://www.ses.com"
   },
   {
    "id": "ses-mclean",
@@ -27261,7 +27278,8 @@
    "sources": [
     "https://virginiabusiness.com/ses-completes-3-1b-intelsat-purchase/",
     "https://www.businesswire.com/news/home/20250716562973/en/SES-Completes-Acquisition-of-Intelsat-Creating-Global-Multi-Orbit-Connectivity-Powerhouse"
-   ]
+   ],
+   "website": "https://www.ses.com"
   },
   {
    "id": "inmarsat-government",
@@ -27277,7 +27295,8 @@
    "sources": [
     "https://satnews.com/2026/09/23/viasat-awarded-42-million-task-order-under-307-million-u-s-marine-corps-satcom-enterprise-contract/",
     "https://www.highergov.com/contract/HC101322A0006-HC101326F0007/"
-   ]
+   ],
+   "website": "https://www.viasat.com/government/"
   },
   {
    "id": "optimal-satcom",
@@ -27293,7 +27312,8 @@
    "sources": [
     "https://www.cbinsights.com/investor/optimal-satcom",
     "https://www.businesswire.com/news/home/20250110267089/en"
-   ]
+   ],
+   "website": "https://www.optimalsatcom.com"
   },
   {
    "id": "st-engineering-idirect",
@@ -27309,7 +27329,8 @@
    "sources": [
     "https://www.idirect.net/news",
     "https://briefglance.com/companies/st-engineering-idirect-inc"
-   ]
+   ],
+   "website": "https://www.idirect.net"
   }
  ],
  "edges": [
@@ -38147,7 +38168,7 @@
    "to": "elveo-mobile",
    "type": "Funding",
    "label": "Expanded strategic investment and D2D collaboration (Aug 2026)",
-   "source": "https://www.telecomtv.com/content/access-evolution/lynk-and-omnispace-complete-merger-to-launch-d2d-satellite-challenger-56092/amp/"
+   "source": "https://www.cbinsights.com/investor/elveo"
   },
   {
    "from": "ses",
