@@ -16133,14 +16133,15 @@
    "region": "Northern Virginia",
    "role": null,
    "org": null,
-   "address": "Arlington, VA",
-   "lat": 38.8816,
-   "lng": -77.091,
+   "address": "Tysons, VA",
+   "lat": 38.9187,
+   "lng": -77.2311,
    "precision": "City",
-   "description": "Not-for-profit strategic investor funded mainly by the CIA. Invests in early-stage dual-use technology for the US intelligence and national security community, including satellite communications (an early OneWeb investor), GPS signal processing and space systems.",
+   "description": "Not-for-profit strategic investor for the US intelligence and defense communities, headquartered in Tysons, Virginia. Invests in early-stage dual-use technology, including satellite communications (an early OneWeb investor), RF sensing, GPS signal processing and space systems.",
    "sources": [
     "https://www.dakota.com/resources/blog/top-10-iqt-portfolio-companies-2025",
-    "https://newspacetracker.com/company/in-q-tel/"
+    "https://newspacetracker.com/company/in-q-tel/",
+    "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/In-Q-Tel"
    ],
    "hub": [
     "Funder or investor"
@@ -26949,6 +26950,114 @@
    "sources": [
     "https://www.victoria-network.eu",
     "https://www.itri.org.tw/english/ListStyle.aspx?DisplayStyle=01_content&SiteID=1&MmmID=617731531241750114&MGID=1346123013011153614"
+   ]
+  },
+  {
+   "id": "columbia-capital",
+   "name": "Columbia Capital",
+   "short": "",
+   "category": "Government & funders",
+   "region": "Alexandria",
+   "role": null,
+   "org": null,
+   "address": "204 South Union Street, Alexandria, VA 22314",
+   "lat": 38.8031,
+   "lng": -77.0408,
+   "precision": "Street address",
+   "description": "Venture capital firm founded in 1989 and headquartered in Old Town Alexandria. Invests across a company's lifecycle in wireless, broadband, digital infrastructure (data centers, towers, small cells, fiber), enterprise IT and mobility.",
+   "sources": [
+    "https://colcap.com/",
+    "https://www.cbinsights.com/investor/columbia-capital",
+    "https://mapquest.com/us/virginia/columbia-capital-290729096"
+   ],
+   "hub": [
+    "Funder or investor"
+   ]
+  },
+  {
+   "id": "nea",
+   "name": "New Enterprise Associates (NEA)",
+   "short": "NEA",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "role": null,
+   "org": null,
+   "address": "Chevy Chase, MD",
+   "lat": 38.9625,
+   "lng": -77.086,
+   "precision": "City",
+   "description": "Global multi-stage venture capital firm founded in 1977 in Chevy Chase, Maryland. Invests from seed to growth stage across technology and healthcare. An early backer of networking pioneer 3Com.",
+   "sources": [
+    "https://grokipedia.com/page/New_Enterprise_Associates",
+    "https://www.wikipedia.com/wiki/Dick_Kramlich"
+   ],
+   "hub": [
+    "Funder or investor"
+   ]
+  },
+  {
+   "id": "americas-frontier-fund",
+   "name": "America's Frontier Fund (AFF)",
+   "short": "AFF",
+   "category": "Government & funders",
+   "region": "Northern Virginia",
+   "role": null,
+   "org": null,
+   "address": "Arlington, VA",
+   "lat": 38.8799,
+   "lng": -77.1068,
+   "precision": "City",
+   "description": "Non-profit deep-tech investment fund launched in 2022 to back frontier technologies for US competitiveness, including semiconductors, advanced manufacturing, AI and space. Venture partner of Nokia Bell Labs since December 2023, with a New Jersey venture studio commercializing Bell Labs research including advanced 5G/6G communications.",
+   "sources": [
+    "https://www.nokia.com/newsroom/nokia-launches-new-venture-partnerships-and-venture-studio-to-maximize-commercial-potential-of-nokia-bell-labs-innovations/",
+    "https://convergedigest.com/nokia-and-venture-partners-target-deep-tech-commercialization/",
+    "https://altss.com/profile/americas-frontier-fund"
+   ],
+   "hub": [
+    "Funder or investor"
+   ]
+  },
+  {
+   "id": "sinewave-ventures",
+   "name": "SineWave Ventures",
+   "short": "",
+   "category": "Government & funders",
+   "region": "Northern Virginia",
+   "role": null,
+   "org": null,
+   "address": "2231 Crystal Drive, Suite 201, Arlington, VA 22202",
+   "lat": 38.855,
+   "lng": -77.0497,
+   "precision": "Street address",
+   "description": "Early-stage venture capital firm founded in 2015 that invests in technology for both commercial and public-sector customers. Interests include software-defined and edge networks and 5G. Based in Crystal City (National Landing), Arlington.",
+   "sources": [
+    "https://nationallanding.org/go/sinewave-ventures",
+    "https://www.cbinsights.com/investor/sinewave-ventures",
+    "https://openvc.app/fund/SinWave%20Ventures"
+   ],
+   "hub": [
+    "Funder or investor"
+   ]
+  },
+  {
+   "id": "razors-edge",
+   "name": "Razor's Edge Ventures",
+   "short": "Razor's Edge",
+   "category": "Government & funders",
+   "region": "Northern Virginia",
+   "role": null,
+   "org": null,
+   "address": "Reston, VA",
+   "lat": 38.9586,
+   "lng": -77.357,
+   "precision": "City",
+   "description": "National security-focused growth equity firm in Reston. Closed its fourth fund at $560 million in September 2025. Backer of HawkEye 360 (space-based RF sensing).",
+   "sources": [
+    "https://www.businesswire.com/news/home/20250925756725/en/Razor%E2%80%99s-Edge-Closes-560-Million-Fund-To-Accelerate-Mission-Critical-National-Security-Innovation",
+    "https://washingtontechnology.com/companies/2022/09/razors-edge-closes-340m-raise-new-fund/377403/"
+   ],
+   "hub": [
+    "Funder or investor"
    ]
   }
  ],
@@ -41715,6 +41824,20 @@
    "type": "Testbed / Trial / Consortium project",
    "label": "Deepening cooperation (2026)",
    "source": "https://www.itri.org.tw/english/ListStyle.aspx?DisplayStyle=01_content&SiteID=1&MmmID=617731531241750114&MGID=1346123013011153614"
+  },
+  {
+   "from": "americas-frontier-fund",
+   "to": "nokia",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Nokia Bell Labs venture partner (2023)",
+   "source": "https://www.nokia.com/newsroom/nokia-launches-new-venture-partnerships-and-venture-studio-to-maximize-commercial-potential-of-nokia-bell-labs-innovations/"
+  },
+  {
+   "from": "razors-edge",
+   "to": "hawkeye-360",
+   "type": "Funding",
+   "label": "Investor",
+   "source": "https://washingtontechnology.com/companies/2022/09/razors-edge-closes-340m-raise-new-fund/377403/"
   }
  ]
 }
