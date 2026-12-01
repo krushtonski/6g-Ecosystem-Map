@@ -42390,6 +42390,69 @@
    "type": "Testbed / Trial / Consortium project",
    "label": "Targets pre-commercial 6G trials at LA28",
    "source": "https://www.fierce-network.com/wireless/qa-6g-coming-qualcomms-john-smee-ai-connectivity-and-future-everything"
+  },
+  {
+   "from": "sarah-skaluba",
+   "to": "mission-6g-28",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Supports NTIA Mission LA 2028 as 6G Policy Lead",
+   "source": "https://agenda.iwceexpo.com/speaker/skaluba-sarah/81916"
+  },
+  {
+   "from": "derek-khlopin",
+   "to": "mission-6g-28",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "LA28 6G contact: NTIA spectrum planning (Mission 6G 28 spectrum coordination)",
+   "source": "https://www.ntia.gov/programs-and-initiatives/mission-la-2028"
+  },
+  {
+   "from": "jeremy-glenn",
+   "to": "mission-6g-28",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "LA28 6G contact: NTIA ITS technical support",
+   "source": "https://www.ntia.gov/programs-and-initiatives/mission-la-2028"
+  },
+  {
+   "from": "yago-tenorio",
+   "to": "mission-6g-28",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "LA28 6G contact: Verizon CTO leading its LA28 6G plans",
+   "source": "https://www.telecomtv.com/content/ai/verizon-s-cto-senses-a-6g-opportunity-56274/"
+  },
+  {
+   "from": "josh-arensberg",
+   "to": "mission-6g-28",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "LA28 6G contact: Verizon sports, media and live events",
+   "source": "https://rcrwireless.com/20260915/carriers/verizon-uplink-spectrum-6g"
+  },
+  {
+   "from": "john-kuzin",
+   "to": "mission-6g-28",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "LA28 6G contact: Qualcomm spectrum policy (supports NTIA LA28 demo spectrum)",
+   "source": "https://www.qualcomm.com/news/onq/2025/12/obbb-act-us-6g-leadership"
+  },
+  {
+   "from": "jeffrey-neal",
+   "to": "mission-6g-28",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "LA28 contact: T-Mobile government strategy",
+   "source": "https://www.t-mobile.com/news/business/la28-olympic-and-paralympic-games-selects-t-mobile-for-business-as-its-official-telecommunications-services-provider"
+  },
+  {
+   "from": "egil-gronstad",
+   "to": "mission-6g-28",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "LA28 contact: T-Mobile emerging technologies",
+   "source": "https://www.t-mobile.com/news/business/la28-olympic-and-paralympic-games-selects-t-mobile-for-business-as-its-official-telecommunications-services-provider"
+  },
+  {
+   "from": "matt-mcpherson",
+   "to": "mission-6g-28",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "LA28 contact: Cisco Wireless CTO",
+   "source": "https://www.cisco.com/site/us/en/solutions/industries/sports-media-entertainment/la28/index.html"
   }
  ]
 }
