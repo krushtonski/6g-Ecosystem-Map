@@ -378,7 +378,7 @@
    "short": "",
    "category": "Economic development & place",
    "region": "Northern Virginia",
-   "description": "Developer of National Landing and North Potomac Yard alongside Virginia Tech. Holds licensed CBRS spectrum covering Arlington and the City of Alexandria, deployed with Federated Wireless.",
+   "description": "Developer of National Landing and North Potomac Yard alongside Virginia Tech. Bought licensed CBRS spectrum covering Arlington and the City of Alexandria for $25.3M in 2020. Federated Wireless builds and runs indoor and outdoor 5G private wireless across its National Landing portfolio, working with AWS.",
    "role": "",
    "org": null,
    "address": "National Landing, Arlington, VA",
@@ -387,7 +387,9 @@
    "precision": "City",
    "sources": [
     "https://www.citybiz.co/article/324238/jbg-smith-and-federated-wireless-announce-an-innovative-private-wireless-partnership/",
-    "https://vtx.vt.edu/articles/2021/09/innovationcampus-groundbreaking.html"
+    "https://vtx.vt.edu/articles/2021/09/innovationcampus-groundbreaking.html",
+    "https://www.businesswire.com/news/home/20220922005663/en",
+    "https://www.globenewswire.com/fr/news-release/2023/02/23/2614115/0/en/Federated-Wireless-To-Work-with-JBG-SMITH-and-AWS-On-Private-Wireless-For-National-Landing.html"
    ],
    "hub": [
     "Site or landlord",
@@ -42567,6 +42569,13 @@
    "type": "Membership",
    "label": "Builds on NVIDIA Metropolis, DeepStream and Cosmos",
    "source": "https://www.vaidio.ai/blog/vaidio-to-showcase-ai-vision-innovations-and-real-time-operational-intelligence-at-computex-2026"
+  },
+  {
+   "from": "aws",
+   "to": "jbg",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "5G private wireless at National Landing (with Federated Wireless)",
+   "source": "https://www.globenewswire.com/fr/news-release/2023/02/23/2614115/0/en/Federated-Wireless-To-Work-with-JBG-SMITH-and-AWS-On-Private-Wireless-For-National-Landing.html"
   }
  ]
 }
