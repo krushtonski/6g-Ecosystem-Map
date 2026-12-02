@@ -27422,6 +27422,92 @@
     "https://www.ntia.gov/programs-and-initiatives/mission-la-2028",
     "https://phandroid.com/2026/03/19/the-us-government-just-set-a-very-ambitious-6g-deadline/"
    ]
+  },
+  {
+   "id": "vaidio",
+   "name": "Vaidio",
+   "short": "Vaidio",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "address": "San Jose, CA",
+   "lat": 37.3382,
+   "lng": -121.8863,
+   "precision": "City",
+   "description": "Vision AI company (formerly IronYun, rebranded March 2025) whose AI Vision Platform turns existing camera networks into real-time intelligence for security, safety, venue management and operations. Builds on NVIDIA Metropolis, DeepStream and Cosmos.",
+   "sources": [
+    "https://www.vaidio.ai/blog/vision-ai-leader-ironyun-appoints-marshall-tyler-as-chief-executive-officer",
+    "https://www.techdogs.com/tech-news/globe-newswire/vaidio-launches-91-release-accelerates-enterprise-vision-ai-with-next-generation-features",
+    "https://www.vaidio.ai/blog/vaidio-to-showcase-ai-vision-innovations-and-real-time-operational-intelligence-at-computex-2026"
+   ]
+  },
+  {
+   "id": "serve-robotics",
+   "name": "Serve Robotics",
+   "short": "Serve Robotics",
+   "category": "Enterprise & end users",
+   "region": "Rest of US & global",
+   "address": "San Francisco, CA",
+   "lat": 37.7749,
+   "lng": -122.4194,
+   "precision": "City",
+   "description": "Nasdaq-listed (SERV) autonomous robotics company spun out of Uber/Postmates in 2021. Runs the largest US sidewalk delivery robot fleet (2,000+ robots in 40+ cities, including Los Angeles and Alexandria, VA) and robots in 27 hospitals. Launched Physical AI Services in November 2026, offering connectivity and data infrastructure to other robotics companies.",
+   "sources": [
+    "https://investors.serverobotics.com/corporate-governance/management",
+    "https://www.nasdaq.com/press-release/serve-robotics-builds-2000-autonomous-delivery-robots-creating-largest-sidewalk",
+    "https://finviz.com/news/417609/serve-robotics-launches-physical-ai-services-opening-technology-behind-its-robot-fleets-to-leading-physical-ai-companies"
+   ]
+  },
+  {
+   "id": "ankur-kapoor",
+   "name": "Ankur Kapoor",
+   "short": "Ankur Kapoor",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "EVP and Chief Network Officer, T-Mobile",
+   "org": "tmobile",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Executive Vice President and Chief Network Officer at T-Mobile US, leading end-to-end network strategy and long-term planning for next-generation wireless. Has outlined T-Mobile's path to AI-native 6G, including AI-RAN and ISAC trials.",
+   "sources": [
+    "https://www.t-mobile.com/our-story/executive-leadership-team/ankur-kapoor",
+    "https://www.mobileworldlive.com/?p=518023"
+   ]
+  },
+  {
+   "id": "marshall-tyler",
+   "name": "Marshall Tyler",
+   "short": "Marshall Tyler",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "CEO, Vaidio",
+   "org": "vaidio",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "CEO of Vaidio (formerly IronYun) since February 2025. Previously held senior roles at Salesforce and ServiceNow.",
+   "sources": [
+    "https://www.vaidio.ai/blog/vision-ai-leader-ironyun-appoints-marshall-tyler-as-chief-executive-officer"
+   ]
+  },
+  {
+   "id": "ali-kashani",
+   "name": "Ali Kashani",
+   "short": "Ali Kashani",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Co-founder and CEO, Serve Robotics",
+   "org": "serve-robotics",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Co-founder and CEO of Serve Robotics since 2021. Previously VP at Postmates and co-founder and CTO of Neurio Technology. PhD in robotics from the University of British Columbia.",
+   "sources": [
+    "https://investors.serverobotics.com/corporate-governance/management"
+   ]
   }
  ],
  "edges": [
@@ -42453,6 +42539,34 @@
    "type": "Testbed / Trial / Consortium project",
    "label": "LA28 contact: Cisco Wireless CTO",
    "source": "https://www.cisco.com/site/us/en/solutions/industries/sports-media-entertainment/la28/index.html"
+  },
+  {
+   "from": "ankur-kapoor",
+   "to": "tmobile",
+   "type": "Role",
+   "label": "EVP and Chief Network Officer",
+   "source": "https://www.t-mobile.com/our-story/executive-leadership-team/ankur-kapoor"
+  },
+  {
+   "from": "marshall-tyler",
+   "to": "vaidio",
+   "type": "Role",
+   "label": "CEO",
+   "source": "https://www.vaidio.ai/blog/vision-ai-leader-ironyun-appoints-marshall-tyler-as-chief-executive-officer"
+  },
+  {
+   "from": "ali-kashani",
+   "to": "serve-robotics",
+   "type": "Role",
+   "label": "Co-founder and CEO",
+   "source": "https://investors.serverobotics.com/corporate-governance/management"
+  },
+  {
+   "from": "vaidio",
+   "to": "nvidia",
+   "type": "Membership",
+   "label": "Builds on NVIDIA Metropolis, DeepStream and Cosmos",
+   "source": "https://www.vaidio.ai/blog/vaidio-to-showcase-ai-vision-innovations-and-real-time-operational-intelligence-at-computex-2026"
   }
  ]
 }
