@@ -27510,6 +27510,198 @@
    "sources": [
     "https://investors.serverobotics.com/corporate-governance/management"
    ]
+  },
+  {
+   "id": "polaris-semiconductor",
+   "name": "Polaris Semiconductor",
+   "short": "Polaris",
+   "category": "Equipment & tech vendors",
+   "region": "Alexandria",
+   "address": "Alexandria, VA",
+   "lat": 38.8048,
+   "lng": -77.0469,
+   "precision": "City",
+   "description": "Alexandria-based start-up (founded 2018) making Enhanced Linear Regulators: switching-free DC voltage regulators that combine low noise with high efficiency, for space and defence electronics. Spun out of research at George Washington University. Funded by SBIR/STTR awards (including Space Development Agency); its regulators flew to the ISS on JAXA's HTV-X1 in October 2025 for on-orbit validation.",
+   "sources": [
+    "https://polaris-web-3gc.pages.dev/company",
+    "https://polaris-web-3gc.pages.dev/news/polaris-semiconductor-dc-voltage-regulators-to-undergo-on-orbit-validation-aboard-iss-mission",
+    "https://www.inknowvation.com/sbir/awards/sda-2021-extremely-lightweight-and-ultra-low-noise-isolated-dc-dc-converters"
+   ]
+  },
+  {
+   "id": "micron",
+   "name": "Micron Technology",
+   "short": "Micron",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "address": "8000 S Federal Way, Boise, ID 83706",
+   "lat": 43.5285,
+   "lng": -116.1505,
+   "precision": "Street address",
+   "description": "The only US-based memory chip maker (DRAM, NAND, HBM), headquartered in Boise, Idaho. Its Manassas, Virginia fab makes long-lifecycle memory for automotive, defense, aerospace and networking customers.",
+   "sources": [
+    "https://www.micron.com/us-expansion/virginia",
+    "https://finviz.com/news/385647/micron-announces-leadership-appointments-to-accelerate-innovation-and-growth"
+   ]
+  },
+  {
+   "id": "micron-manassas",
+   "name": "Micron Manassas fab",
+   "short": "Micron Manassas",
+   "category": "Equipment & tech vendors",
+   "region": "Northern Virginia",
+   "address": "Manassas, VA",
+   "lat": 38.7509,
+   "lng": -77.4753,
+   "precision": "City",
+   "description": "Micron's Fab 6 in Manassas, the only fully owned 300mm memory fab in the US and the source of all US-made memory chips. Began 1-alpha DRAM production in May 2026 after a $2B+ expansion that quadruples DDR4 wafer supply for automotive, defense, aerospace, industrial and networking customers. Supports 3,100+ jobs and runs a Registered Apprenticeship Program.",
+   "sources": [
+    "https://www.micron.com/us-expansion/virginia",
+    "https://www.barchart.com/story/news/2085501/micron-advances-made-in-america-memory-with-manufacturing-expansion-in-virginia",
+    "https://www.tomshardware.com/tech-industry/micron-begins-producing-americas-most-advanced-dram-at-its-virginia-fab"
+   ]
+  },
+  {
+   "id": "fcc-tac",
+   "name": "FCC Technological Advisory Council (TAC)",
+   "short": "FCC TAC",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "address": "45 L St NE, Washington, DC 20554",
+   "lat": 38.9033,
+   "lng": -77.0083,
+   "precision": "Street address",
+   "description": "Federal advisory committee of leading technology experts that gives the FCC technical advice. Re-chartered in 2025 and relaunched on 1 October 2026 under Chairman Brendan Carr to guide spectrum, AI and 6G policy. Members include representatives from Charter, Viasat, Intel, ATIS, the Wireless Innovation Forum, NCTA and Open Research Institute.",
+   "sources": [
+    "https://docs.fcc.gov/public/attachments/DA-26-788A1.pdf",
+    "https://broadbandbreakfast.com/fcc-relaunches-tech-advisory-council-to-guide-spectrum-ai-and-6g-policy/",
+    "https://www.fcc.gov/oet/tac/members"
+   ]
+  },
+  {
+   "id": "matthew-lumb",
+   "name": "Matthew Lumb",
+   "short": "Matthew Lumb",
+   "category": "Person",
+   "region": "Alexandria",
+   "role": "Co-founder and CEO, Polaris Semiconductor",
+   "org": "polaris-semiconductor",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Founder and CEO of Polaris Semiconductor. Developed its Enhanced Linear Regulator technology from his research on high-efficiency semiconductor optoelectronic devices; won first prize at GWU's Technology Commercialization Office pitch competition in 2019.",
+   "sources": [
+    "https://polaris-web-3gc.pages.dev/company",
+    "https://polaris-web-3gc.pages.dev/news/polaris-semiconductor-dc-voltage-regulators-to-undergo-on-orbit-validation-aboard-iss-mission"
+   ]
+  },
+  {
+   "id": "kenneth-schmieder",
+   "name": "Kenneth Schmieder",
+   "short": "Kenneth Schmieder",
+   "category": "Person",
+   "region": "Alexandria",
+   "role": "Co-founder and CTO, Polaris Semiconductor",
+   "org": "polaris-semiconductor",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Chief Technology Officer of Polaris Semiconductor, leading technology strategy and power management product development.",
+   "sources": [
+    "https://craft.co/polaris-semiconductor"
+   ]
+  },
+  {
+   "id": "sanjay-mehrotra",
+   "name": "Sanjay Mehrotra",
+   "short": "Sanjay Mehrotra",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Chairman and CEO, Micron Technology",
+   "org": "micron",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Chairman and Chief Executive Officer of Micron. Hosted the May 2026 event marking the start of 1-alpha DRAM production at the Manassas, Virginia fab.",
+   "sources": [
+    "https://www.barchart.com/story/news/2085501/micron-advances-made-in-america-memory-with-manufacturing-expansion-in-virginia",
+    "https://iconnect007.com/article/151379/micron-announces-leadership-appointments-to-accelerate-innovation-and-growth/151376/"
+   ]
+  },
+  {
+   "id": "scott-deboer",
+   "name": "Scott DeBoer",
+   "short": "Scott DeBoer",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "President and Chief Technology and Products Officer, Micron Technology",
+   "org": "micron",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Promoted in August 2026 to President and Chief Technology and Products Officer at Micron (previously EVP). Leads the memory and storage roadmap and oversees Micron Research Labs. At Micron since 1995.",
+   "sources": [
+    "https://finviz.com/news/385647/micron-announces-leadership-appointments-to-accelerate-innovation-and-growth",
+    "https://www.barchart.com/story/news/4131470/mu-stock-alert-what-to-know-as-micron-appoints-new-executives"
+   ]
+  },
+  {
+   "id": "manish-bhatia",
+   "name": "Manish Bhatia",
+   "short": "Manish Bhatia",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "President and Chief Operating Officer, Micron Technology",
+   "org": "micron",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Appointed President and COO of Micron in August 2026. Leads global operations and business units, including capital investment, manufacturing (such as the Manassas fab), customer demand, pricing and delivery. Joined Micron in 2017.",
+   "sources": [
+    "https://finviz.com/news/385647/micron-announces-leadership-appointments-to-accelerate-innovation-and-growth",
+    "https://www.barchart.com/story/news/4131470/mu-stock-alert-what-to-know-as-micron-appoints-new-executives"
+   ]
+  },
+  {
+   "id": "balaji-raghothaman",
+   "name": "Balaji Raghothaman",
+   "short": "Balaji Raghothaman",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Chief Technologist, 6G, Keysight Technologies",
+   "org": "keysight",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Chief Technologist for 6G at Keysight, shaping its 6G strategy and roadmap and leading proofs-of-concept in RAN and PHY protocols, extreme MIMO, AI/ML and sensing. Set up and runs the Keysight AI Lab in Santa Clara. Keysight's prime delegate to the AI-RAN Alliance (leads its Test Methodology Taskgroup) and to the FCC Technological Advisory Council; active in O-RAN and the Next G Alliance.",
+   "sources": [
+    "https://www.keysight.com/blogs/en/authors/balaji-raghothaman",
+    "https://www.computerweekly.com/news/366644835/Keysights-chief-technologist-on-the-path-to-6G"
+   ]
+  },
+  {
+   "id": "martin-doczkat",
+   "name": "Martin Doczkat",
+   "short": "Martin Doczkat",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "Chief, Electromagnetic Compatibility Division, FCC Office of Engineering and Technology; Designated Federal Officer, FCC TAC",
+   "org": "fcc",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Chief of the Electromagnetic Compatibility Division in the FCC's Office of Engineering and Technology and Designated Federal Officer for the FCC Technological Advisory Council, the official point of contact for the TAC.",
+   "sources": [
+    "https://docs.fcc.gov/public/attachments/DA-26-788A1.pdf",
+    "https://public-inspection.federalregister.gov/2026-18196.pdf"
+   ]
   }
  ],
  "edges": [
@@ -42576,6 +42768,83 @@
    "type": "Testbed / Trial / Consortium project",
    "label": "5G private wireless at National Landing (with Federated Wireless)",
    "source": "https://www.globenewswire.com/fr/news-release/2023/02/23/2614115/0/en/Federated-Wireless-To-Work-with-JBG-SMITH-and-AWS-On-Private-Wireless-For-National-Landing.html"
+  },
+  {
+   "from": "matthew-lumb",
+   "to": "polaris-semiconductor",
+   "type": "Role",
+   "label": "Co-founder and CEO",
+   "source": "https://polaris-web-3gc.pages.dev/company"
+  },
+  {
+   "from": "kenneth-schmieder",
+   "to": "polaris-semiconductor",
+   "type": "Role",
+   "label": "Co-founder and CTO",
+   "source": "https://craft.co/polaris-semiconductor"
+  },
+  {
+   "from": "sanjay-mehrotra",
+   "to": "micron",
+   "type": "Role",
+   "label": "Chairman and CEO",
+   "source": "https://www.barchart.com/story/news/2085501/micron-advances-made-in-america-memory-with-manufacturing-expansion-in-virginia"
+  },
+  {
+   "from": "scott-deboer",
+   "to": "micron",
+   "type": "Role",
+   "label": "President and CTPO",
+   "source": "https://finviz.com/news/385647/micron-announces-leadership-appointments-to-accelerate-innovation-and-growth"
+  },
+  {
+   "from": "manish-bhatia",
+   "to": "micron",
+   "type": "Role",
+   "label": "President and COO",
+   "source": "https://finviz.com/news/385647/micron-announces-leadership-appointments-to-accelerate-innovation-and-growth"
+  },
+  {
+   "from": "balaji-raghothaman",
+   "to": "keysight",
+   "type": "Role",
+   "label": "Chief Technologist, 6G",
+   "source": "https://www.keysight.com/blogs/en/authors/balaji-raghothaman"
+  },
+  {
+   "from": "martin-doczkat",
+   "to": "fcc",
+   "type": "Role",
+   "label": "Chief, Electromagnetic Compatibility Division (OET)",
+   "source": "https://docs.fcc.gov/public/attachments/DA-26-788A1.pdf"
+  },
+  {
+   "from": "martin-doczkat",
+   "to": "fcc-tac",
+   "type": "Role",
+   "label": "Designated Federal Officer",
+   "source": "https://docs.fcc.gov/public/attachments/DA-26-788A1.pdf"
+  },
+  {
+   "from": "fcc-tac",
+   "to": "fcc",
+   "type": "Membership",
+   "label": "FCC advisory committee",
+   "source": "https://docs.fcc.gov/public/attachments/DA-26-788A1.pdf"
+  },
+  {
+   "from": "balaji-raghothaman",
+   "to": "fcc-tac",
+   "type": "Membership",
+   "label": "Keysight delegate to the TAC",
+   "source": "https://www.keysight.com/blogs/en/authors/balaji-raghothaman"
+  },
+  {
+   "from": "micron-manassas",
+   "to": "micron",
+   "type": "Membership",
+   "label": "Micron fab (Fab 6)",
+   "source": "https://www.micron.com/us-expansion/virginia"
   }
  ]
 }
