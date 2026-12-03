@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-03",
  "nodes": [
   {
    "id": "vt-iac",
@@ -2107,7 +2107,7 @@
    "short": "",
    "category": "Person",
    "region": "Rest of US & global",
-   "description": "SVP Telecom at NVIDIA. Leads NVIDIA's AI-native 6G stack work on the AI Aerial platform with partners including T-Mobile, MITRE, Cisco, ODC and Booz Allen. Speaker at the Brooklyn 6G Summit 2026 (Nov 4: The AI Supercycle).",
+   "description": "SVP Telecom at NVIDIA. Leads NVIDIA's AI-native 6G stack work on the AI Aerial platform with partners including T-Mobile, MITRE, Cisco, ODC and Booz Allen. Speaker at the Brooklyn 6G Summit 2026 (Nov 4: The AI Supercycle). Quoted on NVIDIA's Colosseum 2.0 partnership with Northeastern (December 2026).",
    "role": "SVP Telecom, NVIDIA",
    "org": "nvidia",
    "address": "",
@@ -2115,7 +2115,8 @@
    "lng": null,
    "precision": "",
    "sources": [
-    "https://b6gs.com/agenda"
+    "https://b6gs.com/agenda",
+    "https://news.northeastern.edu/2026/12/01/nvidia-wireless-data-center-6g/"
    ]
   },
   {
@@ -3736,7 +3737,7 @@
   },
   {
    "short": "",
-   "region": "Washington DC & Maryland",
+   "region": "Northern Virginia",
    "role": "Vice President, Technology Initiatives, Lockheed Martin (5G.MIL)",
    "org": "lockheed",
    "address": "",
@@ -5049,10 +5050,11 @@
    "id": "tommaso-melodia",
    "name": "Tommaso Melodia",
    "category": "Person",
-   "description": "Founding director of Northeastern's Institute for Intelligent Networked Systems (formerly the Institute for the Wireless Internet of Things), home of the OUSD(R&E)-funded Open6G hub and Colosseum. Director of research for the PAWR Project Office. Named contact for the O-RAN Alliance North American OTIC in the Boston Area. Industry partners include AT&T, Dell, AMD and Intel.",
+   "description": "Founding director of Northeastern's Institute for Intelligent Networked Systems (formerly the Institute for the Wireless Internet of Things), home of the OUSD(R&E)-funded Open6G hub and Colosseum. Director of research for the PAWR Project Office. Named contact for the O-RAN Alliance North American OTIC in the Boston Area. Industry partners include AT&T, Dell, AMD and Intel. Leads Colosseum 2.0, the AI-native 6G supercomputing facility built with NVIDIA (announced December 2026).",
    "sources": [
     "https://research.northeastern.edu/people/tommaso-melodia-2",
-    "https://www.o-ran.org/otics/north-american-otic-in-the-boston-area-northeastern-university"
+    "https://www.o-ran.org/otics/north-american-otic-in-the-boston-area-northeastern-university",
+    "https://news.northeastern.edu/2026/12/01/nvidia-wireless-data-center-6g/"
    ]
   },
   {
@@ -19680,11 +19682,12 @@
    "lat": 42.5048,
    "lng": -71.1956,
    "precision": "City",
-   "description": "The world's largest wireless network emulator, with 256 programmable software radios. Run by Northeastern University at its Burlington innovation campus and used as an Open RAN digital twin. Part of PAWR.",
+   "description": "The world's largest wireless network emulator, with 256 programmable software radios. Run by Northeastern University's INSI at its Burlington innovation campus since 2020 and used as an Open RAN digital twin. Part of PAWR; 500+ researchers. In December 2026 Northeastern and NVIDIA announced Colosseum 2.0, an AI-native 6G supercomputing research facility: NVIDIA is donating Blackwell Ultra GPU racks, RTX PRO servers and its Sionna and Aerial software, aiming to support 2,500 to 3,000 researchers within three years.",
    "sources": [
     "https://northeastern.edu/colosseum/master-class2021",
     "https://insi.northeastern.edu/news/o-ran-alliance-awards-seed-funding-to-wiot-for-next-generation-open-ran-research-platforms/",
-    "https://www.benton.org/headlines/new-investments-pawr-program-strengthen-us-commitment-wireless-research-5g-6g-and-beyond"
+    "https://www.benton.org/headlines/new-investments-pawr-program-strengthen-us-commitment-wireless-research-5g-6g-and-beyond",
+    "https://news.northeastern.edu/2026/12/01/nvidia-wireless-data-center-6g/"
    ]
   },
   {
@@ -27355,7 +27358,8 @@
     "https://www.dynamicspectrumalliance.org/about-us/",
     "https://www.dynamicspectrumalliance.org/members/",
     "https://www.dynamicspectrumalliance.org/?p=374"
-   ]
+   ],
+   "website": "https://www.dynamicspectrumalliance.org"
   },
   {
    "id": "martha-suarez",
@@ -27365,7 +27369,7 @@
    "region": "Northern Virginia",
    "role": "President, Dynamic Spectrum Alliance",
    "org": "dsa",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -27383,7 +27387,7 @@
    "region": "Northern Virginia",
    "role": "Chief Operating Officer, Dynamic Spectrum Alliance",
    "org": "dsa",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -27400,7 +27404,7 @@
    "region": "Northern Virginia",
    "role": "Expert Advisor, Dynamic Spectrum Alliance",
    "org": "dsa",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -27423,7 +27427,8 @@
    "sources": [
     "https://www.ntia.gov/programs-and-initiatives/mission-la-2028",
     "https://phandroid.com/2026/03/19/the-us-government-just-set-a-very-ambitious-6g-deadline/"
-   ]
+   ],
+   "website": "https://www.ntia.gov/programs-and-initiatives/mission-la-2028"
   },
   {
    "id": "vaidio",
@@ -27440,7 +27445,8 @@
     "https://www.vaidio.ai/blog/vision-ai-leader-ironyun-appoints-marshall-tyler-as-chief-executive-officer",
     "https://www.techdogs.com/tech-news/globe-newswire/vaidio-launches-91-release-accelerates-enterprise-vision-ai-with-next-generation-features",
     "https://www.vaidio.ai/blog/vaidio-to-showcase-ai-vision-innovations-and-real-time-operational-intelligence-at-computex-2026"
-   ]
+   ],
+   "website": "https://www.vaidio.ai"
   },
   {
    "id": "serve-robotics",
@@ -27457,7 +27463,8 @@
     "https://investors.serverobotics.com/corporate-governance/management",
     "https://www.nasdaq.com/press-release/serve-robotics-builds-2000-autonomous-delivery-robots-creating-largest-sidewalk",
     "https://finviz.com/news/417609/serve-robotics-launches-physical-ai-services-opening-technology-behind-its-robot-fleets-to-leading-physical-ai-companies"
-   ]
+   ],
+   "website": "https://www.serverobotics.com"
   },
   {
    "id": "ankur-kapoor",
@@ -27467,7 +27474,7 @@
    "region": "Rest of US & global",
    "role": "EVP and Chief Network Officer, T-Mobile",
    "org": "tmobile",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -27485,7 +27492,7 @@
    "region": "Rest of US & global",
    "role": "CEO, Vaidio",
    "org": "vaidio",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -27502,7 +27509,7 @@
    "region": "Rest of US & global",
    "role": "Co-founder and CEO, Serve Robotics",
    "org": "serve-robotics",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -27526,7 +27533,8 @@
     "https://polaris-web-3gc.pages.dev/company",
     "https://polaris-web-3gc.pages.dev/news/polaris-semiconductor-dc-voltage-regulators-to-undergo-on-orbit-validation-aboard-iss-mission",
     "https://www.inknowvation.com/sbir/awards/sda-2021-extremely-lightweight-and-ultra-low-noise-isolated-dc-dc-converters"
-   ]
+   ],
+   "website": "https://www.polarissemiconductor.com"
   },
   {
    "id": "micron",
@@ -27542,7 +27550,8 @@
    "sources": [
     "https://www.micron.com/us-expansion/virginia",
     "https://finviz.com/news/385647/micron-announces-leadership-appointments-to-accelerate-innovation-and-growth"
-   ]
+   ],
+   "website": "https://www.micron.com"
   },
   {
    "id": "micron-manassas",
@@ -27559,7 +27568,8 @@
     "https://www.micron.com/us-expansion/virginia",
     "https://www.barchart.com/story/news/2085501/micron-advances-made-in-america-memory-with-manufacturing-expansion-in-virginia",
     "https://www.tomshardware.com/tech-industry/micron-begins-producing-americas-most-advanced-dram-at-its-virginia-fab"
-   ]
+   ],
+   "website": "https://www.micron.com/us-expansion/virginia"
   },
   {
    "id": "fcc-tac",
@@ -27576,7 +27586,8 @@
     "https://docs.fcc.gov/public/attachments/DA-26-788A1.pdf",
     "https://broadbandbreakfast.com/fcc-relaunches-tech-advisory-council-to-guide-spectrum-ai-and-6g-policy/",
     "https://www.fcc.gov/oet/tac/members"
-   ]
+   ],
+   "website": "https://www.fcc.gov/general/technological-advisory-council"
   },
   {
    "id": "matthew-lumb",
@@ -27586,7 +27597,7 @@
    "region": "Alexandria",
    "role": "Co-founder and CEO, Polaris Semiconductor",
    "org": "polaris-semiconductor",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -27604,7 +27615,7 @@
    "region": "Alexandria",
    "role": "Co-founder and CTO, Polaris Semiconductor",
    "org": "polaris-semiconductor",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -27621,7 +27632,7 @@
    "region": "Rest of US & global",
    "role": "Chairman and CEO, Micron Technology",
    "org": "micron",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -27639,7 +27650,7 @@
    "region": "Rest of US & global",
    "role": "President and Chief Technology and Products Officer, Micron Technology",
    "org": "micron",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -27657,7 +27668,7 @@
    "region": "Rest of US & global",
    "role": "President and Chief Operating Officer, Micron Technology",
    "org": "micron",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -27675,7 +27686,7 @@
    "region": "Rest of US & global",
    "role": "Chief Technologist, 6G, Keysight Technologies",
    "org": "keysight",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -27693,7 +27704,7 @@
    "region": "Washington DC & Maryland",
    "role": "Chief, Electromagnetic Compatibility Division, FCC Office of Engineering and Technology; Designated Federal Officer, FCC TAC",
    "org": "fcc",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -27702,6 +27713,603 @@
     "https://docs.fcc.gov/public/attachments/DA-26-788A1.pdf",
     "https://public-inspection.federalregister.gov/2026-18196.pdf"
    ]
+  },
+  {
+   "id": "richard-rouil-42a2",
+   "name": "Richard Rouil",
+   "short": "",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Lead author of NIST CTL's 6G Communications Roadmap (June 2026).",
+   "role": "NIST Communications Technology Laboratory; lead author, CTL 6G Communications Roadmap",
+   "org": "nist",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://www.nist.gov/node/1915631",
+    "https://www.nist.gov/ctl/ctl-roadmaps/ctl-6g-communications-roadmap"
+   ],
+   "website": ""
+  },
+  {
+   "id": "steven-anlage-42a2",
+   "name": "Steven Anlage",
+   "short": "",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "PI on a $1M NSF RINGS (Resilient & Intelligent NextG Systems) grant on resilient wireless communications.",
+   "role": "Professor, ECE and Physics, University of Maryland",
+   "org": "university-of-maryland-college-park-42a2",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://research.umd.edu/news/steven-anlage-receives-1m-nsf-rings-grant-support-research-resilient-wireless"
+   ],
+   "website": ""
+  },
+  {
+   "id": "ashutosh-dutta-42a2",
+   "name": "Ashutosh Dutta",
+   "short": "",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Leads IEEE's 5G/6G community work and has run IEEE workshops on 5G for tactical and first-responder networks.",
+   "role": "Founding Co-Chair, IEEE Future Networks; 5G chief strategist, Johns Hopkins APL",
+   "org": "johns-hopkins-applied-physics-laboratory-42a2",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://events.vtools.ieee.org/m/572160",
+    "https://www.jhuapl.edu/news/news-releases/211210-jhu-apl-cohosting-fourth-ieee-5g-workshop-tactical-first-responder-networks"
+   ],
+   "website": ""
+  },
+  {
+   "id": "narendra-mangra-42a2",
+   "name": "Narendra Mangra",
+   "short": "",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Co-leads the applications work of IEEE's network generations roadmap (INGR), which covers 6G use cases.",
+   "role": "Co-Chair, IEEE Future Networks INGR & Applications",
+   "org": "ieee-future-networks-initiative-42a2",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://events.vtools.ieee.org/m/572160"
+   ],
+   "website": ""
+  },
+  {
+   "id": "kafi-hassan-42a2",
+   "name": "Kafi Hassan",
+   "short": "",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "IEEE ComSoc Distinguished Lecturer. Spoke on a 6G applications panel with Qualcomm and Nokia; organising co-chair of the 1st IEEE 5G Summit in Reston.",
+   "role": "Principal Technology Development Strategist, T-Mobile Advanced and Emerging Technology (Reston); Chair, IEEE ComSoc Northern Virginia Chapter; Adjunct Professor, George Mason University",
+   "org": "ieee-communications-society-northern-vir-42a2",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://ntms.gmu.edu/person/kafi-hassan/",
+    "https://cmte.ieee.org/comsoc-na-regions/wp-content/uploads/sites/215/Kafi-Hassan.pdf",
+    "https://www.comsoc.org/kafi-hassan"
+   ],
+   "website": ""
+  },
+  {
+   "id": "baw-chng-42a2",
+   "name": "Baw Chng",
+   "short": "",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Co-leads the AI/ML working group of IEEE Future Networks.",
+   "role": "Co-Chair, IEEE Future Networks AI/ML",
+   "org": "ieee-future-networks-initiative-42a2",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://events.vtools.ieee.org/m/572160"
+   ],
+   "website": ""
+  },
+  {
+   "id": "michel-reece-42a2",
+   "name": "Michel Reece",
+   "short": "",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Leads Morgan State's microwave, satellite and RF engineering centre, including GaN electronics and THz short-range link research.",
+   "role": "Associate Professor, ECE; Director, COMSARE, Morgan State University",
+   "org": "morgan-state-university-comsare-42a2",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://news.morgan.edu/?p=8856"
+   ],
+   "website": ""
+  },
+  {
+   "id": "chris-daniel-42a2",
+   "name": "Chris Daniel",
+   "short": "",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "",
+   "role": "Chair, IEEE Antennas and Propagation Society, Washington/Northern VA Chapter",
+   "org": "ieee-northern-virginia-section-42a2",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://r2.ieee.org/nova/about_us/chapters"
+   ],
+   "website": ""
+  },
+  {
+   "id": "ali-darwish-42a2",
+   "name": "Ali Darwish",
+   "short": "",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "",
+   "role": "Chair, IEEE Microwave Theory and Technology Society, Washington/Northern VA Chapter",
+   "org": "ieee-northern-virginia-section-42a2",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://r2.ieee.org/nova/about_us/chapters"
+   ],
+   "website": ""
+  },
+  {
+   "id": "camillo-gentile-42a2",
+   "name": "Camillo Gentile",
+   "short": "",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "NIST researcher on NextG channel measurement and modelling.",
+   "role": "NIST Communications Technology Laboratory; Data Repository Contact, NextG Channel Model Alliance",
+   "org": "nist",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://5gmm.nist.gov/"
+   ],
+   "website": ""
+  },
+  {
+   "id": "kai-zeng-42a2",
+   "name": "Kai Zeng",
+   "short": "",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "FutureG research on mmWave anti-jamming and secure communications.",
+   "role": "Associate Professor, ECE, George Mason University",
+   "org": "gmu",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://content.gmu.edu/news/2023-02/mason-faculty-firms-future-g"
+   ],
+   "website": ""
+  },
+  {
+   "id": "john-baras-42a2",
+   "name": "John Baras",
+   "short": "",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Leads ISR/HyNet work supporting the DoD 5G office with ARLIS.",
+   "role": "Distinguished University Professor, Institute for Systems Research, University of Maryland",
+   "org": "university-of-maryland-college-park-42a2",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://ece.umd.edu/news/story/isr-hynet-and-arlis-team-for-5g-initiatives"
+   ],
+   "website": ""
+  },
+  {
+   "id": "monireh-dabaghchian-42a2",
+   "name": "Monireh Dabaghchian",
+   "short": "",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "NSF-funded research on wireless spectrum demand from IoT devices.",
+   "role": "Faculty, Morgan State University",
+   "org": "morgan-state-university-comsare-42a2",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://www.trails.umd.edu/news/tag/Dabaghchian"
+   ],
+   "website": ""
+  },
+  {
+   "id": "vijay-shah-42a2",
+   "name": "Vijay Shah",
+   "short": "",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Works on O-RAN security and testing, including a $2M project to secure 5G O-RAN with Virginia Tech and others.",
+   "role": "Assistant Professor, Cybersecurity Engineering, George Mason University",
+   "org": "nextg-wireless-lab-george-mason-universi-42a2",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://cec.gmu.edu/wireless-cyber-center",
+    "https://cec.sitemasonry.gmu.edu/news/2023-07/george-mason-university-improving-next-gen-wireless-networks"
+   ],
+   "website": ""
+  },
+  {
+   "id": "nextg-wireless-lab-george-mason-universi-42a2",
+   "name": "NextG Wireless Lab, George Mason University",
+   "short": "NextG Lab@GMU",
+   "category": "Academic & research",
+   "region": "Northern Virginia",
+   "description": "Research group in GMU's Cybersecurity Engineering Department and WirelessCyber Center. Focus on 5G/6G cellular, O-RAN, AI/ML, cybersecurity and spectrum sharing. Open to joint industry/university proposals.",
+   "role": "",
+   "org": null,
+   "address": "Fairfax campus, VA",
+   "lat": 38.8316,
+   "lng": -77.3075,
+   "precision": "Campus",
+   "sources": [
+    "https://nextgalliance.org/6g_lab_surveys/george-mason-university-nextg-wireless-lab",
+    "https://cec.gmu.edu/wireless-cyber-center"
+   ],
+   "website": "https://www.nextgwirelesslab.org/"
+  },
+  {
+   "id": "georgetown-university-42a2",
+   "name": "Georgetown University",
+   "short": "",
+   "category": "Academic & research",
+   "region": "Washington DC & Maryland",
+   "description": "Computer Science department linked to Next G Alliance leadership through Eric Burger.",
+   "role": "",
+   "org": null,
+   "address": "37th and O St NW, Washington, DC 20057",
+   "lat": 38.9076,
+   "lng": -77.0723,
+   "precision": "Campus",
+   "sources": [
+    "https://cyberinitiative.org/cci-news/2022/nextg-workshop.html"
+   ],
+   "website": "https://www.georgetown.edu"
+  },
+  {
+   "id": "virginia-commonwealth-university-college-42a2",
+   "name": "Virginia Commonwealth University (College of Engineering)",
+   "short": "VCU",
+   "category": "Academic & research",
+   "region": "Rest of US & global",
+   "description": "Hosts CCI-funded testbeds, including one for securing NextG applications. Part of the CCI Securing NextG network.",
+   "role": "",
+   "org": null,
+   "address": "601 W Main St, Richmond, VA 23284",
+   "lat": 37.5434,
+   "lng": -77.4462,
+   "precision": "Campus",
+   "sources": [
+    "https://blogs.vcu.edu/engineering/?p=939",
+    "https://cyberinitiative.org/cci-news/2022/nextg-workshop.html"
+   ],
+   "website": "https://egr.vcu.edu"
+  },
+  {
+   "id": "nextg-channel-model-alliance-nist-42a2",
+   "name": "NextG Channel Model Alliance (NIST)",
+   "short": "",
+   "category": "Associations & alliances",
+   "region": "Washington DC & Maryland",
+   "description": "NIST-sponsored international research consortium on NextG channel measurement and modelling. Open to all with no membership fee; runs a shared data repository.",
+   "role": "",
+   "org": null,
+   "address": "Gaithersburg, MD",
+   "lat": 39.1336,
+   "lng": -77.2167,
+   "precision": "Campus",
+   "sources": [
+    "https://nist.gov/ctl/nextg-channel-model-alliance",
+    "https://5gmm.nist.gov/"
+   ],
+   "website": "https://nextg.nist.gov"
+  },
+  {
+   "id": "ieee-communications-society-northern-vir-42a2",
+   "name": "IEEE Communications Society, Northern Virginia Chapter",
+   "short": "IEEE ComSoc NoVA",
+   "category": "Associations & alliances",
+   "region": "Northern Virginia",
+   "description": "Local IEEE ComSoc chapter covering wireless and communications, including 5G and 6G. Chaired by Dr Kafi Hassan.",
+   "role": "",
+   "org": null,
+   "address": "Arlington, VA",
+   "lat": 38.8816,
+   "lng": -77.091,
+   "precision": "City",
+   "sources": [
+    "https://r2.ieee.org/nova/about_us/chapters",
+    "https://ntms.gmu.edu/person/kafi-hassan/"
+   ],
+   "website": "https://r2.ieee.org/nova/about_us/chapters"
+  },
+  {
+   "id": "ieee-northern-virginia-section-42a2",
+   "name": "IEEE Northern Virginia Section",
+   "short": "IEEE NoVA",
+   "category": "Associations & alliances",
+   "region": "Northern Virginia",
+   "description": "One of IEEE's largest sections. Runs joint chapters and events with the IEEE Washington Section, including an annual Fellows seminar.",
+   "role": "",
+   "org": null,
+   "address": "Arlington, VA",
+   "lat": 38.8816,
+   "lng": -77.091,
+   "precision": "City",
+   "sources": [
+    "https://ewh.ieee.org/r2/no_virginia",
+    "https://r2.ieee.org/nova/about_us/chapters"
+   ],
+   "website": "https://r2.ieee.org/nova"
+  },
+  {
+   "id": "johns-hopkins-applied-physics-laboratory-42a2",
+   "name": "Johns Hopkins Applied Physics Laboratory (APL)",
+   "short": "JHU APL",
+   "category": "Academic & research",
+   "region": "Washington DC & Maryland",
+   "description": "University-affiliated research centre in Laurel, MD. Works on 5G and FutureG for defence, tactical and first-responder networks, including a drone-portable 5G cellular system (SOAR programme).",
+   "role": "",
+   "org": null,
+   "address": "11100 Johns Hopkins Rd, Laurel, MD 20723",
+   "lat": 39.1617,
+   "lng": -76.8975,
+   "precision": "Campus",
+   "sources": [
+    "https://www.jhuapl.edu/news/news-releases/211210-jhu-apl-cohosting-fourth-ieee-5g-workshop-tactical-first-responder-networks",
+    "https://executivegov.com/2025/01/john-hopkins-apl-5g-cellular-system-warfighters-first-responders/"
+   ],
+   "website": "https://www.jhuapl.edu"
+  },
+  {
+   "id": "university-of-maryland-college-park-42a2",
+   "name": "University of Maryland, College Park",
+   "short": "UMD",
+   "category": "Academic & research",
+   "region": "Washington DC & Maryland",
+   "description": "NextG research across ECE and the Institute for Systems Research (ISR) and Maryland Hybrid Networks Center (HyNet), including NSF RINGS work on resilient wireless and support to the DoD 5G office.",
+   "role": "",
+   "org": null,
+   "address": "College Park, MD 20742",
+   "lat": 38.9869,
+   "lng": -76.9426,
+   "precision": "Campus",
+   "sources": [
+    "https://research.umd.edu/news/steven-anlage-receives-1m-nsf-rings-grant-support-research-resilient-wireless",
+    "https://ece.umd.edu/news/story/isr-hynet-and-arlis-team-for-5g-initiatives"
+   ],
+   "website": "https://umd.edu"
+  },
+  {
+   "id": "ieee-future-networks-initiative-42a2",
+   "name": "IEEE Future Networks Initiative",
+   "short": "IEEE Future Networks",
+   "category": "Associations & alliances",
+   "region": "Rest of US & global",
+   "description": "IEEE's home for 5G and 6G work. Produces the International Network Generations Roadmap (INGR), runs the Future Networks World Forum and free webinars.",
+   "role": "",
+   "org": null,
+   "address": "Piscataway, NJ",
+   "lat": 40.5554,
+   "lng": -74.4648,
+   "precision": "City",
+   "sources": [
+    "https://events.vtools.ieee.org/m/572160"
+   ],
+   "website": "https://futurenetworks.ieee.org"
+  },
+  {
+   "id": "morgan-state-university-comsare-42a2",
+   "name": "Morgan State University (COMSARE)",
+   "short": "Morgan State",
+   "category": "Academic & research",
+   "region": "Washington DC & Maryland",
+   "description": "R2 HBCU in Baltimore. Its Center for Microwave, Satellite, and RF Engineering (COMSARE) works on microwave, mmWave and THz communication technology; also NSF-funded spectrum research.",
+   "role": "",
+   "org": null,
+   "address": "1700 E. Cold Spring Lane, Baltimore, MD 21251",
+   "lat": 39.3434,
+   "lng": -76.5844,
+   "precision": "Campus",
+   "sources": [
+    "https://news.morgan.edu/?p=8856",
+    "https://www.morgan.edu/x5526.xml"
+   ],
+   "website": "https://www.morgan.edu"
+  },
+  {
+   "id": "laboratory-for-telecommunication-science-42a2",
+   "name": "Laboratory for Telecommunication Sciences (LTS)",
+   "short": "LTS",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "description": "NSA-linked telecommunications research lab on the University of Maryland campus. Hosts academic research programmes on IoT security and RF communications.",
+   "role": "",
+   "org": null,
+   "address": "College Park, MD",
+   "lat": 38.9969,
+   "lng": -76.9426,
+   "precision": "City",
+   "sources": [
+    "https://news.morgan.edu/morgan-faculty-students-participate-in-nsa-cyber-and-telecomm-research-program/"
+   ],
+   "website": ""
+  },
+  {
+   "id": "us-aligns-2026-us-advancing-leadership-i-42a2",
+   "name": "US-ALIGNS 2026 (US Advancing Leadership in Global Networking Standards)",
+   "short": "US-ALIGNS",
+   "category": "Events",
+   "region": "Alexandria",
+   "description": "NSF-backed workshop on US leadership in networking standards, held 14-15 May 2026 at the VT Institute for Advanced Computing. Aimed at 3GPP, IEEE, IETF and ITU standards leaders.",
+   "role": "",
+   "org": null,
+   "address": "3625 Potomac Ave, Alexandria, VA 22305",
+   "lat": 38.8316,
+   "lng": -77.0468,
+   "precision": "Street address",
+   "sources": [
+    "https://lingjialiu.ece.vt.edu/index/research/US-ALIGNS.html",
+    "https://lingjialiu.ece.vt.edu/index/research/US-ALIGNS/Agenda.html"
+   ],
+   "website": "https://lingjialiu.ece.vt.edu/index/research/US-ALIGNS.html"
+  },
+  {
+   "id": "lockheed-martin-crystal-city",
+   "name": "Lockheed Martin, Crystal City office",
+   "short": "",
+   "category": "Defence & integrators",
+   "region": "Northern Virginia",
+   "description": "Lockheed Martin's Arlington office in Crystal City (National Landing), inside the National IQ district. Hosts government affairs and corporate strategy teams, plus programme roles such as Networks and Strike Programs.",
+   "role": "",
+   "org": null,
+   "address": "2231 Crystal Dr, Arlington, VA 22202",
+   "lat": 38.8541,
+   "lng": -77.0498,
+   "precision": "Street address",
+   "sources": [
+    "https://nationallanding.org/go/lockheed-martin-management-and-data-systems",
+    "https://www.lockheedmartinjobs.com/job/arlington/director-of-enterprise-positioning-and-resourcing-strategy/694/97466543264",
+    "https://jobs.hiringourheroes.org/jobs/127685919-sr-manager-c4isr-cyber"
+   ],
+   "website": ""
+  },
+  {
+   "id": "netsense",
+   "name": "NetSense (Lockheed Martin with Verizon)",
+   "short": "",
+   "category": "Programs & testbeds",
+   "region": "Rest of US & global",
+   "description": "Lockheed Martin's AI-enabled drone-detection system that uses Verizon's existing 5G network as a sensing platform, with ODC AI-RAN software, NVIDIA AI Aerial and Keysight RF simulation. Demonstrated in the Miami area in July 2026. Designed to be deployable on future 6G ISAC networks.",
+   "role": "",
+   "org": null,
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://news.lockheedmartin.com/2026-08-12-Lockheed-Martin,-Verizon,-Keysight,-ODC-and-Astris-AI-Demonstrate-Technology-for-Public-Airspace-Protection-with-NVIDIA-Technology",
+    "https://lockheedmartin.com/en-us/news/features/2026/Startup-Speed-Mission-Focus-Developing-5G-Enabled-Drone-Detection.html",
+    "https://www.lightreading.com/5g/lockheed-martin-preps-drone-detection-service-via-verizon-5g"
+   ],
+   "website": ""
+  },
+  {
+   "id": "anil-guntupali",
+   "name": "Anil Guntupali",
+   "short": "",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Senior Vice President of Technology and Product Development at Verizon. Verizon's voice on the NetSense drone-detection demo with Lockheed Martin, which uses Verizon's 5G network as a sensing platform (a pre-6G ISAC use case).",
+   "role": "SVP, Technology and Product Development, Verizon",
+   "org": "verizon",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://news.lockheedmartin.com/2026-08-12-Lockheed-Martin,-Verizon,-Keysight,-ODC-and-Astris-AI-Demonstrate-Technology-for-Public-Airspace-Protection-with-NVIDIA-Technology"
+   ],
+   "website": ""
+  },
+  {
+   "id": "bob-ritchie",
+   "name": "Bob Ritchie",
+   "short": "",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Senior Vice President and Chief Technology Officer of SAIC, leading the company's technical strategy. Also took on the Chief Growth Officer role in September 2025.",
+   "role": "SVP, Chief Technology Officer and Chief Growth Officer, SAIC",
+   "org": "saic",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://www.saic.com/who-we-are/about-SAIC/leadership/bob-ritchie",
+    "https://www.govconwire.com/search/SAIC/page/2"
+   ],
+   "website": ""
+  },
+  {
+   "id": "amir-stephenson",
+   "name": "Amir Stephenson",
+   "short": "",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Director of 5G.MIL Programs at Lockheed Martin. Led the NetSense build with small teams and rapid iteration.",
+   "role": "Director, 5G.MIL Programs, Lockheed Martin",
+   "org": "lockheed",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://lockheedmartin.com/en-us/news/features/2026/Startup-Speed-Mission-Focus-Developing-5G-Enabled-Drone-Detection.html",
+    "https://executivebiz.com/articles/lockheed-5g-netsense-drone-detection-demo"
+   ],
+   "website": ""
+  },
+  {
+   "id": "sarah-hiza",
+   "name": "Sarah Hiza",
+   "short": "",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Dr Sarah B. Hiza is Lockheed Martin's SVP of Technology and Strategic Innovation, leading enterprise technology strategy and investments, and overseeing Lockheed Martin Ventures. Senior lead on NetSense, the 5G drone-detection system built on Verizon's network.",
+   "role": "SVP, Technology and Strategic Innovation, Lockheed Martin",
+   "org": "lockheed",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://lockheedmartin.com/en-us/who-we-are/leadership-governance/sarah-hiza.html",
+    "https://news.lockheedmartin.com/2026-08-12-Lockheed-Martin,-Verizon,-Keysight,-ODC-and-Astris-AI-Demonstrate-Technology-for-Public-Airspace-Protection-with-NVIDIA-Technology"
+   ],
+   "website": ""
   }
  ],
  "edges": [
@@ -42845,6 +43453,209 @@
    "type": "Membership",
    "label": "Micron fab (Fab 6)",
    "source": "https://www.micron.com/us-expansion/virginia"
+  },
+  {
+   "from": "keysight",
+   "to": "netsense",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "RF simulation partner",
+   "source": "https://news.lockheedmartin.com/2026-08-12-Lockheed-Martin,-Verizon,-Keysight,-ODC-and-Astris-AI-Demonstrate-Technology-for-Public-Airspace-Protection-with-NVIDIA-Technology"
+  },
+  {
+   "from": "bob-ritchie",
+   "to": "saic",
+   "type": "Role",
+   "label": "SVP, CTO and Chief Growth Officer",
+   "source": "https://www.saic.com/who-we-are/about-SAIC/leadership/bob-ritchie"
+  },
+  {
+   "from": "sarah-hiza",
+   "to": "netsense",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Executive lead",
+   "source": "https://news.lockheedmartin.com/2026-08-12-Lockheed-Martin%2C-Verizon%2C-Keysight%2C-ODC-and-Astris-AI-Demonstrate-Technology-for-Public-Airspace-Protection-with-NVIDIA-Technology"
+  },
+  {
+   "from": "lockheed",
+   "to": "netsense",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Developer and lead",
+   "source": "https://news.lockheedmartin.com/2026-08-12-Lockheed-Martin,-Verizon,-Keysight,-ODC-and-Astris-AI-Demonstrate-Technology-for-Public-Airspace-Protection-with-NVIDIA-Technology"
+  },
+  {
+   "from": "odc",
+   "to": "netsense",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "AI-RAN software partner",
+   "source": "https://news.lockheedmartin.com/2026-08-12-Lockheed-Martin,-Verizon,-Keysight,-ODC-and-Astris-AI-Demonstrate-Technology-for-Public-Airspace-Protection-with-NVIDIA-Technology"
+  },
+  {
+   "from": "anil-guntupali",
+   "to": "netsense",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Verizon executive on the demo",
+   "source": "https://news.lockheedmartin.com/2026-08-12-Lockheed-Martin,-Verizon,-Keysight,-ODC-and-Astris-AI-Demonstrate-Technology-for-Public-Airspace-Protection-with-NVIDIA-Technology"
+  },
+  {
+   "from": "sarah-hiza",
+   "to": "lm-ventures",
+   "type": "Role",
+   "label": "Oversees",
+   "source": "https://lockheedmartin.com/en-us/who-we-are/leadership-governance/sarah-hiza.html"
+  },
+  {
+   "from": "nvidia",
+   "to": "netsense",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "AI Aerial platform partner",
+   "source": "https://news.lockheedmartin.com/2026-08-12-Lockheed-Martin,-Verizon,-Keysight,-ODC-and-Astris-AI-Demonstrate-Technology-for-Public-Airspace-Protection-with-NVIDIA-Technology"
+  },
+  {
+   "from": "verizon",
+   "to": "netsense",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "5G network and spectrum partner",
+   "source": "https://news.lockheedmartin.com/2026-08-12-Lockheed-Martin,-Verizon,-Keysight,-ODC-and-Astris-AI-Demonstrate-Technology-for-Public-Airspace-Protection-with-NVIDIA-Technology"
+  },
+  {
+   "from": "dan-rice",
+   "to": "sarah-hiza",
+   "type": "Role",
+   "label": "Reports to",
+   "source": "https://www.mwcbarcelona.com/agenda/speakers/14501-daniel-rice"
+  },
+  {
+   "from": "lockheed-martin-crystal-city",
+   "to": "lockheed",
+   "type": "Role",
+   "label": "Arlington office",
+   "source": "https://nationallanding.org/go/lockheed-martin-management-and-data-systems"
+  },
+  {
+   "from": "sarah-hiza",
+   "to": "lockheed",
+   "type": "Role",
+   "label": "SVP, Technology and Strategic Innovation",
+   "source": "https://lockheedmartin.com/en-us/who-we-are/leadership-governance/sarah-hiza.html"
+  },
+  {
+   "from": "amir-stephenson",
+   "to": "netsense",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Led the build",
+   "source": "https://lockheedmartin.com/en-us/news/features/2026/Startup-Speed-Mission-Focus-Developing-5G-Enabled-Drone-Detection.html"
+  },
+  {
+   "from": "anil-guntupali",
+   "to": "verizon",
+   "type": "Role",
+   "label": "SVP, Technology and Product Development",
+   "source": "https://news.lockheedmartin.com/2026-08-12-Lockheed-Martin,-Verizon,-Keysight,-ODC-and-Astris-AI-Demonstrate-Technology-for-Public-Airspace-Protection-with-NVIDIA-Technology"
+  },
+  {
+   "from": "amir-stephenson",
+   "to": "lockheed",
+   "type": "Role",
+   "label": "Director, 5G.MIL Programs",
+   "source": "https://lockheedmartin.com/en-us/news/features/2026/Startup-Speed-Mission-Focus-Developing-5G-Enabled-Drone-Detection.html"
+  },
+  {
+   "from": "richard-rouil-42a2",
+   "to": "nist",
+   "type": "Role",
+   "label": "NIST Communications Technology Laboratory; lead author, CTL 6G Communications Roadmap",
+   "source": "https://www.nist.gov/node/1915631"
+  },
+  {
+   "from": "steven-anlage-42a2",
+   "to": "university-of-maryland-college-park-42a2",
+   "type": "Role",
+   "label": "Professor, ECE and Physics, University of Maryland",
+   "source": "https://research.umd.edu/news/steven-anlage-receives-1m-nsf-rings-grant-support-research-resilient-wireless"
+  },
+  {
+   "from": "ashutosh-dutta-42a2",
+   "to": "johns-hopkins-applied-physics-laboratory-42a2",
+   "type": "Role",
+   "label": "Founding Co-Chair, IEEE Future Networks; 5G chief strategist, Johns Hopkins APL",
+   "source": "https://events.vtools.ieee.org/m/572160"
+  },
+  {
+   "from": "narendra-mangra-42a2",
+   "to": "ieee-future-networks-initiative-42a2",
+   "type": "Role",
+   "label": "Co-Chair, IEEE Future Networks INGR & Applications",
+   "source": "https://events.vtools.ieee.org/m/572160"
+  },
+  {
+   "from": "kafi-hassan-42a2",
+   "to": "ieee-communications-society-northern-vir-42a2",
+   "type": "Role",
+   "label": "Principal Technology Development Strategist, T-Mobile Advanced and Emerging Technology (Reston); Chair, IEEE ComSoc Northern Virginia Chapter; Adjunct Professor, George Mason University",
+   "source": "https://ntms.gmu.edu/person/kafi-hassan/"
+  },
+  {
+   "from": "baw-chng-42a2",
+   "to": "ieee-future-networks-initiative-42a2",
+   "type": "Role",
+   "label": "Co-Chair, IEEE Future Networks AI/ML",
+   "source": "https://events.vtools.ieee.org/m/572160"
+  },
+  {
+   "from": "michel-reece-42a2",
+   "to": "morgan-state-university-comsare-42a2",
+   "type": "Role",
+   "label": "Associate Professor, ECE; Director, COMSARE, Morgan State University",
+   "source": "https://news.morgan.edu/?p=8856"
+  },
+  {
+   "from": "chris-daniel-42a2",
+   "to": "ieee-northern-virginia-section-42a2",
+   "type": "Role",
+   "label": "Chair, IEEE Antennas and Propagation Society, Washington/Northern VA Chapter",
+   "source": "https://r2.ieee.org/nova/about_us/chapters"
+  },
+  {
+   "from": "ali-darwish-42a2",
+   "to": "ieee-northern-virginia-section-42a2",
+   "type": "Role",
+   "label": "Chair, IEEE Microwave Theory and Technology Society, Washington/Northern VA Chapter",
+   "source": "https://r2.ieee.org/nova/about_us/chapters"
+  },
+  {
+   "from": "camillo-gentile-42a2",
+   "to": "nist",
+   "type": "Role",
+   "label": "NIST Communications Technology Laboratory; Data Repository Contact, NextG Channel Model Alliance",
+   "source": "https://5gmm.nist.gov/"
+  },
+  {
+   "from": "kai-zeng-42a2",
+   "to": "gmu",
+   "type": "Role",
+   "label": "Associate Professor, ECE, George Mason University",
+   "source": "https://content.gmu.edu/news/2023-02/mason-faculty-firms-future-g"
+  },
+  {
+   "from": "john-baras-42a2",
+   "to": "university-of-maryland-college-park-42a2",
+   "type": "Role",
+   "label": "Distinguished University Professor, Institute for Systems Research, University of Maryland",
+   "source": "https://ece.umd.edu/news/story/isr-hynet-and-arlis-team-for-5g-initiatives"
+  },
+  {
+   "from": "monireh-dabaghchian-42a2",
+   "to": "morgan-state-university-comsare-42a2",
+   "type": "Role",
+   "label": "Faculty, Morgan State University",
+   "source": "https://www.trails.umd.edu/news/tag/Dabaghchian"
+  },
+  {
+   "from": "vijay-shah-42a2",
+   "to": "nextg-wireless-lab-george-mason-universi-42a2",
+   "type": "Role",
+   "label": "Assistant Professor, Cybersecurity Engineering, George Mason University",
+   "source": "https://cec.gmu.edu/wireless-cyber-center"
   }
  ]
 }
