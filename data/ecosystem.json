@@ -28310,6 +28310,23 @@
     "https://news.lockheedmartin.com/2026-08-12-Lockheed-Martin,-Verizon,-Keysight,-ODC-and-Astris-AI-Demonstrate-Technology-for-Public-Airspace-Protection-with-NVIDIA-Technology"
    ],
    "website": ""
+  },
+  {
+   "id": "tom-sheahan",
+   "name": "Tom Sheahan",
+   "short": "Tom Sheahan",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Interim Provost, Northeastern University",
+   "org": "northeastern",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Interim provost at Northeastern University. Quoted on the Colosseum 2.0 AI-native 6G research facility with NVIDIA (December 2026).",
+   "sources": [
+    "https://news.northeastern.edu/2026/12/01/nvidia-wireless-data-center-6g/"
+   ]
   }
  ],
  "edges": [
@@ -43656,6 +43673,34 @@
    "type": "Role",
    "label": "Assistant Professor, Cybersecurity Engineering, George Mason University",
    "source": "https://cec.gmu.edu/wireless-cyber-center"
+  },
+  {
+   "from": "tom-sheahan",
+   "to": "northeastern",
+   "type": "Role",
+   "label": "Interim Provost",
+   "source": "https://news.northeastern.edu/2026/12/01/nvidia-wireless-data-center-6g/"
+  },
+  {
+   "from": "nvidia",
+   "to": "colosseum",
+   "type": "Funding",
+   "label": "Donating GPUs, servers and software for Colosseum 2.0 (Dec 2026)",
+   "source": "https://news.northeastern.edu/2026/12/01/nvidia-wireless-data-center-6g/"
+  },
+  {
+   "from": "ronnie-vasishta",
+   "to": "colosseum",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "NVIDIA lead on Colosseum 2.0",
+   "source": "https://news.northeastern.edu/2026/12/01/nvidia-wireless-data-center-6g/"
+  },
+  {
+   "from": "tommaso-melodia",
+   "to": "colosseum",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Leads Colosseum 2.0 (INSI director)",
+   "source": "https://news.northeastern.edu/2026/12/01/nvidia-wireless-data-center-6g/"
   }
  ]
 }
