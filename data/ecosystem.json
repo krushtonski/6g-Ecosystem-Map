@@ -28327,6 +28327,24 @@
    "sources": [
     "https://news.northeastern.edu/2026/12/01/nvidia-wireless-data-center-6g/"
    ]
+  },
+  {
+   "id": "scott-fox",
+   "name": "Scott Fox",
+   "short": "Scott Fox",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Senior Technical Advisor, FutureG, Department of War (OUSW R&E)",
+   "org": "futureg",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Senior technical advisor in the Pentagon's FutureG programme. Speaks on integrated sensing and communications (ISAC): FutureG funds early ISAC work because it wants commercial technology that scales, expects operators to find their own use cases, and is funding tests of alternative waveforms to OFDM with Cohere Technologies.",
+   "sources": [
+    "https://www.mobileworldlive.com/network-tech/feature-why-isac-needs-ai-operators-to-reach-market-liftoff/",
+    "https://www.mobileworldlive.com/?p=518069"
+   ]
   }
  ],
  "edges": [
@@ -43701,6 +43719,20 @@
    "type": "Testbed / Trial / Consortium project",
    "label": "Leads Colosseum 2.0 (INSI director)",
    "source": "https://news.northeastern.edu/2026/12/01/nvidia-wireless-data-center-6g/"
+  },
+  {
+   "from": "scott-fox",
+   "to": "futureg",
+   "type": "Role",
+   "label": "Senior Technical Advisor",
+   "source": "https://www.mobileworldlive.com/network-tech/feature-why-isac-needs-ai-operators-to-reach-market-liftoff/"
+  },
+  {
+   "from": "futureg",
+   "to": "cohere",
+   "type": "Funding",
+   "label": "Funds tests of OFDM alternative waveforms for ISAC",
+   "source": "https://www.mobileworldlive.com/?p=518069"
   }
  ]
 }
