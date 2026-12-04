@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "nodes": [
   {
    "id": "vt-iac",
@@ -28319,7 +28319,7 @@
    "region": "Rest of US & global",
    "role": "Interim Provost, Northeastern University",
    "org": "northeastern",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
