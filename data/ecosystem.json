@@ -5504,14 +5504,14 @@
    "region": "Rest of US & global",
    "role": "",
    "org": null,
-   "address": "Frankfurt, Germany",
-   "lat": 50.1109,
-   "lng": 8.6821,
+   "address": "Grünstraße 15, 40212 Düsseldorf, Germany",
+   "lat": 51.2236,
+   "lng": 6.7774,
    "precision": "City",
    "id": "ngmn",
    "name": "NGMN Alliance",
    "category": "Associations & alliances",
-   "description": "Global operator-led alliance (Next Generation Mobile Networks) that sets operator requirements and priorities for each generation, including 6G.",
+   "description": "Global operator-led alliance (Next Generation Mobile Networks) founded by leading mobile operators, with vendor and academic members. Sets operator requirements and priorities for each generation; 6G is a key focus, including guidance on migrating from 5G to 6G. Office in Düsseldorf (NGMN Alliance e.V.).",
    "sources": [
     "https://www.ngmn.org/"
    ],
@@ -28480,6 +28480,1092 @@
     "https://sdbj.com/technology/paul-jacobs-tapped-to-lead-globalstar/",
     "https://www.lightreading.com/the-edge/xcom-finally-breaks-cover-with-xr-experience-for-soldiers/d/d-id/774116"
    ]
+  },
+  {
+   "id": "futurenet-na-2026",
+   "name": "FutureNet North America 2026",
+   "short": "FutureNet NA 2026",
+   "category": "Events",
+   "region": "Rest of US & global",
+   "address": "Times Square, New York, NY",
+   "lat": 40.758,
+   "lng": -73.9855,
+   "precision": "City",
+   "description": "Network automation and AI event for North American operators, held 4 to 5 November 2026 at Well& by Durst, Times Square, New York. Run by FutureNet World (Cogmentum Events, London). Around 50 speakers from AT&T, Verizon, Comcast, Optimum, EchoStar, TELUS, Rogers, analysts and vendors.",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/",
+    "https://lfnetworking.org/event/futurenet-north-america/",
+    "https://www.showsbee.com/fairs/5197-FutureNet-North-America-2026.html"
+   ],
+   "role": "",
+   "org": null,
+   "website": "https://futurenetworld.net/events/futurenet-north-america-2026/"
+  },
+  {
+   "id": "futurenet-na-2027",
+   "name": "FutureNet North America 2027",
+   "short": "FutureNet NA 2027",
+   "category": "Events",
+   "region": "Rest of US & global",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "description": "Next FutureNet North America network automation and AI event, 9 to 10 November 2027. Venue and speakers not yet announced; its speaker page still shows the 2026 line-up.",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2027/event-speakers/"
+   ],
+   "role": "",
+   "org": null,
+   "website": "https://futurenetworld.net/events/futurenet-north-america-2027/"
+  },
+  {
+   "id": "zayo",
+   "name": "Zayo Group",
+   "short": "Zayo",
+   "category": "Network operators",
+   "region": "Rest of US & global",
+   "address": "Boulder, CO",
+   "lat": 40.015,
+   "lng": -105.2705,
+   "precision": "City",
+   "description": "Privately held communications infrastructure company headquartered in Boulder, Colorado, providing fibre and bandwidth connectivity, colocation and cloud infrastructure to wireless carriers and enterprises.",
+   "sources": [
+    "https://wikipedia.com/wiki/Zayo",
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ],
+   "role": "",
+   "org": null
+  },
+  {
+   "id": "lumen",
+   "name": "Lumen Technologies",
+   "short": "Lumen",
+   "category": "Network operators",
+   "region": "Rest of US & global",
+   "address": "Monroe, LA",
+   "lat": 32.5093,
+   "lng": -92.1193,
+   "precision": "City",
+   "description": "US telecoms company (formerly CenturyLink) headquartered in Monroe, Louisiana, offering network, cloud, security and edge services. Adopted Blue Planet's AI Studio and agents for AI-driven network transformation in 2026.",
+   "sources": [
+    "https://en.wikipedia.com/wiki/CenturyTel",
+    "https://www.cbinsights.com/company/blue-planet-1"
+   ],
+   "role": "",
+   "org": null
+  },
+  {
+   "id": "oxio",
+   "name": "OXIO",
+   "short": "OXIO",
+   "category": "Network operators",
+   "region": "Rest of US & global",
+   "address": "5 West 19th Street, 2nd Floor, New York, NY",
+   "lat": 40.7393,
+   "lng": -73.9922,
+   "precision": "Street address",
+   "description": "New York telecom-as-a-service platform (founded 2018) that lets brands and enterprises launch mobile services or become MVNOs through a cloud-native, programmable core network.",
+   "sources": [
+    "https://www.cbinsights.com/company/oxio",
+    "https://www.businesswire.com/news/home/20230912784842/en"
+   ],
+   "role": "",
+   "org": null
+  },
+  {
+   "id": "tm-forum",
+   "name": "TM Forum",
+   "short": "TM Forum",
+   "category": "Associations & alliances",
+   "region": "Rest of US & global",
+   "address": "Parsippany, NJ",
+   "lat": 40.8579,
+   "lng": -74.426,
+   "precision": "City",
+   "description": "Global industry association for digital business in telecoms, with around 900 member organisations. Runs collaboration programmes, standards such as the Open Digital Architecture, research and the DTW Ignite event. Headquartered in Parsippany, New Jersey, with a London office.",
+   "sources": [
+    "https://www.tmforum.org/about/legal-branding/website-privacy-policy",
+    "https://projectworldimpact.com/organization/tm-forum"
+   ],
+   "role": "",
+   "org": null
+  },
+  {
+   "id": "blue-planet",
+   "name": "Blue Planet (Ciena)",
+   "short": "Blue Planet",
+   "category": "Equipment & tech vendors",
+   "region": "Washington DC & Maryland",
+   "address": "7035 Ridge Road, Hanover, MD 21076",
+   "lat": 39.1929,
+   "lng": -76.7241,
+   "precision": "City",
+   "description": "Network automation and OSS software division of Ciena, headquartered with Ciena in Hanover, Maryland. Products cover inventory, orchestration, assurance and AI agents; Lumen adopted its AI Studio in 2026.",
+   "sources": [
+    "https://www.cbinsights.com/company/blue-planet-1",
+    "https://ciena.com/contact-us"
+   ],
+   "role": "",
+   "org": null
+  },
+  {
+   "id": "netcracker",
+   "name": "Netcracker Technology",
+   "short": "Netcracker",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "address": "95 Sawyer Road, Waltham, MA",
+   "lat": 42.3765,
+   "lng": -71.2356,
+   "precision": "City",
+   "description": "OSS/BSS and AI-driven operations software company for telecom operators, headquartered in Waltham, Massachusetts. Wholly owned subsidiary of NEC since 2008.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Netcracker_Technology",
+    "https://www.cbinsights.com/company/netcracker-technology"
+   ],
+   "role": "",
+   "org": null
+  },
+  {
+   "id": "jsc-ingenium",
+   "name": "JSC Ingenium",
+   "short": "JSC Ingenium",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "address": "Madrid, Spain",
+   "lat": 40.4168,
+   "lng": -3.7038,
+   "precision": "City",
+   "description": "Madrid-based 4G/5G core network and BSS vendor (founded 1996) serving over 100 operators, MVNOs and private networks in 20+ countries.",
+   "sources": [
+    "https://www.cbinsights.com/company/jsc-ingenium",
+    "https://www.mwcbarcelona.com/exhibitors/33990-jsc-ingenium"
+   ],
+   "role": "",
+   "org": null
+  },
+  {
+   "id": "infovista",
+   "name": "Infovista",
+   "short": "Infovista",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "address": "Massy, France",
+   "lat": 48.7309,
+   "lng": 2.2713,
+   "precision": "City",
+   "description": "Network lifecycle automation company headquartered in Massy, France, combining network planning, testing, observability and customer experience in AI-driven platforms (VistAI, VistaOne). CEO Rick Hamilton, formerly head of Ciena's Blue Planet.",
+   "sources": [
+    "https://www.cbinsights.com/company/infovista",
+    "https://wwW.infovista.com/company/leadership"
+   ],
+   "role": "",
+   "org": null
+  },
+  {
+   "id": "pi-works",
+   "name": "P.I. Works",
+   "short": "P.I. Works",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "address": "Istanbul, Turkey",
+   "lat": 40.99,
+   "lng": 29.12,
+   "precision": "City",
+   "description": "Istanbul-based provider of AI-driven mobile network automation, optimisation and assurance software (founded 2005), deployed at 84 operators in 58 countries. O-RAN Alliance member.",
+   "sources": [
+    "https://www.cbinsights.com/company/pi-works",
+    "https://www.businesswire.com/news/home/20251021105217/en/P.I.-Works-Celebrates-20-Years-of-Shaping-the-Telecom-Industry"
+   ],
+   "role": "",
+   "org": null
+  },
+  {
+   "id": "etiya",
+   "name": "Etiya",
+   "short": "Etiya",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "address": "Istanbul, Turkey",
+   "lat": 41.0082,
+   "lng": 28.9784,
+   "precision": "City",
+   "description": "Istanbul-headquartered software company (founded 2004) making AI-native BSS platforms for operators, combining digital twins of customers with agentic AI. Offices on three continents, including Montreal.",
+   "sources": [
+    "https://www.etiya.com/en/about",
+    "https://www.mwcbarcelona.com/exhibitors/etiya"
+   ],
+   "role": "",
+   "org": null
+  },
+  {
+   "id": "reailize",
+   "name": "Reailize (a B-Yond company)",
+   "short": "Reailize",
+   "category": "Consultancy",
+   "region": "Rest of US & global",
+   "address": "Frisco, TX",
+   "lat": 33.1507,
+   "lng": -96.8236,
+   "precision": "City",
+   "description": "Telecom AI and network automation company in Frisco, Texas (founded 2021), owned by B-Yond. Its TelcoGPT won a FutureNet AI Ops award in 2026.",
+   "sources": [
+    "https://simplify.jobs/c/Reailize",
+    "https://www.mwcbarcelona.com/exhibitors/29859-reailize"
+   ],
+   "role": "",
+   "org": null
+  },
+  {
+   "id": "luciano-ramos",
+   "name": "Luciano Ramos",
+   "short": "Luciano Ramos",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "EVP, Chief Product and Technology Officer, Optimum",
+   "org": "optimum",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "EVP, Chief Product and Technology Officer, Optimum. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "scott-m-lawrence",
+   "name": "Scott M. Lawrence",
+   "short": "Scott M. Lawrence",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Chief Product Officer, Verizon Business",
+   "org": "verizon",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Chief Product Officer, Verizon Business. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "ralph-buigas",
+   "name": "Ralph Buigas",
+   "short": "Ralph Buigas",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "SVP, Chief Network Officer, Optimum",
+   "org": "optimum",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "SVP, Chief Network Officer, Optimum. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "jeff-mcschooler",
+   "name": "Jeff McSchooler",
+   "short": "Jeff McSchooler",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "EVP, Engineering and Operations, EchoStar",
+   "org": "dish",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "EVP, Engineering and Operations, EchoStar. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026). Member of its advisory board.",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "gustavo-marsico",
+   "name": "Gustavo Mársico",
+   "short": "Gustavo Mársico",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Chief Architect and VP, Technology Architecture & Transformation, Optimum",
+   "org": "optimum",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Chief Architect and VP, Technology Architecture & Transformation, Optimum. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "dawood-shahdad",
+   "name": "Dawood Shahdad",
+   "short": "Dawood Shahdad",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "SVP, Hybrid MNO, Boost Mobile (EchoStar)",
+   "org": "dish",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "SVP, Hybrid MNO, Boost Mobile (EchoStar). Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "charles-watson",
+   "name": "Charles Watson",
+   "short": "Charles Watson",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "SVP, Network Operations, C Spire",
+   "org": "cspire",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "SVP, Network Operations, C Spire. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "aaron-werley",
+   "name": "Aaron Werley",
+   "short": "Aaron Werley",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "SVP of Engineering, Zayo",
+   "org": "zayo",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "SVP of Engineering, Zayo. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "greg-freeman",
+   "name": "Greg Freeman",
+   "short": "Greg Freeman",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "VP, Network and Customer Transformation, Lumen Technologies",
+   "org": "lumen",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "VP, Network and Customer Transformation, Lumen Technologies. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "adil-belihomji",
+   "name": "Adil Belihomji",
+   "short": "Adil Belihomji",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "CTO, OXIO",
+   "org": "oxio",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "CTO, OXIO. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "amanda-palmer",
+   "name": "Amanda Palmer",
+   "short": "Amanda Palmer",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Director, Consumer Digital Solutions and Product, TELUS",
+   "org": "telus",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Director, Consumer Digital Solutions and Product, TELUS. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "taha-sajid",
+   "name": "Taha Sajid",
+   "short": "Taha Sajid",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Principal Security Architect, GenAI, EchoStar",
+   "org": "dish",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Principal Security Architect, GenAI, EchoStar. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "sishir-karingula",
+   "name": "Sishir Karingula",
+   "short": "Sishir Karingula",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Principal Cybersecurity, AT&T",
+   "org": "att",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Principal Cybersecurity, AT&T. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "john-sweeney",
+   "name": "John Sweeney",
+   "short": "John Sweeney",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "VP, Global Sales & Strategic Partnerships, XCOM RAN by Globalstar",
+   "org": "globalstar",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "VP, Global Sales & Strategic Partnerships, XCOM RAN by Globalstar. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "franz-seiser",
+   "name": "Franz Seiser",
+   "short": "Franz Seiser",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "VP, Tribe Head, T-DAT, Deutsche Telekom",
+   "org": "deutsche-telekom",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "VP, Tribe Head, T-DAT, Deutsche Telekom. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "sumu-balachandran",
+   "name": "Sumu Balachandran",
+   "short": "Sumu Balachandran",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "VP, Global Product Services, Skylo Technologies",
+   "org": "skylo",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "VP, Global Product Services, Skylo Technologies. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "sruthi-nair",
+   "name": "Sruthi Nair",
+   "short": "Sruthi Nair",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Director, Voice Core Engineering & Automation, Boost Mobile (EchoStar)",
+   "org": "dish",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Director, Voice Core Engineering & Automation, Boost Mobile (EchoStar). Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "rizwan-butt",
+   "name": "Rizwan Butt",
+   "short": "Rizwan Butt",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Director, Wireless Core Strategy & Development, TELUS",
+   "org": "telus",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Director, Wireless Core Strategy & Development, TELUS. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "ryan-tollofson",
+   "name": "Ryan Tollofson",
+   "short": "Ryan Tollofson",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Director, Marketing and Emerging Services, TELUS",
+   "org": "telus",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Director, Marketing and Emerging Services, TELUS. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "matthew-olfert",
+   "name": "Matthew Olfert",
+   "short": "Matthew Olfert",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Principal Network Architect, Rogers",
+   "org": "rogers",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Principal Network Architect, Rogers. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "david-dunn",
+   "name": "David Dunn",
+   "short": "David Dunn",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Chief Architect, Cape",
+   "org": "cape",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Chief Architect, Cape. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "alex-besen",
+   "name": "Alex Besen",
+   "short": "Alex Besen",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Founder and CEO, The Besen Group",
+   "org": null,
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Founder and CEO, The Besen Group. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "jerome-birot",
+   "name": "Jérôme Birot",
+   "short": "Jérôme Birot",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Founder, B² Advisory",
+   "org": null,
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Founder, B² Advisory. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "beth-cohen",
+   "name": "Beth Cohen",
+   "short": "Beth Cohen",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "President, Luth Computer",
+   "org": null,
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "President, Luth Computer. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "berge-ayvazian",
+   "name": "Berge Ayvazian",
+   "short": "Berge Ayvazian",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Senior Analyst and Consultant, Wireless 20/20",
+   "org": null,
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Senior Analyst and Consultant, Wireless 20/20. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "aaron-boasman-patel",
+   "name": "Aaron Boasman-Patel",
+   "short": "Aaron Boasman-Patel",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "VP, Knowledge and Innovation, TM Forum",
+   "org": "tm-forum",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "VP, Knowledge and Innovation, TM Forum. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "amy-cameron",
+   "name": "Amy Cameron",
+   "short": "Amy Cameron",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Managing Director, Research, STL Partners",
+   "org": "stl-partners",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Managing Director, Research, STL Partners. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "roy-chua",
+   "name": "Roy Chua",
+   "short": "Roy Chua",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Founder and Principal, AvidThink",
+   "org": null,
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Founder and Principal, AvidThink. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "elizabeth-coyne",
+   "name": "Elizabeth Coyne",
+   "short": "Elizabeth Coyne",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Editor in Chief, Fierce Network",
+   "org": null,
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Editor in Chief, Fierce Network. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "patrick-kelly",
+   "name": "Patrick Kelly",
+   "short": "Patrick Kelly",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Founder and Principal Analyst, Appledore Research Group",
+   "org": null,
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Founder and Principal Analyst, Appledore Research Group. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "monica-paolini",
+   "name": "Monica Paolini",
+   "short": "Monica Paolini",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Founder and Principal, Senza Fili",
+   "org": null,
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Founder and Principal, Senza Fili. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "roz-roseboro",
+   "name": "Roz Roseboro",
+   "short": "Roz Roseboro",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Senior Principal Analyst, Omdia",
+   "org": "omdia",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Senior Principal Analyst, Omdia. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "harel-givon",
+   "name": "Harel Givon",
+   "short": "Harel Givon",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Group President, Americas Business Group, Amdocs",
+   "org": "amdocs",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Group President, Americas Business Group, Amdocs. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026). Member of its advisory board.",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "ron-porter",
+   "name": "Ron Porter",
+   "short": "Ron Porter",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Head of Product Marketing, Amdocs Networks",
+   "org": "amdocs",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Head of Product Marketing, Amdocs Networks. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "gabriele-di-piazza",
+   "name": "Gabriele Di Piazza",
+   "short": "Gabriele Di Piazza",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "VP, Product Management, Blue Planet (Ciena)",
+   "org": "blue-planet",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "VP, Product Management, Blue Planet (Ciena). Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "ari-banerjee",
+   "name": "Ari Banerjee",
+   "short": "Ari Banerjee",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Chief Strategy Officer, Netcracker",
+   "org": "netcracker",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Chief Strategy Officer, Netcracker. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026). Member of its advisory board.",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "udai-kanukolanu",
+   "name": "Udai Kanukolanu",
+   "short": "Udai Kanukolanu",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Executive Officer and Chief Revenue Officer, Rakuten Symphony",
+   "org": "rakuten-symphony",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Executive Officer and Chief Revenue Officer, Rakuten Symphony. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026). Member of its advisory board.",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "alfonso-reillo",
+   "name": "Alfonso Reillo",
+   "short": "Alfonso Reillo",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Sales & Alliance Director, JSC Ingenium",
+   "org": "jsc-ingenium",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Sales & Alliance Director, JSC Ingenium. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "josh-kindiger",
+   "name": "Josh Kindiger",
+   "short": "Josh Kindiger",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "COO, Droma",
+   "org": null,
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "COO, Droma. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "payal-kindiger",
+   "name": "Payal Kindiger",
+   "short": "Payal Kindiger",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Head of GTM Strategy, Droma",
+   "org": null,
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Head of GTM Strategy, Droma. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "vivek-bhamre",
+   "name": "Vivek Bhamre",
+   "short": "Vivek Bhamre",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Director, Technical Sales & Delivery, VIAVI Solutions",
+   "org": "viavi",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Director, Technical Sales & Delivery, VIAVI Solutions. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "rick-hamilton",
+   "name": "Rick Hamilton",
+   "short": "Rick Hamilton",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "CEO, Infovista",
+   "org": "infovista",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "CEO, Infovista. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "dejan-leskaroski",
+   "name": "Dejan Leskaroski",
+   "short": "Dejan Leskaroski",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "EVP and Chief Revenue Officer, Mavenir",
+   "org": "mavenir",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "EVP and Chief Revenue Officer, Mavenir. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026). Member of its advisory board.",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "tarik-kranda",
+   "name": "Tarik Kranda",
+   "short": "Tarik Kranda",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Technology Director, P.I. Works",
+   "org": "pi-works",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "Technology Director, P.I. Works. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "gustavo-duarte",
+   "name": "Gustavo Duarte",
+   "short": "Gustavo Duarte",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "VP of Sales Americas, Etiya",
+   "org": "etiya",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "VP of Sales Americas, Etiya. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "michal-debicki",
+   "name": "Michal Patryk Debicki",
+   "short": "Michal Patryk Debicki",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "CTO, Reailize (a B-Yond company)",
+   "org": "reailize",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "CTO, Reailize (a B-Yond company). Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+   ]
+  },
+  {
+   "id": "adam-koeppe",
+   "name": "Adam Koeppe",
+   "short": "Adam Koeppe",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "SVP and Chief Network Officer, Core, Verizon Wireless",
+   "org": "verizon",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "SVP and Chief Network Officer, Core, Verizon Wireless. Member of the FutureNet North America advisory board.",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2027/advisory-board/"
+   ]
+  },
+  {
+   "id": "nazim-benhadid",
+   "name": "Nazim Benhadid",
+   "short": "Nazim Benhadid",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "EVP and Chief Technology Officer, TELUS",
+   "org": "telus",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "EVP and Chief Technology Officer, TELUS. Member of the FutureNet North America advisory board.",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2027/advisory-board/"
+   ]
+  },
+  {
+   "id": "frederic-sundin",
+   "name": "Frederic Sundin",
+   "short": "Frederic Sundin",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "SVP, Custom Networks, Lumen Technologies",
+   "org": "lumen",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "SVP, Custom Networks, Lumen Technologies. Member of the FutureNet North America advisory board.",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2027/advisory-board/"
+   ]
+  },
+  {
+   "id": "kailem-anderson",
+   "name": "Kailem Anderson",
+   "short": "Kailem Anderson",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "VP, Global Products & Delivery, Blue Planet (Ciena)",
+   "org": "blue-planet",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "VP, Global Products & Delivery, Blue Planet (Ciena). Member of the FutureNet North America advisory board.",
+   "sources": [
+    "https://futurenetworld.net/events/futurenet-north-america-2027/advisory-board/"
+   ]
   }
  ],
  "edges": [
@@ -44015,6 +45101,727 @@
    "type": "Testbed / Trial / Consortium project",
    "label": "Licensed XCOM technologies and staff to Globalstar",
    "source": "https://sdbj.com/technology/paul-jacobs-tapped-to-lead-globalstar/"
+  },
+  {
+   "from": "luciano-ramos",
+   "to": "optimum",
+   "type": "Role",
+   "label": "EVP, Chief Product and Technology Officer",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "luciano-ramos",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "scott-m-lawrence",
+   "to": "verizon",
+   "type": "Role",
+   "label": "Chief Product Officer",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "scott-m-lawrence",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "ralph-buigas",
+   "to": "optimum",
+   "type": "Role",
+   "label": "SVP, Chief Network Officer",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "ralph-buigas",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "jeff-mcschooler",
+   "to": "dish",
+   "type": "Role",
+   "label": "EVP, Engineering and Operations",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "jeff-mcschooler",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "gustavo-marsico",
+   "to": "optimum",
+   "type": "Role",
+   "label": "Chief Architect and VP, Technology Architecture & Transformation",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "gustavo-marsico",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "dawood-shahdad",
+   "to": "dish",
+   "type": "Role",
+   "label": "SVP, Hybrid MNO",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "dawood-shahdad",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "charles-watson",
+   "to": "cspire",
+   "type": "Role",
+   "label": "SVP, Network Operations",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "charles-watson",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "aaron-werley",
+   "to": "zayo",
+   "type": "Role",
+   "label": "SVP of Engineering",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "aaron-werley",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "greg-freeman",
+   "to": "lumen",
+   "type": "Role",
+   "label": "VP, Network and Customer Transformation",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "greg-freeman",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "adil-belihomji",
+   "to": "oxio",
+   "type": "Role",
+   "label": "CTO",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "adil-belihomji",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "amanda-palmer",
+   "to": "telus",
+   "type": "Role",
+   "label": "Director, Consumer Digital Solutions and Product",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "amanda-palmer",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "taha-sajid",
+   "to": "dish",
+   "type": "Role",
+   "label": "Principal Security Architect, GenAI",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "taha-sajid",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "sishir-karingula",
+   "to": "att",
+   "type": "Role",
+   "label": "Principal Cybersecurity",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "sishir-karingula",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "john-sweeney",
+   "to": "globalstar",
+   "type": "Role",
+   "label": "VP, Global Sales & Strategic Partnerships",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "john-sweeney",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "franz-seiser",
+   "to": "deutsche-telekom",
+   "type": "Role",
+   "label": "VP, Tribe Head, T-DAT",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "franz-seiser",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "sumu-balachandran",
+   "to": "skylo",
+   "type": "Role",
+   "label": "VP, Global Product Services",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "sumu-balachandran",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "sruthi-nair",
+   "to": "dish",
+   "type": "Role",
+   "label": "Director, Voice Core Engineering & Automation",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "sruthi-nair",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "rizwan-butt",
+   "to": "telus",
+   "type": "Role",
+   "label": "Director, Wireless Core Strategy & Development",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "rizwan-butt",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "ryan-tollofson",
+   "to": "telus",
+   "type": "Role",
+   "label": "Director, Marketing and Emerging Services",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "ryan-tollofson",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "matthew-olfert",
+   "to": "rogers",
+   "type": "Role",
+   "label": "Principal Network Architect",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "matthew-olfert",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "david-dunn",
+   "to": "cape",
+   "type": "Role",
+   "label": "Chief Architect",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "david-dunn",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "alex-besen",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "jerome-birot",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "beth-cohen",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "berge-ayvazian",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "aaron-boasman-patel",
+   "to": "tm-forum",
+   "type": "Role",
+   "label": "VP, Knowledge and Innovation",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "aaron-boasman-patel",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "amy-cameron",
+   "to": "stl-partners",
+   "type": "Role",
+   "label": "Managing Director, Research",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "amy-cameron",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "roy-chua",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "elizabeth-coyne",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "patrick-kelly",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "monica-paolini",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "roz-roseboro",
+   "to": "omdia",
+   "type": "Role",
+   "label": "Senior Principal Analyst",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "roz-roseboro",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "harel-givon",
+   "to": "amdocs",
+   "type": "Role",
+   "label": "Group President, Americas Business Group",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "harel-givon",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "ron-porter",
+   "to": "amdocs",
+   "type": "Role",
+   "label": "Head of Product Marketing",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "ron-porter",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "gabriele-di-piazza",
+   "to": "blue-planet",
+   "type": "Role",
+   "label": "VP, Product Management",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "gabriele-di-piazza",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "ari-banerjee",
+   "to": "netcracker",
+   "type": "Role",
+   "label": "Chief Strategy Officer",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "ari-banerjee",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "udai-kanukolanu",
+   "to": "rakuten-symphony",
+   "type": "Role",
+   "label": "Executive Officer and Chief Revenue Officer",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "udai-kanukolanu",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "alfonso-reillo",
+   "to": "jsc-ingenium",
+   "type": "Role",
+   "label": "Sales & Alliance Director",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "alfonso-reillo",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "josh-kindiger",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "payal-kindiger",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "vivek-bhamre",
+   "to": "viavi",
+   "type": "Role",
+   "label": "Director, Technical Sales & Delivery",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "vivek-bhamre",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "rick-hamilton",
+   "to": "infovista",
+   "type": "Role",
+   "label": "CEO",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "rick-hamilton",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "dejan-leskaroski",
+   "to": "mavenir",
+   "type": "Role",
+   "label": "EVP and Chief Revenue Officer",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "dejan-leskaroski",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "tarik-kranda",
+   "to": "pi-works",
+   "type": "Role",
+   "label": "Technology Director",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "tarik-kranda",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "gustavo-duarte",
+   "to": "etiya",
+   "type": "Role",
+   "label": "VP of Sales Americas",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "gustavo-duarte",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "michal-debicki",
+   "to": "reailize",
+   "type": "Role",
+   "label": "CTO",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "michal-debicki",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "yigal-elbaz",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "elad-nafshi",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "sanket-walavalkar",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "scott-robohn",
+   "to": "futurenet-na-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "adam-koeppe",
+   "to": "verizon",
+   "type": "Role",
+   "label": "SVP and Chief Network Officer, Core",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2027/advisory-board/"
+  },
+  {
+   "from": "nazim-benhadid",
+   "to": "telus",
+   "type": "Role",
+   "label": "EVP and Chief Technology Officer",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2027/advisory-board/"
+  },
+  {
+   "from": "frederic-sundin",
+   "to": "lumen",
+   "type": "Role",
+   "label": "SVP, Custom Networks",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2027/advisory-board/"
+  },
+  {
+   "from": "kailem-anderson",
+   "to": "blue-planet",
+   "type": "Role",
+   "label": "VP, Global Products & Delivery",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2027/advisory-board/"
+  },
+  {
+   "from": "adam-koeppe",
+   "to": "futurenet-na-2027",
+   "type": "Event participation",
+   "label": "Advisory board",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2027/advisory-board/"
+  },
+  {
+   "from": "nazim-benhadid",
+   "to": "futurenet-na-2027",
+   "type": "Event participation",
+   "label": "Advisory board",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2027/advisory-board/"
+  },
+  {
+   "from": "frederic-sundin",
+   "to": "futurenet-na-2027",
+   "type": "Event participation",
+   "label": "Advisory board",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2027/advisory-board/"
+  },
+  {
+   "from": "kailem-anderson",
+   "to": "futurenet-na-2027",
+   "type": "Event participation",
+   "label": "Advisory board",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2027/advisory-board/"
+  },
+  {
+   "from": "ankur-kapoor",
+   "to": "futurenet-na-2027",
+   "type": "Event participation",
+   "label": "Advisory board",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2027/advisory-board/"
+  },
+  {
+   "from": "elad-nafshi",
+   "to": "futurenet-na-2027",
+   "type": "Event participation",
+   "label": "Advisory board",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2027/advisory-board/"
+  },
+  {
+   "from": "jeff-mcschooler",
+   "to": "futurenet-na-2027",
+   "type": "Event participation",
+   "label": "Advisory board",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2027/advisory-board/"
+  },
+  {
+   "from": "harel-givon",
+   "to": "futurenet-na-2027",
+   "type": "Event participation",
+   "label": "Advisory board",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2027/advisory-board/"
+  },
+  {
+   "from": "ari-banerjee",
+   "to": "futurenet-na-2027",
+   "type": "Event participation",
+   "label": "Advisory board",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2027/advisory-board/"
+  },
+  {
+   "from": "udai-kanukolanu",
+   "to": "futurenet-na-2027",
+   "type": "Event participation",
+   "label": "Advisory board",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2027/advisory-board/"
+  },
+  {
+   "from": "dejan-leskaroski",
+   "to": "futurenet-na-2027",
+   "type": "Event participation",
+   "label": "Advisory board",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2027/advisory-board/"
+  },
+  {
+   "from": "futurenet-na-2026",
+   "to": "futurenet-na-2027",
+   "type": "Event participation",
+   "label": "Next edition (November 2027)",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2027/event-speakers/"
+  },
+  {
+   "from": "xcom-labs",
+   "to": "globalstar",
+   "type": "Membership",
+   "label": "XCOM RAN now sold by Globalstar",
+   "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
   }
  ]
 }
