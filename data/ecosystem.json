@@ -4284,11 +4284,14 @@
    "id": "cohere",
    "name": "Cohere Technologies",
    "category": "Equipment & tech vendors",
-   "description": "Wireless technology company behind OTFS modulation, a candidate 6G waveform. SVP Strategy Dr Anton Monk spoke at the 2026 FutureG for Defense & Warfare Summit.",
+   "description": "Wireless technology company behind the OTFS (Zak-OTFS) waveform, a candidate 6G waveform suited to high-mobility sensing. In July 2026 won a $28M contract from the Pentagon's FutureG office to build a multi-waveform ISAC RAN prototype for drone detection, tracking and classification over commercial 5G/6G spectrum, building on an NSF VINES project with Duke and Virginia Tech. SVP Strategy Dr Anton Monk spoke at the 2026 FutureG for Defense & Warfare Summit.",
    "website": "https://cohere-tech.com/",
    "sources": [
     "https://cohere-tech.com/executive-team",
-    "https://www.govevents.com/details/99764/3rd-annual-futureg-for-defense-and-warfare-summit-2026"
+    "https://www.govevents.com/details/99764/3rd-annual-futureg-for-defense-and-warfare-summit-2026",
+    "https://www.lightreading.com/6g/us-defense-dept-backs-6g-rival-to-tech-used-by-ericsson-and-nokia",
+    "https://bigdata.duke.edu/about/news/cohere-duke-and-virginia-tech-proposal-wins-28m-contract/",
+    "https://techblog.comsoc.org/2026/07/02/analysis-coheres-28m-u-s-dod-futureg-isac-contract-otfs-vs-ofdm-6g-imt-2030-standards-outlook/"
    ]
   },
   {
@@ -19130,11 +19133,12 @@
    "lat": 38.9072,
    "lng": -77.0369,
    "precision": "City",
-   "description": "Direct-to-device satellite operator formed when Lynk Global and Omnispace (previously based in Tysons) completed their merger on 14 August 2026. Combines Lynk's LEO smallsat technology with Omnispace's 60 MHz of global S-band spectrum. SES is a strategic shareholder. Plans 320 LEO satellites, with services from early 2028.",
+   "description": "Direct-to-device satellite operator formed when Lynk Global and Omnispace (previously based in Tysons) completed their merger on 14 August 2026. Headquartered in the Washington DC metro area; CEO Ramu Potarazu. Combines Lynk's LEO smallsat technology with Omnispace's 60 MHz of global S-band spectrum. SES is a strategic shareholder. Plans 320 LEO satellites; CEO now targets service from mid-2028.",
    "sources": [
     "https://www.telecomtv.com/content/access-evolution/lynk-and-omnispace-complete-merger-to-launch-d2d-satellite-challenger-56092/amp/",
     "https://www.criticalcommunicationsreview.com/video/news/119496/lynk-and-omnispace-launch-elveo-mobile-to-deliver-resilient-next-generation-connectivity",
-    "https://lightreading.com/satellite/lynk-and-omnispace-merger-creates-d2d-challenger-elveo-mobile"
+    "https://lightreading.com/satellite/lynk-and-omnispace-merger-creates-d2d-challenger-elveo-mobile",
+    "https://aviationweek.com/space/commercial-space/elveo-targets-mid-2028-direct-device-service"
    ]
   },
   {
@@ -28406,6 +28410,76 @@
     "https://www.nasdaq.com/press-release/rocket-lab-acquire-iridium-historic-deal-creating-fully-vertically-integrated-space-0"
    ],
    "website": "https://www.rocketlabcorp.com/"
+  },
+  {
+   "id": "celona",
+   "name": "Celona",
+   "short": "Celona",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "address": "900 East Hamilton Avenue, Suite 200, Campbell, CA 95008",
+   "lat": 37.2866,
+   "lng": -121.9467,
+   "precision": "Street address",
+   "description": "Private 5G company founded in 2019 by veterans of Aruba, Cisco, Federated Wireless and Qualcomm (CEO Rajeev Shah). Nearly 200 enterprise customers, mostly in the US, across manufacturing, logistics, mining, ports and retail. Cut about 20% of staff in October 2025, then stabilised. Announced open RAN private 5G work with Rakuten Symphony (April 2026) and Orion, a converged private 5G, Wi-Fi 7 and satellite platform with agentic AI for physical AI (August 2026).",
+   "sources": [
+    "https://lightreading.com/private-networks/celona-expands-private-5g-to-meet-the-rise-of-physical-ai",
+    "https://symphony.rakuten.com/newsroom/rakuten-symphony-and-celona-to-collaborate-on-end-to-end-open-ran-private-5g-solutions-for-enterprise",
+    "https://www.fierce-network.com/wireless/celona-ceo-top-markets-robots-and-appeal-private-5g",
+    "https://www.rcrwireless.com/20251014/private-5g/celona-trims-private-5g"
+   ]
+  },
+  {
+   "id": "moso-networks",
+   "name": "Moso Networks",
+   "short": "Moso",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "address": "Sacramento, CA",
+   "lat": 38.5816,
+   "lng": -121.4944,
+   "precision": "City",
+   "description": "US private 5G and neutral host company (formerly MosoLabs; president and co-founder Stephen Leotis). Makes Canopy indoor and outdoor 5G small cells built on Qualcomm's FSM200 platform, the Connect 5G RedCap adapter and the AI-based Intelligent Management Platform. Moving customers from pilots to production in industrial sectors (2026).",
+   "sources": [
+    "https://www.mobileworldlive.com/industry/mosolabs-rebrands-releases-fresh-radio-products/",
+    "https://rcrwireless.com/20260304/mwc-26/moso-networks-mwc-2026",
+    "https://www.everythingrf.com/news/details/19771-moso-networks-expands-5g-coverage-with-new-outdoor-radio-and-ai-powered-management-platform",
+    "https://news.futunn.com/post/42063684/mosolabs-debuts-first-5g-indoor-radio-using-qualcomm-fsm200-5g"
+   ]
+  },
+  {
+   "id": "edgeq",
+   "name": "EdgeQ",
+   "short": "EdgeQ",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "address": "Santa Clara, CA",
+   "lat": 37.3541,
+   "lng": -121.9552,
+   "precision": "City",
+   "description": "Silicon Valley chip start-up (founded 2018, led by former Qualcomm, Intel and Broadcom staff) making a software-defined 4G/5G 'Base Station-on-a-Chip' with built-in AI, based on RISC-V, for small cells, private 5G and open RAN. Has raised $126M across two venture rounds.",
+   "sources": [
+    "https://www.cbinsights.com/company/edgeq",
+    "https://www.fierce-network.com/wireless/edgeq-takes-ai-5g-small-cell",
+    "https://venturebeat.com/business/edgeq-samples-soc-for-5g-and-ai-inference-engines"
+   ]
+  },
+  {
+   "id": "xcom-labs",
+   "name": "XCOM Labs",
+   "short": "XCOM Labs",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "address": "9450 Carroll Park Drive, San Diego, CA 92121",
+   "lat": 32.8892,
+   "lng": -117.1965,
+   "precision": "Street address",
+   "description": "San Diego wireless company founded in 2018 by former Qualcomm leaders including ex-CEO Paul Jacobs, working on coordinated multipoint radio (XCOMP) for sub-7 GHz capacity, mmWave and wireless XR. Licensed key technologies and staff to Globalstar, where Jacobs became CEO.",
+   "sources": [
+    "https://www.cbinsights.com/company/xcom-labs",
+    "https://sdbj.com/technology/paul-jacobs-tapped-to-lead-globalstar/",
+    "https://www.lightreading.com/the-edge/xcom-finally-breaks-cover-with-xr-experience-for-soldiers/d/d-id/774116"
+   ]
   }
  ],
  "edges": [
@@ -43878,6 +43952,69 @@
    "type": "Event participation",
    "label": "Speaker",
    "source": "https://futureg.dsigroup.org/"
+  },
+  {
+   "from": "att",
+   "to": "odc",
+   "type": "Funding",
+   "label": "Series A investor (March 2026)",
+   "source": "https://www.mtn.com/odc-secures-45m-series-a-architecting-the-global-distributed-compute-grid-to-power-the-ai-native-era/"
+  },
+  {
+   "from": "mtn",
+   "to": "odc",
+   "type": "Funding",
+   "label": "Series A investor (March 2026)",
+   "source": "https://www.mtn.com/odc-secures-45m-series-a-architecting-the-global-distributed-compute-grid-to-power-the-ai-native-era/"
+  },
+  {
+   "from": "tim",
+   "to": "odc",
+   "type": "Funding",
+   "label": "Series A investor (March 2026)",
+   "source": "https://www.mtn.com/odc-secures-45m-series-a-architecting-the-global-distributed-compute-grid-to-power-the-ai-native-era/"
+  },
+  {
+   "from": "duke",
+   "to": "cohere",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Real-time Zak-OTFS ISAC neural receiver (NSF VINES)",
+   "source": "https://bigdata.duke.edu/about/news/cohere-duke-and-virginia-tech-proposal-wins-28m-contract/"
+  },
+  {
+   "from": "virginia-tech",
+   "to": "cohere",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Real-time Zak-OTFS ISAC neural receiver (NSF VINES)",
+   "source": "https://bigdata.duke.edu/about/news/cohere-duke-and-virginia-tech-proposal-wins-28m-contract/"
+  },
+  {
+   "from": "liu",
+   "to": "cohere",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Led Virginia Tech team on Zak-OTFS ISAC receiver",
+   "source": "https://bigdata.duke.edu/about/news/cohere-duke-and-virginia-tech-proposal-wins-28m-contract/"
+  },
+  {
+   "from": "rakuten-symphony",
+   "to": "celona",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Open RAN private 5G collaboration (April 2026)",
+   "source": "https://symphony.rakuten.com/newsroom/rakuten-symphony-and-celona-to-collaborate-on-end-to-end-open-ran-private-5g-solutions-for-enterprise"
+  },
+  {
+   "from": "moso-networks",
+   "to": "qualcomm",
+   "type": "Membership",
+   "label": "Radios built on Qualcomm FSM200 platform",
+   "source": "https://www.everythingrf.com/news/details/19771-moso-networks-expands-5g-coverage-with-new-outdoor-radio-and-ai-powered-management-platform"
+  },
+  {
+   "from": "xcom-labs",
+   "to": "globalstar",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Licensed XCOM technologies and staff to Globalstar",
+   "source": "https://sdbj.com/technology/paul-jacobs-tapped-to-lead-globalstar/"
   }
  ]
 }
