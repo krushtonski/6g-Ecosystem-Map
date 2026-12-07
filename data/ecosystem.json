@@ -4701,7 +4701,8 @@
    "sources": [
     "https://www.govevents.com/details/99764/3rd-annual-futureg-for-defense-and-warfare-summit-2026",
     "https://tmt.knect365.com/network-x-americas/speakers/",
-    "https://futureg.dsigroup.org/"
+    "https://futureg.dsigroup.org/",
+    "https://tmt.knect365.com/network-x-americas/speakers/mari-silbey/"
    ]
   },
   {
@@ -28427,7 +28428,8 @@
     "https://symphony.rakuten.com/newsroom/rakuten-symphony-and-celona-to-collaborate-on-end-to-end-open-ran-private-5g-solutions-for-enterprise",
     "https://www.fierce-network.com/wireless/celona-ceo-top-markets-robots-and-appeal-private-5g",
     "https://www.rcrwireless.com/20251014/private-5g/celona-trims-private-5g"
-   ]
+   ],
+   "website": "https://celona.io"
   },
   {
    "id": "moso-networks",
@@ -28445,7 +28447,8 @@
     "https://rcrwireless.com/20260304/mwc-26/moso-networks-mwc-2026",
     "https://www.everythingrf.com/news/details/19771-moso-networks-expands-5g-coverage-with-new-outdoor-radio-and-ai-powered-management-platform",
     "https://news.futunn.com/post/42063684/mosolabs-debuts-first-5g-indoor-radio-using-qualcomm-fsm200-5g"
-   ]
+   ],
+   "website": "https://mosonetworks.com"
   },
   {
    "id": "edgeq",
@@ -28462,7 +28465,8 @@
     "https://www.cbinsights.com/company/edgeq",
     "https://www.fierce-network.com/wireless/edgeq-takes-ai-5g-small-cell",
     "https://venturebeat.com/business/edgeq-samples-soc-for-5g-and-ai-inference-engines"
-   ]
+   ],
+   "website": "https://edgeq.io"
   },
   {
    "id": "xcom-labs",
@@ -28479,7 +28483,8 @@
     "https://www.cbinsights.com/company/xcom-labs",
     "https://sdbj.com/technology/paul-jacobs-tapped-to-lead-globalstar/",
     "https://www.lightreading.com/the-edge/xcom-finally-breaks-cover-with-xr-experience-for-soldiers/d/d-id/774116"
-   ]
+   ],
+   "website": "https://xcom-labs.com"
   },
   {
    "id": "futurenet-na-2026",
@@ -28535,7 +28540,8 @@
     "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
    ],
    "role": "",
-   "org": null
+   "org": null,
+   "website": "https://www.zayo.com"
   },
   {
    "id": "lumen",
@@ -28553,7 +28559,8 @@
     "https://www.cbinsights.com/company/blue-planet-1"
    ],
    "role": "",
-   "org": null
+   "org": null,
+   "website": "https://www.lumen.com"
   },
   {
    "id": "oxio",
@@ -28571,7 +28578,8 @@
     "https://www.businesswire.com/news/home/20230912784842/en"
    ],
    "role": "",
-   "org": null
+   "org": null,
+   "website": "https://oxio.io"
   },
   {
    "id": "tm-forum",
@@ -28589,7 +28597,8 @@
     "https://projectworldimpact.com/organization/tm-forum"
    ],
    "role": "",
-   "org": null
+   "org": null,
+   "website": "https://www.tmforum.org"
   },
   {
    "id": "blue-planet",
@@ -28607,7 +28616,8 @@
     "https://ciena.com/contact-us"
    ],
    "role": "",
-   "org": null
+   "org": null,
+   "website": "https://www.blueplanet.com"
   },
   {
    "id": "netcracker",
@@ -28625,7 +28635,8 @@
     "https://www.cbinsights.com/company/netcracker-technology"
    ],
    "role": "",
-   "org": null
+   "org": null,
+   "website": "https://www.netcracker.com"
   },
   {
    "id": "jsc-ingenium",
@@ -28643,7 +28654,8 @@
     "https://www.mwcbarcelona.com/exhibitors/33990-jsc-ingenium"
    ],
    "role": "",
-   "org": null
+   "org": null,
+   "website": "https://www.jscingenium.com"
   },
   {
    "id": "infovista",
@@ -28661,7 +28673,8 @@
     "https://wwW.infovista.com/company/leadership"
    ],
    "role": "",
-   "org": null
+   "org": null,
+   "website": "https://www.infovista.com"
   },
   {
    "id": "pi-works",
@@ -28679,7 +28692,8 @@
     "https://www.businesswire.com/news/home/20251021105217/en/P.I.-Works-Celebrates-20-Years-of-Shaping-the-Telecom-Industry"
    ],
    "role": "",
-   "org": null
+   "org": null,
+   "website": "https://www.piworks.net"
   },
   {
    "id": "etiya",
@@ -28697,7 +28711,8 @@
     "https://www.mwcbarcelona.com/exhibitors/etiya"
    ],
    "role": "",
-   "org": null
+   "org": null,
+   "website": "https://www.etiya.com"
   },
   {
    "id": "reailize",
@@ -28715,7 +28730,8 @@
     "https://www.mwcbarcelona.com/exhibitors/29859-reailize"
    ],
    "role": "",
-   "org": null
+   "org": null,
+   "website": "https://reailize.com"
   },
   {
    "id": "luciano-ramos",
@@ -28725,7 +28741,7 @@
    "region": "Rest of US & global",
    "role": "EVP, Chief Product and Technology Officer, Optimum",
    "org": "optimum",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -28742,7 +28758,7 @@
    "region": "Rest of US & global",
    "role": "Chief Product Officer, Verizon Business",
    "org": "verizon",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -28759,7 +28775,7 @@
    "region": "Rest of US & global",
    "role": "SVP, Chief Network Officer, Optimum",
    "org": "optimum",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -28776,11 +28792,11 @@
    "region": "Rest of US & global",
    "role": "EVP, Engineering and Operations, EchoStar",
    "org": "dish",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
-   "description": "EVP, Engineering and Operations, EchoStar. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026). Member of its advisory board.",
+   "description": "EVP, Engineering and Operations, EchoStar. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
    "sources": [
     "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
    ]
@@ -28793,7 +28809,7 @@
    "region": "Rest of US & global",
    "role": "Chief Architect and VP, Technology Architecture & Transformation, Optimum",
    "org": "optimum",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -28810,7 +28826,7 @@
    "region": "Rest of US & global",
    "role": "SVP, Hybrid MNO, Boost Mobile (EchoStar)",
    "org": "dish",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -28827,7 +28843,7 @@
    "region": "Rest of US & global",
    "role": "SVP, Network Operations, C Spire",
    "org": "cspire",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -28844,7 +28860,7 @@
    "region": "Rest of US & global",
    "role": "SVP of Engineering, Zayo",
    "org": "zayo",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -28861,7 +28877,7 @@
    "region": "Rest of US & global",
    "role": "VP, Network and Customer Transformation, Lumen Technologies",
    "org": "lumen",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -28878,7 +28894,7 @@
    "region": "Rest of US & global",
    "role": "CTO, OXIO",
    "org": "oxio",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -28895,7 +28911,7 @@
    "region": "Rest of US & global",
    "role": "Director, Consumer Digital Solutions and Product, TELUS",
    "org": "telus",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -28912,7 +28928,7 @@
    "region": "Rest of US & global",
    "role": "Principal Security Architect, GenAI, EchoStar",
    "org": "dish",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -28929,7 +28945,7 @@
    "region": "Rest of US & global",
    "role": "Principal Cybersecurity, AT&T",
    "org": "att",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -28946,7 +28962,7 @@
    "region": "Rest of US & global",
    "role": "VP, Global Sales & Strategic Partnerships, XCOM RAN by Globalstar",
    "org": "globalstar",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -28963,7 +28979,7 @@
    "region": "Rest of US & global",
    "role": "VP, Tribe Head, T-DAT, Deutsche Telekom",
    "org": "deutsche-telekom",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -28980,7 +28996,7 @@
    "region": "Rest of US & global",
    "role": "VP, Global Product Services, Skylo Technologies",
    "org": "skylo",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -28997,7 +29013,7 @@
    "region": "Rest of US & global",
    "role": "Director, Voice Core Engineering & Automation, Boost Mobile (EchoStar)",
    "org": "dish",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -29014,7 +29030,7 @@
    "region": "Rest of US & global",
    "role": "Director, Wireless Core Strategy & Development, TELUS",
    "org": "telus",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -29031,7 +29047,7 @@
    "region": "Rest of US & global",
    "role": "Director, Marketing and Emerging Services, TELUS",
    "org": "telus",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -29048,7 +29064,7 @@
    "region": "Rest of US & global",
    "role": "Principal Network Architect, Rogers",
    "org": "rogers",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -29065,7 +29081,7 @@
    "region": "Northern Virginia",
    "role": "Chief Architect, Cape",
    "org": "cape",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -29082,7 +29098,7 @@
    "region": "Rest of US & global",
    "role": "Founder and CEO, The Besen Group",
    "org": null,
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -29099,7 +29115,7 @@
    "region": "Rest of US & global",
    "role": "Founder, B² Advisory",
    "org": null,
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -29116,7 +29132,7 @@
    "region": "Rest of US & global",
    "role": "President, Luth Computer",
    "org": null,
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -29133,7 +29149,7 @@
    "region": "Rest of US & global",
    "role": "Senior Analyst and Consultant, Wireless 20/20",
    "org": null,
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -29150,7 +29166,7 @@
    "region": "Rest of US & global",
    "role": "VP, Knowledge and Innovation, TM Forum",
    "org": "tm-forum",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -29167,7 +29183,7 @@
    "region": "Rest of US & global",
    "role": "Managing Director, Research, STL Partners",
    "org": "stl-partners",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -29184,7 +29200,7 @@
    "region": "Rest of US & global",
    "role": "Founder and Principal, AvidThink",
    "org": null,
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -29201,7 +29217,7 @@
    "region": "Rest of US & global",
    "role": "Editor in Chief, Fierce Network",
    "org": null,
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -29218,7 +29234,7 @@
    "region": "Rest of US & global",
    "role": "Founder and Principal Analyst, Appledore Research Group",
    "org": null,
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -29235,7 +29251,7 @@
    "region": "Rest of US & global",
    "role": "Founder and Principal, Senza Fili",
    "org": null,
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -29252,7 +29268,7 @@
    "region": "Rest of US & global",
    "role": "Senior Principal Analyst, Omdia",
    "org": "omdia",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -29269,11 +29285,11 @@
    "region": "Rest of US & global",
    "role": "Group President, Americas Business Group, Amdocs",
    "org": "amdocs",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
-   "description": "Group President, Americas Business Group, Amdocs. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026). Member of its advisory board.",
+   "description": "Group President, Americas Business Group, Amdocs. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026) and member of its advisory board.",
    "sources": [
     "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
    ]
@@ -29286,7 +29302,7 @@
    "region": "Rest of US & global",
    "role": "Head of Product Marketing, Amdocs Networks",
    "org": "amdocs",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -29303,7 +29319,7 @@
    "region": "Washington DC & Maryland",
    "role": "VP, Product Management, Blue Planet (Ciena)",
    "org": "blue-planet",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -29320,11 +29336,11 @@
    "region": "Rest of US & global",
    "role": "Chief Strategy Officer, Netcracker",
    "org": "netcracker",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
-   "description": "Chief Strategy Officer, Netcracker. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026). Member of its advisory board.",
+   "description": "Chief Strategy Officer, Netcracker. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026) and member of its advisory board.",
    "sources": [
     "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
    ]
@@ -29337,11 +29353,11 @@
    "region": "Rest of US & global",
    "role": "Executive Officer and Chief Revenue Officer, Rakuten Symphony",
    "org": "rakuten-symphony",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
-   "description": "Executive Officer and Chief Revenue Officer, Rakuten Symphony. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026). Member of its advisory board.",
+   "description": "Executive Officer and Chief Revenue Officer, Rakuten Symphony. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026) and member of its advisory board.",
    "sources": [
     "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
    ]
@@ -29354,7 +29370,7 @@
    "region": "Rest of US & global",
    "role": "Sales & Alliance Director, JSC Ingenium",
    "org": "jsc-ingenium",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -29371,7 +29387,7 @@
    "region": "Rest of US & global",
    "role": "COO, Droma",
    "org": null,
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -29388,7 +29404,7 @@
    "region": "Rest of US & global",
    "role": "Head of GTM Strategy, Droma",
    "org": null,
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -29405,7 +29421,7 @@
    "region": "Rest of US & global",
    "role": "Director, Technical Sales & Delivery, VIAVI Solutions",
    "org": "viavi",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -29422,13 +29438,14 @@
    "region": "Rest of US & global",
    "role": "CEO, Infovista",
    "org": "infovista",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
-   "description": "CEO, Infovista. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
+   "description": "CEO of Infovista since October 2023; previously led Blue Planet, Ciena's automation software division. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026).",
    "sources": [
-    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+    "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/",
+    "https://wwW.infovista.com/company/leadership"
    ]
   },
   {
@@ -29439,11 +29456,11 @@
    "region": "Rest of US & global",
    "role": "EVP and Chief Revenue Officer, Mavenir",
    "org": "mavenir",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
-   "description": "EVP and Chief Revenue Officer, Mavenir. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026). Member of its advisory board.",
+   "description": "EVP and Chief Revenue Officer, Mavenir. Speaker at FutureNet North America 2026 (New York, 4 to 5 November 2026) and member of its advisory board.",
    "sources": [
     "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
    ]
@@ -29456,7 +29473,7 @@
    "region": "Rest of US & global",
    "role": "Technology Director, P.I. Works",
    "org": "pi-works",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -29473,7 +29490,7 @@
    "region": "Rest of US & global",
    "role": "VP of Sales Americas, Etiya",
    "org": "etiya",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -29490,7 +29507,7 @@
    "region": "Rest of US & global",
    "role": "CTO, Reailize (a B-Yond company)",
    "org": "reailize",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -29507,7 +29524,7 @@
    "region": "Rest of US & global",
    "role": "SVP and Chief Network Officer, Core, Verizon Wireless",
    "org": "verizon",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -29524,7 +29541,7 @@
    "region": "Rest of US & global",
    "role": "EVP and Chief Technology Officer, TELUS",
    "org": "telus",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -29541,7 +29558,7 @@
    "region": "Rest of US & global",
    "role": "SVP, Custom Networks, Lumen Technologies",
    "org": "lumen",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -29558,7 +29575,7 @@
    "region": "Washington DC & Maryland",
    "role": "VP, Global Products & Delivery, Blue Planet (Ciena)",
    "org": "blue-planet",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -29575,7 +29592,7 @@
    "region": "Rest of US & global",
    "role": "President and CEO, Virginia Innovation Partnership Corporation (VIPC)",
    "org": "vipc",
-   "address": null,
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
@@ -29595,12 +29612,14 @@
    "lng": -77.0165,
    "precision": "Campus",
    "sources": [
-    "https://cic.ndu.edu/About/Faculty-Staff/Article-View/Article/3862195/dr-matthew-easley/"
+    "https://cic.ndu.edu/About/Faculty-Staff/Article-View/Article/3862195/dr-matthew-easley/",
+    "https://www.ndu.edu/Portals/59/Documents/Graduation"
    ],
    "id": "ndu",
    "name": "National Defense University (NDU)",
    "category": "Academic & research",
-   "description": "The Pentagon's joint professional military education university at Fort Lesley J. McNair, Washington DC. Its College of Information and Cyberspace teaches AI, cybersecurity and technology strategy to national security leaders."
+   "description": "The Pentagon's joint professional military education university at Fort Lesley J. McNair, Washington DC. Its College of Information and Cyberspace teaches AI, cybersecurity and technology strategy to national security leaders.",
+   "website": "https://www.ndu.edu"
   },
   {
    "short": "",
@@ -29674,7 +29693,8 @@
    "id": "northeastern-arlington",
    "name": "Northeastern University Arlington (Kostas Research Institute)",
    "category": "Academic & research",
-   "description": "Northeastern's Rosslyn campus, focused on security, resilience and technology. It houses the Kostas Research Institute for Homeland Security, which manages the DoD-backed Open6G project for the Army Research Laboratory. Open6G's lab work is at Northeastern's Burlington, MA campus."
+   "description": "Northeastern's Rosslyn campus, focused on security, resilience and technology. It houses the Kostas Research Institute for Homeland Security, which manages the DoD-backed Open6G project for the Army Research Laboratory. Open6G's lab work is at Northeastern's Burlington, MA campus.",
+   "website": "https://arlington.northeastern.edu/"
   },
   {
    "short": "Marymount",
@@ -29692,7 +29712,8 @@
    "id": "marymount",
    "name": "Marymount University",
    "category": "Academic & research",
-   "description": "Private university in Arlington. Member of the Commonwealth Cyber Initiative's Northern Virginia node and an NSA/DHS Center of Academic Excellence in Cyber Defense. Cyber and AI workforce pipeline rather than 6G research."
+   "description": "Private university in Arlington. Member of the Commonwealth Cyber Initiative's Northern Virginia node and an NSA/DHS Center of Academic Excellence in Cyber Defense. Cyber and AI workforce pipeline rather than 6G research.",
+   "website": "https://marymount.edu/"
   }
  ],
  "edges": [
