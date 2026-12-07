@@ -29656,6 +29656,43 @@
    "name": "Conaway Haskins",
    "category": "Person",
    "description": "Leads VIPC's entrepreneurial ecosystems division, which funds and supports startups across Virginia. VIPC is a founding partner of the National Innovation Quarter."
+  },
+  {
+   "short": "Northeastern Arlington",
+   "region": "Northern Virginia",
+   "role": "",
+   "org": null,
+   "address": "Arlington Tower, 1300 17th St N, Suite 1500, Arlington, VA 22209",
+   "lat": 38.8946,
+   "lng": -77.0716,
+   "precision": "Street address",
+   "sources": [
+    "https://rosslynva.org/go/northeastern-university-arlington",
+    "https://news.northeastern.edu/2023/09/18/experience-arlington-virginia-campus",
+    "https://www.nextgov.com/emerging-tech/2022/08/dod-launches-6g-rd-center-it-eyes-transition-nextg-wireless-tech/375328"
+   ],
+   "id": "northeastern-arlington",
+   "name": "Northeastern University Arlington (Kostas Research Institute)",
+   "category": "Academic & research",
+   "description": "Northeastern's Rosslyn campus, focused on security, resilience and technology. It houses the Kostas Research Institute for Homeland Security, which manages the DoD-backed Open6G project for the Army Research Laboratory. Open6G's lab work is at Northeastern's Burlington, MA campus."
+  },
+  {
+   "short": "Marymount",
+   "region": "Northern Virginia",
+   "role": "",
+   "org": null,
+   "address": "2807 N Glebe Rd, Arlington, VA 22207",
+   "lat": 38.9227,
+   "lng": -77.1222,
+   "precision": "Campus",
+   "sources": [
+    "https://content.gmu.edu/news/2026-01/commonwealth-cyber-initiative-nova-node-promotes-research-culture",
+    "https://maps.caecommunity.org/sites/default/files/Marymount%20University.pdf"
+   ],
+   "id": "marymount",
+   "name": "Marymount University",
+   "category": "Academic & research",
+   "description": "Private university in Arlington. Member of the Commonwealth Cyber Initiative's Northern Virginia node and an NSA/DHS Center of Academic Excellence in Cyber Defense. Cyber and AI workforce pipeline rather than 6G research."
   }
  ],
  "edges": [
@@ -45961,6 +45998,34 @@
    "type": "Event participation",
    "label": "Speaker",
    "source": "https://www.govevents.com/details/99764/3rd-annual-futureg-for-defense-and-warfare-summit-2026"
+  },
+  {
+   "from": "northeastern-arlington",
+   "to": "northeastern",
+   "type": "Membership",
+   "label": "Arlington regional campus",
+   "source": "https://rosslynva.org/go/northeastern-university-arlington"
+  },
+  {
+   "from": "northeastern-arlington",
+   "to": "open6g",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Kostas Research Institute manages Open6G",
+   "source": "https://www.nextgov.com/emerging-tech/2022/08/dod-launches-6g-rd-center-it-eyes-transition-nextg-wireless-tech/375328"
+  },
+  {
+   "from": "marymount",
+   "to": "cci",
+   "type": "Membership",
+   "label": "CCI Northern Virginia node member",
+   "source": "https://content.gmu.edu/news/2026-01/commonwealth-cyber-initiative-nova-node-promotes-research-culture"
+  },
+  {
+   "from": "nova-cc",
+   "to": "cci",
+   "type": "Membership",
+   "label": "CCI Northern Virginia node member",
+   "source": "https://content.gmu.edu/news/2026-01/commonwealth-cyber-initiative-nova-node-promotes-research-culture"
   }
  ]
 }
