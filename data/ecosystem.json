@@ -29714,6 +29714,63 @@
    "category": "Academic & research",
    "description": "Private university in Arlington. Member of the Commonwealth Cyber Initiative's Northern Virginia node and an NSA/DHS Center of Academic Excellence in Cyber Defense. Cyber and AI workforce pipeline rather than 6G research.",
    "website": "https://marymount.edu/"
+  },
+  {
+   "short": "CTA",
+   "region": "Northern Virginia",
+   "role": "",
+   "org": null,
+   "address": "1919 S Eads St, Arlington, VA 22202",
+   "lat": 38.8573,
+   "lng": -77.0516,
+   "precision": "Street address",
+   "sources": [
+    "https://www.cta.tech/Contact",
+    "https://cta.tech/media/iuhhe1iw/cta-comments-ntia-6g-8-21-24.pdf",
+    "https://www.cta.tech/press-releases/fcc-expansion-of-unlicensed-spectrum-a-major-win-for-innovation-cta-ceo-says"
+   ],
+   "id": "cta",
+   "name": "Consumer Technology Association (CTA)",
+   "category": "Associations & alliances",
+   "description": "Trade association for the US consumer technology industry and producer of CES, headquartered in National Landing (Crystal City). Active on spectrum policy: filed comments to NTIA on 6G development (Aug 2024) and backs unlicensed 6 GHz expansion at the FCC."
+  },
+  {
+   "short": "Kratos",
+   "region": "Rest of US & global",
+   "role": "",
+   "org": null,
+   "address": "San Diego, CA",
+   "lat": 32.7157,
+   "lng": -117.1611,
+   "precision": "City",
+   "sources": [
+    "https://www.satellitetoday.com/technology/2026/10/12/kratos-openspace-used-for-kt-sat-5g-nr-ntn-demonstration/",
+    "https://ir.kratosdefense.com/node/31276",
+    "https://ir.kratosdefense.com/node/32406"
+   ],
+   "id": "kratos",
+   "name": "Kratos Defense & Security Solutions",
+   "category": "Defence & integrators",
+   "description": "Defence technology company. Its OpenSpace virtualised satellite ground platform supports 5G NR non-terrestrial networks (NTN); in Oct 2026 it demonstrated multi-vendor 5G NR NTN connectivity with KT SAT, after earlier 5G NTN demos with Intelsat. Headquartered in San Diego; listed under Reston on NVTC's Techtopia map."
+  },
+  {
+   "short": "Two Six",
+   "region": "Northern Virginia",
+   "role": "",
+   "org": null,
+   "address": "901 N Stuart St, Suite 1000, Arlington, VA 22203",
+   "lat": 38.8821,
+   "lng": -77.1116,
+   "precision": "Street address",
+   "sources": [
+    "https://twosixtech.com/?p=2146",
+    "https://www.cbinsights.com/company/two-six-labs",
+    "https://technical.ly/entrepreneurship/two-six-technologies-billion-dollar-defense-contracts/"
+   ],
+   "id": "two-six",
+   "name": "Two Six Technologies",
+   "category": "Defence & integrators",
+   "description": "Arlington national security technology company (cyber, mobile, microelectronics, information operations), headquartered above Ballston Metro to be close to DARPA. In Aug 2025 DARPA picked Two Six Labs for its PWND2 programme on covert military communications networks."
   }
  ],
  "edges": [
@@ -46047,6 +46104,20 @@
    "type": "Membership",
    "label": "CCI Northern Virginia node member",
    "source": "https://content.gmu.edu/news/2026-01/commonwealth-cyber-initiative-nova-node-promotes-research-culture"
+  },
+  {
+   "from": "cta",
+   "to": "ntia",
+   "type": "Membership",
+   "label": "Filed comments on NTIA 6G request for comment (2024)",
+   "source": "https://cta.tech/media/iuhhe1iw/cta-comments-ntia-6g-8-21-24.pdf"
+  },
+  {
+   "from": "darpa",
+   "to": "two-six",
+   "type": "Grant / Contract / Award",
+   "label": "PWND2 covert communications networks contract (2025)",
+   "source": "https://www.cbinsights.com/company/two-six-labs"
   }
  ]
 }
