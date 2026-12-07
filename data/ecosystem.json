@@ -29789,6 +29789,127 @@
    "sources": [
     "https://nvtc.org/topics/global-tech-leadership-community"
    ]
+  },
+  {
+   "short": "",
+   "region": "Rest of US & global",
+   "role": "",
+   "org": null,
+   "address": "Virtual",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://www.nvidia.com/en-us/events/6g-developer-day/"
+   ],
+   "id": "nvidia-6g-developer-day-2025",
+   "name": "NVIDIA 6G Developer Day (Dec 2025)",
+   "category": "Events",
+   "description": "NVIDIA's virtual developer event (10 Dec 2025, 8am to 1pm PT) on building, simulating and deploying AI-native RAN for 6G with its Aerial and Sionna tools. Now available on demand."
+  },
+  {
+   "short": "",
+   "region": "Rest of US & global",
+   "role": "Senior Director and Head of Aerial Product Management, NVIDIA",
+   "org": "nvidia",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://developer.nvidia.com/blog/author/ccchong",
+    "https://www.nvidia.com/en-us/events/6g-developer-day/"
+   ],
+   "id": "cc-chong",
+   "name": "CC Chong",
+   "category": "Person",
+   "description": "Leads product management for NVIDIA Aerial, its AI-RAN and 6G software platform including the Aerial Omniverse Digital Twin. Previously led Intel's wireless and access business unit. Speaker at NVIDIA 6G Developer Day."
+  },
+  {
+   "short": "",
+   "region": "Rest of US & global",
+   "role": "Senior Research Scientist, NVIDIA",
+   "org": "nvidia",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://research.nvidia.com/person/sebastian-cammerer",
+    "https://www.nvidia.com/en-us/events/6g-developer-day/"
+   ],
+   "id": "sebastian-cammerer",
+   "name": "Sebastian Cammerer",
+   "category": "Person",
+   "description": "NVIDIA research scientist working on machine learning for wireless; a core developer and maintainer of the open-source Sionna simulator and lead on the Sionna Research Kit for AI-RAN. Speaker at NVIDIA 6G Developer Day."
+  },
+  {
+   "short": "",
+   "region": "Rest of US & global",
+   "role": "Principal Engineer, NVIDIA",
+   "org": "nvidia",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://www.nvidia.com/en-us/events/6g-developer-day/"
+   ],
+   "id": "michael-roe",
+   "name": "Michael Roe",
+   "category": "Person",
+   "description": "Principal Engineer at NVIDIA. Speaker at NVIDIA 6G Developer Day (Dec 2025)."
+  },
+  {
+   "short": "",
+   "region": "Rest of US & global",
+   "role": "Principal Engineer, NVIDIA",
+   "org": "nvidia",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://www.nvidia.com/en-us/events/6g-developer-day/"
+   ],
+   "id": "roy-timo",
+   "name": "Roy Timo",
+   "category": "Person",
+   "description": "Principal Engineer at NVIDIA. Speaker at NVIDIA 6G Developer Day (Dec 2025)."
+  },
+  {
+   "short": "",
+   "region": "Rest of US & global",
+   "role": "Principal Software Engineer, NVIDIA",
+   "org": "nvidia",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://www.nvidia.com/en-us/events/6g-developer-day/"
+   ],
+   "id": "harsha-banuli",
+   "name": "Harsha Banuli",
+   "category": "Person",
+   "description": "Principal Software Engineer at NVIDIA. Speaker at NVIDIA 6G Developer Day (Dec 2025)."
+  },
+  {
+   "short": "",
+   "region": "Rest of US & global",
+   "role": "Principal Engineer, NVIDIA",
+   "org": "nvidia",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://www.nvidia.com/en-us/events/6g-developer-day/"
+   ],
+   "id": "tommaso-balercia",
+   "name": "Tommaso Balercia",
+   "category": "Person",
+   "description": "Principal Engineer at NVIDIA. Speaker at NVIDIA 6G Developer Day (Dec 2025)."
   }
  ],
  "edges": [
@@ -46164,6 +46285,97 @@
    "type": "Role",
    "label": "Leads Global Technology Leadership Community",
    "source": "https://nvtc.org/topics/global-tech-leadership-community"
+  },
+  {
+   "from": "cc-chong",
+   "to": "nvidia",
+   "type": "Role",
+   "label": "Senior Director and Head of Aerial Product Management",
+   "source": "https://developer.nvidia.com/blog/author/ccchong"
+  },
+  {
+   "from": "cc-chong",
+   "to": "nvidia-6g-developer-day-2025",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://www.nvidia.com/en-us/events/6g-developer-day/"
+  },
+  {
+   "from": "sebastian-cammerer",
+   "to": "nvidia",
+   "type": "Role",
+   "label": "Senior Research Scientist",
+   "source": "https://research.nvidia.com/person/sebastian-cammerer"
+  },
+  {
+   "from": "sebastian-cammerer",
+   "to": "nvidia-6g-developer-day-2025",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://www.nvidia.com/en-us/events/6g-developer-day/"
+  },
+  {
+   "from": "michael-roe",
+   "to": "nvidia",
+   "type": "Role",
+   "label": "Principal Engineer",
+   "source": "https://www.nvidia.com/en-us/events/6g-developer-day/"
+  },
+  {
+   "from": "michael-roe",
+   "to": "nvidia-6g-developer-day-2025",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://www.nvidia.com/en-us/events/6g-developer-day/"
+  },
+  {
+   "from": "roy-timo",
+   "to": "nvidia",
+   "type": "Role",
+   "label": "Principal Engineer",
+   "source": "https://www.nvidia.com/en-us/events/6g-developer-day/"
+  },
+  {
+   "from": "roy-timo",
+   "to": "nvidia-6g-developer-day-2025",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://www.nvidia.com/en-us/events/6g-developer-day/"
+  },
+  {
+   "from": "harsha-banuli",
+   "to": "nvidia",
+   "type": "Role",
+   "label": "Principal Software Engineer",
+   "source": "https://www.nvidia.com/en-us/events/6g-developer-day/"
+  },
+  {
+   "from": "harsha-banuli",
+   "to": "nvidia-6g-developer-day-2025",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://www.nvidia.com/en-us/events/6g-developer-day/"
+  },
+  {
+   "from": "tommaso-balercia",
+   "to": "nvidia",
+   "type": "Role",
+   "label": "Principal Engineer",
+   "source": "https://www.nvidia.com/en-us/events/6g-developer-day/"
+  },
+  {
+   "from": "tommaso-balercia",
+   "to": "nvidia-6g-developer-day-2025",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://www.nvidia.com/en-us/events/6g-developer-day/"
+  },
+  {
+   "from": "nvidia",
+   "to": "nvidia-6g-developer-day-2025",
+   "type": "Event participation",
+   "label": "Host",
+   "source": "https://www.nvidia.com/en-us/events/6g-developer-day/"
   }
  ]
 }
