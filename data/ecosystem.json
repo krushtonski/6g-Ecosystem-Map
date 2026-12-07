@@ -21676,15 +21676,16 @@
    "short": "Marian Marquez",
    "category": "Person",
    "region": "Alexandria",
-   "role": "Senior Vice President",
+   "role": "Senior Vice President, Alexandria Economic Development Partnership",
    "org": "aedp",
    "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
-   "description": "Senior Vice President at the Alexandria Economic Development Partnership. Spoke for AEDP on the GO Virginia award for National IQ and its Alexandria innovation lab.",
+   "description": "Senior Vice President at the Alexandria Economic Development Partnership. Leads for AEDP on National IQ and its Alexandria Innovation Lab at Potomac Yard; spoke for AEDP on the 2026 GO Virginia award.",
    "sources": [
-    "https://www.alxnow.com/?p=84062"
+    "https://www.alxnow.com/?p=84062",
+    "https://www.nationallanding.org/stories/national-innovation-quarter-secures-4-million-to-grow-northern-virginias-innovation-economy"
    ]
   },
   {
@@ -46118,6 +46119,20 @@
    "type": "Grant / Contract / Award",
    "label": "PWND2 covert communications networks contract (2025)",
    "source": "https://www.cbinsights.com/company/two-six-labs"
+  },
+  {
+   "from": "marian-marquez",
+   "to": "national-iq",
+   "type": "Role",
+   "label": "AEDP lead on National IQ",
+   "source": "https://www.nationallanding.org/stories/national-innovation-quarter-secures-4-million-to-grow-northern-virginias-innovation-economy"
+  },
+  {
+   "from": "marian-marquez",
+   "to": "nationaliq-lab",
+   "type": "Role",
+   "label": "AEDP lead on the Alexandria Innovation Lab",
+   "source": "https://www.nationallanding.org/stories/national-innovation-quarter-secures-4-million-to-grow-northern-virginias-innovation-economy"
   }
  ]
 }
