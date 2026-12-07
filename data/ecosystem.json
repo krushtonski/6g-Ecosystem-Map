@@ -29566,6 +29566,24 @@
    "sources": [
     "https://futurenetworld.net/events/futurenet-north-america-2027/advisory-board/"
    ]
+  },
+  {
+   "id": "joe-benevento",
+   "name": "Joe Benevento",
+   "short": "Joe Benevento",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "President and CEO, Virginia Innovation Partnership Corporation (VIPC)",
+   "org": "vipc",
+   "address": null,
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "description": "President and CEO of the Virginia Innovation Partnership Corporation since April 2024 (interim from September 2023). VIPC is Virginia's statewide commercialisation and seed-stage economic development organisation and a founding partner of National IQ.",
+   "sources": [
+    "https://virginiabusiness.com/economic-development-2026-joe-benevento/",
+    "https://www.vabio.org/?p=4896"
+   ]
   }
  ],
  "edges": [
@@ -45822,6 +45840,13 @@
    "type": "Membership",
    "label": "XCOM RAN now sold by Globalstar",
    "source": "https://futurenetworld.net/events/futurenet-north-america-2026/event-speakers/"
+  },
+  {
+   "from": "joe-benevento",
+   "to": "vipc",
+   "type": "Role",
+   "label": "President and CEO",
+   "source": "https://virginiabusiness.com/economic-development-2026-joe-benevento/"
   }
  ]
 }
