@@ -29772,6 +29772,23 @@
    "name": "Two Six Technologies",
    "category": "Defence & integrators",
    "description": "Arlington national security technology company (cyber, mobile, microelectronics, information operations), headquartered above Ballston Metro to be close to DARPA. In Aug 2025 DARPA picked Two Six Labs for its PWND2 programme on covert military communications networks."
+  },
+  {
+   "id": "eric-chadwick",
+   "name": "Eric Chadwick",
+   "short": "",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Verizon Business. Leads the Northern Virginia Technology Council's Global Technology Leadership Community, which connects Northern Virginia tech firms with the global technology sector.",
+   "role": "Verizon Business; leads NVTC's Global Technology Leadership Community",
+   "org": "verizon",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://nvtc.org/topics/global-tech-leadership-community"
+   ]
   }
  ],
  "edges": [
@@ -46133,6 +46150,20 @@
    "type": "Role",
    "label": "AEDP lead on the Alexandria Innovation Lab",
    "source": "https://www.nationallanding.org/stories/national-innovation-quarter-secures-4-million-to-grow-northern-virginias-innovation-economy"
+  },
+  {
+   "from": "eric-chadwick",
+   "to": "verizon",
+   "type": "Role",
+   "label": "Verizon Business",
+   "source": "https://nvtc.org/topics/global-tech-leadership-community"
+  },
+  {
+   "from": "eric-chadwick",
+   "to": "nvtc",
+   "type": "Role",
+   "label": "Leads Global Technology Leadership Community",
+   "source": "https://nvtc.org/topics/global-tech-leadership-community"
   }
  ]
 }
