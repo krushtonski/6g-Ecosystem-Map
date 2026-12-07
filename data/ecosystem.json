@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05",
+ "generated": "2026-12-07",
  "nodes": [
   {
    "id": "vt-iac",
@@ -20869,11 +20869,13 @@
    "lat": 38.9339,
    "lng": -77.1773,
    "precision": "City",
-   "description": "McLean-based operator of 66 cross-linked LEO satellites. Activated Iridium NTN Direct, a 3GPP standards-based NB-IoT and direct-to-device service, in November 2026, after 3GPP accepted its NB-IoT NTN enhancement as a Release 19 work item. Nordic Semiconductor's nRF9151 was the first certified module. Bought Reston-based Satelles in 2024; its Satellite Time and Location (STL) service is now Iridium's assured PNT business.",
+   "description": "McLean-based operator of 66 cross-linked LEO satellites. Activated Iridium NTN Direct, a 3GPP standards-based NB-IoT and direct-to-device service, in November 2026, after 3GPP accepted its NB-IoT NTN enhancement as a Release 19 work item. Nordic Semiconductor's nRF9151 was the first certified module. Bought Reston-based Satelles in 2024; its Satellite Time and Location (STL) service is now Iridium's assured PNT business. Agreed in June 2026 to be acquired by Rocket Lab for about $8 billion; stockholders approved the deal in September 2026 and closing is expected by mid-2027, pending regulatory approvals. Moved into a new Tysons office in March 2026.",
    "sources": [
     "https://finviz.com/news/423847/iridium-activates-iridium-ntn-direct-worlds-first-standards-based-nb-iot-and-d2d-service-with-truly-global-coverage",
     "https://www.prnewswire.com/in/news-releases/iridium-accelerates-direct-to-device-service-with-acceptance-into-3gpp-standards-announces-iridium-ntn-direct-302257878.html",
-    "https://virginiabusiness.com/?p=90519"
+    "https://virginiabusiness.com/?p=90519",
+    "https://virginiabusiness.com/iridium-stockholders-approval-rocket-lab-acquisition-aerospace/",
+    "https://virginiabusiness.com/iridium-growth-rocket-merger-northern-virginia-space/"
    ],
    "hub": [
     "Anchor employer"
@@ -28345,6 +28347,65 @@
     "https://www.mobileworldlive.com/network-tech/feature-why-isac-needs-ai-operators-to-reach-market-liftoff/",
     "https://www.mobileworldlive.com/?p=518069"
    ]
+  },
+  {
+   "id": "gtc-dc-2026",
+   "name": "NVIDIA GTC Washington, D.C. 2026",
+   "short": "GTC DC 2026",
+   "category": "Events",
+   "region": "Washington DC & Maryland",
+   "description": "NVIDIA's GTC conference in Washington, D.C., November 30 to December 3, 2026, at the Ronald Reagan Building. NVIDIA launched Aerial Sense there on December 1: an open-source integrated sensing and communications (ISAC) portfolio that uses 5G and future 6G signals to detect, track and locate objects without dedicated radar. Included NVIDIA 6G Developer Day on December 2.",
+   "role": "",
+   "org": null,
+   "address": "Ronald Reagan Building and International Trade Center, 1300 Pennsylvania Ave NW, Washington, DC 20004",
+   "lat": 38.8935,
+   "lng": -77.0313,
+   "precision": "Street address",
+   "sources": [
+    "https://blogs.nvidia.com/gtc-washington-dc-2026-news/",
+    "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/",
+    "https://forums.developer.nvidia.com/t/nvidia-6g-developer-day-2026-join-us/387891"
+   ],
+   "website": "https://blogs.nvidia.com/gtc-washington-dc-2026-news/"
+  },
+  {
+   "id": "unikie",
+   "name": "Unikie",
+   "short": "",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "description": "Finnish embedded software company (Unikie Oy) focused on physical AI, with work in 6G sensing, edge AI and drone swarms. Joined the AI-RAN Alliance in March 2026. Named at NVIDIA GTC Washington, D.C. (December 2026) as building a jamming-detection application for AI-RAN systems running Nokia and NVIDIA technology.",
+   "role": "",
+   "org": null,
+   "address": "Finland",
+   "lat": null,
+   "lng": null,
+   "precision": null,
+   "sources": [
+    "https://www.unikie.com/news/unikie-joins-the-ai-ran-alliance/",
+    "https://www.telecomstechnews.com/news/nvidia-5g-sensing-aerial-sense-3gpp-privacy/"
+   ],
+   "website": "https://www.unikie.com/"
+  },
+  {
+   "id": "rocket-lab",
+   "name": "Rocket Lab",
+   "short": "",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "description": "Southern California launch and space systems company. Agreed in June 2026 to acquire McLean-based Iridium for about $8 billion. Iridium stockholders approved the deal in September 2026; closing is expected by mid-2027, pending regulatory approvals. Builds its Neutron rocket at a facility on Wallops Island, Virginia.",
+   "role": "",
+   "org": null,
+   "address": "Long Beach, CA",
+   "lat": 33.7701,
+   "lng": -118.1937,
+   "precision": "City",
+   "sources": [
+    "https://virginiabusiness.com/iridium-stockholders-approval-rocket-lab-acquisition-aerospace/",
+    "https://virginiabusiness.com/iridium-growth-rocket-merger-northern-virginia-space/",
+    "https://www.nasdaq.com/press-release/rocket-lab-acquire-iridium-historic-deal-creating-fully-vertically-integrated-space-0"
+   ],
+   "website": "https://www.rocketlabcorp.com/"
   }
  ],
  "edges": [
@@ -43733,6 +43794,90 @@
    "type": "Funding",
    "label": "Funds tests of OFDM alternative waveforms for ISAC",
    "source": "https://www.mobileworldlive.com/?p=518069"
+  },
+  {
+   "from": "nvidia",
+   "to": "gtc-dc-2026",
+   "type": "Event participation",
+   "label": "Host; launched Aerial Sense ISAC portfolio (December 1, 2026)",
+   "source": "https://blogs.nvidia.com/gtc-washington-dc-2026-news/"
+  },
+  {
+   "from": "tim-o-shea",
+   "to": "gtc-dc-2026",
+   "type": "Event participation",
+   "label": "Speaker: building 6G applications that use RAN data in real time",
+   "source": "https://www.deepsig.ai/event/nvidia-gtc-dc-2026/"
+  },
+  {
+   "from": "udayan-mukherjee",
+   "to": "gtc-dc-2026",
+   "type": "Event participation",
+   "label": "Speaker: building 6G applications that use RAN data in real time",
+   "source": "https://www.deepsig.ai/event/nvidia-gtc-dc-2026/"
+  },
+  {
+   "from": "booz",
+   "to": "nvidia",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Uses NVIDIA Aerial Sense in Vision SI Edge Fusion; piloting shared AI-RAN sensing at 10 government field sites",
+   "source": "https://www.telecomstechnews.com/news/nvidia-5g-sensing-aerial-sense-3gpp-privacy/"
+  },
+  {
+   "from": "unikie",
+   "to": "nvidia",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Building a jamming-detection app for Nokia and NVIDIA AI-RAN (Aerial Sense ecosystem)",
+   "source": "https://www.telecomstechnews.com/news/nvidia-5g-sensing-aerial-sense-3gpp-privacy/"
+  },
+  {
+   "from": "unikie",
+   "to": "nokia",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Building a jamming-detection app for Nokia and NVIDIA AI-RAN",
+   "source": "https://www.telecomstechnews.com/news/nvidia-5g-sensing-aerial-sense-3gpp-privacy/"
+  },
+  {
+   "from": "unikie",
+   "to": "ai-ran-alliance",
+   "type": "Membership",
+   "label": "Member (joined March 2026)",
+   "source": "https://www.unikie.com/news/unikie-joins-the-ai-ran-alliance/"
+  },
+  {
+   "from": "rocket-lab",
+   "to": "iridium",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Agreed to acquire Iridium for about $8B (pending; close expected by mid-2027)",
+   "source": "https://virginiabusiness.com/iridium-stockholders-approval-rocket-lab-acquisition-aerospace/"
+  },
+  {
+   "from": "christopher-ling",
+   "to": "dsi-futureg-2027",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futureg.dsigroup.org/"
+  },
+  {
+   "from": "sheryl-genco",
+   "to": "dsi-futureg-2027",
+   "type": "Event participation",
+   "label": "Event moderator",
+   "source": "https://futureg.dsigroup.org/"
+  },
+  {
+   "from": "amir-stephenson",
+   "to": "dsi-futureg-2027",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futureg.dsigroup.org/"
+  },
+  {
+   "from": "david-kirkwood",
+   "to": "dsi-futureg-2027",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://futureg.dsigroup.org/"
   }
  ]
 }
