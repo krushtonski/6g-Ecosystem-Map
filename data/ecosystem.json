@@ -4495,7 +4495,7 @@
   {
    "short": "",
    "region": "Rest of US & global",
-   "role": "Senior Director, Public Sector Solutions, Verizon",
+   "role": "Senior Director of Federal Solutions Architecture, Verizon",
    "org": "verizon",
    "address": "",
    "lat": null,
@@ -4504,7 +4504,7 @@
    "id": "lamont-copeland",
    "name": "Lamont Copeland",
    "category": "Person",
-   "description": "Verizon representative at the 2026 FutureG for Defense & Warfare Summit.",
+   "description": "Senior Director of Federal Solutions Architecture at Verizon. Speaker at the 2026 FutureG for Defense & Warfare Summit.",
    "sources": [
     "https://www.govevents.com/details/99764/3rd-annual-futureg-for-defense-and-warfare-summit-2026",
     "https://tmt.knect365.com/network-x-americas/speakers/",
@@ -4514,7 +4514,7 @@
   {
    "short": "",
    "region": "Rest of US & global",
-   "role": "AT&T",
+   "role": "VP for Defense & Health, AT&T Public Sector & FirstNet",
    "org": "att",
    "address": "",
    "lat": null,
@@ -4523,7 +4523,7 @@
    "id": "stephen-matherne",
    "name": "Stephen Matherne",
    "category": "Person",
-   "description": "AT&T representative at the 2026 FutureG for Defense & Warfare Summit.",
+   "description": "VP for Defense & Health at AT&T Public Sector & FirstNet. Speaker at the 2026 FutureG for Defense & Warfare Summit.",
    "sources": [
     "https://www.govevents.com/details/99764/3rd-annual-futureg-for-defense-and-warfare-summit-2026"
    ]
@@ -29584,6 +29584,78 @@
     "https://virginiabusiness.com/economic-development-2026-joe-benevento/",
     "https://www.vabio.org/?p=4896"
    ]
+  },
+  {
+   "short": "NDU",
+   "region": "Washington DC & Maryland",
+   "role": "",
+   "org": null,
+   "address": "Fort Lesley J. McNair, Washington, DC",
+   "lat": 38.8666,
+   "lng": -77.0165,
+   "precision": "Campus",
+   "sources": [
+    "https://cic.ndu.edu/About/Faculty-Staff/Article-View/Article/3862195/dr-matthew-easley/"
+   ],
+   "id": "ndu",
+   "name": "National Defense University (NDU)",
+   "category": "Academic & research",
+   "description": "The Pentagon's joint professional military education university at Fort Lesley J. McNair, Washington DC. Its College of Information and Cyberspace teaches AI, cybersecurity and technology strategy to national security leaders."
+  },
+  {
+   "short": "",
+   "region": "Washington DC & Maryland",
+   "role": "Professor and Associate Dean of Joint Warfighting, College of Information and Cyberspace, National Defense University",
+   "org": "ndu",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://cic.ndu.edu/About/Faculty-Staff/Article-View/Article/3862195/dr-matthew-easley/",
+    "https://www.govevents.com/details/99764/3rd-annual-futureg-for-defense-and-warfare-summit-2026"
+   ],
+   "id": "matthew-easley",
+   "name": "Matthew Easley",
+   "category": "Person",
+   "description": "MG (Ret.) Dr Matthew Easley is Associate Dean of Joint Warfighting at NDU's College of Information and Cyberspace. Speaker at the FutureG for Defense & Warfare Summit 2026."
+  },
+  {
+   "short": "",
+   "region": "Washington DC & Maryland",
+   "role": "Director, Public Wireless Supply Chain Innovation Fund, NTIA",
+   "org": "ntia",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://www.mwcbarcelona.com/agenda/speakers/13437-amanda-toman",
+    "https://www.govevents.com/details/99764/3rd-annual-futureg-for-defense-and-warfare-summit-2026"
+   ],
+   "id": "amanda-toman",
+   "name": "Amanda Toman",
+   "category": "Person",
+   "description": "Amanda Toman directs NTIA's Public Wireless Supply Chain Innovation Fund, which funds open and interoperable RAN. Speaker at the FutureG for Defense & Warfare Summit 2026."
+  },
+  {
+   "short": "",
+   "region": "Northern Virginia",
+   "role": "Vice President, Entrepreneurial Ecosystems, VIPC",
+   "org": "vipc",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://virginiabusiness.com/100-people-to-meet-in-2026-innovators/",
+    "https://vipc.org/wp-content/uploads/Enc-1-MINUTES-June-9-2026-DRAFT.pdf",
+    "https://vipc.org/founding-partner-vipc-catalyzes-launch-of-virginias-national-innovation-quarter-national-iq/"
+   ],
+   "id": "conaway-haskins",
+   "name": "Conaway Haskins",
+   "category": "Person",
+   "description": "Leads VIPC's entrepreneurial ecosystems division, which funds and supports startups across Virginia. VIPC is a founding partner of the National Innovation Quarter."
   }
  ],
  "edges": [
@@ -45847,6 +45919,48 @@
    "type": "Role",
    "label": "President and CEO",
    "source": "https://virginiabusiness.com/economic-development-2026-joe-benevento/"
+  },
+  {
+   "from": "matthew-easley",
+   "to": "ndu",
+   "type": "Role",
+   "label": "Associate Dean of Joint Warfighting",
+   "source": "https://cic.ndu.edu/About/Faculty-Staff/Article-View/Article/3862195/dr-matthew-easley/"
+  },
+  {
+   "from": "amanda-toman",
+   "to": "ntia",
+   "type": "Role",
+   "label": "Director, Innovation Fund",
+   "source": "https://www.mwcbarcelona.com/agenda/speakers/13437-amanda-toman"
+  },
+  {
+   "from": "conaway-haskins",
+   "to": "vipc",
+   "type": "Role",
+   "label": "VP, Entrepreneurial Ecosystems",
+   "source": "https://virginiabusiness.com/100-people-to-meet-in-2026-innovators/"
+  },
+  {
+   "from": "matthew-easley",
+   "to": "dsi-futureg-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://www.govevents.com/details/99764/3rd-annual-futureg-for-defense-and-warfare-summit-2026"
+  },
+  {
+   "from": "amanda-toman",
+   "to": "dsi-futureg-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://www.govevents.com/details/99764/3rd-annual-futureg-for-defense-and-warfare-summit-2026"
+  },
+  {
+   "from": "pete-gallagher",
+   "to": "dsi-futureg-2026",
+   "type": "Event participation",
+   "label": "Speaker",
+   "source": "https://www.govevents.com/details/99764/3rd-annual-futureg-for-defense-and-warfare-summit-2026"
   }
  ]
 }
