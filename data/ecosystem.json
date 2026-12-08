@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-08",
  "nodes": [
   {
    "id": "vt-iac",
@@ -29733,7 +29733,8 @@
    "id": "cta",
    "name": "Consumer Technology Association (CTA)",
    "category": "Associations & alliances",
-   "description": "Trade association for the US consumer technology industry and producer of CES, headquartered in National Landing (Crystal City). Active on spectrum policy: filed comments to NTIA on 6G development (Aug 2024) and backs unlicensed 6 GHz expansion at the FCC."
+   "description": "Trade association for the US consumer technology industry and producer of CES, headquartered in National Landing (Crystal City). Active on spectrum policy: filed comments to NTIA on 6G development (Aug 2024) and backs unlicensed 6 GHz expansion at the FCC.",
+   "website": "https://www.cta.tech/"
   },
   {
    "short": "Kratos",
@@ -29752,7 +29753,8 @@
    "id": "kratos",
    "name": "Kratos Defense & Security Solutions",
    "category": "Defence & integrators",
-   "description": "Defence technology company. Its OpenSpace virtualised satellite ground platform supports 5G NR non-terrestrial networks (NTN); in Oct 2026 it demonstrated multi-vendor 5G NR NTN connectivity with KT SAT, after earlier 5G NTN demos with Intelsat. Headquartered in San Diego; listed under Reston on NVTC's Techtopia map."
+   "description": "Defence technology company. Its OpenSpace virtualised satellite ground platform supports 5G NR non-terrestrial networks (NTN); in Oct 2026 it demonstrated multi-vendor 5G NR NTN connectivity with KT SAT, after earlier 5G NTN demos with Intelsat. Headquartered in San Diego; listed under Reston on NVTC's Techtopia map.",
+   "website": "https://www.kratosdefense.com/"
   },
   {
    "short": "Two Six",
@@ -29771,7 +29773,8 @@
    "id": "two-six",
    "name": "Two Six Technologies",
    "category": "Defence & integrators",
-   "description": "Arlington national security technology company (cyber, mobile, microelectronics, information operations), headquartered above Ballston Metro to be close to DARPA. In Aug 2025 DARPA picked Two Six Labs for its PWND2 programme on covert military communications networks."
+   "description": "Arlington national security technology company (cyber, mobile, microelectronics, information operations), headquartered above Ballston Metro to be close to DARPA. In Aug 2025 DARPA picked Two Six Labs for its PWND2 programme on covert military communications networks.",
+   "website": "https://twosixtech.com/"
   },
   {
    "id": "eric-chadwick",
@@ -29805,7 +29808,8 @@
    "id": "nvidia-6g-developer-day-2025",
    "name": "NVIDIA 6G Developer Day (Dec 2025)",
    "category": "Events",
-   "description": "NVIDIA's virtual developer event (10 Dec 2025, 8am to 1pm PT) on building, simulating and deploying AI-native RAN for 6G with its Aerial and Sionna tools. Now available on demand."
+   "description": "NVIDIA's virtual developer event (10 Dec 2025, 8am to 1pm PT) on building, simulating and deploying AI-native RAN for 6G with its Aerial and Sionna tools. Now available on demand.",
+   "website": "https://www.nvidia.com/en-us/events/6g-developer-day/"
   },
   {
    "short": "",
