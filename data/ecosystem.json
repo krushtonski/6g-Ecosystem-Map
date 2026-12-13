@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-13",
  "nodes": [
   {
    "id": "vt-iac",
@@ -29914,6 +29914,144 @@
    "name": "Tommaso Balercia",
    "category": "Person",
    "description": "Principal Engineer at NVIDIA. Speaker at NVIDIA 6G Developer Day (Dec 2025)."
+  },
+  {
+   "short": "SHLB",
+   "role": "",
+   "org": null,
+   "address": "Washington, DC",
+   "lat": 38.9072,
+   "lng": -77.0369,
+   "precision": "City",
+   "sources": [
+    "https://www.shlb.org/spectrum-policy",
+    "https://www.idealist.org/en/nonprofit/4baf086b95ec4820b1f69c9b4499dbf1-shlb-coalition-washington"
+   ],
+   "website": "https://www.shlb.org",
+   "id": "shlb",
+   "name": "Schools, Health & Libraries Broadband (SHLB) Coalition",
+   "category": "Associations & alliances",
+   "region": "Washington DC & Maryland",
+   "description": "Nonprofit coalition based in Washington, DC that advocates for broadband for community anchor institutions such as schools, libraries and health clinics. Its Spectrum Group educates members on wireless trends and works on licensed and unlicensed spectrum policy. Hosts AnchorNets, its annual conference in Crystal City, Arlington."
+  },
+  {
+   "short": "AnchorNets",
+   "role": "",
+   "org": null,
+   "address": "Crystal City, Arlington, VA",
+   "lat": 38.8573,
+   "lng": -77.0498,
+   "precision": "City",
+   "sources": [
+    "https://form.jotform.com/250413743673153",
+    "https://assets.noviams.com/novi-file-uploads/shlbc/AnchorNets/2025-SHLB-conference-program-DIGITAL-final.pdf",
+    "https://starbridge.ai/conferences/anchornets-2027"
+   ],
+   "website": "https://www.shlb.org",
+   "id": "anchornets",
+   "name": "AnchorNets (SHLB annual conference)",
+   "category": "Events",
+   "region": "Northern Virginia",
+   "description": "Annual conference of the SHLB Coalition for broadband leaders, policymakers and anchor institutions. Held in Crystal City, Arlington (Crystal Gateway Marriott in 2025). The 2025 program included a breakout on how spectrum policy affects anchor institutions."
+  },
+  {
+   "short": "6G NOW",
+   "role": "",
+   "org": null,
+   "address": "45 L St NE, Washington, DC",
+   "lat": 38.9035,
+   "lng": -77.008,
+   "precision": "Street address",
+   "sources": [
+    "https://docs.fcc.gov/public/attachments/DOC-428064A1.pdf",
+    "https://lightreading.com/6g/trusty-kicks-off-fcc-s-6g-now-innovation-series",
+    "https://www.mobileworldlive.com/5g/fcc-sets-stage-for-us-6g-push/",
+    "https://broadbandbreakfast.com/fcc-to-hold-6g-listening-tour-in-2027/"
+   ],
+   "website": "",
+   "id": "fcc-6g-now",
+   "name": "FCC 6G NOW Innovation Series",
+   "category": "Programs & testbeds",
+   "region": "Washington DC & Maryland",
+   "description": "FCC program led by Commissioner Olivia Trusty, announced December 9, 2026 at the American Spectrum Advantage event in Washington, DC. From 2027 it brings the FCC together with universities, labs and private-sector innovators to learn which breakthroughs are close to commercialization, what barriers stand in the way, and how the FCC can help through its Build America Agenda. Supports the White House 'Winning the 6G Race' memorandum."
+  },
+  {
+   "short": "ITU RRB",
+   "role": "",
+   "org": null,
+   "address": "Place des Nations, Geneva, Switzerland",
+   "lat": 46.2107,
+   "lng": 6.1458,
+   "precision": "Street address",
+   "sources": [
+    "https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-RRB-Council-Election.aspx"
+   ],
+   "website": "https://www.itu.int/en/ITU-R/conferences/RRB",
+   "id": "itu-rrb",
+   "name": "ITU Radio Regulations Board (RRB)",
+   "category": "Government & funders",
+   "region": "Rest of US & global",
+   "description": "Independent 12-member board within the ITU Radiocommunication Sector. Approves the Rules of Procedure for applying the Radio Regulations, hears appeals, and advises World and Regional Radiocommunication Conferences, including WRC-27. Members for 2027 to 2030 were elected at the ITU Plenipotentiary Conference in Doha on November 16, 2026; the Americas hold two seats."
+  },
+  {
+   "short": "Joey Wender",
+   "role": "Executive Director, SHLB Coalition",
+   "org": "shlb",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://assets.noviams.com/novi-file-uploads/shlbc/SHLB_Statement_Re__BEAD_Non-Deployment_Funds_2_11_26.pdf",
+    "https://www.benton.org/headlines/shlb-welcomes-joseph-wender-new-executive-director",
+    "https://broadbandbreakfast.com/schools-health-and-libraries-broadband-coalition-taps-joey-wender-as-executive-director/"
+   ],
+   "website": "",
+   "id": "joey-wender",
+   "name": "Joey Wender",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Executive Director of the SHLB Coalition since March 2025, succeeding founding director John Windhausen. Previously led the Capital Projects Fund at the US Treasury and was a senior policy advisor to Sen. Ed Markey."
+  },
+  {
+   "short": "Olivia Trusty",
+   "role": "Commissioner, FCC",
+   "org": "fcc",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://lightreading.com/6g/trusty-kicks-off-fcc-s-6g-now-innovation-series",
+    "https://docs.fcc.gov/public/attachments/DOC-423074A1.pdf",
+    "https://docs.fcc.gov/public/attachments/DOC-413841A1.pdf",
+    "https://www.brookings.edu/events/the-future-of-communications-regulation-with-fcc-commissioner-olivia-trusty"
+   ],
+   "website": "",
+   "id": "olivia-trusty",
+   "name": "Olivia Trusty",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "FCC Commissioner since June 2025. Leads the FCC's 6G NOW Innovation Series, announced December 9, 2026. Has spoken widely on 6G, ISAC and spectrum, including at George Mason's ISAC Strategy Summit in Arlington (2025) and the American Enterprise Institute (2026). Former professional staff member on the Senate Armed Services Committee."
+  },
+  {
+   "short": "Jennifer Warren",
+   "role": "Member-elect, ITU Radio Regulations Board (Americas seat, 2027 to 2030)",
+   "org": "itu-rrb",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-RRB-Council-Election.aspx",
+    "https://www.itu.int/md/S26-PP-C-0014/en"
+   ],
+   "website": "",
+   "id": "jennifer-warren",
+   "name": "Jennifer Warren",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "US member of the ITU Radio Regulations Board for 2027 to 2030, one of two seats for the Americas. Elected at the ITU Plenipotentiary Conference in Doha on November 16, 2026, with US State Department backing. More than 30 years of regulatory experience across government, industry, academia and associations, with a focus on spectrum and space."
   }
  ],
  "edges": [
@@ -46380,6 +46518,55 @@
    "type": "Event participation",
    "label": "Host",
    "source": "https://www.nvidia.com/en-us/events/6g-developer-day/"
+  },
+  {
+   "from": "joey-wender",
+   "to": "shlb",
+   "type": "Role",
+   "label": "Executive Director",
+   "source": "https://www.benton.org/headlines/shlb-welcomes-joseph-wender-new-executive-director"
+  },
+  {
+   "from": "olivia-trusty",
+   "to": "fcc",
+   "type": "Role",
+   "label": "Commissioner",
+   "source": "https://www.brookings.edu/events/the-future-of-communications-regulation-with-fcc-commissioner-olivia-trusty"
+  },
+  {
+   "from": "jennifer-warren",
+   "to": "itu-rrb",
+   "type": "Role",
+   "label": "Member, Americas seat (2027 to 2030)",
+   "source": "https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-RRB-Council-Election.aspx"
+  },
+  {
+   "from": "fcc-6g-now",
+   "to": "fcc",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "FCC program, launched December 2026",
+   "source": "https://lightreading.com/6g/trusty-kicks-off-fcc-s-6g-now-innovation-series"
+  },
+  {
+   "from": "olivia-trusty",
+   "to": "fcc-6g-now",
+   "type": "Role",
+   "label": "Leads the series",
+   "source": "https://lightreading.com/6g/trusty-kicks-off-fcc-s-6g-now-innovation-series"
+  },
+  {
+   "from": "shlb",
+   "to": "anchornets",
+   "type": "Event participation",
+   "label": "Organizer",
+   "source": "https://assets.noviams.com/novi-file-uploads/shlbc/AnchorNets/2025-SHLB-conference-program-DIGITAL-final.pdf"
+  },
+  {
+   "from": "joey-wender",
+   "to": "anchornets",
+   "type": "Event participation",
+   "label": "Host, as SHLB Executive Director",
+   "source": "https://assets.noviams.com/novi-file-uploads/shlbc/AnchorNets/2025-SHLB-conference-program-DIGITAL-final.pdf"
   }
  ]
 }
