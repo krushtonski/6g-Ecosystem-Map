@@ -30137,6 +30137,27 @@
     "https://www.telecomtv.com/content/6g/what-s-up-with-6g-auctions-exa-infrastructure-at-t-56863/"
    ],
    "website": ""
+  },
+  {
+   "id": "kathy-grillo",
+   "name": "Kathy Grillo",
+   "short": "Kathy Grillo",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Leads Verizon's Public Policy and Government Affairs team, representing the company before Congress, the FCC, other federal agencies and state governments. With Verizon since 2002. Featured speaker at the American Connectivity Forum 2026. Previously at Williams & Connolly LLP in Washington, DC.",
+   "role": "SVP, Public Policy and Government Affairs, Verizon",
+   "org": "verizon",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://www.verizon.com/about/node/929637",
+    "https://www.benton.org/event/american-connectivity-forum-2026-0",
+    "https://women.wia.org/speakers/kathy-grillo/",
+    "https://www.iicom.org/?p=8659"
+   ],
+   "website": ""
   }
  ],
  "edges": [
@@ -46771,6 +46792,13 @@
    "type": "Testbed / Trial / Consortium project",
    "label": "Announced first native VoLTE satellite-terrestrial handoff call (Dec 2026)",
    "source": "https://about.att.com/blogs/2026/ast-volte-call.html"
+  },
+  {
+   "from": "kathy-grillo",
+   "to": "verizon",
+   "type": "Role",
+   "label": "SVP, Public Policy and Government Affairs",
+   "source": "https://www.benton.org/event/american-connectivity-forum-2026-0"
   }
  ]
 }
