@@ -225,6 +225,7 @@ footer a{color:var(--accent)}
       <div id="geo" aria-label="Map of organisations by office location"></div>
       <div class="geobar" role="group" aria-label="Map extent">
         <button data-ext="nova" aria-pressed="false" title="GO Virginia Region 7: Arlington, Fairfax, Loudoun and Prince William counties, and the cities of Alexandria, Fairfax, Falls Church, Manassas and Manassas Park">Alexandria-Arlington corridor</button>
+        <button data-ext="dmv" aria-pressed="false" title="Delaware, Washington DC, Maryland and Virginia">DMV</button>
         <button data-ext="us" aria-pressed="false">United States</button>
         <button id="ctaBtn" aria-pressed="false" title="Show the governments that signed the Call to Action for 6G Leadership and Security">"Call to Action" Signatories</button>
         <button data-ext="world" aria-pressed="true">World</button>
@@ -236,6 +237,7 @@ footer a{color:var(--accent)}
       <svg id="svg" role="img" aria-label="Network diagram with rings for the Alexandria-Arlington corridor, the rest of the US and international"></svg>
       <div class="geobar netbar" role="group" aria-label="Network scope">
         <button data-scope="corridor" aria-pressed="false">Alexandria-Arlington corridor</button>
+        <button data-scope="dmv" aria-pressed="false" title="Delaware, Washington DC, Maryland and Virginia">DMV</button>
         <button data-scope="us" aria-pressed="false">United States</button>
         <button data-scope="cta" aria-pressed="false">"Call to Action" Signatories</button>
         <button data-scope="world" aria-pressed="true">World</button>
@@ -347,12 +349,16 @@ const isGroup = n => n.category==="Associations & alliances";
 const isProg = n => n.category==="Programs & testbeds";
 const isEvent = n => n.category==="Events";
 const DCREG = ["Alexandria","Northern Virginia"];
+// DMV = Delaware, Washington DC, Maryland and Virginia. Matched on the office address; entries with no address fall back to their region.
+const DMV_RE=/(,\s*(VA|MD|DE|DC)\b|\bVirginia\b|\bMaryland\b|\bDelaware\b|Washington,?\s*D\.?C|\bD\.C\.)/;
+const inDMV = o => o.address ? DMV_RE.test(o.address) : ["Alexandria","Northern Virginia","Washington DC & Maryland"].includes(o.region);
 let CTAGJ=null; async function loadCTA(){ if(!CTAGJ) CTAGJ=await fetch("data/call-to-action-6g.geojson?v=3").then(r=>r.json()); return CTAGJ; }
 let CTAIDS=null;
 function scopeOf(n){ const o = n.category==="Person" && n.org && byId[n.org] ? byId[n.org] : n;
   const loc = o.lat!=null? o : null, r = ring(o);
   if(state.netScope==="world") return true;
   if(state.netScope==="corridor") return r===0;
+  if(state.netScope==="dmv") return inDMV(o);
   if(state.netScope==="us") return loc? r<=1 : ["Alexandria","Northern Virginia","Washington DC & Maryland"].includes(o.region);
   if(state.netScope==="cta") return CTAIDS? CTAIDS.has(o.id) : true;
   return true; }
@@ -484,7 +490,8 @@ function applyAll(){ calcSel(); applyNet(); applyGeo(); }
 
 /* ---------- Geographic map ---------- */
 let geo, markers={}, geoLines, cluster;
-const EXT = {world:[[-45,-150],[68,150]], us:[[24,-125],[49.5,-66]], nova:[[38.52,-77.84],[39.33,-77.03]]};
+const EXT = {world:[[-45,-150],[68,150]], us:[[24,-125],[49.5,-66]], nova:[[38.52,-77.84],[39.33,-77.03]], dmv:[[36.54,-83.68],[39.84,-75.05]]};
+let pendingExt=null;
 function pinIcon(n,faded){
   const r = Math.round(8 + Math.min(12, Math.sqrt(n.deg)*2)), d=r*2, c=CATS[n.category];
   return L.divIcon({className:"",iconSize:[d,d],iconAnchor:[r,r],html:`<span class="pin ${c.sq?"sq":""}" style="width:${d}px;height:${d}px;background:${c.c};opacity:${faded?.18:1}"></span>`});
@@ -532,8 +539,8 @@ function buildGeo(){
     const m = L.marker([n.lat,n.lng],{icon:pinIcon(n,false),title:nm(n),keyboard:true}).bindTooltip(esc(nm(n)),{direction:"top",offset:[0,-8]});
     m.on("click",()=>select(n.id)); markers[n.id]=m; cluster.addLayer(m);
   });
-  document.querySelectorAll(".geobar button[data-ext]").forEach(b=>b.onclick=()=>{ geo.flyToBounds(EXT[b.dataset.ext],{duration:.8}); });
-  geo.on("moveend",()=>{ const z=geo.getZoom(), c=geo.getCenter(); const inB=k=>L.latLngBounds(EXT[k]).contains(c); const ext = z>=8&&inB("nova")?"nova":z>=4&&z<8&&inB("us")?"us":z<4?"world":""; document.querySelectorAll(".geobar button[data-ext]").forEach(x=>x.setAttribute("aria-pressed",x.dataset.ext===ext)); });
+  document.querySelectorAll(".geobar button[data-ext]").forEach(b=>b.onclick=()=>{ pendingExt=b.dataset.ext; geo.flyToBounds(EXT[b.dataset.ext],{duration:.8}); });
+  geo.on("moveend",()=>{ const z=geo.getZoom(), c=geo.getCenter(); const inB=k=>L.latLngBounds(EXT[k]).contains(c); const ext = pendingExt || (z>=8&&inB("nova")?"nova":z>=6&&z<8&&inB("dmv")?"dmv":z>=4&&z<8&&inB("us")?"us":z<4?"world":""); pendingExt=null; document.querySelectorAll(".geobar button[data-ext]").forEach(x=>x.setAttribute("aria-pressed",x.dataset.ext===ext)); });
   document.getElementById("ctaBtn").onclick=toggleCTA;
   const unplaced = NODES.filter(n=>n.lat==null && n.category!=="Person");
   const ppl = NODES.filter(n=>n.category==="Person").length;
