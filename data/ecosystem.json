@@ -30158,6 +30158,27 @@
     "https://www.iicom.org/?p=8659"
    ],
    "website": ""
+  },
+  {
+   "id": "nate",
+   "name": "NATE: The Communications Infrastructure Contractors Association",
+   "short": "NATE",
+   "category": "Associations & alliances",
+   "region": "Rest of US & global",
+   "description": "Nonprofit trade association for tower and communications infrastructure contractors, founded in 1995 as the National Association of Tower Erectors. Focuses on safety, training and workforce for the crews who build and maintain wireless networks. Runs the STAR Initiative and the NATE-OSHA-FCC Partnership, and in 2025 to 2026 negotiated contracting framework agreements with AT&T, Verizon and T-Mobile, filed with the FCC. Hosts the annual NATE UNITE conference.",
+   "role": "",
+   "org": null,
+   "address": "Watertown, SD",
+   "lat": 44.8994,
+   "lng": -97.115,
+   "precision": "City",
+   "website": "https://natehome.com",
+   "sources": [
+    "https://wirelessestimator.com/articles/2026/nate-enrolls-159-companies-in-star-initiative-152-in-osha-fcc-partnership-for-2026-2027/",
+    "https://wirelessestimator.com/articles/2026/nates-carrier-contracting-framework-where-things-stand-and-whats-coming/",
+    "https://wirelessestimator.com/articles/2026/nate-cuts-the-ribbon-on-new-south-dakota-headquarters-marking-a-milestone-three-decades-in-the-making/",
+    "https://www.radioworld.com/news-and-business/show-news/nate-unite-2026-to-include-hands-on-tower-structure-demo"
+   ]
   }
  ],
  "edges": [
@@ -46799,6 +46820,41 @@
    "type": "Role",
    "label": "SVP, Public Policy and Government Affairs",
    "source": "https://www.benton.org/event/american-connectivity-forum-2026-0"
+  },
+  {
+   "from": "nate",
+   "to": "fcc",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "NATE-OSHA-FCC Partnership (tower safety)",
+   "source": "https://wirelessestimator.com/articles/2026/nate-enrolls-159-companies-in-star-initiative-152-in-osha-fcc-partnership-for-2026-2027/"
+  },
+  {
+   "from": "nate",
+   "to": "att",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Contractor framework agreement, filed with the FCC",
+   "source": "https://wirelessestimator.com/articles/2026/nates-carrier-contracting-framework-where-things-stand-and-whats-coming/"
+  },
+  {
+   "from": "nate",
+   "to": "verizon",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Contractor framework agreement, filed with the FCC",
+   "source": "https://wirelessestimator.com/articles/2026/nates-carrier-contracting-framework-where-things-stand-and-whats-coming/"
+  },
+  {
+   "from": "nate",
+   "to": "tmobile",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Contractor framework agreement, filed with the FCC",
+   "source": "https://wirelessestimator.com/articles/2026/nates-carrier-contracting-framework-where-things-stand-and-whats-coming/"
+  },
+  {
+   "from": "nate",
+   "to": "wia",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Joint advocacy to the FCC",
+   "source": "https://wirelessestimator.com/articles/tag/nate/"
   }
  ]
 }
