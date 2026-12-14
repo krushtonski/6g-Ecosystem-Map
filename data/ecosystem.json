@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "nodes": [
   {
    "id": "vt-iac",
@@ -278,7 +278,7 @@
    "short": "NTIA",
    "category": "Government & funders",
    "region": "Washington DC & Maryland",
-   "description": "Runs the Public Wireless Supply Chain Innovation Fund, which funded the $42M ACCoRD O-RAN project and Virginia Tech O-RAN research. Supports SpectrumX. Leads federal spectrum studies for 6G, including the 2.7 GHz relocation plan (April 2026) and the 7.125 to 7.4 GHz study, due for release at its December 10, 2026 Spectrum Policy Symposium.",
+   "description": "Runs the Public Wireless Supply Chain Innovation Fund, which funded the $42M ACCoRD O-RAN project and Virginia Tech O-RAN research. Supports SpectrumX. Leads federal spectrum studies for 6G, including the 2.7 GHz relocation plan (April 2026). On December 10, 2026, it designated the full 7.125 to 7.4 GHz band (275 MHz) for commercial mobile use, more than halfway to Congress's 500 MHz goal. It is also studying the 1.6 and 4.4 GHz bands.",
    "role": "",
    "org": null,
    "address": "Herbert C. Hoover Building, 1401 Constitution Ave NW, Washington, DC",
@@ -290,7 +290,8 @@
     "https://cyberinitiative.org/about/cci-and-the-ntia.html",
     "https://www.fierce-network.com/tech/nsf-establishes-spectrumx-first-u-s-center-for-wireless-spectrum-research",
     "https://www.ntia.gov/press-release/2026/plan-repurpose-27-ghz-band-clears-key-milestone-fueling-us-6g-leadership",
-    "https://broadbandbreakfast.com/ntia-to-release-7-ghz-study-at-dec-10-event-in-washington/"
+    "https://broadbandbreakfast.com/ntia-to-release-7-ghz-study-at-dec-10-event-in-washington/",
+    "https://broadbandbreakfast.com/ntia-taps-lower-7-gigahertz-band-for-licensed-use/"
    ]
   },
   {
@@ -316,7 +317,7 @@
    "short": "",
    "category": "Government & funders",
    "region": "Washington DC & Maryland",
-   "description": "US communications regulator, chaired by Brendan Carr. Supports the NSF Spectrum Innovation Initiative behind SpectrumX. In November 2026 it set April 27, 2027 as the start of the upper C-band auction: 160 MHz at 3.98 to 4.14 GHz, with short-form applications due January 20, 2027.",
+   "description": "US communications regulator, chaired by Brendan Carr. Supports the NSF Spectrum Innovation Initiative behind SpectrumX. In November 2026 it set April 27, 2027 as the start of the upper C-band auction: 160 MHz at 3.98 to 4.14 GHz, with short-form applications due January 20, 2027. In December 2026 it began the process to auction the 7.125 to 7.4 GHz band for 6G; the auction date is not yet set.",
    "role": "",
    "org": null,
    "address": "45 L St NE, Washington, DC",
@@ -325,7 +326,8 @@
    "precision": "Street address",
    "sources": [
     "https://www.fierce-network.com/tech/nsf-establishes-spectrumx-first-u-s-center-for-wireless-spectrum-research",
-    "https://broadbandbreakfast.com/fcc-sets-upper-c-band-auction-schedule/"
+    "https://broadbandbreakfast.com/fcc-sets-upper-c-band-auction-schedule/",
+    "https://www.telecomtv.com/content/6g/what-s-up-with-6g-auctions-exa-infrastructure-at-t-56863/"
    ]
   },
   {
@@ -976,7 +978,7 @@
    "short": "Next G Alliance",
    "category": "Associations & alliances",
    "region": "Washington DC & Maryland",
-   "description": "ATIS initiative (Washington DC) for North American 6G leadership. Publishes the Roadmap to 6G. Membership tiers: Full, Contributing, Government and Strategic. VT-ARC runs its Technical Program Office.",
+   "description": "ATIS initiative (Washington DC) for North American 6G leadership. Publishes the Roadmap to 6G. Membership tiers: Full, Contributing, Government and Strategic. VT-ARC runs its Technical Program Office. Launched the 6G Technology Leadership Coalition on December 11, 2026, with 11 convening members.",
    "role": "",
    "org": null,
    "address": "ATIS, 1200 G St NW, Washington, DC",
@@ -986,7 +988,8 @@
    "sources": [
     "https://ansi.org/standards-news/member-updates/2020/10/10-22-20-atis-launches-next-g-alliance-for-north-american-leadership-in-6g-technology",
     "https://nextgalliance.org/faqs/",
-    "https://atis.org/press-releases/atis-next-g-alliance-names-vt-arc-as-technical-program-office-major-role-in-advancing-6g/"
+    "https://atis.org/press-releases/atis-next-g-alliance-names-vt-arc-as-technical-program-office-major-role-in-advancing-6g/",
+    "https://finance.yahoo.com/technology/articles/next-g-alliance-launches-coalition-150000726.html"
    ]
   },
   {
@@ -1792,7 +1795,7 @@
    "short": "",
    "category": "Network operators",
    "region": "Rest of US & global",
-   "description": "Builds a space-based cellular broadband network that works directly with ordinary smartphones, from Midland, Texas, where it also builds its satellites. Partners with AT&T and Verizon. In October 2026 it made the industry's first handoff between a ground network and a direct-to-device satellite network with AT&T, using Ericsson and Nokia ground technology.",
+   "description": "Builds a space-based cellular broadband network that works directly with ordinary smartphones, from Midland, Texas, where it also builds its satellites. Partners with AT&T and Verizon. In October 2026 it made the industry's first handoff between a ground network and a direct-to-device satellite network with AT&T, using Ericsson and Nokia ground technology. In December 2026 AT&T announced the first native VoLTE call handed off between an AST BlueBird satellite and the terrestrial network, from Midland to Dallas.",
    "role": "",
    "org": null,
    "address": "Midland, TX",
@@ -1802,7 +1805,8 @@
    "sources": [
     "https://b6gs.com/agenda",
     "https://about.att.com/story/2026/att-ast-spacemobile-engineering-connected-world.html",
-    "https://broadbandbreakfast.com/at-t-ast-complete-first-handoff-between-terrestrial-and-satellite-networks/"
+    "https://broadbandbreakfast.com/at-t-ast-complete-first-handoff-between-terrestrial-and-satellite-networks/",
+    "https://about.att.com/blogs/2026/ast-volte-call.html"
    ]
   },
   {
@@ -2609,15 +2613,16 @@
    "short": "",
    "category": "Person",
    "region": "Rest of US & global",
-   "description": "Speaker at the Brooklyn 6G Summit 2026. Nov 5: Presentation: AI-native 6G era.",
-   "role": "CTO, Verizon",
+   "description": "Speaker at the Brooklyn 6G Summit 2026. Nov 5: Presentation: AI-native 6G era. Quoted for Verizon, a convening member, at the launch of the Next G Alliance 6G Technology Leadership Coalition in December 2026.",
+   "role": "CTO and SVP of Technology Development, Verizon",
    "org": "verizon",
    "address": "",
    "lat": null,
    "lng": null,
    "precision": "",
    "sources": [
-    "https://b6gs.com/agenda"
+    "https://b6gs.com/agenda",
+    "https://finance.yahoo.com/technology/articles/next-g-alliance-launches-coalition-150000726.html"
    ]
   },
   {
@@ -20858,10 +20863,11 @@
    "lat": 33.1581,
    "lng": -117.3506,
    "precision": "City",
-   "description": "Satellite operator that bought Inmarsat in 2023. Founding member of MSSA; its chairman Mark Dankberg chairs MSSA. A Viasat representative co-leads 5GAA's NTN work item.",
+   "description": "Satellite operator that bought Inmarsat in 2023. Founding member of MSSA; its chairman Mark Dankberg chairs MSSA. A Viasat representative co-leads 5GAA's NTN work item. In December 2026 it incorporated the direct-to-device infrastructure company Equatys with Space42 and won Equatys' prime technology contract, worth up to $2.6 billion, for its first 160 satellites.",
    "sources": [
     "https://www.businesswire.com/news/home/20240206302925/en",
-    "https://5gaa.org/search/-lgL/page/2/"
+    "https://5gaa.org/search/-lgL/page/2/",
+    "https://www.satellitetoday.com/connectivity/2026/12/09/viasat-and-space42-formally-establish-equatys-name-viasat-prime-contractor/"
    ]
   },
   {
@@ -23844,15 +23850,16 @@
    "short": "Yigal Elbaz",
    "category": "Person",
    "region": "Rest of US & global",
-   "role": "SVP, Technology & Network Services, Network CTO",
+   "role": "SVP and Network CTO, AT&T; Chair, ATIS Board of Directors",
    "org": "att",
    "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
-   "description": "SVP, Technology & Network Services, Network CTO, AT&T. Speaker at Network X Americas 2026.",
+   "description": "SVP and Network CTO at AT&T, and Chair of the ATIS Board of Directors. Quoted at the launch of the Next G Alliance 6G Technology Leadership Coalition in December 2026. Speaker at Network X Americas 2026.",
    "sources": [
-    "https://tmt.knect365.com/network-x-americas/speakers/"
+    "https://tmt.knect365.com/network-x-americas/speakers/",
+    "https://finance.yahoo.com/technology/articles/next-g-alliance-launches-coalition-150000726.html"
    ]
   },
   {
@@ -26851,7 +26858,7 @@
    "short": "",
    "category": "Events",
    "region": "Washington DC & Maryland",
-   "description": "NTIA's annual spectrum policy symposium, December 10, 2026, 9:30 am to 1:00 pm at the National Press Club in Washington, DC. NTIA plans to release its study of the 7.125 to 7.4 GHz band there, including how much spectrum can be made available for commercial use, access timelines and federal relocation costs. The White House wants the band identified for 6G by the end of 2026.",
+   "description": "NTIA's annual spectrum policy symposium, held December 10, 2026, at the National Press Club in Washington, DC. There NTIA released its 7.125 to 7.4 GHz study and said all 275 MHz of the band can be made available for full-power commercial mobile use. The FCC will auction it, and carriers would gain access three years after the auction through an NTIA coordination portal.",
    "role": "",
    "org": null,
    "address": "National Press Club, 529 14th Street NW, 13th Floor, Washington, DC 20045",
@@ -26860,7 +26867,8 @@
    "precision": "Street address",
    "sources": [
     "https://broadbandbreakfast.com/ntia-to-release-7-ghz-study-at-dec-10-event-in-washington/",
-    "https://www.benton.org/event/2026-spectrum-policy-symposium"
+    "https://www.benton.org/event/2026-spectrum-policy-symposium",
+    "https://broadbandbreakfast.com/ntia-taps-lower-7-gigahertz-band-for-licensed-use/"
    ],
    "hub": [
     "Convener",
@@ -30052,6 +30060,83 @@
    "category": "Person",
    "region": "Rest of US & global",
    "description": "US member of the ITU Radio Regulations Board for 2027 to 2030, one of two seats for the Americas. Elected at the ITU Plenipotentiary Conference in Doha on November 16, 2026, with US State Department backing. More than 30 years of regulatory experience across government, industry, academia and associations, with a focus on spectrum and space."
+  },
+  {
+   "id": "nga-6g-tlc",
+   "name": "6G Technology Leadership Coalition",
+   "short": "6G Tech Leadership Coalition",
+   "category": "Associations & alliances",
+   "region": "Washington DC & Maryland",
+   "description": "Industry-led coalition launched by ATIS' Next G Alliance on December 11, 2026, in Washington. It aims to give North American industry a coordinated voice on 6G priorities, align 6G technology development with regional business priorities and emerging spectrum, and address the convergence of AI, cloud and computing with telecommunications. Eleven convening members: AT&T, Verizon, AWS, Apple, Ericsson, Intel, InterDigital, Keysight, Nokia, Qualcomm and Samsung.",
+   "role": "",
+   "org": null,
+   "address": "ATIS, 1200 G St NW, Washington, DC",
+   "lat": 38.8983,
+   "lng": -77.0289,
+   "precision": "Street address",
+   "sources": [
+    "https://finance.yahoo.com/technology/articles/next-g-alliance-launches-coalition-150000726.html",
+    "https://www.telecomtv.com/content/6g/next-g-alliance-launches-coalition-to-advance-north-american-6g-technology-leadership-56869/"
+   ],
+   "website": "https://nextgalliance.org/initiative/6g-technology-leadership-coalition/"
+  },
+  {
+   "id": "equatys",
+   "name": "Equatys",
+   "short": "",
+   "category": "Network operators",
+   "region": "Rest of US & global",
+   "description": "Shared space and ground infrastructure company for direct-to-device (D2D) and mobile satellite services, co-founded by Viasat and Space42 and incorporated in Ireland in December 2026. Uses a tower-company model, so several operators and spectrum holders can share satellites and ground systems while keeping their own licenses. Each founder invested $200 million, and they contribute more than 100 MHz of L-band and S-band spectrum. Awarded Viasat a prime contract worth up to $2.6 billion for its first 160 satellites, scalable to 2,800. Targets commercial service by the end of 2029.",
+   "role": "",
+   "org": null,
+   "address": "Incorporated in Ireland",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://www.satellitetoday.com/connectivity/2026/12/09/viasat-and-space42-formally-establish-equatys-name-viasat-prime-contractor/",
+    "https://www.lightreading.com/satellite/equatys-targets-mobile-satellite-services-by-end-2029",
+    "https://satnews.com/2026/12/09/viasat-and-space42-fund-equatys-with-400-million-and-award-viasat-up-to-2-6-billion-satellite-contract/"
+   ],
+   "website": ""
+  },
+  {
+   "id": "space42",
+   "name": "Space42",
+   "short": "",
+   "category": "Network operators",
+   "region": "Rest of US & global",
+   "description": "UAE space technology company based in Abu Dhabi. Co-founded the direct-to-device satellite infrastructure company Equatys with Viasat in December 2026, investing $200 million and committing a further $200 million once Equatys raises third-party equity.",
+   "role": "",
+   "org": null,
+   "address": "Abu Dhabi, UAE",
+   "lat": 24.4539,
+   "lng": 54.3773,
+   "precision": "City",
+   "sources": [
+    "https://www.satellitetoday.com/connectivity/2026/12/09/viasat-and-space42-formally-establish-equatys-name-viasat-prime-contractor/",
+    "https://www.lightreading.com/satellite/equatys-targets-mobile-satellite-services-by-end-2029"
+   ],
+   "website": ""
+  },
+  {
+   "id": "robert-walters-att",
+   "name": "Robert Walters",
+   "short": "",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Senior vice president for network planning, construction and engineering at AT&T. Announced on December 10, 2026, that AT&T and AST SpaceMobile completed the first native VoLTE call handed off between satellite and terrestrial networks, between Midland and downtown Dallas, Texas. Points to a planned FirstNet Satellite service for public safety users.",
+   "role": "SVP, Network Planning, Construction & Engineering, AT&T",
+   "org": "att",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://about.att.com/blogs/2026/ast-volte-call.html",
+    "https://www.telecomtv.com/content/6g/what-s-up-with-6g-auctions-exa-infrastructure-at-t-56863/"
+   ],
+   "website": ""
   }
  ],
  "edges": [
@@ -31438,7 +31523,7 @@
    "from": "yago-tenorio",
    "to": "verizon",
    "type": "Role",
-   "label": "CTO",
+   "label": "CTO and SVP of Technology Development, Verizon",
    "source": "https://b6gs.com/agenda"
   },
   {
@@ -41623,7 +41708,7 @@
    "from": "yigal-elbaz",
    "to": "att",
    "type": "Role",
-   "label": "SVP, Technology & Network Services, Network CTO",
+   "label": "SVP and Network CTO, AT&T; Chair, ATIS Board of Directors",
    "source": "https://tmt.knect365.com/network-x-americas/speakers/"
   },
   {
@@ -46567,6 +46652,125 @@
    "type": "Event participation",
    "label": "Host, as SHLB Executive Director",
    "source": "https://assets.noviams.com/novi-file-uploads/shlbc/AnchorNets/2025-SHLB-conference-program-DIGITAL-final.pdf"
+  },
+  {
+   "from": "nga",
+   "to": "nga-6g-tlc",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Launched and convenes the coalition (Dec 2026)",
+   "source": "https://finance.yahoo.com/technology/articles/next-g-alliance-launches-coalition-150000726.html"
+  },
+  {
+   "from": "att",
+   "to": "nga-6g-tlc",
+   "type": "Membership",
+   "label": "Convening member",
+   "source": "https://finance.yahoo.com/technology/articles/next-g-alliance-launches-coalition-150000726.html"
+  },
+  {
+   "from": "verizon",
+   "to": "nga-6g-tlc",
+   "type": "Membership",
+   "label": "Convening member",
+   "source": "https://finance.yahoo.com/technology/articles/next-g-alliance-launches-coalition-150000726.html"
+  },
+  {
+   "from": "aws",
+   "to": "nga-6g-tlc",
+   "type": "Membership",
+   "label": "Convening member",
+   "source": "https://finance.yahoo.com/technology/articles/next-g-alliance-launches-coalition-150000726.html"
+  },
+  {
+   "from": "apple",
+   "to": "nga-6g-tlc",
+   "type": "Membership",
+   "label": "Convening member",
+   "source": "https://finance.yahoo.com/technology/articles/next-g-alliance-launches-coalition-150000726.html"
+  },
+  {
+   "from": "ericsson",
+   "to": "nga-6g-tlc",
+   "type": "Membership",
+   "label": "Convening member",
+   "source": "https://finance.yahoo.com/technology/articles/next-g-alliance-launches-coalition-150000726.html"
+  },
+  {
+   "from": "intel",
+   "to": "nga-6g-tlc",
+   "type": "Membership",
+   "label": "Convening member",
+   "source": "https://finance.yahoo.com/technology/articles/next-g-alliance-launches-coalition-150000726.html"
+  },
+  {
+   "from": "interdigital",
+   "to": "nga-6g-tlc",
+   "type": "Membership",
+   "label": "Convening member",
+   "source": "https://finance.yahoo.com/technology/articles/next-g-alliance-launches-coalition-150000726.html"
+  },
+  {
+   "from": "keysight",
+   "to": "nga-6g-tlc",
+   "type": "Membership",
+   "label": "Convening member",
+   "source": "https://finance.yahoo.com/technology/articles/next-g-alliance-launches-coalition-150000726.html"
+  },
+  {
+   "from": "nokia",
+   "to": "nga-6g-tlc",
+   "type": "Membership",
+   "label": "Convening member",
+   "source": "https://finance.yahoo.com/technology/articles/next-g-alliance-launches-coalition-150000726.html"
+  },
+  {
+   "from": "qualcomm",
+   "to": "nga-6g-tlc",
+   "type": "Membership",
+   "label": "Convening member",
+   "source": "https://finance.yahoo.com/technology/articles/next-g-alliance-launches-coalition-150000726.html"
+  },
+  {
+   "from": "samsung",
+   "to": "nga-6g-tlc",
+   "type": "Membership",
+   "label": "Convening member",
+   "source": "https://finance.yahoo.com/technology/articles/next-g-alliance-launches-coalition-150000726.html"
+  },
+  {
+   "from": "viasat",
+   "to": "equatys",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Co-founder, $200M investment (Dec 2026)",
+   "source": "https://www.satellitetoday.com/connectivity/2026/12/09/viasat-and-space42-formally-establish-equatys-name-viasat-prime-contractor/"
+  },
+  {
+   "from": "space42",
+   "to": "equatys",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Co-founder, $200M investment (Dec 2026)",
+   "source": "https://www.satellitetoday.com/connectivity/2026/12/09/viasat-and-space42-formally-establish-equatys-name-viasat-prime-contractor/"
+  },
+  {
+   "from": "equatys",
+   "to": "viasat",
+   "type": "Grant / Contract / Award",
+   "label": "Prime technology contract, up to $2.6B for the first 160 satellites",
+   "source": "https://www.lightreading.com/satellite/equatys-targets-mobile-satellite-services-by-end-2029"
+  },
+  {
+   "from": "robert-walters-att",
+   "to": "att",
+   "type": "Role",
+   "label": "SVP, Network Planning, Construction & Engineering, AT&T",
+   "source": "https://about.att.com/blogs/2026/ast-volte-call.html"
+  },
+  {
+   "from": "robert-walters-att",
+   "to": "ast",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Announced first native VoLTE satellite-terrestrial handoff call (Dec 2026)",
+   "source": "https://about.att.com/blogs/2026/ast-volte-call.html"
   }
  ]
 }
