@@ -30179,6 +30179,26 @@
     "https://wirelessestimator.com/articles/2026/nate-cuts-the-ribbon-on-new-south-dakota-headquarters-marking-a-milestone-three-decades-in-the-making/",
     "https://www.radioworld.com/news-and-business/show-news/nate-unite-2026-to-include-hands-on-tower-structure-demo"
    ]
+  },
+  {
+   "id": "ews",
+   "name": "Engineering Wireless Services (EWS)",
+   "short": "EWS",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "description": "Wireless engineering and infrastructure services firm founded in 2000 and based in Tempe, Arizona. Provides turnkey design, build, maintenance and upgrade services for telecom, utility and government clients, including RF design, DAS, public-safety radio, private 5G and tower construction. OEM-agnostic, serving the whole US.",
+   "role": "",
+   "org": null,
+   "address": "2175 W 14th St, Tempe, AZ 85281",
+   "lat": 33.4146,
+   "lng": -111.9706,
+   "precision": "Street address",
+   "website": "https://engineeringwireless.com",
+   "sources": [
+    "https://publicsectornetwork.com/marketplace/vendors/engineering-wireless-services",
+    "https://govconinabox.com/explore/smb-federal-contractors/engineering-wireless-services-llc-J1BVB8BRFSL5",
+    "https://natehome.com/?p=981"
+   ]
   }
  ],
  "edges": [
@@ -46855,6 +46875,13 @@
    "type": "Testbed / Trial / Consortium project",
    "label": "Joint advocacy to the FCC",
    "source": "https://wirelessestimator.com/articles/tag/nate/"
+  },
+  {
+   "from": "ews",
+   "to": "nate",
+   "type": "Membership",
+   "label": "EWS's Mark Salisbury serves as NATE State Liaison for Arizona",
+   "source": "https://natehome.com/?p=981"
   }
  ]
 }
