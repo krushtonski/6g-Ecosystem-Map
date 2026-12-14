@@ -1,5 +1,7 @@
 # 6G Ecosystem Map
 
+**View the live map: https://krushtonski.github.io/6g-Ecosystem-Map/**
+
 A public, no-login map of who is shaping 6G worldwide, with a drill-down to Northern Virginia and DC. It has three views: a geographic map, a network diagram and an Associations, Events & Programs view.
 
 ## How it fits together
