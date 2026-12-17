@@ -27221,7 +27221,10 @@
     "https://finance.yahoo.com/sectors/technology/articles/where-boeings-headquarters-major-hubs-161700822.html",
     "https://www.defenseone.com/business/2026/02/boeing-moves-its-defense-hq-back-st-louis/411521/"
    ],
-   "website": "https://www.boeing.com"
+   "website": "https://www.boeing.com",
+   "hub": [
+    "Anchor employer"
+   ]
   },
   {
    "id": "general-dynamics",
@@ -29974,14 +29977,17 @@
     "https://docs.fcc.gov/public/attachments/DOC-428064A1.pdf",
     "https://lightreading.com/6g/trusty-kicks-off-fcc-s-6g-now-innovation-series",
     "https://www.mobileworldlive.com/5g/fcc-sets-stage-for-us-6g-push/",
-    "https://broadbandbreakfast.com/fcc-to-hold-6g-listening-tour-in-2027/"
+    "https://broadbandbreakfast.com/fcc-to-hold-6g-listening-tour-in-2027/",
+    "https://hlc.com/en/publications/fcc-will-take-6g-now-innovation-series-on-the-road-to-see-emerging-technologies-in-development",
+    "https://androidauthority.com/fcc-5g-initiative-3745072",
+    "https://sammyguru.com/fcc-launches-6g-now-innovation-series-att-verizon-t-mobile/"
    ],
    "website": "",
    "id": "fcc-6g-now",
    "name": "FCC 6G NOW Innovation Series",
    "category": "Programs & testbeds",
    "region": "Washington DC & Maryland",
-   "description": "FCC program led by Commissioner Olivia Trusty, announced December 9, 2026 at the American Spectrum Advantage event in Washington, DC. From 2027 it brings the FCC together with universities, labs and private-sector innovators to learn which breakthroughs are close to commercialization, what barriers stand in the way, and how the FCC can help through its Build America Agenda. Supports the White House 'Winning the 6G Race' memorandum."
+   "description": "FCC program led by Commissioner Olivia Trusty and backed by Chairman Brendan Carr, announced December 9, 2026 at the American Spectrum Advantage event in Washington, DC. Throughout 2027 the FCC will visit universities, labs and private-sector innovators to learn which breakthroughs are close to commercialization, what barriers stand in the way, and how it can help through its Build America Agenda. Focus areas named include healthcare, transportation, advanced manufacturing, autonomous systems and real-time environmental sensing. Supported by AT&T, Verizon, T-Mobile and SpaceX, among others. Supports the White House 'Winning the 6G Race' memorandum."
   },
   {
    "short": "ITU RRB",
@@ -30198,6 +30204,86 @@
     "https://publicsectornetwork.com/marketplace/vendors/engineering-wireless-services",
     "https://govconinabox.com/explore/smb-federal-contractors/engineering-wireless-services-llc-J1BVB8BRFSL5",
     "https://natehome.com/?p=981"
+   ]
+  },
+  {
+   "short": "MWAA",
+   "role": "",
+   "org": null,
+   "website": "https://www.mwaa.com",
+   "id": "mwaa",
+   "name": "Metropolitan Washington Airports Authority (MWAA)",
+   "category": "Enterprise & end users",
+   "region": "Northern Virginia",
+   "description": "Operates Ronald Reagan Washington National Airport in Arlington and Washington Dulles International Airport. Reagan National sits in highly restricted airspace; in September 2026 a drone sighting near Runway 19 paused departures for about 20 minutes, and MWAA referred the investigation to federal authorities.",
+   "address": "Ronald Reagan Washington National Airport, Arlington, VA",
+   "lat": 38.8512,
+   "lng": -77.0402,
+   "precision": "Campus",
+   "sources": [
+    "https://abc7news.com/story/reports-unauthorized-drone-briefly-pause-flights-operations-dc-airport-highly-restricted-airspace/19844137/",
+    "https://www.thetravel.com/reagan-national-airport-halts-all-flights-after-american-airlines-pilot-issues-banned-device-warning/"
+   ]
+  },
+  {
+   "short": "WMATA (Metro)",
+   "role": "",
+   "org": null,
+   "website": "https://www.wmata.com",
+   "id": "wmata",
+   "name": "Washington Metropolitan Area Transit Authority (WMATA)",
+   "category": "Enterprise & end users",
+   "region": "Washington DC & Maryland",
+   "description": "Runs Metrorail and Metrobus across DC, Northern Virginia and suburban Maryland. Its 100-mile tunnel network has cellular coverage from AT&T, T-Mobile and Verizon, completed in 2021 after more than 400 miles of cabling, plus a new public-safety radio system and free Wi-Fi at all 91 stations.",
+   "address": "Washington, DC",
+   "lat": 38.8951,
+   "lng": -77.0219,
+   "precision": "City",
+   "sources": [
+    "https://wmata.com/about/news/Metro-announces-wireless-service-in-rail-tunnels-systemwide.cfm",
+    "https://www.npr.org/local/2021/01/28/961255350/metro-now-has-cell-service-throughout-all-100-miles-of-tunnel",
+    "https://www.metro-magazine.com/rail/news/736658/wmata-carriers-expand-wireless-service-on-rail-lines"
+   ]
+  },
+  {
+   "short": "Dominion Energy",
+   "role": "",
+   "org": null,
+   "website": "https://www.dominionenergy.com",
+   "id": "dominion-energy",
+   "name": "Dominion Energy Virginia",
+   "category": "Enterprise & end users",
+   "region": "Rest of US & global",
+   "description": "Electric utility serving about 2.8 million customers in Virginia and northeastern North Carolina, including the Northern Virginia data center market. Under its DOE-funded ACDC grid project it is installing dynamic line rating sensors on congested Northern Virginia transmission lines and frequency sensors at substations. Works with PingThings to apply AI to full-resolution grid sensor data.",
+   "address": "120 Tredegar Street, Richmond, VA 23219",
+   "lat": 37.5352,
+   "lng": -77.4456,
+   "precision": "Street address",
+   "sources": [
+    "https://www.dominionenergy.com/about/delivering-energy/electric-projects/acdc",
+    "https://www.tdworld.com/grid-innovations/article/55414780/dominion-using-ai-with-power-grid-data-to-prevent-outages",
+    "https://datacenterdynamics.com/en/news/pingthings-to-expand-use-of-ai-platform-across-dominion-energy-virginias-grid-data",
+    "https://netl.doe.gov/sites/default/files/2024-02/Virginia%20Electric%20and%20Power%20Company.pdf"
+   ]
+  },
+  {
+   "short": "Inova",
+   "role": "",
+   "org": null,
+   "website": "https://www.inova.org",
+   "id": "inova",
+   "name": "Inova Health System",
+   "category": "Enterprise & end users",
+   "region": "Northern Virginia",
+   "description": "Nonprofit health system based in Falls Church, serving Northern Virginia including Alexandria, Arlington, Fairfax and Loudoun. Building two new campuses in Alexandria and Franconia-Springfield to replace Inova Alexandria Hospital (topped out April 2026). Piloting virtual shared medical visits in 2026.",
+   "address": "Falls Church, VA",
+   "lat": 38.8823,
+   "lng": -77.1711,
+   "precision": "City",
+   "sources": [
+    "https://healthcaredesignmagazine.com/news/inova-marks-topping-out-of-two-new-campuses-in-alexandria-virginia/163837/",
+    "https://www.beckershospitalreview.com/quality/hospital-physician-relationships/a-primary-care-expansion-built-on-more-than-hiring-inova-shares-the-time-and-the-playbook/",
+    "https://www.inova.org/sites/default/files/about-inova/community/community_report_2025.pdf"
    ]
   }
  ],
@@ -46882,6 +46968,90 @@
    "type": "Membership",
    "label": "EWS's Mark Salisbury serves as NATE State Liaison for Arizona",
    "source": "https://natehome.com/?p=981"
+  },
+  {
+   "from": "att",
+   "to": "fcc-6g-now",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Supports the series",
+   "source": "https://androidauthority.com/fcc-5g-initiative-3745072"
+  },
+  {
+   "from": "verizon",
+   "to": "fcc-6g-now",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Supports the series",
+   "source": "https://androidauthority.com/fcc-5g-initiative-3745072"
+  },
+  {
+   "from": "spacex",
+   "to": "fcc-6g-now",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Supports the series",
+   "source": "https://androidauthority.com/fcc-5g-initiative-3745072"
+  },
+  {
+   "from": "tmobile",
+   "to": "fcc-6g-now",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Supports the series; hosted Trusty for 6G demos in Bellevue",
+   "source": "https://sammyguru.com/fcc-launches-6g-now-innovation-series-att-verizon-t-mobile/"
+  },
+  {
+   "from": "qualcomm",
+   "to": "fcc-6g-now",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Supports the series",
+   "source": "https://sammyguru.com/fcc-launches-6g-now-innovation-series-att-verizon-t-mobile/"
+  },
+  {
+   "from": "ericsson",
+   "to": "fcc-6g-now",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Supports the series",
+   "source": "https://sammyguru.com/fcc-launches-6g-now-innovation-series-att-verizon-t-mobile/"
+  },
+  {
+   "from": "nokia",
+   "to": "fcc-6g-now",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Supports the series",
+   "source": "https://sammyguru.com/fcc-launches-6g-now-innovation-series-att-verizon-t-mobile/"
+  },
+  {
+   "from": "amazon",
+   "to": "fcc-6g-now",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Supports the series",
+   "source": "https://sammyguru.com/fcc-launches-6g-now-innovation-series-att-verizon-t-mobile/"
+  },
+  {
+   "from": "brendan-carr",
+   "to": "fcc-6g-now",
+   "type": "Role",
+   "label": "Backs the series as FCC Chairman",
+   "source": "https://hlc.com/en/publications/fcc-will-take-6g-now-innovation-series-on-the-road-to-see-emerging-technologies-in-development"
+  },
+  {
+   "from": "wmata",
+   "to": "att",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Cellular coverage in all Metro tunnels",
+   "source": "https://wmata.com/about/news/Metro-announces-wireless-service-in-rail-tunnels-systemwide.cfm"
+  },
+  {
+   "from": "wmata",
+   "to": "verizon",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Cellular coverage in all Metro tunnels",
+   "source": "https://wmata.com/about/news/Metro-announces-wireless-service-in-rail-tunnels-systemwide.cfm"
+  },
+  {
+   "from": "wmata",
+   "to": "tmobile",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Cellular coverage in all Metro tunnels",
+   "source": "https://wmata.com/about/news/Metro-announces-wireless-service-in-rail-tunnels-systemwide.cfm"
   }
  ]
 }
