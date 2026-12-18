@@ -30347,6 +30347,228 @@
     "https://www.comsoc.org/engagement-community/distinguished-lecturers/carlo-fischione",
     "https://www.kth.se/swewin/news/carlo-fischione-and-gabor-fodor-awarded-ieee-fellowships-1.1423661"
    ]
+  },
+  {
+   "id": "gtt",
+   "name": "GTT Communications",
+   "short": "GTT",
+   "category": "Network operators",
+   "region": "Northern Virginia",
+   "description": "Networking and security-as-a-service provider for multinational organizations, headquartered in Arlington. Runs a global Tier 1 internet backbone, which it says grew to the world's third largest in 2025, plus SD-WAN, SASE, cloud networking and voice services. Its 2026 strategy adds 5G and LEO satellite options to its SASE services.",
+   "address": "3100 Clarendon Blvd, Suite 200, Arlington, VA 22201",
+   "lat": 38.8869,
+   "lng": -77.0947,
+   "precision": "Street address",
+   "website": "https://www.gtt.net",
+   "sources": [
+    "https://www.gtt.net/about-us/press-releases/gtt-announces-2026-strategy-expanding-cloud-and-security-capabilities-to-dynamically-protect-global-enterprise-infrastructures/",
+    "https://www.businesswire.com/news/home/20260421456153/en/GTT-Announces-2026-Strategy-Expanding-Cloud-and-Security-Capabilities-to-Dynamically-Protect-Global-Enterprise-Infrastructures",
+    "https://www.cbinsights.com/company/gtt-communications"
+   ],
+   "role": "",
+   "org": null
+  },
+  {
+   "id": "verisign",
+   "name": "Verisign",
+   "short": "Verisign",
+   "category": "Network operators",
+   "region": "Northern Virginia",
+   "description": "Critical internet infrastructure company headquartered in Reston. Runs the .com and .net domain registries and, since 2026, .web. Operates two of the internet's thirteen root servers (A and J), the only root server operator with more than one. Reported second-quarter 2026 revenue of $435 million.",
+   "address": "12061 Bluemont Way, Reston, VA 20190",
+   "lat": 38.9586,
+   "lng": -77.357,
+   "precision": "Street address",
+   "website": "https://www.verisign.com",
+   "sources": [
+    "https://investor.verisign.com/static-files/ed615704-eafb-4f44-a622-f5473c64a853",
+    "https://investor.verisign.com/node/26596/pdf",
+    "https://investor.verisign.com/news-releases/news-release-details/verisign-announces-delegation-web",
+    "https://en.wikipedia.org/wiki/Verisign"
+   ],
+   "role": "",
+   "org": null
+  },
+  {
+   "id": "shentel",
+   "name": "Shenandoah Telecommunications (Shentel) / Glo Fiber",
+   "short": "Shentel",
+   "category": "Network operators",
+   "region": "Rest of US & global",
+   "description": "Regional broadband provider headquartered in Edinburg, Virginia, with a 19,000-mile regional fiber network. Its Glo Fiber brand offers fiber to the home in Virginia, West Virginia, Maryland, Pennsylvania, Delaware and Ohio, passing more than 400,000 homes and businesses. Glo Fiber reached 100,000 customers in mid-2026 and launched 8 Gig service in January 2026.",
+   "address": "Edinburg, VA",
+   "lat": 38.8209,
+   "lng": -78.5653,
+   "precision": "City",
+   "website": "https://www.shentel.com",
+   "sources": [
+    "https://investor.shentel.com/node/25436",
+    "https://www.barchart.com/story/news/36420380/glo-fiber-launches-8-gig-fiber-internet-service",
+    "https://investor.shentel.com/node/25166/pdf"
+   ],
+   "role": "",
+   "org": null
+  },
+  {
+   "id": "luna-innovations",
+   "name": "Luna Innovations",
+   "short": "Luna",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "description": "Roanoke-based maker of fiber-optic test, measurement and sensing systems. Its products sense strain, temperature, vibration and thickness along optical fiber, and test optical components and fiber networks for telecoms, aerospace and defense customers. Agreed in June 2026 to be sold to private equity group TJC for just under $50 million.",
+   "address": "Roanoke, VA",
+   "lat": 37.271,
+   "lng": -79.9414,
+   "precision": "City",
+   "website": "https://lunainc.com",
+   "sources": [
+    "https://optics.org/news/luna-set-for-sale-to-private-equity-group-tjc",
+    "https://www.citybiz.co/?p=866479",
+    "https://en.wikipedia.org/wiki/Luna_Innovations"
+   ],
+   "role": "",
+   "org": null
+  },
+  {
+   "id": "all-points-broadband",
+   "name": "All Points Broadband",
+   "short": "All Points Broadband",
+   "category": "Network operators",
+   "region": "Northern Virginia",
+   "description": "Virginia-based rural internet provider headquartered in Leesburg, backed by Searchlight Capital. Builds fiber to the home through partnerships with electric utilities and counties, funded partly by state VATI grants. Projects include the Northern Neck Regional Broadband Initiative with Dominion Energy and a fiber network for about 8,600 unserved homes in rural Loudoun County.",
+   "address": "Leesburg, VA",
+   "lat": 39.1157,
+   "lng": -77.5636,
+   "precision": "City",
+   "website": "https://www.allpointsbroadband.com",
+   "sources": [
+    "https://www.loudoun.gov/BroadbandExpansion",
+    "https://benton.org/headlines/all-points-broadband-dominion-energy-virginia-and-northern-neck-electric-cooperative",
+    "https://searchlightcap.com/portfolio/all-points-broadband",
+    "https://crunchbase.com/organization/all-points-broadband"
+   ],
+   "role": "",
+   "org": null
+  },
+  {
+   "id": "brightspeed",
+   "name": "Brightspeed",
+   "short": "Brightspeed",
+   "category": "Network operators",
+   "region": "Rest of US & global",
+   "description": "Fiber broadband builder headquartered in Charlotte, North Carolina, formed from CenturyLink's former local networks in 20 states including Virginia. Its Virginia fiber build was 60 percent complete by March 2026, reaching about 122,000 homes and businesses, with a target of more than 200,000. Supported by more than $16.6 million in BEAD funding from Virginia.",
+   "address": "Charlotte, NC",
+   "lat": 35.2271,
+   "lng": -80.8431,
+   "precision": "City",
+   "website": "https://www.brightspeed.com",
+   "sources": [
+    "https://fiberbroadband.org/2026/03/31/brightspeed-surpasses-60-fiber-build-in-virginia-lights-up-six-communities/",
+    "https://broadbandbreakfast.com/brightspeed-brings-fiber-to-six-virginia-communities/",
+    "https://www.brightspeed.com/content/dam/brightspeed/pdfs/VA_60BuildUpdate_D2D_PressRelease_033126_FINAL%20-%20Copy.pdf"
+   ],
+   "role": "",
+   "org": null
+  },
+  {
+   "id": "point-broadband",
+   "name": "Point Broadband",
+   "short": "Point Broadband",
+   "category": "Network operators",
+   "region": "Rest of US & global",
+   "description": "Rural fiber provider based in Opelika, Alabama, with roots in southwest Virginia: it grew from Bristol Virginia Utilities' OptiNet network and Sunset Digital, acquired in 2018. Has a strong presence in western Virginia and won four VATI grants in 2021 and 2022. Merged with Clearwave Fiber in May 2026.",
+   "address": "Opelika, AL",
+   "lat": 32.6454,
+   "lng": -85.3783,
+   "precision": "City",
+   "website": "https://pointbroadband.com",
+   "sources": [
+    "https://dhcd.ar.virginia.gov/sites/default/files/DocX/bead/letters-of-intent/pointbroadbandbeadloi.pdf",
+    "https://yespress.io/point-broadband",
+    "https://dhcd.es.virginia.gov/sites/default/files/DocX/vati/final-cpf-annualperformancereport-20252026.pdf"
+   ],
+   "role": "",
+   "org": null
+  },
+  {
+   "id": "firefly-cvec",
+   "name": "Firefly Fiber Broadband (Central Virginia Electric Cooperative)",
+   "short": "Firefly / CVEC",
+   "category": "Network operators",
+   "region": "Rest of US & global",
+   "description": "Member-owned fiber provider, a wholly owned subsidiary of Central Virginia Electric Cooperative. Built more than 4,500 miles of fiber to reach every CVEC member across 14 counties, then expanded to unserved areas through the RISE regional partnership with Dominion Energy, Rappahannock Electric Cooperative and nine counties. Also leases fiber built by Rappahannock Electric Cooperative.",
+   "address": "Palmyra, VA",
+   "lat": 37.8613,
+   "lng": -78.26,
+   "precision": "City",
+   "website": "https://www.fireflyva.com",
+   "sources": [
+    "https://communitynetworks.org/content/cvecs-firefly-nabs-122-million-41-million-new-virginia-broadband-grants",
+    "https://myrec.coop/more-25000-central-virginians-could-get-broadband-access-through-regional-broadband-partnership?page=6",
+    "https://www.rd.usda.gov/newsroom/success-stories/transforming-lives-and-livelihoods-one-connection-time"
+   ],
+   "role": "",
+   "org": null
+  },
+  {
+   "id": "citizens-telephone-coop",
+   "name": "Citizens Telephone Cooperative",
+   "short": "Citizens",
+   "category": "Network operators",
+   "region": "Rest of US & global",
+   "description": "Member-owned telecoms cooperative based in Floyd, Virginia, serving the rural New River Valley. Built the New River Valley Regional Open Access Network with a federal NTIA grant and has expanded fiber with state VATI funding in Floyd and Wythe counties. Sold its cable properties to RiverStreet in 2025.",
+   "address": "Floyd, VA",
+   "lat": 36.9112,
+   "lng": -80.32,
+   "precision": "City",
+   "website": "https://www.citizens.coop",
+   "sources": [
+    "https://www2.ntia.gov/sites/default/files/grantees/citizens.pdf",
+    "https://www.dhcd.virginia.gov/sites/default/files/Docx/vati/county-broadband-profiles/floyd-county-broadband-profile.pdf",
+    "https://www.cbinsights.com/company/citizens-telephone-cooperative"
+   ],
+   "role": "",
+   "org": null
+  },
+  {
+   "id": "esvba",
+   "name": "Eastern Shore of Virginia Broadband Authority (ESVBA)",
+   "short": "ESVBA",
+   "category": "Network operators",
+   "region": "Rest of US & global",
+   "description": "Public broadband authority created by Accomack and Northampton counties to run fiber across Virginia's Eastern Shore, including a 100 Gbps backbone and fiber to the home. Won an $8.8 million federal BEAD award in 2025 to reach about 4,100 more homes, but in October 2026 said construction was still waiting on environmental review.",
+   "address": "Eastern Shore of Virginia (Accomack and Northampton counties)",
+   "lat": 37.53,
+   "lng": -75.83,
+   "precision": "City",
+   "website": "https://esvba.com",
+   "sources": [
+    "https://shoredailynews.com/headlines/esvba-awarded-8-8-million-to-allow-4100-new-connections/",
+    "https://www.fierce-network.com/broadband/opinion-fiber-yard-bead-money-isnt",
+    "https://rga.lis.virginia.gov/Published/2026/RD309/PDF"
+   ],
+   "role": "",
+   "org": null
+  },
+  {
+   "id": "va-office-of-broadband",
+   "name": "Virginia Office of Broadband (DHCD)",
+   "short": "VA Office of Broadband",
+   "category": "Government & funders",
+   "region": "Rest of US & global",
+   "description": "State broadband office within the Virginia Department of Housing and Community Development. Runs the Virginia Telecommunication Initiative (VATI) grants and the state's federal BEAD program, funding public-private fiber builds in unserved areas. Virginia aims to be the first state of its size to reach universal broadband coverage.",
+   "address": "600 E Main St, Suite 300, Richmond, VA 23219",
+   "lat": 37.5394,
+   "lng": -77.4342,
+   "precision": "Street address",
+   "website": "https://www.dhcd.virginia.gov/broadband",
+   "sources": [
+    "https://virginiabusiness.com/virginia-nears-universal-broadband-with-1-5-billion-investment/",
+    "https://rga.lis.virginia.gov/Published/2026/RD328/PDF",
+    "https://dhcd.virginia.gov/sites/default/files/DocX/bead/letters-of-intent/allpointsbroadbandbeadloi.pdf"
+   ],
+   "role": "",
+   "org": null
   }
  ],
  "edges": [
@@ -47142,6 +47364,62 @@
    "type": "Testbed / Trial / Consortium project",
    "label": "Founding director, KTH-Ericsson Data Science Micro Degree Program",
    "source": "https://people.kth.se/~carlofi/"
+  },
+  {
+   "from": "va-office-of-broadband",
+   "to": "all-points-broadband",
+   "type": "Funding",
+   "label": "VATI grant for rural Loudoun County fiber",
+   "source": "https://www.loudoun.gov/BroadbandExpansion"
+  },
+  {
+   "from": "va-office-of-broadband",
+   "to": "brightspeed",
+   "type": "Funding",
+   "label": "More than $16.6M in BEAD funding",
+   "source": "https://fiberbroadband.org/2026/03/31/brightspeed-surpasses-60-fiber-build-in-virginia-lights-up-six-communities/"
+  },
+  {
+   "from": "va-office-of-broadband",
+   "to": "point-broadband",
+   "type": "Funding",
+   "label": "Four VATI grants (2021 and 2022)",
+   "source": "https://dhcd.ar.virginia.gov/sites/default/files/DocX/bead/letters-of-intent/pointbroadbandbeadloi.pdf"
+  },
+  {
+   "from": "va-office-of-broadband",
+   "to": "firefly-cvec",
+   "type": "Funding",
+   "label": "$12.2M state broadband grant",
+   "source": "https://communitynetworks.org/content/cvecs-firefly-nabs-122-million-41-million-new-virginia-broadband-grants"
+  },
+  {
+   "from": "va-office-of-broadband",
+   "to": "citizens-telephone-coop",
+   "type": "Funding",
+   "label": "VATI funding for Floyd County fiber",
+   "source": "https://www.dhcd.virginia.gov/sites/default/files/Docx/vati/county-broadband-profiles/floyd-county-broadband-profile.pdf"
+  },
+  {
+   "from": "va-office-of-broadband",
+   "to": "esvba",
+   "type": "Funding",
+   "label": "$8.8M BEAD award (2025)",
+   "source": "https://shoredailynews.com/headlines/esvba-awarded-8-8-million-to-allow-4100-new-connections/"
+  },
+  {
+   "from": "all-points-broadband",
+   "to": "dominion-energy",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Northern Neck Regional Broadband Initiative",
+   "source": "https://benton.org/headlines/all-points-broadband-dominion-energy-virginia-and-northern-neck-electric-cooperative"
+  },
+  {
+   "from": "firefly-cvec",
+   "to": "dominion-energy",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "RISE regional broadband partnership",
+   "source": "https://myrec.coop/more-25000-central-virginians-could-get-broadband-access-through-regional-broadband-partnership?page=6"
   }
  ]
 }
