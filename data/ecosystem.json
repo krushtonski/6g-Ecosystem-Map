@@ -30285,6 +30285,68 @@
     "https://www.beckershospitalreview.com/quality/hospital-physician-relationships/a-primary-care-expansion-built-on-more-than-hiring-inova-shares-the-time-and-the-playbook/",
     "https://www.inova.org/sites/default/files/about-inova/community/community_report_2025.pdf"
    ]
+  },
+  {
+   "short": "OUF Innovative",
+   "role": "",
+   "org": null,
+   "address": "London, UK",
+   "lat": 51.5074,
+   "lng": -0.1278,
+   "precision": "City",
+   "website": "https://oufinnovative.com",
+   "id": "ouf-innovative",
+   "name": "OUF Innovative",
+   "category": "Consultancy",
+   "region": "Rest of US & global",
+   "description": "London-based technology and innovation strategy company, founded in 2026. Offers consultancy, R&D, EU/UK funding support (including Horizon Europe and Digital Europe) and training across AI, wireless, satellites, IoT, quantum, cybersecurity and robotics. Led by CEO and Director Aryan Kaushik.",
+   "sources": [
+    "https://oufinnovative.com/about-us/",
+    "https://www.cbinsights.com/company/ouf-innovative",
+    "https://one6g.org/one6g-supports-tu-berlin-workshop-on-new-waveforms-integrated-sensing-and-connected-agents/"
+   ]
+  },
+  {
+   "short": "Aryan Kaushik",
+   "role": "CEO and Director, OUF Innovative",
+   "org": "ouf-innovative",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "website": "",
+   "id": "aryan-kaushik",
+   "name": "Aryan Kaushik",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "CEO and Director of OUF Innovative (UK) since 2026 and Chief Innovation Officer at RakFort (Ireland) since 2025. Senior Editor and podcast host for IEEE ComSoc Technology News (CTN), interviewing leading 6G researchers. Co-chair of one6G Working Group 3 and chair of the IEEE ComSoc working group on Electromagnetic Signal and Information Theory. Researches ISAC, non-terrestrial networks and holographic surfaces. Formerly Associate Professor at Manchester Metropolitan University and Assistant Professor at the University of Sussex.",
+   "sources": [
+    "https://sites.google.com/view/aryankaushik/home",
+    "https://one6g.org/one6g-supports-tu-berlin-workshop-on-new-waveforms-integrated-sensing-and-connected-agents/",
+    "https://comsoc.transistor.fm/",
+    "http://wcnc2026.ieee-wcnc.org/events/t07-advanced-wave-domain-techniques-6g-wireless-intelligent-metasurfaces-photonics-assisted"
+   ]
+  },
+  {
+   "short": "Carlo Fischione",
+   "role": "Professor, Network and Systems Engineering, KTH",
+   "org": "kth",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "website": "",
+   "id": "carlo-fischione",
+   "name": "Carlo Fischione",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Full Professor in KTH's Division of Network and Systems Engineering and lead of learning and optimization research at KTH's SweWIN wireless centre. IEEE Fellow and IEEE ComSoc Distinguished Lecturer. Works on AI-native 6G networks, machine learning over wireless IoT and over-the-air computing. Founding director of the KTH-Ericsson Data Science Micro Degree Program and ComSoc delegate to the IEEE AI Alliance.",
+   "sources": [
+    "https://people.kth.se/~carlofi/",
+    "https://people.kth.se/~carlofi/bio/",
+    "https://www.comsoc.org/engagement-community/distinguished-lecturers/carlo-fischione",
+    "https://www.kth.se/swewin/news/carlo-fischione-and-gabor-fodor-awarded-ieee-fellowships-1.1423661"
+   ]
   }
  ],
  "edges": [
@@ -47052,6 +47114,34 @@
    "type": "Testbed / Trial / Consortium project",
    "label": "Cellular coverage in all Metro tunnels",
    "source": "https://wmata.com/about/news/Metro-announces-wireless-service-in-rail-tunnels-systemwide.cfm"
+  },
+  {
+   "from": "aryan-kaushik",
+   "to": "ouf-innovative",
+   "type": "Role",
+   "label": "CEO and Director",
+   "source": "https://sites.google.com/view/aryankaushik/home"
+  },
+  {
+   "from": "carlo-fischione",
+   "to": "kth",
+   "type": "Role",
+   "label": "Professor",
+   "source": "https://people.kth.se/~carlofi/bio/"
+  },
+  {
+   "from": "carlo-fischione",
+   "to": "aryan-kaushik",
+   "type": "Event participation",
+   "label": "In conversation on IEEE CTN Podcast Ep. 32: Over-the-Air Computing and Role of AI for 6G (Nov 2026)",
+   "source": "https://comsoc.transistor.fm/32"
+  },
+  {
+   "from": "carlo-fischione",
+   "to": "ericsson",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Founding director, KTH-Ericsson Data Science Micro Degree Program",
+   "source": "https://people.kth.se/~carlofi/"
   }
  ]
 }
