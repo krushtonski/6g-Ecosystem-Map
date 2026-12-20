@@ -8648,8 +8648,13 @@
    "lat": null,
    "lng": null,
    "precision": "",
-   "description": "Verizon-led consortium on 6G use cases and research. Samsung is a founding member. In July 2026 Verizon and Samsung ran an AI-powered ISAC (integrated sensing and communication) crowd-sensing field trial over virtualised RAN at a soccer fan event in Dallas.",
+   "description": "Verizon-led 6G consortium, launched in September 2025 with founding members Ericsson, Samsung, Nokia, Meta and Qualcomm. Focuses on 6G use cases rather than standards: ISAC, AI workloads, wearables such as untethered smart glasses, digital twins and robotics. Members test in a Verizon 6G Lab in Los Angeles. In September 2026 nine new members joined: AWS, Cisco, Intel, Keysight, MediaTek, NVIDIA, Palo Alto Networks, Rohde & Schwarz and VIAVI. Samsung and Qualcomm ran ISAC field trials with Verizon at FIFA World Cup 2026 events in Texas, and Verizon has applied for an FCC test license in the 4.4 GHz band for 6G trials.",
    "sources": [
+    "https://www.verizon.com/about/news/verizon-leads-future-wireless-development-new-industry-6g-forum",
+    "https://www.verizon.com/about/news/verizon-leads-6g-momentum-expansion-isac-trials",
+    "https://mobileworldlive.com/verizon/verizon-adds-members-to-6g-innovation-forum",
+    "https://www.mobileworldlive.com/5g/verizon-combines-with-industry-giants-to-launch-6g-forum/",
+    "https://www.lightreading.com/6g/verizon-seeks-fcc-approval-to-test-6g-use-cases-in-4ghz",
     "https://news.samsung.com/global/samsung-and-verizon-complete-successful-isac-trial-over-virtualized-network-at-global-sports-event",
     "https://www.telecomtv.com/content/6g/samsung-and-verizon-complete-successful-isac-trial-over-virtualized-network-at-global-sports-event-56243/"
    ]
@@ -30569,6 +30574,67 @@
    ],
    "role": "",
    "org": null
+  },
+  {
+   "short": "ONR",
+   "role": "",
+   "org": null,
+   "website": "https://www.onr.navy.mil",
+   "id": "onr",
+   "name": "Office of Naval Research (ONR)",
+   "category": "Government & funders",
+   "region": "Northern Virginia",
+   "description": "The US Navy's science and technology funding office, headquartered at One Liberty Center in Ballston, Arlington. Funds university and industry research for the Navy and Marine Corps, including next-generation wireless. Funds the University of Delaware's $7.2 million, four-year program to develop 6G devices and platforms.",
+   "address": "One Liberty Center, 875 N Randolph St, Arlington, VA 22203",
+   "lat": 38.8808,
+   "lng": -77.1086,
+   "precision": "Street address",
+   "sources": [
+    "https://www.onr.navy.mil/node/3888",
+    "https://www.bisnow.com/washington-dc/news/office/office-of-naval-research-renews-310k-sf-hq-in-ballston-90770",
+    "https://insidetowers.com/delaware-professors-developing-6g-device-tech-with-7-2m-grant"
+   ]
+  },
+  {
+   "short": "UD-WiSE",
+   "role": "",
+   "org": null,
+   "website": "https://sites.udel.edu/ud-wise",
+   "id": "university-of-delaware",
+   "name": "University of Delaware (UD-WiSE)",
+   "category": "Academic & research",
+   "region": "Rest of US & global",
+   "description": "Delaware's flagship university. Its Center for Wireless Intelligent Systems Engineering (UD-WiSE), in the Department of Electrical and Computer Engineering, develops RF-photonic chips and photonically enabled wireless networks for distributed integrated sensing and communication (ISAC). Holds a $7.2 million, four-year ONR grant to develop 6G devices and platforms with AI, working from 95 GHz into the low terahertz range. Has a mmWave and sub-THz over-the-air testbed.",
+   "address": "Newark, DE",
+   "lat": 39.678,
+   "lng": -75.7506,
+   "precision": "City",
+   "sources": [
+    "https://udel.edu/udaily/2023/november/wireless-communications-broadband-smart-devices-dennis-prather-xiao-feng-qi",
+    "https://sites.udel.edu/ud-wise",
+    "https://sites.udel.edu/ud-wise/?p=3480",
+    "https://insidetowers.com/delaware-professors-developing-6g-device-tech-with-7-2m-grant"
+   ]
+  },
+  {
+   "short": "Delaware State",
+   "role": "",
+   "org": null,
+   "website": "https://www.desu.edu",
+   "id": "delaware-state-university",
+   "name": "Delaware State University",
+   "category": "Academic & research",
+   "region": "Rest of US & global",
+   "description": "Historically Black public university in Dover. Its Optical Science Center for Applied Research (OSCAR) works on RF-photonic materials and devices for next-generation wireless. Professor Mukti Rana co-directs the University of Delaware's UD-WiSE center and co-leads its ONR-funded 6G device program.",
+   "address": "Dover, DE",
+   "lat": 39.1866,
+   "lng": -75.5418,
+   "precision": "City",
+   "sources": [
+    "https://udel.edu/udaily/2023/november/wireless-communications-broadband-smart-devices-dennis-prather-xiao-feng-qi",
+    "https://sites.udel.edu/ud-wise/?p=3936",
+    "https://sites.udel.edu/ud-wise/?p=3811"
+   ]
   }
  ],
  "edges": [
@@ -47420,6 +47486,104 @@
    "type": "Testbed / Trial / Consortium project",
    "label": "RISE regional broadband partnership",
    "source": "https://myrec.coop/more-25000-central-virginians-could-get-broadband-access-through-regional-broadband-partnership?page=6"
+  },
+  {
+   "from": "onr",
+   "to": "university-of-delaware",
+   "type": "Funding",
+   "label": "$7.2M four-year grant for 6G devices and platforms",
+   "source": "https://insidetowers.com/delaware-professors-developing-6g-device-tech-with-7-2m-grant"
+  },
+  {
+   "from": "onr",
+   "to": "delaware-state-university",
+   "type": "Funding",
+   "label": "Four-year $799,947 grant to Prof. Mukti Rana",
+   "source": "https://sites.udel.edu/ud-wise/?p=3811"
+  },
+  {
+   "from": "delaware-state-university",
+   "to": "university-of-delaware",
+   "type": "Joint R&D / Co-publication",
+   "label": "Co-lead UD-WiSE and its ONR 6G device program",
+   "source": "https://udel.edu/udaily/2023/november/wireless-communications-broadband-smart-devices-dennis-prather-xiao-feng-qi"
+  },
+  {
+   "from": "ericsson",
+   "to": "verizon-6g-forum",
+   "type": "Membership",
+   "label": "Founding member",
+   "source": "https://www.verizon.com/about/news/verizon-leads-6g-momentum-expansion-isac-trials"
+  },
+  {
+   "from": "nokia",
+   "to": "verizon-6g-forum",
+   "type": "Membership",
+   "label": "Founding member",
+   "source": "https://www.verizon.com/about/news/verizon-leads-6g-momentum-expansion-isac-trials"
+  },
+  {
+   "from": "qualcomm",
+   "to": "verizon-6g-forum",
+   "type": "Membership",
+   "label": "Founding member; ran ISAC field trials with Verizon",
+   "source": "https://www.verizon.com/about/news/verizon-leads-6g-momentum-expansion-isac-trials"
+  },
+  {
+   "from": "aws",
+   "to": "verizon-6g-forum",
+   "type": "Membership",
+   "label": "Member (joined Sept 2026)",
+   "source": "https://mobileworldlive.com/verizon/verizon-adds-members-to-6g-innovation-forum"
+  },
+  {
+   "from": "cisco",
+   "to": "verizon-6g-forum",
+   "type": "Membership",
+   "label": "Member (joined Sept 2026)",
+   "source": "https://mobileworldlive.com/verizon/verizon-adds-members-to-6g-innovation-forum"
+  },
+  {
+   "from": "intel",
+   "to": "verizon-6g-forum",
+   "type": "Membership",
+   "label": "Member (joined Sept 2026)",
+   "source": "https://mobileworldlive.com/verizon/verizon-adds-members-to-6g-innovation-forum"
+  },
+  {
+   "from": "keysight",
+   "to": "verizon-6g-forum",
+   "type": "Membership",
+   "label": "Member (joined Sept 2026)",
+   "source": "https://mobileworldlive.com/verizon/verizon-adds-members-to-6g-innovation-forum"
+  },
+  {
+   "from": "mediatek",
+   "to": "verizon-6g-forum",
+   "type": "Membership",
+   "label": "Member (joined Sept 2026)",
+   "source": "https://mobileworldlive.com/verizon/verizon-adds-members-to-6g-innovation-forum"
+  },
+  {
+   "from": "nvidia",
+   "to": "verizon-6g-forum",
+   "type": "Membership",
+   "label": "Member (joined Sept 2026)",
+   "source": "https://mobileworldlive.com/verizon/verizon-adds-members-to-6g-innovation-forum"
+  },
+  {
+   "from": "rohde-schwarz",
+   "to": "verizon-6g-forum",
+   "type": "Membership",
+   "label": "Member (joined Sept 2026)",
+   "source": "https://mobileworldlive.com/verizon/verizon-adds-members-to-6g-innovation-forum"
+  },
+  {
+   "from": "viavi",
+   "to": "verizon-6g-forum",
+   "type": "Membership",
+   "label": "Member (joined Sept 2026)",
+   "source": "https://mobileworldlive.com/verizon/verizon-adds-members-to-6g-innovation-forum"
   }
  ]
 }
