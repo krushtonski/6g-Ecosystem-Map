@@ -30635,6 +30635,83 @@
     "https://sites.udel.edu/ud-wise/?p=3936",
     "https://sites.udel.edu/ud-wise/?p=3811"
    ]
+  },
+  {
+   "short": "6GTLC",
+   "role": "",
+   "org": null,
+   "address": "ATIS, 1200 G St NW, Washington, DC",
+   "lat": 38.8983,
+   "lng": -77.0289,
+   "precision": "Street address",
+   "website": "https://nextgalliance.org/initiative/6g-technology-leadership-coalition/",
+   "id": "6gtlc",
+   "name": "6G Technology Leadership Coalition (6GTLC)",
+   "category": "Associations & alliances",
+   "region": "Washington DC & Maryland",
+   "description": "Industry-led coalition launched by ATIS' Next G Alliance on December 11, 2026 to give North America a unified industry voice on 6G technology priorities. Aims to align 6G development with business needs, investment realities and commercial opportunities, building on US strengths in AI, cloud computing and new spectrum. Eleven convening members: AT&T, Verizon, AWS, Apple, Ericsson, Intel, InterDigital, Keysight, Nokia, Qualcomm and Samsung. Chaired by Brian Daly (AT&T), with Ed Diaz (Verizon) as vice chair.",
+   "sources": [
+    "https://nextgalliance.org/initiative/6g-technology-leadership-coalition/",
+    "https://www.prnewswire.com/news-releases/next-g-alliance-launches-coalition-to-advance-north-american-6g-technology-leadership-302964617.html",
+    "https://www.sdxcentral.com/news/another-6g-forum-launches-with-att-verizon-apple-and-more/"
+   ]
+  },
+  {
+   "short": "T-Mobile/DT 6G Hub",
+   "role": "",
+   "org": null,
+   "address": "T-Mobile Innovation Lab, Bellevue, WA",
+   "lat": 47.6101,
+   "lng": -122.2015,
+   "precision": "City",
+   "website": "",
+   "id": "tmobile-dt-6g-hub",
+   "name": "T-Mobile and Deutsche Telekom 6G Innovation Hub",
+   "category": "Programs & testbeds",
+   "region": "Rest of US & global",
+   "description": "Joint 6G research hub launched by T-Mobile and Deutsche Telekom in February 2026 to design 6G as a fully AI-native system. Anchored by T-Mobile's Innovation Lab in Bellevue, Washington, and Deutsche Telekom's T-Labs in Berlin. Three pillars: AI-native and autonomous networks, secure wide-area sensing and positioning, and convergence of connectivity with high-performance compute, aimed at physical AI such as robotics and autonomous systems.",
+   "sources": [
+    "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/2/6g-innovation-hub-to-advance-ai-native-networks",
+    "https://www.t-mobile.com/news/network/t-mobile-and-deutsche-telekom-6g-innovation-hub",
+    "https://www.telecomtv.com/content/6g/mwc26-dt-t-mobile-us-unite-for-6g-r-d-54958/amp/"
+   ]
+  },
+  {
+   "short": "Ed Diaz",
+   "role": "Senior Director, Network Infrastructure Planning and Standards, Verizon",
+   "org": "verizon",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "website": "",
+   "id": "ed-diaz",
+   "name": "Ed Diaz",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Senior Director for Network Infrastructure Planning and Standards at Verizon. Vice chair of the 6G Technology Leadership Coalition, launched by ATIS' Next G Alliance in December 2026.",
+   "sources": [
+    "https://nextgalliance.org/initiative/6g-technology-leadership-coalition/"
+   ]
+  },
+  {
+   "short": "John Saw",
+   "role": "President of Technology and Chief Technology Officer, T-Mobile",
+   "org": "tmobile",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "website": "",
+   "id": "john-saw",
+   "name": "John Saw",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "President of Technology and CTO of T-Mobile. Leads T-Mobile's side of the joint 6G Innovation Hub with Deutsche Telekom, launched in February 2026, and T-Mobile's work with partners on physical AI.",
+   "sources": [
+    "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/2/6g-innovation-hub-to-advance-ai-native-networks",
+    "https://lightreading.com/6g/t-mobile-we-ll-be-first-with-6g-and-no-to-spacex-mvno"
+   ]
   }
  ],
  "edges": [
@@ -47584,6 +47661,146 @@
    "type": "Membership",
    "label": "Member (joined Sept 2026)",
    "source": "https://mobileworldlive.com/verizon/verizon-adds-members-to-6g-innovation-forum"
+  },
+  {
+   "from": "ed-diaz",
+   "to": "verizon",
+   "type": "Role",
+   "label": "Senior Director, Network Infrastructure Planning and Standards",
+   "source": "https://nextgalliance.org/initiative/6g-technology-leadership-coalition/"
+  },
+  {
+   "from": "john-saw",
+   "to": "tmobile",
+   "type": "Role",
+   "label": "President of Technology and CTO",
+   "source": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/2/6g-innovation-hub-to-advance-ai-native-networks"
+  },
+  {
+   "from": "nga",
+   "to": "6gtlc",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Launched the coalition (Dec 2026)",
+   "source": "https://www.prnewswire.com/news-releases/next-g-alliance-launches-coalition-to-advance-north-american-6g-technology-leadership-302964617.html"
+  },
+  {
+   "from": "brian-daly",
+   "to": "6gtlc",
+   "type": "Role",
+   "label": "Chair",
+   "source": "https://nextgalliance.org/initiative/6g-technology-leadership-coalition/"
+  },
+  {
+   "from": "ed-diaz",
+   "to": "6gtlc",
+   "type": "Role",
+   "label": "Vice chair",
+   "source": "https://nextgalliance.org/initiative/6g-technology-leadership-coalition/"
+  },
+  {
+   "from": "griffith",
+   "to": "6gtlc",
+   "type": "Role",
+   "label": "ATIS technical lead",
+   "source": "https://nextgalliance.org/initiative/6g-technology-leadership-coalition/"
+  },
+  {
+   "from": "att",
+   "to": "6gtlc",
+   "type": "Membership",
+   "label": "Convening member",
+   "source": "https://www.prnewswire.com/news-releases/next-g-alliance-launches-coalition-to-advance-north-american-6g-technology-leadership-302964617.html"
+  },
+  {
+   "from": "verizon",
+   "to": "6gtlc",
+   "type": "Membership",
+   "label": "Convening member",
+   "source": "https://www.prnewswire.com/news-releases/next-g-alliance-launches-coalition-to-advance-north-american-6g-technology-leadership-302964617.html"
+  },
+  {
+   "from": "aws",
+   "to": "6gtlc",
+   "type": "Membership",
+   "label": "Convening member",
+   "source": "https://www.prnewswire.com/news-releases/next-g-alliance-launches-coalition-to-advance-north-american-6g-technology-leadership-302964617.html"
+  },
+  {
+   "from": "apple",
+   "to": "6gtlc",
+   "type": "Membership",
+   "label": "Convening member",
+   "source": "https://www.prnewswire.com/news-releases/next-g-alliance-launches-coalition-to-advance-north-american-6g-technology-leadership-302964617.html"
+  },
+  {
+   "from": "ericsson",
+   "to": "6gtlc",
+   "type": "Membership",
+   "label": "Convening member",
+   "source": "https://www.prnewswire.com/news-releases/next-g-alliance-launches-coalition-to-advance-north-american-6g-technology-leadership-302964617.html"
+  },
+  {
+   "from": "intel",
+   "to": "6gtlc",
+   "type": "Membership",
+   "label": "Convening member",
+   "source": "https://www.prnewswire.com/news-releases/next-g-alliance-launches-coalition-to-advance-north-american-6g-technology-leadership-302964617.html"
+  },
+  {
+   "from": "interdigital",
+   "to": "6gtlc",
+   "type": "Membership",
+   "label": "Convening member",
+   "source": "https://www.prnewswire.com/news-releases/next-g-alliance-launches-coalition-to-advance-north-american-6g-technology-leadership-302964617.html"
+  },
+  {
+   "from": "keysight",
+   "to": "6gtlc",
+   "type": "Membership",
+   "label": "Convening member",
+   "source": "https://www.prnewswire.com/news-releases/next-g-alliance-launches-coalition-to-advance-north-american-6g-technology-leadership-302964617.html"
+  },
+  {
+   "from": "nokia",
+   "to": "6gtlc",
+   "type": "Membership",
+   "label": "Convening member",
+   "source": "https://www.prnewswire.com/news-releases/next-g-alliance-launches-coalition-to-advance-north-american-6g-technology-leadership-302964617.html"
+  },
+  {
+   "from": "qualcomm",
+   "to": "6gtlc",
+   "type": "Membership",
+   "label": "Convening member",
+   "source": "https://www.prnewswire.com/news-releases/next-g-alliance-launches-coalition-to-advance-north-american-6g-technology-leadership-302964617.html"
+  },
+  {
+   "from": "samsung",
+   "to": "6gtlc",
+   "type": "Membership",
+   "label": "Convening member",
+   "source": "https://www.prnewswire.com/news-releases/next-g-alliance-launches-coalition-to-advance-north-american-6g-technology-leadership-302964617.html"
+  },
+  {
+   "from": "tmobile",
+   "to": "tmobile-dt-6g-hub",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Co-leads the hub (Innovation Lab, Bellevue)",
+   "source": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/2/6g-innovation-hub-to-advance-ai-native-networks"
+  },
+  {
+   "from": "deutsche-telekom",
+   "to": "tmobile-dt-6g-hub",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Co-leads the hub (T-Labs, Berlin)",
+   "source": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/2/6g-innovation-hub-to-advance-ai-native-networks"
+  },
+  {
+   "from": "john-saw",
+   "to": "tmobile-dt-6g-hub",
+   "type": "Role",
+   "label": "Leads T-Mobile's side as CTO",
+   "source": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/2/6g-innovation-hub-to-advance-ai-native-networks"
   }
  ]
 }
