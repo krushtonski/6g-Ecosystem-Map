@@ -818,7 +818,7 @@
    "short": "",
    "category": "Defence & integrators",
    "region": "Northern Virginia",
-   "description": "WISPER industry member. Funds quantum research at the Alexandria institute.",
+   "description": "Aerospace and defense company headquartered in Falls Church. WISPER industry member. Funds quantum research at the Alexandria institute. In June 2026 it unveiled a gallium nitride (GaN) chip that supports secure military radar data links and next-generation 5G/6G connectivity. Has partnered with AT&T on a 5G-powered digital battle network for the Defense Department.",
    "role": "",
    "org": null,
    "address": "Falls Church, VA",
@@ -827,7 +827,9 @@
    "precision": "City",
    "sources": [
     "https://news.vt.edu/articles/2025/05/industry-university-center-wireless-networks.html",
-    "https://iac.vt.edu/research-areas.html"
+    "https://iac.vt.edu/research-areas.html",
+    "https://www.microwavejournal.com/articles/45893-accelerating-technology-new-gan-chip-for-department-of-war-delivers-on-performance-in-record-time",
+    "https://www.rcrwireless.com/?p=200550"
    ],
    "hub": [
     "Anchor employer"
@@ -842,7 +844,7 @@
    "short": "",
    "category": "Defence & integrators",
    "region": "Northern Virginia",
-   "description": "WISPER industry member.",
+   "description": "Aerospace and defense company headquartered in Arlington, parent of Raytheon, Collins Aerospace and Pratt & Whitney. WISPER industry member. Its wireless work centers on spectrum sharing between defense radar and commercial 5G: in 2026 RTX BBN Technologies led a Department of War spectrum coexistence demonstration with Ericsson Federal and Federated Wireless, and Raytheon Advanced Technology won an ONR contract for software-defined radar that shares spectrum with 5G.",
    "role": "",
    "org": null,
    "address": "Arlington, VA",
@@ -850,7 +852,9 @@
    "lng": -77.071,
    "precision": "City",
    "sources": [
-    "https://news.vt.edu/articles/2025/05/industry-university-center-wireless-networks.html"
+    "https://news.vt.edu/articles/2025/05/industry-university-center-wireless-networks.html",
+    "https://www.nasdaq.com/press-release/rtx-bbn-technologies-leads-multi-team-effort-demonstrate-secure-real-time-spectrum",
+    "https://www.rtx.com/news/news-center/2026/05/18/rtxs-raytheon-awarded-contract-to-further-develop-next-generation-software-defin"
    ],
    "hub": [
     "Anchor employer"
@@ -3746,13 +3750,14 @@
   {
    "short": "",
    "region": "Northern Virginia",
-   "role": "Vice President, Technology Initiatives, Lockheed Martin (5G.MIL)",
+   "role": "Vice President, System Prototypes, Lockheed Martin (5G.MIL)",
    "org": "lockheed",
    "address": "",
    "lat": null,
    "lng": null,
    "precision": "",
    "sources": [
+    "https://www.mwcbarcelona.com/agenda/speakers/17367-daniel-rice",
     "https://www.mwcbarcelona.com/agenda/speakers/14501-daniel-rice",
     "https://www.govconwire.com/articles/qanda-with-lockheed-5g-mil-programs-vp-dan-rice",
     "https://www.lightreading.com/security/lockheed-s-5g-chief-talks-jadc2-open-ran-and-more"
@@ -3760,7 +3765,7 @@
    "id": "dan-rice",
    "name": "Dan Rice",
    "category": "Person",
-   "description": "Leads strategy and execution of Lockheed Martin's 5G.MIL Unified Network Solutions portfolio and its Demonstrations & Prototypes technology transition work, reporting to the SVP for Technology & Strategic Innovation. Previously VP of 5G.MIL Programs and VP of Technology Strategy and Research. Holds four US patents."
+   "description": "Vice President of System Prototypes at Lockheed Martin, reporting to the SVP for Technology & Strategic Innovation. Leads Transformative Platforms, Demonstrations & Prototypes, Networked Electromagnetic Systems and the 5G.MIL Unified Network Solutions portfolio. Previously VP of Technology Initiatives, VP of 5G.MIL Programs and VP of Technology Strategy and Research. Holds four US patents."
   },
   {
    "short": "",
@@ -27224,10 +27229,12 @@
    "lat": 38.8597,
    "lng": -77.051,
    "precision": "Street address",
-   "description": "Aerospace and defense company with its global headquarters in Arlington (Crystal City) since 2022. Builds military and commercial spacecraft and satellites. In February 2026 it moved its Defense, Space & Security unit headquarters back to St. Louis, keeping a Virginia presence.",
+   "description": "Aerospace and defense company with its global headquarters in Arlington (Crystal City) since 2022. Builds military and commercial spacecraft and satellites. Its Global Spectrum Management team, based in Arlington, advocates for Boeing's spectrum interests in defense, aviation, satellite and telecommunications, including at the ITU. In February 2026 it moved its Defense, Space & Security unit headquarters back to St. Louis, keeping a Virginia presence.",
    "sources": [
     "https://finance.yahoo.com/sectors/technology/articles/where-boeings-headquarters-major-hubs-161700822.html",
-    "https://www.defenseone.com/business/2026/02/boeing-moves-its-defense-hq-back-st-louis/411521/"
+    "https://www.defenseone.com/business/2026/02/boeing-moves-its-defense-hq-back-st-louis/411521/",
+    "https://www.builtinboston.com/job/defense-spectrum-policy-lead/8896943",
+    "https://www.dice.com/jobs/detail/Regulatory-Engineer-Boeing-Company-Arlington-VA-22201/boebot/1b2f91a895ba63986c3bb50ad26c3fb4"
    ],
    "website": "https://www.boeing.com",
    "hub": [
@@ -30717,6 +30724,60 @@
     "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/2/6g-innovation-hub-to-advance-ai-native-networks",
     "https://lightreading.com/6g/t-mobile-we-ll-be-first-with-6g-and-no-to-spacex-mvno"
    ]
+  },
+  {
+   "id": "gdit",
+   "name": "General Dynamics Information Technology (GDIT)",
+   "short": "GDIT",
+   "category": "Defence & integrators",
+   "region": "Northern Virginia",
+   "description": "General Dynamics' IT and technology services business, headquartered in Falls Church. Runs a 5G and Advanced Wireless Emerge Lab at its headquarters campus to prototype and test 5G for federal and defense customers, with partners including Cisco, T-Mobile and Verizon. Formed a 5G and Edge Accelerator Coalition with AWS, Cisco, Dell Technologies, Splunk and T-Mobile. Its Office of the CTO scouts advanced wireless and 6G startups, and it works with SpectrEdge on drone-mounted private 5G.",
+   "address": "Falls Church, VA",
+   "lat": 38.8823,
+   "lng": -77.1711,
+   "precision": "City",
+   "sources": [
+    "https://www.gdit.com/capabilities/technology-solutions/5g-wireless/",
+    "https://www.gdit.com/about-gdit/emerging-technology/",
+    "https://gdit.com/perspectives/gdit-in-the-news/general-dynamics-it-forms-coalition-to-prove-5g-edge-computing-use-cases",
+    "https://www.gdit.com/careers/job/87fd87692/emerging-technology-solutions-architect/"
+   ],
+   "website": "https://www.gdit.com"
+  },
+  {
+   "id": "colin-whelan",
+   "name": "Colin Whelan",
+   "short": "Colin Whelan",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "President, Advanced Technology, Raytheon (RTX)",
+   "org": "rtx",
+   "description": "President of Advanced Technology at Raytheon, RTX's R&D incubator for radars, sensors and electronic warfare. In May 2026 his team won an Office of Naval Research contract for software-defined naval radar that shares crowded spectrum with commercial 5G. An engineer and physicist with more than 70 technical papers and ten patents.",
+   "address": "Arlington, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.rtx.com/en/raytheon/who-we-are/leadership/colin-whelan",
+    "https://www.rtx.com/news/news-center/2026/05/18/rtxs-raytheon-awarded-contract-to-further-develop-next-generation-software-defin"
+   ]
+  },
+  {
+   "id": "ishwar-parulkar",
+   "name": "Ishwar Parulkar",
+   "short": "Ishwar Parulkar",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Chief Technologist for Telecommunications, AWS",
+   "org": "aws",
+   "description": "Chief Technologist for Telecommunications at Amazon Web Services. Set out AWS's telecoms agenda in February 2026, covering cloud migration, agentic AI for autonomous networks and preparing operators for 6G. AWS is a convening member of the 6G Technology Leadership Coalition.",
+   "address": "Seattle, WA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://itbrief.co.uk/story/aws-sets-telco-agenda-with-cloud-agentic-ai-for-6g"
+   ]
   }
  ],
  "edges": [
@@ -33132,7 +33193,7 @@
    "from": "dan-rice",
    "to": "lockheed",
    "type": "Role",
-   "label": "VP Technology Initiatives; leads 5G.MIL",
+   "label": "Vice President, System Prototypes, Lockheed Martin (5G.MIL)",
    "source": "https://www.mwcbarcelona.com/agenda/speakers/14501-daniel-rice"
   },
   {
@@ -45928,7 +45989,7 @@
    "from": "dan-rice",
    "to": "sarah-hiza",
    "type": "Role",
-   "label": "Reports to",
+   "label": "Vice President, System Prototypes, Lockheed Martin (5G.MIL)",
    "source": "https://www.mwcbarcelona.com/agenda/speakers/14501-daniel-rice"
   },
   {
@@ -47806,6 +47867,83 @@
    "type": "Role",
    "label": "Leads T-Mobile's side as CTO",
    "source": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/2/6g-innovation-hub-to-advance-ai-native-networks"
+  },
+  {
+   "from": "colin-whelan",
+   "to": "rtx",
+   "type": "Role",
+   "label": "President, Advanced Technology, Raytheon (RTX)",
+   "source": "https://www.rtx.com/en/raytheon/who-we-are/leadership/colin-whelan"
+  },
+  {
+   "from": "ishwar-parulkar",
+   "to": "aws",
+   "type": "Role",
+   "label": "Chief Technologist for Telecommunications, AWS",
+   "source": "https://itbrief.co.uk/story/aws-sets-telco-agenda-with-cloud-agentic-ai-for-6g"
+  },
+  {
+   "from": "gdit",
+   "to": "general-dynamics",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Business unit of General Dynamics",
+   "source": "https://www.afcea.org/signal-media/contracting/gdit-and-cisco-partner-5g-lab-effort"
+  },
+  {
+   "from": "gdit",
+   "to": "aws",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "5G and Edge Accelerator Coalition",
+   "source": "https://gdit.com/perspectives/gdit-in-the-news/general-dynamics-it-forms-coalition-to-prove-5g-edge-computing-use-cases"
+  },
+  {
+   "from": "gdit",
+   "to": "cisco",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "5G Emerge Lab investor and 5G and Edge Accelerator Coalition",
+   "source": "https://www.afcea.org/signal-media/contracting/gdit-and-cisco-partner-5g-lab-effort"
+  },
+  {
+   "from": "gdit",
+   "to": "tmobile",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "5G and Edge Accelerator Coalition",
+   "source": "https://gdit.com/perspectives/gdit-in-the-news/general-dynamics-it-forms-coalition-to-prove-5g-edge-computing-use-cases"
+  },
+  {
+   "from": "gdit",
+   "to": "dell",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "5G and Edge Accelerator Coalition",
+   "source": "https://gdit.com/perspectives/gdit-in-the-news/general-dynamics-it-forms-coalition-to-prove-5g-edge-computing-use-cases"
+  },
+  {
+   "from": "rtx",
+   "to": "federated-wireless",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "DoW 5G-radar spectrum coexistence demonstration (2026)",
+   "source": "https://www.nasdaq.com/press-release/rtx-bbn-technologies-leads-multi-team-effort-demonstrate-secure-real-time-spectrum"
+  },
+  {
+   "from": "rtx",
+   "to": "ericsson-federal",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "DoW 5G-radar spectrum coexistence demonstration (2026)",
+   "source": "https://www.nasdaq.com/press-release/rtx-bbn-technologies-leads-multi-team-effort-demonstrate-secure-real-time-spectrum"
+  },
+  {
+   "from": "onr",
+   "to": "rtx",
+   "type": "Grant / Contract / Award",
+   "label": "Software-defined naval radar that shares spectrum with 5G (2026)",
+   "source": "https://www.rtx.com/news/news-center/2026/05/18/rtxs-raytheon-awarded-contract-to-further-develop-next-generation-software-defin"
+  },
+  {
+   "from": "northrop",
+   "to": "att",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "5G digital battle network R&D for DoD (2022)",
+   "source": "https://www.rcrwireless.com/?p=200550"
   }
  ]
 }
