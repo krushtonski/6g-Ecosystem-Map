@@ -4233,7 +4233,8 @@
    ],
    "chal": [
     "Solver"
-   ]
+   ],
+   "website": "https://rampartcommunications.com/"
   },
   {
    "short": "",
@@ -31516,6 +31517,128 @@
     "https://www.army.mil/article/286656/c5isr_center_enhances_5g_wireless_network_technology",
     "https://potomacofficersclub.com/speakers/michael-piesen/"
    ]
+  },
+  {
+   "id": "herrick-tech-labs",
+   "name": "Herrick Technology Laboratories (HTL)",
+   "short": "HTL",
+   "category": "Equipment & tech vendors",
+   "region": "Washington DC & Maryland",
+   "description": "Employee-owned company in Germantown that designs integrated hardware and software systems built around high-performance software-defined radios and multi-channel RF and microwave transceivers. Strong in SDR hardware, FPGA/DSP, tactical communications, signals intelligence and electronic warfare rather than commercial Open RAN.",
+   "address": "20201 Century Blvd, Suite 200, Germantown, MD 20874",
+   "lat": 39.1785,
+   "lng": -77.266,
+   "precision": "Street address",
+   "sources": [
+    "https://www.herricktechlabs.com/",
+    "https://www.herricktechlabs.com/about/our-people/"
+   ],
+   "website": "https://www.herricktechlabs.com/"
+  },
+  {
+   "id": "geon-technologies",
+   "name": "Geon Technologies",
+   "short": "Geon",
+   "category": "Equipment & tech vendors",
+   "region": "Washington DC & Maryland",
+   "description": "Columbia-based engineering and technology services company working on software-defined radio, digital signal processing, RF communications, FPGA and embedded systems, including waveform engineering and open-framework integration.",
+   "address": "7075 Samuel Morse Dr, Suite 240, Columbia, MD 21046",
+   "lat": 39.189,
+   "lng": -76.816,
+   "precision": "Street address",
+   "sources": [
+    "https://geontech.com/contact/"
+   ],
+   "website": "https://geontech.com/"
+  },
+  {
+   "id": "drt",
+   "name": "Digital Receiver Technology (DRT)",
+   "short": "DRT",
+   "category": "Equipment & tech vendors",
+   "region": "Washington DC & Maryland",
+   "description": "Germantown company, now a Thales business, that designs and builds software-defined radio systems and DSP-based receivers for signal monitoring, analysis, identification, direction finding and geolocation. Defense and intelligence focused.",
+   "address": "12409 Milestone Center Dr, Germantown, MD 20876",
+   "lat": 39.183,
+   "lng": -77.251,
+   "precision": "Street address",
+   "sources": [
+    "https://www.drti.com/",
+    "https://www.thalesdsi.com/drt/"
+   ],
+   "website": "https://www.drti.com/"
+  },
+  {
+   "id": "rincon-research",
+   "name": "Rincon Research Corporation (Chantilly office)",
+   "short": "Rincon Research",
+   "category": "Equipment & tech vendors",
+   "region": "Northern Virginia",
+   "description": "Employee-owned digital signal processing company for the US defense and intelligence communities, headquartered in Tucson, Arizona, with a Chantilly office. Builds and fields signal collection and analysis, geolocation, DSP and high-performance computing systems. Its Chantilly office was recruiting a Chief Technology Officer in 2026.",
+   "address": "14401 Penrose Place, Suite 300, Chantilly, VA 20151",
+   "lat": 38.889,
+   "lng": -77.443,
+   "precision": "Street address",
+   "sources": [
+    "https://rincon.com/about.html",
+    "https://rincon.com/contact.html",
+    "https://builtin.com/company/rincon-research-corporation"
+   ],
+   "website": "https://www.rincon.com/"
+  },
+  {
+   "id": "shared-spectrum",
+   "name": "Shared Spectrum Company (SSC)",
+   "short": "Shared Spectrum",
+   "category": "Equipment & tech vendors",
+   "region": "Northern Virginia",
+   "description": "Vienna-based company founded in 2000 to build the first dynamic spectrum access radios. Develops spectrum sensing, cognitive radio and dynamic spectrum access for resilient networking in contested spectrum, and has run 5G dynamic spectrum sharing projects with Air Force radars at Hill AFB. Industry sponsor of George Mason's Wireless Cyber Center.",
+   "address": "1593 Spring Hill Rd, Suite 700, Vienna, VA 22182",
+   "lat": 38.9245,
+   "lng": -77.238,
+   "precision": "Street address",
+   "sources": [
+    "https://www.sharedspectrum.com/?p=1167",
+    "https://www.sharedspectrum.com/?p=1931",
+    "https://www.sharedspectrum.com/wp-content/uploads/2022/09/SSC-5G-DSS-ENSURED-Phase-II-Press-Release-v1.pdf",
+    "https://www.cbinsights.com/company/shared-spectrum-co",
+    "https://cec.gmu.edu/wireless-cyber-center"
+   ],
+   "website": "https://www.sharedspectrum.com/"
+  },
+  {
+   "id": "tecore",
+   "name": "Tecore Networks",
+   "short": "Tecore",
+   "category": "Equipment & tech vendors",
+   "region": "Washington DC & Maryland",
+   "description": "Hanover-based supplier of cellular network infrastructure across 2G to 5G, including private networks, tactical cellular systems, core networks and network-in-a-box. Describes multi-RAT and Cloud RAN capabilities.",
+   "address": "7030 Hi Tech Dr, Hanover, MD 21076",
+   "lat": 39.16,
+   "lng": -76.723,
+   "precision": "Street address",
+   "sources": [
+    "https://tecore.com/contact-us/"
+   ],
+   "website": "https://tecore.com/"
+  },
+  {
+   "id": "klas-government",
+   "name": "Klas Government",
+   "short": "Klas",
+   "category": "Defence & integrators",
+   "region": "Northern Virginia",
+   "description": "Builds rugged, low size, weight and power deployable communications and edge computing for US government and military users, including tactical cellular, with offices in Herndon and Tampa and a corporate presence in Washington, DC. Selected for USSOCOM's TACLAN program in 2025; opened an integration facility at Aberdeen Proving Ground in 2024.",
+   "address": "450 Springpark Place, Suite 1200, Herndon, VA 20170",
+   "lat": 38.958,
+   "lng": -77.4,
+   "precision": "Street address",
+   "sources": [
+    "https://www.mwrf.com/21178921",
+    "https://www.finanznachrichten.de/nachrichten-2025-04/65199517-klas-government-klas-selected-to-support-taclan-next-generation-family-of-systems-for-ussocom-004.htm",
+    "https://www.executivegov.com/articles/klas-government-opens-42000-square-foot-facility-at-aberdeen-proving-ground-to-support-army-programs-wade-johnston-quoted"
+   ],
+   "website": "https://www.klasgov.com/"
   }
  ],
  "edges": [
@@ -49018,6 +49141,13 @@
    "type": "Membership",
    "label": "Army DEVCOM research center",
    "source": "https://www.army.mil/article/286656/c5isr_center_enhances_5g_wireless_network_technology"
+  },
+  {
+   "from": "shared-spectrum",
+   "to": "gmu-wireless-cyber-center",
+   "type": "Funding",
+   "label": "Industry sponsor",
+   "source": "https://cec.gmu.edu/wireless-cyber-center"
   }
  ]
 }
