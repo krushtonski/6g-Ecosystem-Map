@@ -2455,14 +2455,17 @@
    "short": "",
    "category": "Person",
    "region": "Washington DC & Maryland",
-   "description": "Speaker at the Brooklyn 6G Summit 2026. Nov 4: Panel: ISAC and AI in 6G (moderator).",
-   "role": "NIST Fellow, NIST",
+   "description": "NIST Fellow in the Communications Technology Laboratory headquarters at NIST's Gaithersburg campus. Co-author of CTL's 6G Communications Roadmap (June 2026). Works on future wireless modeling, channel measurement and integrated sensing and communications (ISAC). Moderated the ISAC and AI in 6G panel at the Brooklyn 6G Summit 2026. Received a 2024 Presidential Rank Award.",
+   "role": "NIST Fellow, Communications Technology Laboratory HQ, NIST",
    "org": "nist",
    "address": "",
    "lat": null,
    "lng": null,
    "precision": "",
    "sources": [
+    "https://www.nist.gov/node/1872026",
+    "https://www.nist.gov/publications/search?page=8",
+    "https://www.nist.gov/ctl/ctl-roadmaps/ctl-6g-communications-roadmap",
     "https://b6gs.com/agenda"
    ]
   },
@@ -27744,14 +27747,16 @@
    "short": "",
    "category": "Person",
    "region": "Washington DC & Maryland",
-   "description": "Lead author of NIST CTL's 6G Communications Roadmap (June 2026).",
-   "role": "NIST Communications Technology Laboratory; lead author, CTL 6G Communications Roadmap",
+   "description": "Chief of the Wireless Networks Division in NIST's Communications Technology Laboratory, based at the Gaithersburg campus. Lead author of CTL's 6G Communications Roadmap (June 2026). The division's work spans NextG (5G and beyond), Open RAN, spectrum sharing and public safety communications, and it leads the NextG Channel Model Alliance. At NIST since 2001; has contributed to IEEE, IETF and 3GPP standards.",
+   "role": "Chief, Wireless Networks Division, Communications Technology Laboratory, NIST",
    "org": "nist",
    "address": "",
    "lat": null,
    "lng": null,
    "precision": "",
    "sources": [
+    "https://www.nist.gov/people/richard-rouil",
+    "https://www.nist.gov/communications-technology-laboratory/wireless-networks-division",
     "https://www.nist.gov/node/1915631",
     "https://www.nist.gov/ctl/ctl-roadmaps/ctl-6g-communications-roadmap"
    ],
@@ -31972,8 +31977,8 @@
    "from": "nada-golmie",
    "to": "nist",
    "type": "Role",
-   "label": "NIST Fellow",
-   "source": "https://b6gs.com/agenda"
+   "label": "NIST Fellow, CTL HQ",
+   "source": "https://www.nist.gov/node/1872026"
   },
   {
    "from": "harish-viswanathan",
@@ -45965,8 +45970,8 @@
    "from": "richard-rouil-42a2",
    "to": "nist",
    "type": "Role",
-   "label": "NIST Communications Technology Laboratory; lead author, CTL 6G Communications Roadmap",
-   "source": "https://www.nist.gov/node/1915631"
+   "label": "Chief, Wireless Networks Division",
+   "source": "https://www.nist.gov/people/richard-rouil"
   },
   {
    "from": "steven-anlage-42a2",
