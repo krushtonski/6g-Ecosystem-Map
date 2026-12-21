@@ -16447,13 +16447,15 @@
    "region": "Northern Virginia",
    "role": null,
    "org": null,
-   "address": "Northern Virginia",
-   "lat": null,
-   "lng": null,
-   "precision": null,
-   "description": "Mid-Atlantic early-stage investor. Investor in DeepSig's Series A (2020).",
+   "address": "1577 Spring Hill Rd, Suite 405, Vienna, VA 22182",
+   "lat": 38.9257,
+   "lng": -77.2366,
+   "precision": "Street address",
+   "description": "Vienna, Virginia venture firm founded in 2010, backing early-stage cybersecurity and enterprise technology companies across Virginia, Maryland, DC and North Carolina. Investor in DeepSig's Series A (2020).",
    "sources": [
-    "https://vcnewsdaily.com/deepsig/venture-capital-funding/vdqddrdccl"
+    "https://vcnewsdaily.com/deepsig/venture-capital-funding/vdqddrdccl",
+    "https://www.cbinsights.com/investor/blu-venture-investors",
+    "https://pitchbook.com/profiles/investor/53601-22"
    ],
    "hub": [
     "Funder or investor"
@@ -21697,10 +21699,10 @@
    "region": "Northern Virginia",
    "role": "Founding and Managing Partner",
    "org": "blu-venture",
-   "address": "",
+   "address": "1577 Spring Hill Rd, Suite 405, Vienna, VA 22182",
    "lat": null,
    "lng": null,
-   "precision": null,
+   "precision": "Street address",
    "description": "Founding and Managing Partner of Blu Ventures (Blu Venture Investors), an early-stage investor focused on cybersecurity.",
    "sources": [
     "https://f4.fund/firms/blu-venture-investors",
@@ -27062,10 +27064,12 @@
    "lat": 38.9625,
    "lng": -77.086,
    "precision": "City",
-   "description": "Global multi-stage venture capital firm founded in 1977 in Chevy Chase, Maryland. Invests from seed to growth stage across technology and healthcare. An early backer of networking pioneer 3Com.",
+   "description": "Global multi-stage venture capital firm founded in 1977 in Chevy Chase, Maryland, now headquartered in Menlo Park, California. Invests from seed to growth stage across technology and healthcare. An early backer of networking pioneer 3Com, and co-led a $50 million round in Fabric8Labs, which makes components for RF wireless communications.",
    "sources": [
     "https://grokipedia.com/page/New_Enterprise_Associates",
-    "https://www.wikipedia.com/wiki/Dick_Kramlich"
+    "https://www.wikipedia.com/wiki/Dick_Kramlich",
+    "https://www.foley.com/news/2025/11/foley-represents-nea-as-a-lead-investor-in-50m-funding-round-for-fabric8labs/",
+    "https://www.cbinsights.com/investor/new-enterprise-associates"
    ],
    "hub": [
     "Funder or investor"
@@ -33138,6 +33142,405 @@
    "sources": [
     "https://bidbanana.thebidlab.com/bid/0PUpSXj2StW0XsNf5lFx",
     "https://www.onr.navy.mil/organization/departments/code-31/division-311/communications-and-networking"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "lavrock",
+   "name": "Lavrock Ventures",
+   "short": "Lavrock",
+   "category": "Government & funders",
+   "region": "Northern Virginia",
+   "description": "Northern Virginia venture firm founded in 2015, investing at seed and Series A in enterprise software, data, cyber, deep tech and national security. Led by managing partners Steve Smoot and Daniel Hanks; former CIA digital innovation chief Juliane Gallina joined in late 2025. Led the Series A of Expeto Wireless, a cellular IoT network platform.",
+   "address": "1765 Greensboro Station Pl, Suite 900, McLean, VA 22102",
+   "lat": 38.9213,
+   "lng": -77.2347,
+   "precision": "Street address",
+   "sources": [
+    "https://www.cbinsights.com/investor/lavrock-ventures",
+    "https://www.deep-tech-week.com/organizations/lavrock-ventures",
+    "https://www.privateequityinternational.com/institution-profiles/lavrock-ventures.html"
+   ],
+   "hub": [
+    "Funder or investor"
+   ],
+   "chal": [],
+   "website": "https://www.lavrockvc.com"
+  },
+  {
+   "id": "veteran-ventures",
+   "name": "Veteran Ventures Capital (VVC)",
+   "short": "Veteran Ventures",
+   "category": "Government & funders",
+   "region": "Northern Virginia",
+   "description": "Veteran-owned early-stage fund backing veteran-led companies building dual-use national security technology. Moved its headquarters from Knoxville to Tysons in 2024, received $10 million from VIPC, and closed its second fund at $60 million, 20% above target.",
+   "address": "Tysons, VA",
+   "lat": 38.9189,
+   "lng": -77.2296,
+   "precision": "City",
+   "sources": [
+    "https://Prnewswire.com/news-releases/veteran-ventures-capital-reinforces-commitment-to-defense-tech-innovation-and-entrepreneurship-with-headquarters-relocation-to-tysons-virginia-302109487.html",
+    "https://prnewswire.com/news-releases/veteran-ventures-capital-announces-10-million-investment-from-virginia-innovation-partnership-corporation-302153391.html",
+    "https://dealroom.co/news/113003-veteran-ventures-capital-closes-60m-fund-to-back-veteran-led-defense-sta/"
+   ],
+   "hub": [
+    "Funder or investor"
+   ],
+   "chal": []
+  },
+  {
+   "id": "paladin",
+   "name": "Paladin Capital Group",
+   "short": "Paladin",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "description": "Washington, DC multi-stage investor in cyber, AI and advanced technology, founded in 2001 by Michael Steed and Mark Maloney, focused on dual-use commercial and government markets and digital infrastructure resilience. In 2026 it named former National Cyber Director Chris Inglis and retired Gen. Mike Minihan as managing directors.",
+   "address": "2000 K St NW, Suite 500, Washington, DC 20006",
+   "lat": 38.9026,
+   "lng": -77.0446,
+   "precision": "Street address",
+   "sources": [
+    "https://www.paladincapgroup.com/?p=61",
+    "https://www.paladincapgroup.com/?p=257",
+    "https://www.paladincapgroup.com/?p=241"
+   ],
+   "hub": [
+    "Funder or investor"
+   ],
+   "chal": [],
+   "website": "https://www.paladincapgroup.com"
+  },
+  {
+   "id": "dcvc",
+   "name": "DCVC",
+   "short": "DCVC",
+   "category": "Government & funders",
+   "region": "Rest of US & global",
+   "description": "Deep tech venture firm (formerly Data Collective) based in the San Francisco Bay Area, led by co-founders Matt Ocko and Zachary Bogue. Backs space and national security companies including Rocket Lab, Planet and Capella Space, and publishes an annual Deep Tech Opportunities Report.",
+   "address": "Palo Alto, CA",
+   "lat": 37.4419,
+   "lng": -122.143,
+   "precision": "City",
+   "sources": [
+    "https://siliconvalleyinvestclub.com/zh-TW/investors/dcvc/",
+    "https://fortune.com/2019/09/18/venture-capital-firm-dcvc-raises-new-fund/",
+    "https://www.dcvc.com/news-insights/dcvc-publishes-the-2026-deep-tech-opportunities-report-back-to-fundamentals-in-an-age-of-exponential-change"
+   ],
+   "hub": [
+    "Funder or investor"
+   ],
+   "chal": [],
+   "website": "https://www.dcvc.com"
+  },
+  {
+   "id": "bloc-ventures",
+   "name": "Bloc Ventures",
+   "short": "Bloc",
+   "category": "Government & funders",
+   "region": "Rest of US & global",
+   "description": "London deep tech investor founded in 2013 by former Arm and Vodafone leaders, backing seed to Series A companies in wireless connectivity, semiconductors, edge computing and security. Portfolio includes AccelerComm (5G non-terrestrial network baseband) and Pharrowtech (high-capacity wireless links).",
+   "address": "London, UK",
+   "lat": 51.5074,
+   "lng": -0.1278,
+   "precision": "City",
+   "sources": [
+    "https://iuk-business-connect.org.uk/?p=49259",
+    "https://altss.com/profile/bloc-ventures",
+    "https://www.cbinsights.com/investor/bloc-ventures"
+   ],
+   "hub": [
+    "Funder or investor"
+   ],
+   "chal": [],
+   "website": "https://blocventures.com"
+  },
+  {
+   "id": "iq-capital",
+   "name": "IQ Capital",
+   "short": "IQ Capital",
+   "category": "Government & funders",
+   "region": "Rest of US & global",
+   "description": "London and Cambridge deep tech venture firm founded in 2005, with more than $1 billion under management. Its Fund V, backed by a £50 million British Business Bank commitment, targets AI, computing and semiconductors, and security and resilience. An investor in AccelerComm, whose 5G NTN technology Lockheed Martin uses.",
+   "address": "Cambridge, UK",
+   "lat": 52.2053,
+   "lng": 0.1218,
+   "precision": "City",
+   "sources": [
+    "https://www.british-business-bank.co.uk/news-and-events/news/british-business-bank-makes-ps50-million-cornerstone-commitment-iq-capital-fund-v-back-deeptech",
+    "https://techcrunch.com/?p=2552687",
+    "https://www.cbinsights.com/investor/iq-capital-partners"
+   ],
+   "hub": [
+    "Funder or investor"
+   ],
+   "chal": [],
+   "website": "https://www.iqcapital.vc"
+  },
+  {
+   "id": "accelercomm",
+   "name": "AccelerComm",
+   "short": "AccelerComm",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "description": "UK company making 5G physical layer and baseband IP for terrestrial and satellite networks. Lockheed Martin uses its technology in an advanced regenerative 5G NR non-terrestrial network base station. Backed by IP Group, IQ Capital and Bloc Ventures.",
+   "address": "United Kingdom",
+   "lat": 52.5,
+   "lng": -1.5,
+   "precision": "City",
+   "sources": [
+    "https://www.cbinsights.com/investor/iq-capital-partners",
+    "https://www.cbinsights.com/investor/bloc-ventures"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "steve-smoot",
+   "name": "Steve Smoot",
+   "short": "Steve Smoot",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Managing Partner & Co-Founder",
+   "org": "lavrock",
+   "address": "1765 Greensboro Station Pl, Suite 900, McLean, VA 22102",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "description": "Co-founder and managing partner of Lavrock Ventures; previously a vice president at Blu Venture Investors.",
+   "sources": [
+    "https://www.deep-tech-week.com/organizations/lavrock-ventures",
+    "https://www.crunchbase.com/organization/lavrock-ventures"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "daniel-hanks",
+   "name": "Daniel Hanks",
+   "short": "Daniel Hanks",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Managing Partner & Co-Founder",
+   "org": "lavrock",
+   "address": "1765 Greensboro Station Pl, Suite 900, McLean, VA 22102",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "description": "Co-founder and managing partner of Lavrock Ventures; previously co-founder and CEO of SnapDash.",
+   "sources": [
+    "https://www.deep-tech-week.com/organizations/lavrock-ventures",
+    "https://www.crunchbase.com/organization/lavrock-ventures"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "juliane-gallina",
+   "name": "Juliane Gallina",
+   "short": "Juliane Gallina",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Lavrock Ventures (joined Dec 2025)",
+   "org": "lavrock",
+   "address": "1765 Greensboro Station Pl, Suite 900, McLean, VA 22102",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "description": "Joined Lavrock Ventures in December 2025 after serving as the CIA's deputy director for digital innovation, and earlier as its chief information officer.",
+   "sources": [
+    "https://www.cbinsights.com/investor/lavrock-ventures"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "derren-burrell",
+   "name": "Derren Burrell",
+   "short": "Derren Burrell",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Founder & Managing Partner",
+   "org": "veteran-ventures",
+   "address": "Tysons, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Founder and managing partner of Veteran Ventures Capital; led its move to Tysons and its second fund raise.",
+   "sources": [
+    "https://Prnewswire.com/news-releases/veteran-ventures-capital-reinforces-commitment-to-defense-tech-innovation-and-entrepreneurship-with-headquarters-relocation-to-tysons-virginia-302109487.html"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "josh-weed",
+   "name": "Josh Weed",
+   "short": "Josh Weed",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "General Partner",
+   "org": "veteran-ventures",
+   "address": "Tysons, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Virginia-based general partner at Veteran Ventures Capital.",
+   "sources": [
+    "https://Prnewswire.com/news-releases/veteran-ventures-capital-reinforces-commitment-to-defense-tech-innovation-and-entrepreneurship-with-headquarters-relocation-to-tysons-virginia-302109487.html"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "michael-steed",
+   "name": "Michael Steed",
+   "short": "Michael Steed",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "Founder & Managing Partner",
+   "org": "paladin",
+   "address": "2000 K St NW, Suite 500, Washington, DC 20006",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "description": "Founder and managing partner of Paladin Capital Group, which he co-founded in 2001 with Mark Maloney.",
+   "sources": [
+    "https://www.paladincapgroup.com/?p=61"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "chris-inglis",
+   "name": "Chris Inglis",
+   "short": "Chris Inglis",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "Managing Director",
+   "org": "paladin",
+   "address": "2000 K St NW, Suite 500, Washington, DC 20006",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "description": "Managing director at Paladin Capital Group from 2026. Former first US National Cyber Director and former Deputy Director of the NSA (2006-2014).",
+   "sources": [
+    "https://www.paladincapgroup.com/?p=11477"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "matt-ocko",
+   "name": "Matt Ocko",
+   "short": "Matt Ocko",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Co-Founder & Managing Partner",
+   "org": "dcvc",
+   "address": "Palo Alto, CA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Co-founder and managing partner of DCVC; led DCVC's presence at the 2026 Hill & Valley Forum on deep tech for national defense.",
+   "sources": [
+    "https://siliconvalleyinvestclub.com/zh-TW/investors/dcvc/",
+    "https://www.dcvc.com/news-insights/dcvc-2026-q1-update/"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "zachary-bogue",
+   "name": "Zachary Bogue",
+   "short": "Zachary Bogue",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Co-Founder & Managing Partner",
+   "org": "dcvc",
+   "address": "Palo Alto, CA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Co-founder and managing partner of DCVC; sits on the board of Planet.",
+   "sources": [
+    "https://siliconvalleyinvestclub.com/zh-TW/investors/dcvc/"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "tony-florence",
+   "name": "Tony Florence",
+   "short": "Tony Florence",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "Co-CEO",
+   "org": "nea",
+   "address": "Chevy Chase, MD",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Co-CEO of New Enterprise Associates.",
+   "sources": [
+    "https://www.nea.com/news/press-releases/nea-names-philip-chopin-managing-director-head-of-europe-and-promotes-two-investors"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "david-leftley",
+   "name": "David Leftley",
+   "short": "David Leftley",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Co-Founder & Managing Partner",
+   "org": "bloc-ventures",
+   "address": "London, UK",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Co-founder and managing partner of Bloc Ventures.",
+   "sources": [
+    "https://www.crunchbase.com/organization/bloc-ventures"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "kerry-baldwin",
+   "name": "Kerry Baldwin",
+   "short": "Kerry Baldwin",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Co-Founder & Managing Partner",
+   "org": "iq-capital",
+   "address": "Cambridge, UK",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Co-founder and managing partner of IQ Capital; has invested in deep tech since 1998, specializing in commercializing university spinouts.",
+   "sources": [
+    "https://www.uktech.news/funding/vc-funding/iq-capital-fund-20230605"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "max-bautin",
+   "name": "Max Bautin",
+   "short": "Max Bautin",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Co-Founder & Managing Partner",
+   "org": "iq-capital",
+   "address": "Cambridge, UK",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Co-founder and managing partner of IQ Capital.",
+   "sources": [
+    "https://www.uktech.news/funding/vc-funding/iq-capital-fund-20230605"
    ],
    "hub": [],
    "chal": []
@@ -51098,6 +51501,125 @@
    "type": "Membership",
    "label": "Joined to accelerate pre-standard 6G validation (Sept 2026)",
    "source": "https://www.keysight.com/in/en/about/newsroom/news-releases.html"
+  },
+  {
+   "from": "steve-smoot",
+   "to": "lavrock",
+   "type": "Role",
+   "label": "Managing Partner & Co-Founder, Lavrock",
+   "source": "https://www.deep-tech-week.com/organizations/lavrock-ventures"
+  },
+  {
+   "from": "daniel-hanks",
+   "to": "lavrock",
+   "type": "Role",
+   "label": "Managing Partner & Co-Founder, Lavrock",
+   "source": "https://www.deep-tech-week.com/organizations/lavrock-ventures"
+  },
+  {
+   "from": "juliane-gallina",
+   "to": "lavrock",
+   "type": "Role",
+   "label": "Lavrock Ventures (joined Dec 2025), Lavrock",
+   "source": "https://www.cbinsights.com/investor/lavrock-ventures"
+  },
+  {
+   "from": "derren-burrell",
+   "to": "veteran-ventures",
+   "type": "Role",
+   "label": "Founder & Managing Partner, Veteran Ventures",
+   "source": "https://Prnewswire.com/news-releases/veteran-ventures-capital-reinforces-commitment-to-defense-tech-innovation-and-entrepreneurship-with-headquarters-relocation-to-tysons-virginia-302109487.html"
+  },
+  {
+   "from": "josh-weed",
+   "to": "veteran-ventures",
+   "type": "Role",
+   "label": "General Partner, Veteran Ventures",
+   "source": "https://Prnewswire.com/news-releases/veteran-ventures-capital-reinforces-commitment-to-defense-tech-innovation-and-entrepreneurship-with-headquarters-relocation-to-tysons-virginia-302109487.html"
+  },
+  {
+   "from": "michael-steed",
+   "to": "paladin",
+   "type": "Role",
+   "label": "Founder & Managing Partner, Paladin",
+   "source": "https://www.paladincapgroup.com/?p=61"
+  },
+  {
+   "from": "chris-inglis",
+   "to": "paladin",
+   "type": "Role",
+   "label": "Managing Director, Paladin",
+   "source": "https://www.paladincapgroup.com/?p=11477"
+  },
+  {
+   "from": "matt-ocko",
+   "to": "dcvc",
+   "type": "Role",
+   "label": "Co-Founder & Managing Partner, DCVC",
+   "source": "https://siliconvalleyinvestclub.com/zh-TW/investors/dcvc/"
+  },
+  {
+   "from": "zachary-bogue",
+   "to": "dcvc",
+   "type": "Role",
+   "label": "Co-Founder & Managing Partner, DCVC",
+   "source": "https://siliconvalleyinvestclub.com/zh-TW/investors/dcvc/"
+  },
+  {
+   "from": "tony-florence",
+   "to": "nea",
+   "type": "Role",
+   "label": "Co-CEO, NEA",
+   "source": "https://www.nea.com/news/press-releases/nea-names-philip-chopin-managing-director-head-of-europe-and-promotes-two-investors"
+  },
+  {
+   "from": "david-leftley",
+   "to": "bloc-ventures",
+   "type": "Role",
+   "label": "Co-Founder & Managing Partner, Bloc",
+   "source": "https://www.crunchbase.com/organization/bloc-ventures"
+  },
+  {
+   "from": "kerry-baldwin",
+   "to": "iq-capital",
+   "type": "Role",
+   "label": "Co-Founder & Managing Partner, IQ Capital",
+   "source": "https://www.uktech.news/funding/vc-funding/iq-capital-fund-20230605"
+  },
+  {
+   "from": "max-bautin",
+   "to": "iq-capital",
+   "type": "Role",
+   "label": "Co-Founder & Managing Partner, IQ Capital",
+   "source": "https://www.uktech.news/funding/vc-funding/iq-capital-fund-20230605"
+  },
+  {
+   "from": "vipc",
+   "to": "veteran-ventures",
+   "type": "Funding",
+   "label": "$10M investment anchoring VVC Veterans Fund II (May 2024)",
+   "source": "https://prnewswire.com/news-releases/veteran-ventures-capital-announces-10-million-investment-from-virginia-innovation-partnership-corporation-302153391.html"
+  },
+  {
+   "from": "iq-capital",
+   "to": "accelercomm",
+   "type": "Funding",
+   "label": "Investor",
+   "source": "https://www.cbinsights.com/investor/iq-capital-partners"
+  },
+  {
+   "from": "bloc-ventures",
+   "to": "accelercomm",
+   "type": "Funding",
+   "label": "Investor; joined Series B-II (June 2025)",
+   "source": "https://www.cbinsights.com/investor/bloc-ventures"
+  },
+  {
+   "from": "lockheed",
+   "to": "accelercomm",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "AccelerComm technology used in Lockheed's regenerative 5G NR NTN base station",
+   "source": "https://www.cbinsights.com/investor/iq-capital-partners"
   }
  ]
 }
