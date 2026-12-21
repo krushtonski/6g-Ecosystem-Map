@@ -27811,14 +27811,17 @@
    "short": "",
    "category": "Person",
    "region": "Washington DC & Maryland",
-   "description": "Leads IEEE's 5G/6G community work and has run IEEE workshops on 5G for tactical and first-responder networks.",
-   "role": "Founding Co-Chair, IEEE Future Networks; 5G chief strategist, Johns Hopkins APL",
+   "description": "Chief 5G Strategist at the Johns Hopkins Applied Physics Laboratory and director of the Doctor of Engineering program at Johns Hopkins University. Founding co-chair of IEEE Future Networks and the IEEE 5G/6G Innovation Testbed, and chair of IEEE's Open RAN industry connection. Chief Information Officer of the IEEE Communications Society. IEEE Fellow with 31 patents.",
+   "role": "Chief 5G Strategist and Senior Scientist, Johns Hopkins APL; Founding Co-Chair, IEEE Future Networks",
    "org": "johns-hopkins-applied-physics-laboratory-42a2",
    "address": "",
    "lat": null,
    "lng": null,
    "precision": "",
    "sources": [
+    "https://www.comsoc.org/about/board-governors/2026/ashutosh-dutta",
+    "https://isi.jhu.edu/people/ashutosh-dutta",
+    "https://www.mwcbarcelona.com/agenda/speakers/10729-ashutosh-dutta",
     "https://events.vtools.ieee.org/m/572160",
     "https://www.jhuapl.edu/news/news-releases/211210-jhu-apl-cohosting-fourth-ieee-5g-workshop-tactical-first-responder-networks"
    ],
@@ -31216,6 +31219,302 @@
    "precision": "City",
    "sources": [
     "https://tiaonline.org/press-release/tia-welcomes-5-new-board-members/"
+   ]
+  },
+  {
+   "id": "howard",
+   "name": "Howard University",
+   "short": "Howard",
+   "category": "Academic & research",
+   "region": "Washington DC & Maryland",
+   "description": "Washington, DC research university (Carnegie R1) and home of the Research Institute for Tactical Autonomy, the first Air Force-funded UARC. Imtiaz Ahmed's group works on 5G and beyond-5G cellular systems, AI-assisted physical-layer design and RIS-assisted networks.",
+   "address": "2400 Sixth St NW, Washington, DC 20059",
+   "lat": 38.9227,
+   "lng": -77.0194,
+   "precision": "Campus",
+   "sources": [
+    "https://profiles.howard.edu/imtiaz-ahmed",
+    "https://thedig.howard.edu/all-stories/building-uarc-howard-university-leads-research-institute-tactical-autonomy-rita",
+    "https://thedig.howard.edu/all-stories/howard-university-honors-faculty-inaugural-research-and-leadership-awards"
+   ],
+   "website": "https://howard.edu"
+  },
+  {
+   "id": "howard-rita",
+   "name": "Research Institute for Tactical Autonomy (RITA), Howard University",
+   "short": "RITA",
+   "category": "Academic & research",
+   "region": "Washington DC & Maryland",
+   "description": "Howard University's University Affiliated Research Center (UARC) for tactical autonomy, the first UARC funded by the US Air Force and one of 15 nationally. Works on AI, human-machine teaming and multi-domain situational awareness with universities, government and industry. Executive Director Sonya T. Smith.",
+   "address": "1328 Florida Ave NW, Washington, DC 20009",
+   "lat": 38.92,
+   "lng": -77.03,
+   "precision": "Street address",
+   "sources": [
+    "https://rita.howard.edu/",
+    "https://thedig.howard.edu/all-stories/building-uarc-howard-university-leads-research-institute-tactical-autonomy-rita",
+    "https://rita.howard.edu/dr-sonya-t-smith-recognized-with-prestigious-aaas-fellowship/"
+   ],
+   "website": "https://rita.howard.edu"
+  },
+  {
+   "id": "gwu",
+   "name": "George Washington University (GW)",
+   "short": "GWU",
+   "category": "Academic & research",
+   "region": "Washington DC & Maryland",
+   "description": "Washington, DC research university. Its Electrical and Computer Engineering department works on communication networks, including Suresh Subramaniam's research on network slicing for beyond-5G and 6G, Open RAN and optical networking.",
+   "address": "800 22nd St NW, Washington, DC 20052",
+   "lat": 38.8997,
+   "lng": -77.0486,
+   "precision": "Campus",
+   "sources": [
+    "https://engineering.gwu.edu/electrical-computer-engineering",
+    "https://web.seas.gwu.edu/suresh/2022/10/31/dr-subramaniam-receives-juno3-nsf-grant/"
+   ],
+   "website": "https://www.gwu.edu"
+  },
+  {
+   "id": "nswc-dahlgren",
+   "name": "Naval Surface Warfare Center Dahlgren Division (NSWCDD)",
+   "short": "NSWC Dahlgren",
+   "category": "Government & funders",
+   "region": "Rest of US & global",
+   "description": "Navy warfare center in Dahlgren, Virginia. Its Electromagnetic and Sensor Systems Department includes an Electronic Warfare and Spectrum Operations Division, which sought industry engineering support in 2026. Hosted a Cyber Resiliency and Measurement Innovation Challenge won by a George Mason team, and is named by George Mason as a research partner.",
+   "address": "6149 Welsh Rd, Dahlgren, VA 22448",
+   "lat": 38.3326,
+   "lng": -77.0367,
+   "precision": "Street address",
+   "sources": [
+    "https://www.navsea.navy.mil/Home/Warfare-Centers/NSWC-Dahlgren/",
+    "https://samsearch.co/gov-explore/federal/electronic-warfare-and-spectrum-operations-ewso/N0017827R0004",
+    "https://www.navsea.navy.mil/Media/News/Tag/47488/cyber/",
+    "https://www.gmu.edu/news/2025-09/george-mason-faculty-drive-national-momentum-defense-and-security-research"
+   ],
+   "website": "https://www.navsea.navy.mil/Home/Warfare-Centers/NSWC-Dahlgren/"
+  },
+  {
+   "id": "disa",
+   "name": "Defense Information Systems Agency (DISA)",
+   "short": "DISA",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "description": "The Defense Department's combat support agency for IT and communications, headquartered at Fort Meade. Its Thunderdome zero trust architecture met all 152 DoD zero trust activities in testing, and it plans Mission Network-as-a-Service on a zero trust baseline. Director Lt. Gen. Paul T. Stanton; Deputy Director Chris Barnhurst.",
+   "address": "Fort George G. Meade, MD",
+   "lat": 39.1086,
+   "lng": -76.7432,
+   "precision": "Campus",
+   "sources": [
+    "https://disa.mil/NewsandEvents/2025/0509-Partnerships-power-progress",
+    "https://defensescoop.com/?p=123770",
+    "https://defensescoop.com/2026/11/23/ai-cyber-warfare-zero-trust-lt-gen-stanton/",
+    "https://www.armed-services.senate.gov/download/testimony/03/23/2026/stanton-testimony"
+   ],
+   "website": "https://disa.mil"
+  },
+  {
+   "id": "c5isr-center",
+   "name": "DEVCOM C5ISR Center",
+   "short": "C5ISR Center",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "description": "The Army's applied research and advanced technology development center for command, control, communications, computers, cyber, intelligence, surveillance and reconnaissance, at Aberdeen Proving Ground. Has adapted commercial 5G for tactical use since 2020, fielding it with the 25th Infantry Division in 2026, and tests radios for electronic warfare resilience.",
+   "address": "Aberdeen Proving Ground, MD",
+   "lat": 39.4664,
+   "lng": -76.1306,
+   "precision": "Campus",
+   "sources": [
+    "https://www.army.mil/article/292356",
+    "https://www.army.mil/article/286656/c5isr_center_enhances_5g_wireless_network_technology",
+    "https://www.army.mil/article/293742/radio_rodeo_leverages_c5isr_center_expertise_facilities_to_improve_ngc2_tech"
+   ],
+   "website": "https://c5isrcenter.devcom.army.mil"
+  },
+  {
+   "id": "imtiaz-ahmed",
+   "name": "Imtiaz Ahmed",
+   "short": "Imtiaz Ahmed",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "Associate Professor, Electrical Engineering and Computer Science, Howard University",
+   "org": "howard",
+   "description": "Associate Professor of Electrical Engineering and Computer Science at Howard, leading its wireless lab. Works on wireless communications, signal processing and networks, with a focus on 5G and beyond-5G systems, AI-assisted physical-layer design and RIS-assisted networks. Previously a wireless systems engineer at Intel working on LTE and 5G NR.",
+   "address": "2400 Sixth St NW, Washington, DC 20059",
+   "lat": null,
+   "lng": null,
+   "precision": "Campus",
+   "sources": [
+    "https://profiles.howard.edu/profile/59461/imtiaz-ahmed",
+    "https://profiles.howard.edu/imtiaz-ahmed"
+   ]
+  },
+  {
+   "id": "danda-rawat",
+   "name": "Danda B. Rawat",
+   "short": "Danda Rawat",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "Professor, Howard University",
+   "org": "howard",
+   "description": "Howard University engineering professor working on wireless networking, cybersecurity and AI. AAAS Fellow. Received a $700,000 NSF award for AI research in 2026. Co-author with Imtiaz Ahmed on AI-driven resource allocation for RIS-assisted networks.",
+   "address": "2400 Sixth St NW, Washington, DC 20059",
+   "lat": null,
+   "lng": null,
+   "precision": "Campus",
+   "sources": [
+    "https://research.howard.edu/news",
+    "https://thedig.howard.edu/discovery",
+    "https://profiles.howard.edu/imtiaz-ahmed"
+   ]
+  },
+  {
+   "id": "sonya-smith",
+   "name": "Sonya T. Smith",
+   "short": "Sonya Smith",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "Executive Director, Research Institute for Tactical Autonomy (RITA); Professor of Mechanical Engineering, Howard University",
+   "org": "howard-rita",
+   "description": "Executive director of Howard's Research Institute for Tactical Autonomy, the Air Force-funded UARC, since 2024, and professor of mechanical engineering. First Black woman to earn a PhD in mechanical and aerospace engineering. AAAS Fellow and AIAA Fellow (2026).",
+   "address": "1328 Florida Ave NW, Washington, DC 20009",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "sources": [
+    "https://rita.howard.edu/",
+    "https://thedig.howard.edu/all-stories/sonya-smith-appointed-lead-howard-universitys-research-institute-tactical-autonomy",
+    "https://rita.howard.edu/dr-sonya-t-smith-recognized-with-prestigious-aaas-fellowship/"
+   ]
+  },
+  {
+   "id": "suresh-subramaniam",
+   "name": "Suresh Subramaniam",
+   "short": "Suresh Subramaniam",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "Professor of Electrical and Computer Engineering and Vice Provost for Graduate and Postdoctoral Affairs, George Washington University",
+   "org": "gwu",
+   "description": "Professor of Electrical and Computer Engineering at GW since 1997 and Vice Provost for Graduate and Postdoctoral Affairs. Researches communication networks, including network slicing for beyond-5G and 6G (an NSF US-Japan project), Open RAN and optical networking.",
+   "address": "800 22nd St NW, Washington, DC 20052",
+   "lat": null,
+   "lng": null,
+   "precision": "Campus",
+   "sources": [
+    "https://provost.gwu.edu/node/911",
+    "https://ece.seas.gwu.edu/node/40",
+    "https://web.seas.gwu.edu/suresh/2022/10/31/dr-subramaniam-receives-juno3-nsf-grant/"
+   ]
+  },
+  {
+   "id": "tian-lan",
+   "name": "Tian Lan",
+   "short": "Tian Lan",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Program Manager, Defense Sciences Office, DARPA",
+   "org": "darpa",
+   "description": "DARPA program manager in the Defense Sciences Office since November 2026. Previously professor of Electrical and Computer Engineering at George Washington University, leading research on machine learning, distributed optimization and networked systems. IEEE Fellow (2026) and former member of the FCC Technological Advisory Council.",
+   "address": "675 North Randolph Street, Arlington, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "sources": [
+    "https://www.darpa.mil/about/people/tian-lan",
+    "https://gwtoday.gwu.edu/node/30351",
+    "https://ece.engineering.gwu.edu/node/3951"
+   ]
+  },
+  {
+   "id": "sean-brassard",
+   "name": "Sean Brassard",
+   "short": "Sean Brassard",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "Engineering Program Manager, Johns Hopkins APL (SOAR tactical 5G)",
+   "org": "johns-hopkins-applied-physics-laboratory-42a2",
+   "description": "Engineering program manager at Johns Hopkins APL on SOAR (Standalone On-the-Move Advanced Relay), a DoD-backed program building a 5G cellular relay small enough to fly on a Group 2 drone, with NxGenComm.",
+   "address": "11100 Johns Hopkins Rd, Laurel, MD 20723",
+   "lat": null,
+   "lng": null,
+   "precision": "Campus",
+   "sources": [
+    "https://www.jhuapl.edu/news/news-releases/250107-nimble-cellular-networks-keep-tactical-users-connected",
+    "https://csiac.dtic.mil/articles/nimble-cellular-networks-keep-tactical-users-connected",
+    "https://www.afcea.org/signal-media/technology/new-tactical-cellular-network-being-developed-warfighters-austere"
+   ]
+  },
+  {
+   "id": "john-mayo",
+   "name": "John W. Mayo",
+   "short": "John Mayo",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "Professor and Executive Director, Center for Business and Public Policy, Georgetown McDonough School of Business",
+   "org": "georgetown-university-42a2",
+   "description": "Professor at Georgetown's McDonough School of Business and founder (2002) and executive director of its Center for Business and Public Policy, which convenes on telecoms, spectrum and broadband policy. An economist working on antitrust and regulation; spoke in 2026 on 30 years of the Telecommunications Act.",
+   "address": "37th and O St NW, Washington, DC 20057",
+   "lat": null,
+   "lng": null,
+   "precision": "Campus",
+   "sources": [
+    "https://msb.georgetown.edu/profiles/john-mayo/",
+    "https://cbpp.georgetown.edu/?p=5500",
+    "https://msb.georgetown.edu/?p=47762"
+   ]
+  },
+  {
+   "id": "paul-stanton",
+   "name": "Lt. Gen. Paul T. Stanton",
+   "short": "Paul Stanton",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "Director, Defense Information Systems Agency (DISA), and Commander, JFHQ-DODIN",
+   "org": "disa",
+   "description": "US Army lieutenant general leading DISA and the Joint Force Headquarters-DoD Information Network. Champions operationalizing zero trust and resilient, commercially routed connectivity for forces, as set out in his March 2026 Senate testimony.",
+   "address": "Fort George G. Meade, MD",
+   "lat": null,
+   "lng": null,
+   "precision": "Campus",
+   "sources": [
+    "https://defensescoop.com/2026/11/23/ai-cyber-warfare-zero-trust-lt-gen-stanton/",
+    "https://www.armed-services.senate.gov/download/testimony/03/23/2026/stanton-testimony"
+   ]
+  },
+  {
+   "id": "chris-barnhurst",
+   "name": "Chris Barnhurst",
+   "short": "Chris Barnhurst",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "Deputy Director, Defense Information Systems Agency (DISA)",
+   "org": "disa",
+   "description": "Deputy director of DISA. Leads its Mission Network-as-a-Service effort in 2026, built on a zero trust baseline drawn from the Thunderdome architecture.",
+   "address": "Fort George G. Meade, MD",
+   "lat": null,
+   "lng": null,
+   "precision": "Campus",
+   "sources": [
+    "https://defensescoop.com/?p=123770",
+    "https://disa.mil/NewsandEvents/2025/0509-Partnerships-power-progress"
+   ]
+  },
+  {
+   "id": "mike-piesen",
+   "name": "Mike Piesen",
+   "short": "Mike Piesen",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "5G Lead and Deputy Acquisition Manager for 5G, DEVCOM C5ISR Center",
+   "org": "c5isr-center",
+   "description": "Leads the Army C5ISR Center's 5G work, adapting commercial 5G for tactical use, and is principal investigator for Army 5G Tactical Mobility. Previously project lead for Secure Wireless under PdM Network Modernization.",
+   "address": "Aberdeen Proving Ground, MD",
+   "lat": null,
+   "lng": null,
+   "precision": "Campus",
+   "sources": [
+    "https://www.army.mil/article/292356",
+    "https://www.army.mil/article/286656/c5isr_center_enhances_5g_wireless_network_technology",
+    "https://potomacofficersclub.com/speakers/michael-piesen/"
    ]
   }
  ],
@@ -46484,7 +46783,7 @@
    "from": "ashutosh-dutta-42a2",
    "to": "johns-hopkins-applied-physics-laboratory-42a2",
    "type": "Role",
-   "label": "Founding Co-Chair, IEEE Future Networks; 5G chief strategist, Johns Hopkins APL",
+   "label": "Chief 5G Strategist and Senior Scientist, Johns Hopkins APL; Founding Co-Chair, IEEE Future Networks",
    "source": "https://events.vtools.ieee.org/m/572160"
   },
   {
@@ -48621,6 +48920,104 @@
    "type": "Testbed / Trial / Consortium project",
    "label": "Co-led by George Mason, Manassas and Prince William County",
    "source": "https://www.gmu.edu/news?page=119"
+  },
+  {
+   "from": "imtiaz-ahmed",
+   "to": "howard",
+   "type": "Role",
+   "label": "Associate Professor, Electrical Engineering and Computer Science, Howard University",
+   "source": "https://profiles.howard.edu/profile/59461/imtiaz-ahmed"
+  },
+  {
+   "from": "danda-rawat",
+   "to": "howard",
+   "type": "Role",
+   "label": "Professor, Howard University",
+   "source": "https://research.howard.edu/news"
+  },
+  {
+   "from": "sonya-smith",
+   "to": "howard-rita",
+   "type": "Role",
+   "label": "Executive Director, Research Institute for Tactical Autonomy (RITA); Professor of Mechanical Engineering, Howard University",
+   "source": "https://rita.howard.edu/"
+  },
+  {
+   "from": "suresh-subramaniam",
+   "to": "gwu",
+   "type": "Role",
+   "label": "Professor of Electrical and Computer Engineering and Vice Provost for Graduate and Postdoctoral Affairs, George Washington University",
+   "source": "https://provost.gwu.edu/node/911"
+  },
+  {
+   "from": "tian-lan",
+   "to": "darpa",
+   "type": "Role",
+   "label": "Program Manager, Defense Sciences Office, DARPA",
+   "source": "https://www.darpa.mil/about/people/tian-lan"
+  },
+  {
+   "from": "sean-brassard",
+   "to": "johns-hopkins-applied-physics-laboratory-42a2",
+   "type": "Role",
+   "label": "Engineering Program Manager, Johns Hopkins APL (SOAR tactical 5G)",
+   "source": "https://www.jhuapl.edu/news/news-releases/250107-nimble-cellular-networks-keep-tactical-users-connected"
+  },
+  {
+   "from": "john-mayo",
+   "to": "georgetown-university-42a2",
+   "type": "Role",
+   "label": "Professor and Executive Director, Center for Business and Public Policy, Georgetown McDonough School of Business",
+   "source": "https://msb.georgetown.edu/profiles/john-mayo/"
+  },
+  {
+   "from": "paul-stanton",
+   "to": "disa",
+   "type": "Role",
+   "label": "Director, Defense Information Systems Agency (DISA), and Commander, JFHQ-DODIN",
+   "source": "https://defensescoop.com/2026/11/23/ai-cyber-warfare-zero-trust-lt-gen-stanton/"
+  },
+  {
+   "from": "chris-barnhurst",
+   "to": "disa",
+   "type": "Role",
+   "label": "Deputy Director, Defense Information Systems Agency (DISA)",
+   "source": "https://defensescoop.com/?p=123770"
+  },
+  {
+   "from": "mike-piesen",
+   "to": "c5isr-center",
+   "type": "Role",
+   "label": "5G Lead and Deputy Acquisition Manager for 5G, DEVCOM C5ISR Center",
+   "source": "https://www.army.mil/article/292356"
+  },
+  {
+   "from": "howard-rita",
+   "to": "howard",
+   "type": "Membership",
+   "label": "Howard's University Affiliated Research Center",
+   "source": "https://thedig.howard.edu/all-stories/building-uarc-howard-university-leads-research-institute-tactical-autonomy-rita"
+  },
+  {
+   "from": "imtiaz-ahmed",
+   "to": "danda-rawat",
+   "type": "Joint R&D / Co-publication",
+   "label": "Co-authors on AI-driven resource allocation for RIS-assisted networks",
+   "source": "https://profiles.howard.edu/imtiaz-ahmed"
+  },
+  {
+   "from": "nswc-dahlgren",
+   "to": "gmu",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Defense research partner of George Mason",
+   "source": "https://www.gmu.edu/news/2025-09/george-mason-faculty-drive-national-momentum-defense-and-security-research"
+  },
+  {
+   "from": "c5isr-center",
+   "to": "us-army",
+   "type": "Membership",
+   "label": "Army DEVCOM research center",
+   "source": "https://www.army.mil/article/286656/c5isr_center_enhances_5g_wireless_network_technology"
   }
  ]
 }
