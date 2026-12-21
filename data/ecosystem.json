@@ -31639,6 +31639,360 @@
     "https://www.executivegov.com/articles/klas-government-opens-42000-square-foot-facility-at-aberdeen-proving-ground-to-support-army-programs-wade-johnston-quoted"
    ],
    "website": "https://www.klasgov.com/"
+  },
+  {
+   "id": "fceda",
+   "name": "Fairfax County Economic Development Authority (FCEDA)",
+   "short": "FCEDA",
+   "category": "Economic development & place",
+   "region": "Northern Virginia",
+   "description": "Independent authority, founded in 1964, that promotes Fairfax County as a business location. George D. Thomas, co-founder of Connected DMV, became president and CEO in August 2026, succeeding Victor Hoskins. Runs the annual Accelerate investor conference.",
+   "address": "Tysons, VA",
+   "lat": 38.9187,
+   "lng": -77.2311,
+   "precision": "City",
+   "sources": [
+    "https://fairfaxcountyeda.org/fairfax-county-economic-development-authority-announces-george-d-thomas-as-next-president-and-ceo/",
+    "https://virginiabusiness.com/fairfax-hires-new-economic-development-ceo/",
+    "https://fairfaxcountyeda.org/wp-content/uploads/FCEDA_DescriptionVP_BI.pdf"
+   ],
+   "website": "https://fairfaxcountyeda.org/"
+  },
+  {
+   "id": "tedco",
+   "name": "TEDCO (Maryland Technology Development Corporation)",
+   "short": "TEDCO",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "description": "Maryland's state-backed investor and support organization for technology companies, based in Columbia. Runs technology transfer, commercialization, federal lab engagement and investment programs. Tammi Thomas was promoted to president in May 2026; Stephen Auvil is chief federal engagement officer.",
+   "address": "Columbia, MD",
+   "lat": 39.2037,
+   "lng": -76.861,
+   "precision": "City",
+   "sources": [
+    "https://www.tedcomd.com/press-release/tedco-announces-promotions-tammi-thomas-president-and-geyssel-gonzalez-chief",
+    "https://www.tedcomd.com/node/5",
+    "https://www.medamd.com/?p=84684"
+   ],
+   "website": "https://www.tedcomd.com/"
+  },
+  {
+   "id": "pgcedc",
+   "name": "Prince George's County Economic Development Corporation (PGCEDC)",
+   "short": "PGCEDC",
+   "category": "Economic development & place",
+   "region": "Washington DC & Maryland",
+   "description": "Prince George's County's economic development corporation, based in Largo. Runs the Innovation Station Business Incubator, the county's entrepreneurial hub, led by Director of Innovation & Entrepreneurship Alicia Moran.",
+   "address": "Largo, MD",
+   "lat": 38.8976,
+   "lng": -76.8303,
+   "precision": "City",
+   "sources": [
+    "https://pgcedc.squarespace.com/innovation-station",
+    "https://pgcedc.squarespace.com/latest-pgcedc-news"
+   ],
+   "website": "https://www.pgcedc.com/"
+  },
+  {
+   "id": "mcedc",
+   "name": "Montgomery County Economic Development Corporation (MCEDC)",
+   "short": "MCEDC",
+   "category": "Economic development & place",
+   "region": "Washington DC & Maryland",
+   "description": "Montgomery County's designated economic development organization, based in Rockville. Jared Smith became president and CEO in December 2025 and is leading a new countywide economic development strategic plan; new hires in 2026 include a VP of Business Development and a VP of Economic Competitiveness.",
+   "address": "Rockville, MD",
+   "lat": 39.084,
+   "lng": -77.1528,
+   "precision": "City",
+   "sources": [
+    "https://www.iedconline.org/staff/board-of-directors/jared-smith-cecd/?back=staff",
+    "https://www.popville.com/2026/10/mcedc-president-ceo-jared-smith-named-to-the-washington-business-journals-power-250-list-mon6/"
+   ],
+   "website": "https://thinkmoco.com/"
+  },
+  {
+   "id": "hceda",
+   "name": "Howard County Economic Development Authority (HCEDA)",
+   "short": "HCEDA",
+   "category": "Economic development & place",
+   "region": "Washington DC & Maryland",
+   "description": "Public-private partnership that attracts, retains and expands business in Howard County, led by CEO Jennifer Jones. Runs the Gateway Innovation Center in Columbia and launched the Cyber Howard Accelerator with the Technology Advancement Center in 2025.",
+   "address": "6751 Columbia Gateway Dr, Suite 300, Columbia, MD 21046",
+   "lat": 39.177,
+   "lng": -76.815,
+   "precision": "Street address",
+   "sources": [
+    "https://www.howardcountymd.gov/News032525b",
+    "https://members.mdtechcouncil.com/mtcdirectory/Details/howard-county-economic-development-authority-1179504",
+    "https://www.howardcountymd.gov/county-executive/howard-county-announces-economic-development-week-october-19-23"
+   ],
+   "website": "https://www.hceda.org/"
+  },
+  {
+   "id": "dmped",
+   "name": "Office of the Deputy Mayor for Planning and Economic Development (DMPED), DC",
+   "short": "DMPED",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "description": "Washington, DC agency that coordinates the District's economic development, led by Deputy Mayor Nina Albert. Launched the DC Venture Fund and a $2.4 million Technology Ecosystem Fund to grow the tech sector; its Director of Technology and Innovation advises on programs and partnerships for the startup economy.",
+   "address": "John A. Wilson Building, 1350 Pennsylvania Ave NW, Suite 317, Washington, DC 20004",
+   "lat": 38.8946,
+   "lng": -77.0316,
+   "precision": "Street address",
+   "sources": [
+    "https://dmped.dc.gov/node/745042",
+    "https://dmped.dc.gov/node/1812241",
+    "https://dmped.dc.gov/node/1795561"
+   ],
+   "website": "https://dmped.dc.gov/"
+  },
+  {
+   "id": "tara-palacios",
+   "name": "Tara Palacios",
+   "short": "Tara Palacios",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Director, BizLaunch, Arlington Economic Development",
+   "org": "aed",
+   "description": "Director of BizLaunch, Arlington Economic Development's small business and entrepreneur support network, which she started in 2002. Runs the annual BizLaunch Transformational Challenge and PitchFest, a prize competition whose 2026 finale was held at Amazon HQ2.",
+   "address": "1100 N Glebe Rd #1500, Arlington, VA 22201",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "sources": [
+    "https://www.arlingtoneconomicdevelopment.com/News-Resources/Press-Releases/BizLaunch-PitchFest-Awards-25000-to-Local-Entrepreneurs",
+    "https://www.arlnow.com/2026/07/01/bizlaunch-surpasses-goals-amid-challenges-for-arlington-small-businesses-aed1/",
+    "https://downtown.org/master-talks/tara-palacios"
+   ]
+  },
+  {
+   "id": "tally-wolff",
+   "name": "Tally Wolff",
+   "short": "Tally Wolff",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Startup Ecosystem Manager, Arlington Economic Development",
+   "org": "aed",
+   "description": "Startup Ecosystem Manager in Arlington Economic Development's Business Investment Group, working on Arlington's startup ecosystem and National Landing's growth as an innovation hub with the National Landing BID and AEDP.",
+   "address": "1100 N Glebe Rd #1500, Arlington, VA 22201",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "sources": [
+    "https://www.arlingtoneconomicdevelopment.com/News-Resources/Blog/Advancing-Arlington%E2%80%99s-Innovation-Ecosystem-in-2026"
+   ]
+  },
+  {
+   "id": "george-d-thomas",
+   "name": "George D. Thomas",
+   "short": "George Thomas",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "President and CEO, Fairfax County Economic Development Authority",
+   "org": "fceda",
+   "description": "President and CEO of the Fairfax County Economic Development Authority since August 2026, succeeding Victor Hoskins. Co-founder of Connected DMV, with more than 25 years in economic development, technology, infrastructure and investment attraction.",
+   "address": "Tysons, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://fairfaxcountyeda.org/fairfax-county-economic-development-authority-announces-george-d-thomas-as-next-president-and-ceo/",
+    "https://virginiabusiness.com/economic-development-2026-george-d-thomas/",
+    "https://virginiabusiness.com/fairfax-hires-new-economic-development-ceo/"
+   ]
+  },
+  {
+   "id": "stephen-auvil",
+   "name": "Stephen Auvil",
+   "short": "Stephen Auvil",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "Chief Federal Engagement Officer, TEDCO",
+   "org": "tedco",
+   "description": "TEDCO's Chief Federal Engagement Officer, responsible for engagement with federal laboratories and growing federal grant and contract revenue for TEDCO and Maryland's innovation ecosystem. More than 15 years at TEDCO running technology transfer, commercialization and investment programs; previously technology transfer at UMBC and Johns Hopkins.",
+   "address": "Columbia, MD",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.tedcomd.com/node/5",
+    "https://tedcomd.com/about-tedco/staff/stephen-auvil"
+   ]
+  },
+  {
+   "id": "tammi-thomas",
+   "name": "Tammi Thomas",
+   "short": "Tammi Thomas",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "President, TEDCO",
+   "org": "tedco",
+   "description": "President of TEDCO since May 2026, after nearly a decade as chief marketing officer and chief development and marketing officer. Led TEDCO's Entrepreneur Expo and its international collaboration work, including Taiwan and South Korea.",
+   "address": "Columbia, MD",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.tedcomd.com/press-release/tedco-announces-promotions-tammi-thomas-president-and-geyssel-gonzalez-chief",
+    "https://www.medamd.com/?p=84684"
+   ]
+  },
+  {
+   "id": "alicia-moran",
+   "name": "Alicia Moran",
+   "short": "Alicia Moran",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "Director, Innovation & Entrepreneurship, Prince George's County EDC",
+   "org": "pgcedc",
+   "description": "Director of Innovation & Entrepreneurship at the Prince George's County Economic Development Corporation, leading its Innovation Station Business Incubator and entrepreneur programming.",
+   "address": "Largo, MD",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://pgcedc.squarespace.com/latest-pgcedc-news/2025/6/9/opening-the-door-to-opportunity-pgcedcs-innovation-station-hosts-state-certification-workshop-1",
+    "https://pgcedc.squarespace.com/empowerher-workshops"
+   ]
+  },
+  {
+   "id": "larry-hentz",
+   "name": "Larry Hentz",
+   "short": "Larry Hentz",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "Executive Director, Business Development, Prince George's County EDC",
+   "org": "pgcedc",
+   "description": "Executive Director for Business Development at the Prince George's County Economic Development Corporation.",
+   "address": "Largo, MD",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://pgcedc.squarespace.com/latest-pgcedc-news"
+   ]
+  },
+  {
+   "id": "bob-zhang",
+   "name": "Bob Zhang",
+   "short": "Bob Zhang",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "Head of Business Development, Howard County Economic Development Authority",
+   "org": "hceda",
+   "description": "Head of Business Development at the Howard County Economic Development Authority and organizer of the Cyber Howard Accelerator for early-stage cyber companies. Has also led its international business work.",
+   "address": "6751 Columbia Gateway Dr, Suite 300, Columbia, MD 21046",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "sources": [
+    "https://www.howardcountymd.gov/News032525b",
+    "https://www.howardcountymd.gov/News070225b"
+   ]
+  },
+  {
+   "id": "nina-albert",
+   "name": "Nina Albert",
+   "short": "Nina Albert",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "Deputy Mayor for Planning and Economic Development, Washington, DC",
+   "org": "dmped",
+   "description": "Deputy Mayor for Planning and Economic Development in Washington, DC, leading DMPED, including the DC Venture Fund and the District's growth agenda.",
+   "address": "John A. Wilson Building, 1350 Pennsylvania Ave NW, Suite 317, Washington, DC 20004",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "sources": [
+    "https://dmped.dc.gov/node/745042",
+    "https://dmped.dc.gov/node/1812241"
+   ]
+  },
+  {
+   "id": "brennan-hicks",
+   "name": "Brennan Hicks",
+   "short": "Brennan Hicks",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "Director of Economic Policy and Business Development, DMPED",
+   "org": "dmped",
+   "description": "Director of Economic Policy and Business Development in DC's Office of the Deputy Mayor for Planning and Economic Development.",
+   "address": "John A. Wilson Building, 1350 Pennsylvania Ave NW, Suite 317, Washington, DC 20004",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "sources": [
+    "https://dmped.dc.gov/node/745042"
+   ]
+  },
+  {
+   "id": "exodie-roe",
+   "name": "Exodie C. Roe III",
+   "short": "Exodie Roe",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "Deputy Director of Business Development, DMPED",
+   "org": "dmped",
+   "description": "Deputy Director of Business Development in DC's Office of the Deputy Mayor for Planning and Economic Development.",
+   "address": "John A. Wilson Building, 1350 Pennsylvania Ave NW, Suite 317, Washington, DC 20004",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "sources": [
+    "https://dmped.dc.gov/node/745042"
+   ]
+  },
+  {
+   "id": "adam-lattimore",
+   "name": "Adam Lattimore",
+   "short": "Adam Lattimore",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "Director of Technology and Innovation, DMPED",
+   "org": "dmped",
+   "description": "Director of Technology and Innovation at DC's DMPED, advising the Deputy Mayor on programs, incentives and partnerships to grow the District's tech and startup economy.",
+   "address": "John A. Wilson Building, 1350 Pennsylvania Ave NW, Suite 317, Washington, DC 20004",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "sources": [
+    "https://www.ces.tech/speakers/adam-lattimore/"
+   ]
+  },
+  {
+   "id": "jared-smith-mcedc",
+   "name": "Jared Smith",
+   "short": "Jared Smith",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "President and CEO, Montgomery County Economic Development Corporation",
+   "org": "mcedc",
+   "description": "President and CEO of the Montgomery County Economic Development Corporation since December 2025, previously head of economic development for Henderson, Nevada. Leading MCEDC's new countywide economic development strategic plan; named to the Washington Business Journal's Power 250 (2026).",
+   "address": "Rockville, MD",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.iedconline.org/staff/board-of-directors/jared-smith-cecd/?back=staff",
+    "https://www.popville.com/2026/10/mcedc-president-ceo-jared-smith-named-to-the-washington-business-journals-power-250-list-mon6/"
+   ]
+  },
+  {
+   "id": "danny-chavez",
+   "name": "Danny Chavez",
+   "short": "Danny Chavez",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "Vice President, Business Development, Montgomery County Economic Development Corporation",
+   "org": "mcedc",
+   "description": "Vice President of Business Development at the Montgomery County Economic Development Corporation since May 2026.",
+   "address": "Rockville, MD",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://mocoshow.com/?p=125678"
+   ]
   }
  ],
  "edges": [
@@ -49148,6 +49502,104 @@
    "type": "Funding",
    "label": "Industry sponsor",
    "source": "https://cec.gmu.edu/wireless-cyber-center"
+  },
+  {
+   "from": "tara-palacios",
+   "to": "aed",
+   "type": "Role",
+   "label": "Director, BizLaunch, Arlington Economic Development",
+   "source": "https://www.arlingtoneconomicdevelopment.com/News-Resources/Press-Releases/BizLaunch-PitchFest-Awards-25000-to-Local-Entrepreneurs"
+  },
+  {
+   "from": "tally-wolff",
+   "to": "aed",
+   "type": "Role",
+   "label": "Startup Ecosystem Manager, Arlington Economic Development",
+   "source": "https://www.arlingtoneconomicdevelopment.com/News-Resources/Blog/Advancing-Arlington%E2%80%99s-Innovation-Ecosystem-in-2026"
+  },
+  {
+   "from": "george-d-thomas",
+   "to": "fceda",
+   "type": "Role",
+   "label": "President and CEO, Fairfax County Economic Development Authority",
+   "source": "https://fairfaxcountyeda.org/fairfax-county-economic-development-authority-announces-george-d-thomas-as-next-president-and-ceo/"
+  },
+  {
+   "from": "stephen-auvil",
+   "to": "tedco",
+   "type": "Role",
+   "label": "Chief Federal Engagement Officer, TEDCO",
+   "source": "https://www.tedcomd.com/node/5"
+  },
+  {
+   "from": "tammi-thomas",
+   "to": "tedco",
+   "type": "Role",
+   "label": "President, TEDCO",
+   "source": "https://www.tedcomd.com/press-release/tedco-announces-promotions-tammi-thomas-president-and-geyssel-gonzalez-chief"
+  },
+  {
+   "from": "alicia-moran",
+   "to": "pgcedc",
+   "type": "Role",
+   "label": "Director, Innovation & Entrepreneurship, Prince George's County EDC",
+   "source": "https://pgcedc.squarespace.com/latest-pgcedc-news/2025/6/9/opening-the-door-to-opportunity-pgcedcs-innovation-station-hosts-state-certification-workshop-1"
+  },
+  {
+   "from": "larry-hentz",
+   "to": "pgcedc",
+   "type": "Role",
+   "label": "Executive Director, Business Development, Prince George's County EDC",
+   "source": "https://pgcedc.squarespace.com/latest-pgcedc-news"
+  },
+  {
+   "from": "bob-zhang",
+   "to": "hceda",
+   "type": "Role",
+   "label": "Head of Business Development, Howard County Economic Development Authority",
+   "source": "https://www.howardcountymd.gov/News032525b"
+  },
+  {
+   "from": "nina-albert",
+   "to": "dmped",
+   "type": "Role",
+   "label": "Deputy Mayor for Planning and Economic Development, Washington, DC",
+   "source": "https://dmped.dc.gov/node/745042"
+  },
+  {
+   "from": "brennan-hicks",
+   "to": "dmped",
+   "type": "Role",
+   "label": "Director of Economic Policy and Business Development, DMPED",
+   "source": "https://dmped.dc.gov/node/745042"
+  },
+  {
+   "from": "exodie-roe",
+   "to": "dmped",
+   "type": "Role",
+   "label": "Deputy Director of Business Development, DMPED",
+   "source": "https://dmped.dc.gov/node/745042"
+  },
+  {
+   "from": "adam-lattimore",
+   "to": "dmped",
+   "type": "Role",
+   "label": "Director of Technology and Innovation, DMPED",
+   "source": "https://www.ces.tech/speakers/adam-lattimore/"
+  },
+  {
+   "from": "jared-smith-mcedc",
+   "to": "mcedc",
+   "type": "Role",
+   "label": "President and CEO, Montgomery County Economic Development Corporation",
+   "source": "https://www.iedconline.org/staff/board-of-directors/jared-smith-cecd/?back=staff"
+  },
+  {
+   "from": "danny-chavez",
+   "to": "mcedc",
+   "type": "Role",
+   "label": "Vice President, Business Development, Montgomery County Economic Development Corporation",
+   "source": "https://mocoshow.com/?p=125678"
   }
  ]
 }
