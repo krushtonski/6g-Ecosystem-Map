@@ -27130,14 +27130,15 @@
    "region": "Northern Virginia",
    "role": null,
    "org": null,
-   "address": "Reston, VA",
-   "lat": 38.9586,
-   "lng": -77.357,
-   "precision": "City",
+   "address": "1875 Explorer St, Suite 560, Reston, VA 20190",
+   "lat": 38.9573,
+   "lng": -77.3592,
+   "precision": "Street address",
    "description": "National security-focused growth equity firm in Reston. Closed its fourth fund at $560 million in September 2025. Backer of HawkEye 360 (space-based RF sensing).",
    "sources": [
     "https://www.businesswire.com/news/home/20250925756725/en/Razor%E2%80%99s-Edge-Closes-560-Million-Fund-To-Accelerate-Mission-Critical-National-Security-Innovation",
-    "https://washingtontechnology.com/companies/2022/09/razors-edge-closes-340m-raise-new-fund/377403/"
+    "https://washingtontechnology.com/companies/2022/09/razors-edge-closes-340m-raise-new-fund/377403/",
+    "https://www.cbinsights.com/investor/razors-edge-ventures"
    ],
    "hub": [
     "Funder or investor"
@@ -33541,6 +33542,354 @@
    "description": "Co-founder and managing partner of IQ Capital.",
    "sources": [
     "https://www.uktech.news/funding/vc-funding/iq-capital-fund-20230605"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "scalewolf",
+   "name": "ScaleWolf",
+   "short": "ScaleWolf",
+   "category": "Government & funders",
+   "region": "Rest of US & global",
+   "description": "Vilnius-based venture fund and accelerator for dual-use defense and security startups, founded in 2023 with Lithuania's Ministry of Economy and Innovation. Led by managing partner Edvinas Kerza, Lithuania's former vice minister of defense, with Dave Harden, founder of the US Air Force's AFWERX. Focuses on closing NATO capability gaps in energy, defense, AI and data.",
+   "address": "Vilnius, Lithuania",
+   "lat": 54.6872,
+   "lng": 25.2797,
+   "precision": "City",
+   "sources": [
+    "https://www.baltictimes.com/scalewolf_founder_edvinas_kerza___i_expect_underground_automatic_drones_to_be_lithuania_s_next_security_threat_/",
+    "https://inforcapital.com/companies/scalewolfvc/",
+    "https://usa.mfa.lt/en/news/77/the-embassy-of-lithuania-enhances-transatlantic-partnerships-in-defense-industry-and-innovation:1942"
+   ],
+   "website": "https://www.scalewolf.vc",
+   "hub": [
+    "Funder or investor"
+   ],
+   "chal": []
+  },
+  {
+   "id": "edvinas-kerza",
+   "name": "Edvinas Kerza",
+   "short": "Edvinas Kerza",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Founder & Managing Partner",
+   "org": "scalewolf",
+   "address": "Vilnius, Lithuania",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Founder and managing partner of ScaleWolf; former vice minister of defense of Lithuania.",
+   "sources": [
+    "https://www.baltictimes.com/scalewolf_founder_edvinas_kerza___i_expect_underground_automatic_drones_to_be_lithuania_s_next_security_threat_/"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "dave-harden",
+   "name": "Dave Harden",
+   "short": "Dave Harden",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Partner, ScaleWolf; Managing Partner, Outpost Ventures",
+   "org": "scalewolf",
+   "address": "Vilnius, Lithuania",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Founder of AFWERX, the US Air Force innovation arm; partner at ScaleWolf and managing partner of Outpost Ventures.",
+   "sources": [
+    "https://usa.mfa.lt/en/news/77/the-embassy-of-lithuania-enhances-transatlantic-partnerships-in-defense-industry-and-innovation:1942",
+    "https://inforcapital.com/companies/scalewolfvc/"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "quinn-li",
+   "name": "Quinn Li",
+   "short": "Quinn Li",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "SVP & Global Head",
+   "org": "qualcomm-ventures",
+   "address": "San Diego, CA, USA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Senior vice president and global head of Qualcomm Ventures, overseeing a portfolio of about 360 companies and $2 billion under management.",
+   "sources": [
+    "https://globalventuring.com/corporate/awards/powerlist-2025-quinn-li/?format=md"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "tushar-gupta",
+   "name": "Tushar Gupta",
+   "short": "Tushar Gupta",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Managing Director, North America",
+   "org": "qualcomm-ventures",
+   "address": "San Diego, CA, USA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Managing director for North America at Qualcomm Ventures, investing in AI and hard tech.",
+   "sources": [
+    "https://www.qualcommventures.com/?p=1409"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "anthony-lin",
+   "name": "Anthony Lin",
+   "short": "Anthony Lin",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Head of Intel Capital (CVP & Managing Partner)",
+   "org": "intel-capital",
+   "address": "Santa Clara, CA, USA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Corporate vice president, managing partner and head of Intel Capital; named to the 2026 GCV Powerlist.",
+   "sources": [
+    "https://globalventuring.com/people/powerlist-2026-anthony-lin-intel-capital/"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "albert-kim",
+   "name": "Albert Kim",
+   "short": "Albert Kim",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Head of Samsung Next",
+   "org": "samsung-next",
+   "address": "Mountain View, CA, USA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Appointed head of Samsung Next in December 2026; previously head of Samsung Ventures America and, for a decade, head of Ericsson Ventures.",
+   "sources": [
+    "https://globalventuring.com/corporate/albert-kim-moves-from-samsung-ventures-to-lead-samsung-next/"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "raymond-liao",
+   "name": "Raymond Liao",
+   "short": "Raymond Liao",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "VP & Managing Director",
+   "org": "samsung-next",
+   "address": "Mountain View, CA, USA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Vice president and founding managing director at Samsung Next.",
+   "sources": [
+    "https://www.4yfn.com/agenda/speakers/16714-raymond-liao"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "charles-ruppert",
+   "name": "Charles Ruppert",
+   "short": "Charles Ruppert",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Venture Investments and Corporate Development",
+   "org": "tmobile-ventures",
+   "address": "Bellevue, WA, USA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Leads venture investments and corporate development on the T-Mobile Ventures team.",
+   "sources": [
+    "https://www.t-mobile.com/business/ventures/investor-team"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "samuel-chun",
+   "name": "Samuel Chun",
+   "short": "Samuel Chun",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Venture Investments and Operations",
+   "org": "tmobile-ventures",
+   "address": "Bellevue, WA, USA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Venture investments and operations on the T-Mobile Ventures team.",
+   "sources": [
+    "https://www.t-mobile.com/business/ventures/investor-team"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "gilman-louie",
+   "name": "Gilman Louie",
+   "short": "Gilman Louie",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "CEO & Co-Founder",
+   "org": "americas-frontier-fund",
+   "address": "Arlington, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "CEO and co-founder of America's Frontier Fund; In-Q-Tel's first CEO and co-founder of Alsop Louie Partners.",
+   "sources": [
+    "https://archive2.salt.org/speakers/gilman-louie",
+    "https://en.wikipedia.com/wiki/In-Q-Tel"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "jordan-blashek",
+   "name": "Jordan Blashek",
+   "short": "Jordan Blashek",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Co-Founder & Managing Partner",
+   "org": "americas-frontier-fund",
+   "address": "Arlington, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Co-founder and managing partner of America's Frontier Fund and president of the AFF Foundation.",
+   "sources": [
+    "https://mitre.org/our-impact/rd-centers/national-security-engineering-center/breaking-barriers-defense-acquisition/jordan-blashek"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "yanev-suissa",
+   "name": "Yanev Suissa",
+   "short": "Yanev Suissa",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Founder & Managing Partner",
+   "org": "sinewave-ventures",
+   "address": "2231 Crystal Drive, Suite 201, Arlington, VA 22202",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "description": "Founder and managing partner of SineWave Ventures; previously an investor at New Enterprise Associates.",
+   "sources": [
+    "https://hub.waveup.com/funds/sinewave-ventures",
+    "https://crunchbase.com/organization/sinewave-ventures"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "patricia-muoio",
+   "name": "Patricia Muoio",
+   "short": "Patricia Muoio",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "General Partner",
+   "org": "sinewave-ventures",
+   "address": "2231 Crystal Drive, Suite 201, Arlington, VA 22202",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "description": "General partner at SineWave Ventures; former chief of the NSA's Trusted Systems Group.",
+   "sources": [
+    "https://www.cbinsights.com/investor/sinewave-ventures"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "peggy-styer",
+   "name": "Peggy Styer",
+   "short": "Peggy Styer",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Co-Founder & Managing Partner",
+   "org": "razors-edge",
+   "address": "1875 Explorer St, Suite 560, Reston, VA 20190",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "description": "Co-founder and managing partner of Razor's Edge, focused on growth-stage and national security technology companies.",
+   "sources": [
+    "https://virginiabusiness.com/reston-growth-equity-razors-edge-560m-investment-fund"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "jack-kerrigan",
+   "name": "Jack Kerrigan",
+   "short": "Jack Kerrigan",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Co-Founder & Managing Partner",
+   "org": "razors-edge",
+   "address": "1875 Explorer St, Suite 560, Reston, VA 20190",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "description": "Co-founder and managing partner of Razor's Edge; previously COO and general counsel of Blackbird Technologies.",
+   "sources": [
+    "https://www.businesswire.com/news/home/20250925756725/en/Razor%E2%80%99s-Edge-Closes-560-Million-Fund-To-Accelerate-Mission-Critical-National-Security-Innovation"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "mark-spoto",
+   "name": "Mark Spoto",
+   "short": "Mark Spoto",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Co-Founder & Managing Partner",
+   "org": "razors-edge",
+   "address": "1875 Explorer St, Suite 560, Reston, VA 20190",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "description": "Co-founder and managing partner of Razor's Edge; former board member of Ursa Space Systems.",
+   "sources": [
+    "https://www.businesswire.com/news/home/20250925756725/en"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "laura-freeman",
+   "name": "Laura Freeman",
+   "short": "Laura Freeman",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Deputy Director, VT National Security Institute",
+   "org": "vt-nsi",
+   "address": "Blacksburg, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "Campus",
+   "description": "Deputy director of the Virginia Tech National Security Institute; represented Virginia Tech at the February 2026 launch of National IQ.",
+   "sources": [
+    "https://news.vt.edu/articles/2026/02/national-innovation-quarter.html"
    ],
    "hub": [],
    "chal": []
@@ -51620,6 +51969,125 @@
    "type": "Testbed / Trial / Consortium project",
    "label": "AccelerComm technology used in Lockheed's regenerative 5G NR NTN base station",
    "source": "https://www.cbinsights.com/investor/iq-capital-partners"
+  },
+  {
+   "from": "edvinas-kerza",
+   "to": "scalewolf",
+   "type": "Role",
+   "label": "Founder & Managing Partner, ScaleWolf",
+   "source": "https://www.baltictimes.com/scalewolf_founder_edvinas_kerza___i_expect_underground_automatic_drones_to_be_lithuania_s_next_security_threat_/"
+  },
+  {
+   "from": "dave-harden",
+   "to": "scalewolf",
+   "type": "Role",
+   "label": "Partner, ScaleWolf; Managing Partner, Outpost Ventures, ScaleWolf",
+   "source": "https://usa.mfa.lt/en/news/77/the-embassy-of-lithuania-enhances-transatlantic-partnerships-in-defense-industry-and-innovation:1942"
+  },
+  {
+   "from": "quinn-li",
+   "to": "qualcomm-ventures",
+   "type": "Role",
+   "label": "SVP & Global Head, Qualcomm Ventures",
+   "source": "https://globalventuring.com/corporate/awards/powerlist-2025-quinn-li/?format=md"
+  },
+  {
+   "from": "tushar-gupta",
+   "to": "qualcomm-ventures",
+   "type": "Role",
+   "label": "Managing Director, North America, Qualcomm Ventures",
+   "source": "https://www.qualcommventures.com/?p=1409"
+  },
+  {
+   "from": "anthony-lin",
+   "to": "intel-capital",
+   "type": "Role",
+   "label": "Head of Intel Capital (CVP & Managing Partner), Intel Capital",
+   "source": "https://globalventuring.com/people/powerlist-2026-anthony-lin-intel-capital/"
+  },
+  {
+   "from": "albert-kim",
+   "to": "samsung-next",
+   "type": "Role",
+   "label": "Head of Samsung Next, Samsung NEXT",
+   "source": "https://globalventuring.com/corporate/albert-kim-moves-from-samsung-ventures-to-lead-samsung-next/"
+  },
+  {
+   "from": "raymond-liao",
+   "to": "samsung-next",
+   "type": "Role",
+   "label": "VP & Managing Director, Samsung NEXT",
+   "source": "https://www.4yfn.com/agenda/speakers/16714-raymond-liao"
+  },
+  {
+   "from": "charles-ruppert",
+   "to": "tmobile-ventures",
+   "type": "Role",
+   "label": "Venture Investments and Corporate Development, T-Mobile Ventures",
+   "source": "https://www.t-mobile.com/business/ventures/investor-team"
+  },
+  {
+   "from": "samuel-chun",
+   "to": "tmobile-ventures",
+   "type": "Role",
+   "label": "Venture Investments and Operations, T-Mobile Ventures",
+   "source": "https://www.t-mobile.com/business/ventures/investor-team"
+  },
+  {
+   "from": "gilman-louie",
+   "to": "americas-frontier-fund",
+   "type": "Role",
+   "label": "CEO & Co-Founder, AFF",
+   "source": "https://archive2.salt.org/speakers/gilman-louie"
+  },
+  {
+   "from": "jordan-blashek",
+   "to": "americas-frontier-fund",
+   "type": "Role",
+   "label": "Co-Founder & Managing Partner, AFF",
+   "source": "https://mitre.org/our-impact/rd-centers/national-security-engineering-center/breaking-barriers-defense-acquisition/jordan-blashek"
+  },
+  {
+   "from": "yanev-suissa",
+   "to": "sinewave-ventures",
+   "type": "Role",
+   "label": "Founder & Managing Partner, ",
+   "source": "https://hub.waveup.com/funds/sinewave-ventures"
+  },
+  {
+   "from": "patricia-muoio",
+   "to": "sinewave-ventures",
+   "type": "Role",
+   "label": "General Partner, ",
+   "source": "https://www.cbinsights.com/investor/sinewave-ventures"
+  },
+  {
+   "from": "peggy-styer",
+   "to": "razors-edge",
+   "type": "Role",
+   "label": "Co-Founder & Managing Partner, Razor's Edge",
+   "source": "https://virginiabusiness.com/reston-growth-equity-razors-edge-560m-investment-fund"
+  },
+  {
+   "from": "jack-kerrigan",
+   "to": "razors-edge",
+   "type": "Role",
+   "label": "Co-Founder & Managing Partner, Razor's Edge",
+   "source": "https://www.businesswire.com/news/home/20250925756725/en/Razor%E2%80%99s-Edge-Closes-560-Million-Fund-To-Accelerate-Mission-Critical-National-Security-Innovation"
+  },
+  {
+   "from": "mark-spoto",
+   "to": "razors-edge",
+   "type": "Role",
+   "label": "Co-Founder & Managing Partner, Razor's Edge",
+   "source": "https://www.businesswire.com/news/home/20250925756725/en"
+  },
+  {
+   "from": "laura-freeman",
+   "to": "vt-nsi",
+   "type": "Role",
+   "label": "Deputy Director, VT National Security Institute, ",
+   "source": "https://news.vt.edu/articles/2026/02/national-innovation-quarter.html"
   }
  ]
 }
