@@ -534,7 +534,7 @@
    "short": "Keysight",
    "category": "Equipment & tech vendors",
    "region": "Rest of US & global",
-   "description": "Next G Alliance founding member and WISPER industry member. Acquired Spirent Communications in October 2025, adding satellite emulation and positioning test for NTN.",
+   "description": "Next G Alliance founding member and WISPER industry member. Acquired Spirent Communications in October 2025, adding satellite emulation and positioning test for NTN. Holds the first FCC Spectrum Horizons experimental license for sub-THz 6G (95 GHz to 3 THz) and joined the Verizon 6G Innovation Forum in September 2026 for pre-standard 6G validation.",
    "role": "",
    "org": null,
    "address": "Santa Rosa, CA",
@@ -544,7 +544,9 @@
    "sources": [
     "https://convergedigest.com/atis-builds-its-6g-alliance/",
     "https://news.vt.edu/articles/2025/05/industry-university-center-wireless-networks.html",
-    "https://www.nasdaq.com/press-release/keysight-technologies-completes-acquisition-spirent-communications-plc-2025-10-15"
+    "https://www.nasdaq.com/press-release/keysight-technologies-completes-acquisition-spirent-communications-plc-2025-10-15",
+    "https://www.potomacofficersclub.com/news/keysight-secures-fcc-license-to-develop-sub-thz-6g-technologies/",
+    "https://www.keysight.com/in/en/about/newsroom/news-releases.html"
    ]
   },
   {
@@ -1843,7 +1845,7 @@
    "short": "",
    "category": "Equipment & tech vendors",
    "region": "Rest of US & global",
-   "description": "Test and measurement company.",
+   "description": "Japanese test and measurement company; its US arm, Anritsu Company, is based in Morgan Hill, California. Launched the Tensor vector network analyzer, covering millimeter-wave and sub-THz testing, at IMS 2026, and is a long-standing test supplier to the US Department of Defense.",
    "role": "",
    "org": null,
    "address": "Atsugi, Japan",
@@ -1851,7 +1853,9 @@
    "lng": 139.3625,
    "precision": "City",
    "sources": [
-    "https://b6gs.com/agenda"
+    "https://b6gs.com/agenda",
+    "https://dl.cdn-anritsu.com/en-us/test-measurement/reffiles/PressReleases/PR-2026-Tensor.pdf",
+    "https://www.microwavejournal.com/articles/6589-company-profile-anritsu"
    ]
   },
   {
@@ -33039,6 +33043,104 @@
    ],
    "hub": [],
    "chal": []
+  },
+  {
+   "id": "afosr",
+   "name": "Air Force Office of Scientific Research (AFOSR)",
+   "short": "AFOSR",
+   "category": "Government & funders",
+   "region": "Northern Virginia",
+   "description": "The Air Force Research Laboratory's basic research funder, based in Arlington's Ballston district. Its Information and Networks team funds foundational network science, and it managed the FY2026 DEPSCoR research competition, which included a Wireless Communications Networks topic.",
+   "address": "875 N Randolph St, Suite 325, Arlington, VA 22203",
+   "lat": 38.8823,
+   "lng": -77.1158,
+   "precision": "Street address",
+   "sources": [
+    "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/355520",
+    "https://www.afrl.af.mil/About-Us/Fact-Sheets/Fact-Sheet-Display/Article/2282109/afosr-information-and-networks/",
+    "https://files.simpler.grants.gov/opportunities/b1489614-88c5-4534-a1ef-ffafdd1ba9d0/attachments/e60a8f01-0635-4c2a-a1e9-b1d09bca0082/NOFOAFRLAFOSR20260004_DEPSCoR-RC.pdf"
+   ],
+   "website": "https://www.afrl.af.mil/AFOSR/",
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "diu",
+   "name": "Defense Innovation Unit (DIU)",
+   "short": "DIU",
+   "category": "Government & funders",
+   "region": "Rest of US & global",
+   "description": "The Pentagon's unit for buying commercial technology fast, headquartered in Mountain View, California, and led by Director Owen West since March 2026. Its 2026 Spectrum Strike Prize Challenge sought tools to modernize how the military plans and authorizes spectrum use, a problem shared with 5G and 6G operators.",
+   "address": "Mountain View, CA",
+   "lat": 37.3861,
+   "lng": -122.0839,
+   "precision": "City",
+   "sources": [
+    "https://www.spencerfane.com/?p=43033",
+    "https://soldiersystems.net/2026/09/16/xtremis-wins-defense-innovation-units-spectrum-strike-prize-challenge/"
+   ],
+   "website": "https://www.diu.mil",
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "dhs-st",
+   "name": "DHS Science and Technology Directorate (S&T)",
+   "short": "DHS S&T",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "description": "The research arm of the Department of Homeland Security. Runs the Secure and Resilient Mobile Network Infrastructure program with CISA, has published on 5G and 6G implications for homeland security, and sought industry input on deployable 5G systems in January 2026.",
+   "address": "Washington, DC",
+   "lat": 38.8526,
+   "lng": -77.0003,
+   "precision": "City",
+   "sources": [
+    "https://www.dhs.gov/science-and-technology/5g6g",
+    "https://www.executivegov.com/articles/dhs-deployable-5g-systems-rfi",
+    "https://www.dhs.gov/science-and-technology/secure-and-resilient-mobile-network-infrastructure-and-emergency"
+   ],
+   "website": "https://www.dhs.gov/science-and-technology",
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "owen-west",
+   "name": "Owen West",
+   "short": "Owen West",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Director",
+   "org": "diu",
+   "address": "Mountain View, CA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Director of the Defense Innovation Unit since March 2, 2026.",
+   "sources": [
+    "https://www.spencerfane.com/?p=43033"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "santanu-das",
+   "name": "Santanu Das",
+   "short": "Santanu Das",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Program Officer, Communications and Networking (ONR Code 311)",
+   "org": "onr",
+   "address": "One Liberty Center, 875 N Randolph St, Arlington, VA 22203",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "description": "Program officer for the Office of Naval Research's FY2026 Communications and Networking applied research call, covering antennas, radio communications and mobile wireless networking for naval operations.",
+   "sources": [
+    "https://bidbanana.thebidlab.com/bid/0PUpSXj2StW0XsNf5lFx",
+    "https://www.onr.navy.mil/organization/departments/code-31/division-311/communications-and-networking"
+   ],
+   "hub": [],
+   "chal": []
   }
  ],
  "edges": [
@@ -50975,6 +51077,27 @@
    "type": "Event participation",
    "label": "Co-sponsor the annual Elected Leaders Summit (Aug 2026)",
    "source": "https://www.ffxnow.com/2026/08/31/mckay-other-regional-leaders-say-streamlining-bureaucracy-will-boost-economic-growth/"
+  },
+  {
+   "from": "owen-west",
+   "to": "diu",
+   "type": "Role",
+   "label": "Director, DIU",
+   "source": "https://www.spencerfane.com/?p=43033"
+  },
+  {
+   "from": "santanu-das",
+   "to": "onr",
+   "type": "Role",
+   "label": "Program Officer, Communications and Networking (ONR Code 311), ONR",
+   "source": "https://bidbanana.thebidlab.com/bid/0PUpSXj2StW0XsNf5lFx"
+  },
+  {
+   "from": "keysight",
+   "to": "verizon-6g-forum",
+   "type": "Membership",
+   "label": "Joined to accelerate pre-standard 6G validation (Sept 2026)",
+   "source": "https://www.keysight.com/in/en/about/newsroom/news-releases.html"
   }
  ]
 }
