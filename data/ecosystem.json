@@ -120,7 +120,7 @@
    "short": "",
    "category": "Academic & research",
    "region": "Northern Virginia",
-   "description": "Leads the CCI Northern Virginia node and runs the Living Innovation Lab in Arlington with commercial-grade NextG/O-RAN testbeds. Part of the OTIC team and a WISPER university.",
+   "description": "Leads the CCI Northern Virginia node and runs the Living Innovation Lab in Arlington with commercial-grade NextG/O-RAN testbeds. Part of the OTIC team and a WISPER university. Home to the Wireless Cyber Center. Won a first Department of War contract to convene an academic workshop on integrated sensing and communications (ISAC). Co-leads the Nexus234 Innovation District with Manassas and Prince William County.",
    "role": "",
    "org": null,
    "address": "Fairfax campus, VA",
@@ -131,7 +131,8 @@
     "https://news.vt.edu/articles/2019/10/cci-5Gwirelesstestbed.html",
     "https://cyberinitiative.org/about/regional-structure/northern-virginia-node/living-innovation-lab.html",
     "https://cec.gmu.edu/news/2023-07/george-mason-university-improving-next-gen-wireless-networks",
-    "https://iucrc.nsf.gov/centers/center-for-wireless-innovation-towards-secure-pervasive-efficient-and-resilient-next-g-networks-wisper"
+    "https://iucrc.nsf.gov/centers/center-for-wireless-innovation-towards-secure-pervasive-efficient-and-resilient-next-g-networks-wisper",
+    "https://www.gmu.edu/news/2025-09/george-mason-faculty-drive-national-momentum-defense-and-security-research"
    ],
    "hub": [
     "Talent pipeline"
@@ -3658,11 +3659,11 @@
    "short": "",
    "region": "Rest of US & global",
    "role": "President and CEO, Nokia Federal Solutions",
-   "org": "nokia",
-   "address": "",
+   "org": "nokia-federal",
+   "address": "Chantilly, VA",
    "lat": null,
    "lng": null,
-   "precision": "",
+   "precision": "City",
    "sources": [
     "https://nokia.com/federal-solutions/about-nfs/leadership",
     "https://www.wash100.com/winners/2026/michael-loomis/",
@@ -21653,11 +21654,11 @@
    "category": "Person",
    "region": "Northern Virginia",
    "role": "Chief Technology Officer, Nokia Federal Solutions",
-   "org": "nokia",
-   "address": "",
+   "org": "nokia-federal",
+   "address": "Chantilly, VA",
    "lat": null,
    "lng": null,
-   "precision": null,
+   "precision": "City",
    "description": "CTO of Nokia Federal Solutions. Spoke on Nokia Federal's FutureG RAPID ISAC award (Nov 2026) and moderated the 5G and FutureG panel at the Potomac Officers Club 2026 Defense R&D Summit.",
    "sources": [
     "https://www.executivebiz.com/?p=476372",
@@ -22420,19 +22421,21 @@
   },
   {
    "id": "firstnet",
-   "name": "FirstNet",
+   "name": "FirstNet Authority",
    "short": "FirstNet",
    "category": "Government & funders",
-   "region": "Rest of US & global",
+   "region": "Northern Virginia",
    "role": "",
    "org": null,
-   "address": null,
-   "lat": null,
-   "lng": null,
-   "precision": null,
-   "description": "US nationwide public safety broadband network. Staff spoke at Network X Americas 2026.",
+   "address": "Reston, VA",
+   "lat": 38.9586,
+   "lng": -77.357,
+   "precision": "City",
+   "description": "The First Responder Network Authority, headquartered in Reston, oversees FirstNet, the nationwide public safety broadband network built in partnership with AT&T. Its standards team represents public safety at 3GPP, including the June 2026 plenary as 6G work began. Staff spoke at Network X Americas 2026.",
    "sources": [
-    "https://tmt.knect365.com/network-x-americas/speakers/"
+    "https://tmt.knect365.com/network-x-americas/speakers/",
+    "https://firstnet.gov/newsroom/press-releases/firstnet-authority-expand-network-boost-coverage-public-safety-more-sites",
+    "https://firstnet.gov/newsroom/blog/june-3gpp-meetings-mark-beginning-6g-era-public-safety"
    ]
   },
   {
@@ -24285,16 +24288,17 @@
    "name": "Mark Lipford",
    "short": "Mark Lipford",
    "category": "Person",
-   "region": "Rest of US & global",
+   "region": "Northern Virginia",
    "role": "Sr. Standards Engineer, Ecosystem and Standards Engagement",
    "org": "firstnet",
-   "address": "",
+   "address": "Reston, VA",
    "lat": null,
    "lng": null,
-   "precision": null,
-   "description": "Sr. Standards Engineer, Ecosystem and Standards Engagement, FirstNet. Speaker at Network X Americas 2026.",
+   "precision": "City",
+   "description": "Senior standards engineer (Ecosystem and Standards Engagement) at the First Responder Network Authority. Represents public safety at 3GPP and writes FirstNet's reports on 6G standards work. Speaker at Network X Americas 2026.",
    "sources": [
-    "https://tmt.knect365.com/network-x-americas/speakers/"
+    "https://tmt.knect365.com/network-x-americas/speakers/",
+    "https://firstnet.gov/newsroom/blog/june-3gpp-meetings-mark-beginning-6g-era-public-safety"
    ]
   },
   {
@@ -27954,14 +27958,16 @@
    "short": "",
    "category": "Person",
    "region": "Northern Virginia",
-   "description": "FutureG research on mmWave anti-jamming and secure communications.",
-   "role": "Associate Professor, ECE, George Mason University",
+   "description": "Professor of Electrical and Computer Engineering, director of George Mason's Wireless Cyber Center and of the Wireless Innovation and Cybersecurity Lab (WICL). Research covers 5G and NextG security, wireless physical-layer security, spectrum sharing security and privacy, IoT and cyber-physical systems security, machine learning and network forensics. Works on FutureG mmWave anti-jamming funded by OUSD(R&E).",
+   "role": "Professor, ECE, George Mason University; Director, Wireless Cyber Center",
    "org": "gmu",
    "address": "",
    "lat": null,
    "lng": null,
    "precision": "",
    "sources": [
+    "https://people-ece.vse.gmu.edu/~kzeng2/wicl.html",
+    "https://cec.gmu.edu/wireless-cyber-center",
     "https://content.gmu.edu/news/2023-02/mason-faculty-firms-future-g"
    ],
    "website": ""
@@ -28001,44 +28007,6 @@
     "https://www.trails.umd.edu/news/tag/Dabaghchian"
    ],
    "website": ""
-  },
-  {
-   "id": "vijay-shah-42a2",
-   "name": "Vijay Shah",
-   "short": "",
-   "category": "Person",
-   "region": "Northern Virginia",
-   "description": "Works on O-RAN security and testing, including a $2M project to secure 5G O-RAN with Virginia Tech and others.",
-   "role": "Assistant Professor, Cybersecurity Engineering, George Mason University",
-   "org": "nextg-wireless-lab-george-mason-universi-42a2",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "precision": "",
-   "sources": [
-    "https://cec.gmu.edu/wireless-cyber-center",
-    "https://cec.sitemasonry.gmu.edu/news/2023-07/george-mason-university-improving-next-gen-wireless-networks"
-   ],
-   "website": ""
-  },
-  {
-   "id": "nextg-wireless-lab-george-mason-universi-42a2",
-   "name": "NextG Wireless Lab, George Mason University",
-   "short": "NextG Lab@GMU",
-   "category": "Academic & research",
-   "region": "Northern Virginia",
-   "description": "Research group in GMU's Cybersecurity Engineering Department and WirelessCyber Center. Focus on 5G/6G cellular, O-RAN, AI/ML, cybersecurity and spectrum sharing. Open to joint industry/university proposals.",
-   "role": "",
-   "org": null,
-   "address": "Fairfax campus, VA",
-   "lat": 38.8316,
-   "lng": -77.3075,
-   "precision": "Campus",
-   "sources": [
-    "https://nextgalliance.org/6g_lab_surveys/george-mason-university-nextg-wireless-lab",
-    "https://cec.gmu.edu/wireless-cyber-center"
-   ],
-   "website": "https://www.nextgwirelesslab.org/"
   },
   {
    "id": "georgetown-university-42a2",
@@ -30947,6 +30915,308 @@
    "sources": [
     "https://faculty.eng.umd.edu/clark/faculty/1909/Zhambyl-Shaikhanov"
    ]
+  },
+  {
+   "id": "gmu-wireless-cyber-center",
+   "name": "Wireless Cyber Center (WirelessCyber@Mason)",
+   "short": "WirelessCyber@Mason",
+   "category": "Academic & research",
+   "region": "Northern Virginia",
+   "description": "Chartered multidisciplinary research center in George Mason's College of Engineering and Computing, directed by Kai Zeng with associate directors Brian L. Mark and Zhi Tian. Research spans secure 5G/FutureG networks, O-RAN, mmWave, massive MIMO, satellite and non-terrestrial networks, wireless security, and the economics and policy of spectrum. Funders include the Army Research Office, DARPA, NSF, DoD and the Navy; industry sponsors include AT&T, Quokka, Shared Spectrum Company and Widelity.",
+   "address": "Fairfax campus, VA",
+   "lat": 38.8316,
+   "lng": -77.3075,
+   "precision": "Campus",
+   "sources": [
+    "https://cec.gmu.edu/wireless-cyber-center"
+   ],
+   "website": "https://cec.gmu.edu/wireless-cyber-center"
+  },
+  {
+   "id": "tia",
+   "name": "Telecommunications Industry Association (TIA)",
+   "short": "TIA",
+   "category": "Associations & alliances",
+   "region": "Northern Virginia",
+   "description": "Arlington-based trade association representing more than 400 companies. Works through standards development, government advocacy, certifications and industry programs on telecom and digital infrastructure, including supply chain security (SCS 9001), data center standards and free-space optical communications. CEO Dave Stehlin.",
+   "address": "Arlington, VA",
+   "lat": 38.8816,
+   "lng": -77.091,
+   "precision": "City",
+   "sources": [
+    "https://tiaonline.org/press-release/tia-welcomes-5-new-board-members/",
+    "https://tiaonline.org/news-publications/page/5"
+   ],
+   "website": "https://tiaonline.org"
+  },
+  {
+   "id": "nokia-federal",
+   "name": "Nokia Federal Solutions",
+   "short": "Nokia Federal",
+   "category": "Equipment & tech vendors",
+   "region": "Northern Virginia",
+   "description": "Nokia's US government business, headquartered in Chantilly. In May 2026 it launched a modular, open-architecture 5G solution for defense forces with Lockheed Martin. In November 2026 it won a DoW RAPID contract to demonstrate integrated sensing and communications on commercial 5G and future 6G, with DeepSig and Texas Tech among its subcontractors. Holds a Missile Defense Agency SHIELD IDIQ seat. CEO Mike Loomis; CTO Steve Vogelsang.",
+   "address": "Chantilly, VA",
+   "lat": 38.8943,
+   "lng": -77.4311,
+   "precision": "City",
+   "sources": [
+    "https://www.nokia.com/newsroom/en-us/nokia-federal-solutions-awarded-department-of-war-rapid-contract-to-advance-multi-domain-threat-awareness/",
+    "https://news.lockheedmartin.com/2026-05-05-Nokia-Federal-Solutions-Lockheed-Martin-introduce-mission-critical-5G-solution-for-US-Department-of-War-open-suite-of-standards",
+    "https://www.businesswire.com/news/home/20260304179381/en/"
+   ],
+   "website": "https://nokia.com/federal-solutions"
+  },
+  {
+   "id": "ligado",
+   "name": "Ligado Networks",
+   "short": "Ligado",
+   "category": "Network operators",
+   "region": "Northern Virginia",
+   "description": "Reston-based satellite communications company holding L-band spectrum over North America. Proposes to put an L-band payload, SkyTerra Next, on AST SpaceMobile's low Earth orbit satellites for direct-to-device service; the FCC was still reviewing the application in 2026. Filed for Chapter 11 in January 2025.",
+   "address": "10802 Parkridge Blvd, Reston, VA 20191",
+   "lat": 38.9518,
+   "lng": -77.3544,
+   "precision": "Street address",
+   "sources": [
+    "https://ligado.com/press/ligado-networks-statement-on-filing-of-response-to-comments-on-its-fcc-modification-application/",
+    "https://ligado.com/press-category/press-release/page/3/",
+    "https://broadbandbreakfast.com/ligado-wants-noaa-spectrum-for-direct-to-device-satellite-service.md"
+   ],
+   "website": "https://ligado.com"
+  },
+  {
+   "id": "army-research-lab",
+   "name": "DEVCOM Army Research Laboratory (ARL)",
+   "short": "ARL",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "description": "The US Army's corporate research laboratory, at the Adelphi Laboratory Center. Its network, cyber and computational sciences work covers resilient, secure networking. Sponsored a UMD-led project with George Mason on anti-jamming for military 5G, and in 2026 ran electronic warfare and spectrum field experiments with the Virginia National Guard. Includes the Army Research Office, which funds university research.",
+   "address": "Adelphi, MD",
+   "lat": 39.0373,
+   "lng": -76.9739,
+   "precision": "City",
+   "sources": [
+    "https://www.army.mil/article/291931",
+    "https://www.nationalacademies.org/read/28878/chapter/6",
+    "https://content.gmu.edu/news/2024-10/military-5g-gets-security-boost-anti-jamming-research"
+   ],
+   "website": "https://arl.devcom.army.mil"
+  },
+  {
+   "id": "nrl",
+   "name": "US Naval Research Laboratory (NRL)",
+   "short": "NRL",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "description": "The Navy's corporate research laboratory in Washington, DC. Its Spectrum Collaboration and Demonstration Team won a 2025 Navy and Marine Corps electromagnetic spectrum award for work on spectrum coexistence technologies, carried out with commercial 5G operators, industry and universities.",
+   "address": "Washington, DC",
+   "lat": 38.8236,
+   "lng": -77.0261,
+   "precision": "City",
+   "sources": [
+    "https://www.nrl.navy.mil/Media/News/Article/4408815/naval-research-lab-honored-for-electromagnetic-excellence/"
+   ],
+   "website": "https://www.nrl.navy.mil"
+  },
+  {
+   "id": "nexus234",
+   "name": "Nexus234 Innovation District",
+   "short": "Nexus234",
+   "category": "Economic development & place",
+   "region": "Northern Virginia",
+   "description": "A 6,000-acre innovation district led by George Mason University, the City of Manassas and Prince William County, unveiled in 2026 to drive research, workforce development and economic growth.",
+   "address": "Manassas, VA",
+   "lat": 38.7509,
+   "lng": -77.4753,
+   "precision": "City",
+   "sources": [
+    "https://www.gmu.edu/news?page=119"
+   ]
+  },
+  {
+   "id": "brian-mark",
+   "name": "Brian L. Mark",
+   "short": "Brian Mark",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Professor, ECE, George Mason University; Associate Director, Wireless Cyber Center",
+   "org": "gmu",
+   "description": "Professor of Electrical and Computer Engineering at George Mason since 2000 and associate director of the Wireless Cyber Center. Researches the design and performance of communication networks; recent work on dynamic spectrum sharing protocols for future wireless networks and statistical inference for network performance. Lead PI on a WISPER project. Formerly at NEC Labs.",
+   "address": "Fairfax campus, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "Campus",
+   "sources": [
+    "https://computing.sitemasonry.gmu.edu/profiles/bmark",
+    "https://cec.gmu.edu/wireless-cyber-center",
+    "https://news.vt.edu/content/news_vt_edu/en/articles/2025/05/industry-university-center-wireless-networks.html"
+   ]
+  },
+  {
+   "id": "zhi-tian",
+   "name": "Zhi (Gerry) Tian",
+   "short": "Zhi Tian",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Professor, ECE, George Mason University; Associate Director, Wireless Cyber Center",
+   "org": "gmu",
+   "description": "Professor of Electrical and Computer Engineering and associate director of the Wireless Cyber Center. IEEE Fellow. Research covers statistical signal processing, distributed machine learning, decentralized network optimization, compressed sensing, cognitive radio and millimeter-wave 5G. Former NSF program director (2011-2014).",
+   "address": "Fairfax campus, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "Campus",
+   "sources": [
+    "https://cec.sitemasonry.gmu.edu/profiles/ztian1",
+    "https://cyberinitiative.org/people/faculty/zhi-gerry-tian.html",
+    "https://cec.gmu.edu/wireless-cyber-center"
+   ]
+  },
+  {
+   "id": "zhengdao-wang",
+   "name": "Zhengdao Wang",
+   "short": "Zhengdao Wang",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Professor, Cyber Security Engineering, George Mason University",
+   "org": "gmu",
+   "description": "Professor of Cyber Security Engineering and Commonwealth Cyber Initiative Fellow. Works on machine learning, cybersecurity, communications, signal processing and information theory. IEEE Fellow and IEEE Marconi Prize Paper Award winner. Joined from Iowa State in 2023; NSF program director in Electrical, Communications and Cyber Systems (2020-2022).",
+   "address": "Fairfax campus, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "Campus",
+   "sources": [
+    "https://cec.gmu.edu/profiles/zwang52",
+    "https://mason.gmu.edu/~zwang52"
+   ]
+  },
+  {
+   "id": "moinul-hossain",
+   "name": "Moinul Hossain",
+   "short": "Moinul Hossain",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Assistant Professor, Cyber Security Engineering, George Mason University",
+   "org": "gmu",
+   "description": "Assistant Professor of Cyber Security Engineering. Contributed to an ARL-sponsored, UMD-led project on anti-jamming defenses for military 5G. Also studies attacks on 5G and Wi-Fi sharing the 5 GHz band and jamming of 5G control channels. PhD, UNC Charlotte (2020); previously at Towson University.",
+   "address": "Fairfax campus, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "Campus",
+   "sources": [
+    "https://content.gmu.edu/news/2024-10/military-5g-gets-security-boost-anti-jamming-research",
+    "https://sites.google.com/view/moinul-hossain"
+   ]
+  },
+  {
+   "id": "parth-pathak",
+   "name": "Parth Pathak",
+   "short": "Parth Pathak",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Associate Professor, Computer Science, George Mason University",
+   "org": "gmu",
+   "description": "Associate Professor of Computer Science and CCI Fellow. Works on wireless networking and mobile computing: multi-gigabit millimeter-wave networks for AR/VR, ML for wireless sensing, non-contact vital-sign monitoring and low-power IoT. An Army Research Office grant ($660K) funds his mmWave radar sensing for robots in smoke and fog.",
+   "address": "Fairfax campus, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "Campus",
+   "sources": [
+    "https://cec.sitemasonry.gmu.edu/profiles/phpathak",
+    "https://content.gmu.edu/news/2025-01/advancing-sensor-tech-foggy-situations",
+    "https://cyberinitiative.org/research/researcher-directory/pathak-parth.html"
+   ]
+  },
+  {
+   "id": "bo-han",
+   "name": "Bo Han",
+   "short": "Bo Han",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Associate Professor, Computer Science, George Mason University",
+   "org": "gmu",
+   "description": "Associate Professor of Computer Science. Researches immersive content delivery, multi-user extended reality, 5G and beyond, and edge computing. Leads CoMIC, an NSF-funded collaborative mobile immersive computing infrastructure for multi-user XR. Formerly a principal inventive scientist at AT&T Labs Research; co-inventor on 40+ US patents.",
+   "address": "Fairfax campus, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "Campus",
+   "sources": [
+    "https://people.cs.gmu.edu/~bohan/",
+    "https://people.cs.gmu.edu/~bohan/bio.html",
+    "https://nsf-circ23.utah.edu/_resources/documents/posters/circ23-pi-mtg-poster-han.pdf"
+   ]
+  },
+  {
+   "id": "songqing-chen",
+   "name": "Songqing Chen",
+   "short": "Songqing Chen",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Professor and Chair, Computer Science, George Mason University",
+   "org": "gmu",
+   "description": "Chair of George Mason's Department of Computer Science (from 2026), on the faculty since 2004. Works on Internet content delivery and streaming, measurement and modeling, mobile, edge and cloud computing, and security and privacy. Co-investigator on the NSF CoMIC immersive computing infrastructure.",
+   "address": "Fairfax campus, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "Campus",
+   "sources": [
+    "https://cs.gmu.edu/taxonomy/term/176",
+    "https://cec.sitemasonry.gmu.edu/profiles/sqchen",
+    "https://people.cs.gmu.edu/~sqchen/shortbio.html"
+   ]
+  },
+  {
+   "id": "edward-oughton",
+   "name": "Edward Oughton",
+   "short": "Edward Oughton",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Assistant Professor, Geography and Geoinformation Science, College of Science, George Mason University",
+   "org": "gmu",
+   "description": "Assistant Professor in George Mason's College of Science and Wireless Cyber Center affiliate. Known for spatial decision-support models of broadband infrastructure and techno-economic work on 6G, including a review of 6G versus Wi-Fi 7 and 8. Has led projects for NSF, the IMF, the World Bank, Cisco and Meta. PhD, Cambridge; honorary position at Oxford.",
+   "address": "Fairfax campus, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "Campus",
+   "sources": [
+    "https://nextgalliance.org/empowering-north-america-with-6g/edward-oughton/",
+    "https://par.nsf.gov/servlets/purl/10547528",
+    "https://cec.gmu.edu/wireless-cyber-center"
+   ]
+  },
+  {
+   "id": "bernd-peter-paris",
+   "name": "Bernd-Peter Paris",
+   "short": "Bernd-Peter Paris",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Associate Professor, ECE, George Mason University",
+   "org": "gmu",
+   "description": "Associate Professor of Electrical and Computer Engineering. Interests include computer networks, statistical signal processing, and wireless and optical communications.",
+   "address": "Fairfax campus, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "Campus",
+   "sources": [
+    "https://cec.sitemasonry.gmu.edu/about/meet-our-faculty/electrical-and-computer-engineering-faculty?page=2"
+   ]
+  },
+  {
+   "id": "dave-stehlin",
+   "name": "Dave Stehlin",
+   "short": "Dave Stehlin",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "CEO, Telecommunications Industry Association (TIA)",
+   "org": "tia",
+   "description": "Chief executive of the Telecommunications Industry Association in Arlington.",
+   "address": "Arlington, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://tiaonline.org/press-release/tia-welcomes-5-new-board-members/"
+   ]
   }
  ],
  "edges": [
@@ -33269,7 +33539,7 @@
   },
   {
    "from": "mike-loomis",
-   "to": "nokia",
+   "to": "nokia-federal",
    "type": "Role",
    "label": "President and CEO, Nokia Federal Solutions",
    "source": "https://nokia.com/federal-solutions/about-nfs/leadership"
@@ -42082,7 +42352,7 @@
   },
   {
    "from": "steve-vogelsang",
-   "to": "nokia",
+   "to": "nokia-federal",
    "type": "Role",
    "label": "CTO, Nokia Federal Solutions",
    "source": "https://www.executivebiz.com/?p=476372"
@@ -46270,7 +46540,7 @@
    "from": "kai-zeng-42a2",
    "to": "gmu",
    "type": "Role",
-   "label": "Associate Professor, ECE, George Mason University",
+   "label": "Professor, ECE, George Mason University; Director, Wireless Cyber Center",
    "source": "https://content.gmu.edu/news/2023-02/mason-faculty-firms-future-g"
   },
   {
@@ -46286,13 +46556,6 @@
    "type": "Role",
    "label": "Faculty, Morgan State University",
    "source": "https://www.trails.umd.edu/news/tag/Dabaghchian"
-  },
-  {
-   "from": "vijay-shah-42a2",
-   "to": "nextg-wireless-lab-george-mason-universi-42a2",
-   "type": "Role",
-   "label": "Assistant Professor, Cybersecurity Engineering, George Mason University",
-   "source": "https://cec.gmu.edu/wireless-cyber-center"
   },
   {
    "from": "tom-sheahan",
@@ -48134,6 +48397,230 @@
    "type": "Role",
    "label": "Assistant Professor, Electrical and Computer Engineering, University of Maryland",
    "source": "https://faculty.eng.umd.edu/clark/faculty/1909/Zhambyl-Shaikhanov"
+  },
+  {
+   "from": "brian-mark",
+   "to": "gmu",
+   "type": "Role",
+   "label": "Professor, ECE, George Mason University; Associate Director, Wireless Cyber Center",
+   "source": "https://computing.sitemasonry.gmu.edu/profiles/bmark"
+  },
+  {
+   "from": "zhi-tian",
+   "to": "gmu",
+   "type": "Role",
+   "label": "Professor, ECE, George Mason University; Associate Director, Wireless Cyber Center",
+   "source": "https://cec.sitemasonry.gmu.edu/profiles/ztian1"
+  },
+  {
+   "from": "zhengdao-wang",
+   "to": "gmu",
+   "type": "Role",
+   "label": "Professor, Cyber Security Engineering, George Mason University",
+   "source": "https://cec.gmu.edu/profiles/zwang52"
+  },
+  {
+   "from": "moinul-hossain",
+   "to": "gmu",
+   "type": "Role",
+   "label": "Assistant Professor, Cyber Security Engineering, George Mason University",
+   "source": "https://content.gmu.edu/news/2024-10/military-5g-gets-security-boost-anti-jamming-research"
+  },
+  {
+   "from": "parth-pathak",
+   "to": "gmu",
+   "type": "Role",
+   "label": "Associate Professor, Computer Science, George Mason University",
+   "source": "https://cec.sitemasonry.gmu.edu/profiles/phpathak"
+  },
+  {
+   "from": "bo-han",
+   "to": "gmu",
+   "type": "Role",
+   "label": "Associate Professor, Computer Science, George Mason University",
+   "source": "https://people.cs.gmu.edu/~bohan/"
+  },
+  {
+   "from": "songqing-chen",
+   "to": "gmu",
+   "type": "Role",
+   "label": "Professor and Chair, Computer Science, George Mason University",
+   "source": "https://cs.gmu.edu/taxonomy/term/176"
+  },
+  {
+   "from": "edward-oughton",
+   "to": "gmu",
+   "type": "Role",
+   "label": "Assistant Professor, Geography and Geoinformation Science, College of Science, George Mason University",
+   "source": "https://nextgalliance.org/empowering-north-america-with-6g/edward-oughton/"
+  },
+  {
+   "from": "bernd-peter-paris",
+   "to": "gmu",
+   "type": "Role",
+   "label": "Associate Professor, ECE, George Mason University",
+   "source": "https://cec.sitemasonry.gmu.edu/about/meet-our-faculty/electrical-and-computer-engineering-faculty?page=2"
+  },
+  {
+   "from": "dave-stehlin",
+   "to": "tia",
+   "type": "Role",
+   "label": "CEO, Telecommunications Industry Association (TIA)",
+   "source": "https://tiaonline.org/press-release/tia-welcomes-5-new-board-members/"
+  },
+  {
+   "from": "gmu-wireless-cyber-center",
+   "to": "gmu",
+   "type": "Membership",
+   "label": "Research center of George Mason's College of Engineering and Computing",
+   "source": "https://cec.gmu.edu/wireless-cyber-center"
+  },
+  {
+   "from": "kai-zeng-42a2",
+   "to": "gmu-wireless-cyber-center",
+   "type": "Role",
+   "label": "Director",
+   "source": "https://cec.gmu.edu/wireless-cyber-center"
+  },
+  {
+   "from": "brian-mark",
+   "to": "gmu-wireless-cyber-center",
+   "type": "Role",
+   "label": "Associate Director",
+   "source": "https://cec.gmu.edu/wireless-cyber-center"
+  },
+  {
+   "from": "zhi-tian",
+   "to": "gmu-wireless-cyber-center",
+   "type": "Role",
+   "label": "Associate Director",
+   "source": "https://cec.gmu.edu/wireless-cyber-center"
+  },
+  {
+   "from": "edward-oughton",
+   "to": "gmu-wireless-cyber-center",
+   "type": "Membership",
+   "label": "Affiliated faculty (non-CEC)",
+   "source": "https://cec.gmu.edu/wireless-cyber-center"
+  },
+  {
+   "from": "darpa",
+   "to": "gmu-wireless-cyber-center",
+   "type": "Funding",
+   "label": "Research sponsor",
+   "source": "https://cec.gmu.edu/wireless-cyber-center"
+  },
+  {
+   "from": "nsf",
+   "to": "gmu-wireless-cyber-center",
+   "type": "Funding",
+   "label": "Research sponsor",
+   "source": "https://cec.gmu.edu/wireless-cyber-center"
+  },
+  {
+   "from": "army-research-lab",
+   "to": "gmu-wireless-cyber-center",
+   "type": "Funding",
+   "label": "Research sponsor (Army Research Office)",
+   "source": "https://cec.gmu.edu/wireless-cyber-center"
+  },
+  {
+   "from": "att",
+   "to": "gmu-wireless-cyber-center",
+   "type": "Funding",
+   "label": "Industry sponsor",
+   "source": "https://cec.gmu.edu/wireless-cyber-center"
+  },
+  {
+   "from": "quokka",
+   "to": "gmu-wireless-cyber-center",
+   "type": "Funding",
+   "label": "Industry sponsor",
+   "source": "https://cec.gmu.edu/wireless-cyber-center"
+  },
+  {
+   "from": "brian-mark",
+   "to": "wisper",
+   "type": "Joint R&D / Co-publication",
+   "label": "Lead PI on a WISPER project",
+   "source": "https://news.vt.edu/content/news_vt_edu/en/articles/2025/05/industry-university-center-wireless-networks.html"
+  },
+  {
+   "from": "army-research-lab",
+   "to": "university-of-maryland-college-park-42a2",
+   "type": "Funding",
+   "label": "Military 5G anti-jamming project (UMD-led, with George Mason)",
+   "source": "https://content.gmu.edu/news/2024-10/military-5g-gets-security-boost-anti-jamming-research"
+  },
+  {
+   "from": "moinul-hossain",
+   "to": "university-of-maryland-college-park-42a2",
+   "type": "Joint R&D / Co-publication",
+   "label": "Phantom Guard: anti-jamming for military 5G (MILCOM 2024)",
+   "source": "https://content.gmu.edu/news/2024-10/military-5g-gets-security-boost-anti-jamming-research"
+  },
+  {
+   "from": "army-research-lab",
+   "to": "parth-pathak",
+   "type": "Funding",
+   "label": "Army Research Office: $660K for mmWave radar sensing",
+   "source": "https://content.gmu.edu/news/2025-01/advancing-sensor-tech-foggy-situations"
+  },
+  {
+   "from": "nsf",
+   "to": "bo-han",
+   "type": "Funding",
+   "label": "CoMIC multi-user XR research infrastructure (CNS 2235049)",
+   "source": "https://nsf-circ23.utah.edu/_resources/documents/posters/circ23-pi-mtg-poster-han.pdf"
+  },
+  {
+   "from": "nokia-federal",
+   "to": "nokia",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Nokia's US federal subsidiary",
+   "source": "https://nokia.com/federal-solutions/markets"
+  },
+  {
+   "from": "futureg",
+   "to": "nokia-federal",
+   "type": "Grant / Contract / Award",
+   "label": "RAPID ISAC contract (Nov 2026)",
+   "source": "https://www.nokia.com/newsroom/en-us/nokia-federal-solutions-awarded-department-of-war-rapid-contract-to-advance-multi-domain-threat-awareness/"
+  },
+  {
+   "from": "nokia-federal",
+   "to": "deepsig",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Subcontractor on RAPID ISAC project",
+   "source": "https://www.nokia.com/newsroom/en-us/nokia-federal-solutions-awarded-department-of-war-rapid-contract-to-advance-multi-domain-threat-awareness/"
+  },
+  {
+   "from": "nokia-federal",
+   "to": "lockheed",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Mission-critical open-architecture 5G for DoW (May 2026)",
+   "source": "https://news.lockheedmartin.com/2026-05-05-Nokia-Federal-Solutions-Lockheed-Martin-introduce-mission-critical-5G-solution-for-US-Department-of-War-open-suite-of-standards"
+  },
+  {
+   "from": "ligado",
+   "to": "ast",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "L-band SkyTerra Next payload on AST satellites (pending FCC)",
+   "source": "https://ligado.com/press/ligado-networks-statement-on-filing-of-response-to-comments-on-its-fcc-modification-application/"
+  },
+  {
+   "from": "firstnet",
+   "to": "att",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Public-private partnership that built and runs FirstNet",
+   "source": "https://www.everycrsreport.com/reports/R48923.html"
+  },
+  {
+   "from": "nexus234",
+   "to": "gmu",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Co-led by George Mason, Manassas and Prince William County",
+   "source": "https://www.gmu.edu/news?page=119"
   }
  ]
 }
