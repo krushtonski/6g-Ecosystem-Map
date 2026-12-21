@@ -30748,7 +30748,7 @@
    "role": "President, Advanced Technology, Raytheon (RTX)",
    "org": "rtx",
    "description": "President of Advanced Technology at Raytheon, RTX's R&D incubator for radars, sensors and electronic warfare. In May 2026 his team won an Office of Naval Research contract for software-defined naval radar that shares crowded spectrum with commercial 5G. An engineer and physicist with more than 70 technical papers and ten patents.",
-   "address": "Arlington, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -30766,7 +30766,7 @@
    "role": "Chief Technologist for Telecommunications, AWS",
    "org": "aws",
    "description": "Chief Technologist for Telecommunications at Amazon Web Services. Set out AWS's telecoms agenda in February 2026, covering cloud migration, agentic AI for autonomous networks and preparing operators for 6G. AWS is a convening member of the 6G Technology Leadership Coalition.",
-   "address": "Seattle, WA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -46141,7 +46141,7 @@
    "from": "dan-rice",
    "to": "sarah-hiza",
    "type": "Role",
-   "label": "Vice President, System Prototypes, Lockheed Martin (5G.MIL)",
+   "label": "Reports to",
    "source": "https://www.mwcbarcelona.com/agenda/speakers/14501-daniel-rice"
   },
   {
