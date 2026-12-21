@@ -30930,6 +30930,23 @@
    "sources": [
     "https://dronelife.com/2026/12/17/hidden-level-airspace-monitoring-services"
    ]
+  },
+  {
+   "id": "zhambyl-shaikhanov",
+   "name": "Zhambyl Shaikhanov",
+   "short": "Zhambyl Shaikhanov",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "Assistant Professor, Electrical and Computer Engineering, University of Maryland",
+   "org": "university-of-maryland-college-park-42a2",
+   "description": "Assistant Professor of Electrical and Computer Engineering in UMD's Clark School of Engineering. His group works on 5G+/6G and beyond: physical-layer and cross-layer wireless security, millimeter-wave and terahertz networking and sensing, intelligent surfaces, and wireless systems for mobile robots. PhD, Rice University (2024). Awards include the Northrop Grumman Award (2025, 2026) and best demo awards at ACM HotMobile 2023 and ACM WiSec 2022.",
+   "address": "College Park, MD 20742",
+   "lat": null,
+   "lng": null,
+   "precision": "Campus",
+   "sources": [
+    "https://faculty.eng.umd.edu/clark/faculty/1909/Zhambyl-Shaikhanov"
+   ]
   }
  ],
  "edges": [
@@ -48110,6 +48127,13 @@
    "type": "Testbed / Trial / Consortium project",
    "label": "Supplies 600 MHz radios for AT&T's open RAN (Dec 2026)",
    "source": "https://www.lightreading.com/open-ran/at-t-brings-nokia-back-in-cozy-open-ran-with-ericsson"
+  },
+  {
+   "from": "zhambyl-shaikhanov",
+   "to": "university-of-maryland-college-park-42a2",
+   "type": "Role",
+   "label": "Assistant Professor, Electrical and Computer Engineering, University of Maryland",
+   "source": "https://faculty.eng.umd.edu/clark/faculty/1909/Zhambyl-Shaikhanov"
   }
  ]
 }
