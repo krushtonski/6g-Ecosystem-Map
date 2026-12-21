@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-21",
  "nodes": [
   {
    "id": "vt-iac",
@@ -278,7 +278,7 @@
    "short": "NTIA",
    "category": "Government & funders",
    "region": "Washington DC & Maryland",
-   "description": "Runs the Public Wireless Supply Chain Innovation Fund, which funded the $42M ACCoRD O-RAN project and Virginia Tech O-RAN research. Supports SpectrumX. Leads federal spectrum studies for 6G, including the 2.7 GHz relocation plan (April 2026). On December 10, 2026, it designated the full 7.125 to 7.4 GHz band (275 MHz) for commercial mobile use, more than halfway to Congress's 500 MHz goal. It is also studying the 1.6 and 4.4 GHz bands.",
+   "description": "Runs the Public Wireless Supply Chain Innovation Fund, which funded the $42M ACCoRD O-RAN project and Virginia Tech O-RAN research. Supports SpectrumX. Leads federal spectrum studies for 6G, including the 2.7 GHz relocation plan (April 2026). On December 10, 2026, it designated the full 7.125 to 7.4 GHz band (275 MHz) for commercial mobile use, more than halfway to Congress's 500 MHz goal. It plans an automated Early Entry Coordination Portal so auction winners can start using the band before federal users finish moving. It is also studying the 1.6 and 4.4 GHz bands.",
    "role": "",
    "org": null,
    "address": "Herbert C. Hoover Building, 1401 Constitution Ave NW, Washington, DC",
@@ -291,7 +291,8 @@
     "https://www.fierce-network.com/tech/nsf-establishes-spectrumx-first-u-s-center-for-wireless-spectrum-research",
     "https://www.ntia.gov/press-release/2026/plan-repurpose-27-ghz-band-clears-key-milestone-fueling-us-6g-leadership",
     "https://broadbandbreakfast.com/ntia-to-release-7-ghz-study-at-dec-10-event-in-washington/",
-    "https://broadbandbreakfast.com/ntia-taps-lower-7-gigahertz-band-for-licensed-use/"
+    "https://broadbandbreakfast.com/ntia-taps-lower-7-gigahertz-band-for-licensed-use/",
+    "https://www.ntia.gov/speech/testimony/2026/remarks-assistant-secretary-arielle-roth-2026-ntia-spectrum-policy-symposium"
    ]
   },
   {
@@ -317,7 +318,7 @@
    "short": "",
    "category": "Government & funders",
    "region": "Washington DC & Maryland",
-   "description": "US communications regulator, chaired by Brendan Carr. Supports the NSF Spectrum Innovation Initiative behind SpectrumX. In November 2026 it set April 27, 2027 as the start of the upper C-band auction: 160 MHz at 3.98 to 4.14 GHz, with short-form applications due January 20, 2027. In December 2026 it began the process to auction the 7.125 to 7.4 GHz band for 6G; the auction date is not yet set.",
+   "description": "US communications regulator, chaired by Brendan Carr. Supports the NSF Spectrum Innovation Initiative behind SpectrumX. In November 2026 it set April 27, 2027 as the start of the upper C-band auction: 160 MHz at 3.98 to 4.14 GHz, with short-form applications due January 20, 2027. On December 17, 2026 it voted unanimously to propose rules for auctioning the 7.125 to 7.4 GHz band (275 MHz) for 5G and 6G, with the auction planned for 2028.",
    "role": "",
    "org": null,
    "address": "45 L St NE, Washington, DC",
@@ -327,7 +328,8 @@
    "sources": [
     "https://www.fierce-network.com/tech/nsf-establishes-spectrumx-first-u-s-center-for-wireless-spectrum-research",
     "https://broadbandbreakfast.com/fcc-sets-upper-c-band-auction-schedule/",
-    "https://www.telecomtv.com/content/6g/what-s-up-with-6g-auctions-exa-infrastructure-at-t-56863/"
+    "https://www.fierce-network.com/wireless/fcc-advances-7-ghz-auction-5g-and-6g",
+    "https://www.lightreading.com/6g/fcc-s-7ghz-auction-plan-takes-a-big-step-forward"
    ]
   },
   {
@@ -1075,7 +1077,7 @@
    "short": "",
    "category": "Associations & alliances",
    "region": "Washington DC & Maryland",
-   "description": "US wireless industry association. Member of the Open Generation Consortium.",
+   "description": "US wireless industry association, led by President and CEO Ajit Pai. Backs the FCC's plan to auction the lower 7 GHz band for 5G and 6G. Member of the Open Generation Consortium.",
    "role": "",
    "org": null,
    "address": "1400 16th St NW, Washington, DC",
@@ -1083,7 +1085,8 @@
    "lng": -77.0365,
    "precision": "Street address",
    "sources": [
-    "https://news.vt.edu/articles/2020/11/research-open-gen-consortium-5g.html"
+    "https://news.vt.edu/articles/2020/11/research-open-gen-consortium-5g.html",
+    "https://www.fierce-network.com/wireless/fcc-advances-7-ghz-auction-5g-and-6g"
    ]
   },
   {
@@ -1819,7 +1822,7 @@
    "short": "",
    "category": "Network operators",
    "region": "Rest of US & global",
-   "description": "Mountain View company running a commercial 3GPP standards-based non-terrestrial network (NTN) for phones, wearables, cars and IoT. Built into Qualcomm Snapdragon modems and certified on Samsung Exynos modems.",
+   "description": "Mountain View company running a commercial 3GPP standards-based non-terrestrial network (NTN) for phones, wearables, cars and IoT. Built into Qualcomm Snapdragon modems and certified on Samsung Exynos modems. In December 2026 it opened its full direct-to-device network stack to carriers, satellite operators and governments. It says more than 20 carriers use its network across six satellite constellations.",
    "role": "",
    "org": null,
    "address": "Mountain View, CA",
@@ -1829,7 +1832,8 @@
    "sources": [
     "https://b6gs.com/agenda",
     "https://www.businesswire.com/news/home/20240912596149/en",
-    "https://www.businesswire.com/news/home/20250616152322/en"
+    "https://www.businesswire.com/news/home/20250616152322/en",
+    "https://www.telecomtv.com/content/access-evolution/skylo-announces-commercial-availability-of-its-full-d2d-telco-stack-56897/amp/"
    ]
   },
   {
@@ -3544,12 +3548,14 @@
    "sources": [
     "https://militaryembedded.com/comms/spectrum-management/integrated-sensing-and-communications-awards-for-future-6g-tech-announced",
     "https://news.crunchbase.com/venture/defense-tech-startup-hidden-level-fundraises-dfj-growth/",
-    "https://www.cbinsights.com/company/hidden-level"
+    "https://www.cbinsights.com/company/hidden-level",
+    "https://www.unmannedairspace.info/counter-uas-systems-and-policies/us-department-of-war-awards-hidden-level-a-us100-million-contract-for-c-uas-radar-technology/",
+    "https://dronelife.com/2026/12/17/hidden-level-airspace-monitoring-services"
    ],
    "id": "hidden-level",
    "name": "Hidden Level",
    "category": "Equipment & tech vendors",
-   "description": "Passive radar and RF sensing for drone and airspace detection. Team member on Nokia Federal's RAPID ISAC prototype award alongside DeepSig. Booz Allen Ventures invested in its Series B (2024) and $65M Series C (Feb 2025).",
+   "description": "Passive radar and RF sensing for drone and airspace detection. Team member on Nokia Federal's RAPID ISAC prototype award alongside DeepSig. Won a $100 million Department of War agreement in July 2026 to scale its passive sensing. In December 2026 it signed a two-year airspace monitoring contract with the AE Shoals manufacturing campus in Alabama. Also provides airspace monitoring in the National Capital Region. Booz Allen Ventures invested in its Series B (2024) and $65M Series C (Feb 2025).",
    "website": "https://www.hiddenlevel.com/",
    "chal": [
     "Solver"
@@ -20893,12 +20899,13 @@
    "lat": 38.9339,
    "lng": -77.1773,
    "precision": "City",
-   "description": "McLean-based operator of 66 cross-linked LEO satellites. Activated Iridium NTN Direct, a 3GPP standards-based NB-IoT and direct-to-device service, in November 2026, after 3GPP accepted its NB-IoT NTN enhancement as a Release 19 work item. Nordic Semiconductor's nRF9151 was the first certified module. Bought Reston-based Satelles in 2024; its Satellite Time and Location (STL) service is now Iridium's assured PNT business. Agreed in June 2026 to be acquired by Rocket Lab for about $8 billion; stockholders approved the deal in September 2026 and closing is expected by mid-2027, pending regulatory approvals. Moved into a new Tysons office in March 2026.",
+   "description": "McLean-based operator of 66 cross-linked LEO satellites, owned by Rocket Lab since December 17, 2026 and operating as \"Iridium, a Rocket Lab Company.\" The roughly $8 billion deal closed about six months earlier than expected. Serves about 2.62 million subscribers. Activated Iridium NTN Direct, a 3GPP standards-based NB-IoT and direct-to-device service, in November 2026, after 3GPP accepted its NB-IoT NTN enhancement as a Release 19 work item. Nordic Semiconductor's nRF9151 was the first certified module. Bought Reston-based Satelles in 2024; its Satellite Time and Location (STL) service is now Iridium's assured PNT business. Moved into a new Tysons office in March 2026.",
    "sources": [
+    "https://virginiabusiness.com/rocket-lab-completes-8b-acquisition-iridium/",
+    "https://rocketlabcorp.com/updates/rocket-lab-completes-iridium-acquisition-creating-an-end-to-end-space-company-that-builds-launches-and-operates-satellite-constellations/",
     "https://finviz.com/news/423847/iridium-activates-iridium-ntn-direct-worlds-first-standards-based-nb-iot-and-d2d-service-with-truly-global-coverage",
     "https://www.prnewswire.com/in/news-releases/iridium-accelerates-direct-to-device-service-with-acceptance-into-3gpp-standards-announces-iridium-ntn-direct-302257878.html",
     "https://virginiabusiness.com/?p=90519",
-    "https://virginiabusiness.com/iridium-stockholders-approval-rocket-lab-acquisition-aerospace/",
     "https://virginiabusiness.com/iridium-growth-rocket-merger-northern-virginia-space/"
    ],
    "hub": [
@@ -20918,10 +20925,13 @@
    "lat": 30.4755,
    "lng": -90.1009,
    "precision": "City",
-   "description": "Mobile satellite operator. The FCC authorized its third-generation C-3 direct-to-device system in October 2026, with launches expected from 2027. 3GPP approved its Band 53 as 5G band n53 in 2020.",
+   "description": "Mobile satellite operator. Amazon agreed in April 2026 to acquire it for about $11.6 billion. The FCC approved the deal in October 2026 and closing is expected in 2027. The FCC authorized its third-generation C-3 direct-to-device system in October 2026, with launches expected from 2027. 3GPP approved its Band 53 as 5G band n53 in 2020.",
    "sources": [
     "https://finviz.com/news/404057/fcc-authorizes-globalstars-third-generation-c-3-system-for-operations-in-the-united-states",
-    "https://www.businesswire.com/news/home/20200323005668/en"
+    "https://www.businesswire.com/news/home/20200323005668/en",
+    "https://press.aboutamazon.com/2026/4/amazon-to-acquire-globalstar-and-expand-amazon-leo-satellite-network",
+    "https://www.fierce-network.com/wireless/amazon-acquire-globalstar-1157-billion",
+    "https://www.rvmobileinternet.com/fcc-approves-amazon-leo-acquisition-of-globalstar/"
    ]
   },
   {
@@ -21208,10 +21218,11 @@
    "lat": 38.9566,
    "lng": -77.4108,
    "precision": "City",
-   "description": "Herndon-based operator of a formation-flying RF sensing satellite constellation that detects and geolocates radio emissions. Listed on the NYSE in May 2026. A natural solver for RF sensing and spectrum challenges.",
+   "description": "Herndon-based operator of a formation-flying RF sensing satellite constellation that detects and geolocates radio emissions. Listed on the NYSE in May 2026. In December 2026 it reported completing an 18-month Air Force Research Laboratory effort with the US Space Force that matched radio emissions to individual spacecraft in orbit. A natural solver for RF sensing and spectrum challenges.",
    "sources": [
     "https://www.cbinsights.com/company/hawkeye-360-361",
-    "https://newspaceeconomy.ca/2026/10/20/how-did-hawkeye-360-build-a-commercial-signals-intelligence-empire-in-low-earth-orbit/?amp=1"
+    "https://newspaceeconomy.ca/2026/10/20/how-did-hawkeye-360-build-a-commercial-signals-intelligence-empire-in-low-earth-orbit/?amp=1",
+    "https://www.stocktitan.net/news/HAWK/insight-into-space-threats-in-an-increasingly-contested-space-k2gc5i1tm1xd.html"
    ],
    "hub": [
     "Anchor employer"
@@ -21665,8 +21676,9 @@
    "lat": null,
    "lng": null,
    "precision": null,
-   "description": "CEO of Iridium Communications since 2006; took the company public in 2009.",
+   "description": "CEO of Iridium Communications since 2006; took the company public in 2009. After Rocket Lab completed its acquisition of Iridium on December 17, 2026, he is expected to stay for several months to oversee integration.",
    "sources": [
+    "https://rocketlabcorp.com/updates/rocket-lab-completes-iridium-acquisition-creating-an-end-to-end-space-company-that-builds-launches-and-operates-satellite-constellations/",
     "https://virginiabusiness.com/telecommunications-2026-matthew-desch/",
     "https://investor.iridium.com/2026-04-23-Iridium-Announces-First-Quarter-2026-Results"
    ]
@@ -21737,10 +21749,11 @@
    "lat": 39.1732,
    "lng": -77.2717,
    "precision": "City",
-   "description": "EchoStar company in Germantown, Maryland building satellite ground systems, multi-orbit modems and electronically steerable antennas, with defence work for the US Air Force and Space Systems Command.",
+   "description": "EchoStar company in Germantown, Maryland building satellite ground systems, multi-orbit modems and electronically steerable antennas, with defense work for the US Air Force and Space Systems Command. In December 2026 it won a FutureG-funded agreement for a hybrid public and private 5G network at Naval Air Station Whidbey Island. The network uses T-Mobile's 5G and a new terminal that combines satellite and 5G, and supports drones and IoT.",
    "sources": [
     "https://www.hughes.com/?p=41969",
-    "https://www.hughes.com/resources/press-releases/hughes-awarded-advanced-research-contract-from-air-force-research-laboratory-for-resilient-hybrid-networks-with-intelligent-automation"
+    "https://www.hughes.com/resources/press-releases/hughes-awarded-advanced-research-contract-from-air-force-research-laboratory-for-resilient-hybrid-networks-with-intelligent-automation",
+    "https://intelligencecommunitynews.com/hughes-secures-5g-hybrid-network-contract/"
    ]
   },
   {
@@ -22451,9 +22464,10 @@
    "lat": 47.674,
    "lng": -122.1215,
    "precision": "City",
-   "description": "Amazon's low Earth orbit satellite broadband network. Staff spoke at Network X Americas 2026.",
+   "description": "Amazon's low Earth orbit satellite broadband network. Amazon is acquiring Globalstar to add direct-to-device service, with closing expected in 2027 and its own next-generation direct-to-device satellites planned from 2028. Staff spoke at Network X Americas 2026.",
    "sources": [
-    "https://tmt.knect365.com/network-x-americas/speakers/"
+    "https://tmt.knect365.com/network-x-americas/speakers/",
+    "https://press.aboutamazon.com/2026/4/amazon-to-acquire-globalstar-and-expand-amazon-leo-satellite-network"
    ]
   },
   {
@@ -28427,7 +28441,7 @@
    "short": "",
    "category": "Equipment & tech vendors",
    "region": "Rest of US & global",
-   "description": "Southern California launch and space systems company. Agreed in June 2026 to acquire McLean-based Iridium for about $8 billion. Iridium stockholders approved the deal in September 2026; closing is expected by mid-2027, pending regulatory approvals. Builds its Neutron rocket at a facility on Wallops Island, Virginia.",
+   "description": "Southern California launch and space systems company. Completed its roughly $8 billion acquisition of McLean-based Iridium on December 17, 2026, and plans to build and launch a next-generation Iridium constellation in-house. Builds its Neutron rocket at a facility on Wallops Island, Virginia.",
    "role": "",
    "org": null,
    "address": "Long Beach, CA",
@@ -28435,9 +28449,9 @@
    "lng": -118.1937,
    "precision": "City",
    "sources": [
-    "https://virginiabusiness.com/iridium-stockholders-approval-rocket-lab-acquisition-aerospace/",
-    "https://virginiabusiness.com/iridium-growth-rocket-merger-northern-virginia-space/",
-    "https://www.nasdaq.com/press-release/rocket-lab-acquire-iridium-historic-deal-creating-fully-vertically-integrated-space-0"
+    "https://rocketlabcorp.com/updates/rocket-lab-completes-iridium-acquisition-creating-an-end-to-end-space-company-that-builds-launches-and-operates-satellite-constellations/",
+    "https://virginiabusiness.com/rocket-lab-completes-8b-acquisition-iridium/",
+    "https://virginiabusiness.com/iridium-growth-rocket-merger-northern-virginia-space/"
    ],
    "website": "https://www.rocketlabcorp.com/"
   },
@@ -30085,25 +30099,6 @@
    "description": "US member of the ITU Radio Regulations Board for 2027 to 2030, one of two seats for the Americas. Elected at the ITU Plenipotentiary Conference in Doha on November 16, 2026, with US State Department backing. More than 30 years of regulatory experience across government, industry, academia and associations, with a focus on spectrum and space."
   },
   {
-   "id": "nga-6g-tlc",
-   "name": "6G Technology Leadership Coalition",
-   "short": "6G Tech Leadership Coalition",
-   "category": "Associations & alliances",
-   "region": "Washington DC & Maryland",
-   "description": "Industry-led coalition launched by ATIS' Next G Alliance on December 11, 2026, in Washington. It aims to give North American industry a coordinated voice on 6G priorities, align 6G technology development with regional business priorities and emerging spectrum, and address the convergence of AI, cloud and computing with telecommunications. Eleven convening members: AT&T, Verizon, AWS, Apple, Ericsson, Intel, InterDigital, Keysight, Nokia, Qualcomm and Samsung.",
-   "role": "",
-   "org": null,
-   "address": "ATIS, 1200 G St NW, Washington, DC",
-   "lat": 38.8983,
-   "lng": -77.0289,
-   "precision": "Street address",
-   "sources": [
-    "https://finance.yahoo.com/technology/articles/next-g-alliance-launches-coalition-150000726.html",
-    "https://www.telecomtv.com/content/6g/next-g-alliance-launches-coalition-to-advance-north-american-6g-technology-leadership-56869/"
-   ],
-   "website": "https://nextgalliance.org/initiative/6g-technology-leadership-coalition/"
-  },
-  {
    "id": "equatys",
    "name": "Equatys",
    "short": "",
@@ -30777,6 +30772,163 @@
    "precision": "City",
    "sources": [
     "https://itbrief.co.uk/story/aws-sets-telco-agenda-with-cloud-agentic-ai-for-6g"
+   ]
+  },
+  {
+   "id": "eleosys",
+   "name": "ELEOSYS (ESA and Viasat D2D program)",
+   "short": "ELEOSYS",
+   "category": "Programs & testbeds",
+   "region": "Rest of US & global",
+   "description": "Multi-year European Space Agency and Viasat program, announced December 15, 2026, to develop low Earth orbit technology for direct-to-device and mobile satellite services. Based on 3GPP non-terrestrial network standards. Covers phased array antennas, payload transceivers, and space and ground systems. Viasat leads it from London, with funding from the UK Space Agency and the Swiss Space Office.",
+   "role": "",
+   "org": null,
+   "address": "London, UK",
+   "lat": 51.5074,
+   "lng": -0.1278,
+   "precision": "City",
+   "sources": [
+    "https://globenewswire.com/news-release/2026/12/15/3421389/0/en/esa-and-viasat-launch-eleosys-d2d-technology-development-engine-for-europe.html"
+   ]
+  },
+  {
+   "id": "ajit-pai",
+   "name": "Ajit Pai",
+   "short": "",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "President and CEO of CTIA, the US wireless industry association. Former FCC Chairman. In December 2026 he welcomed the FCC's vote to start the 7 GHz auction process for 5G and 6G.",
+   "role": "President and CEO, CTIA",
+   "org": "ctia",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://www.fierce-network.com/wireless/fcc-advances-7-ghz-auction-5g-and-6g",
+    "https://broadbandbreakfast.com/fcc-advances-7-ghz-auction-satellite-reciprocity-proposals"
+   ]
+  },
+  {
+   "id": "joel-taubenblatt",
+   "name": "Joel Taubenblatt",
+   "short": "",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Chief of the FCC's Wireless Telecommunications Bureau, which handles wireless licensing and spectrum policy. Head of the bureau when the FCC voted on December 17, 2026 to begin the 7 GHz auction process.",
+   "role": "Chief, Wireless Telecommunications Bureau, FCC",
+   "org": "fcc",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://www.fcc.gov/wireless/office-bureau-chief-wtb",
+    "https://broadbandbreakfast.com/fcc-advances-7-ghz-auction-satellite-reciprocity-proposals"
+   ]
+  },
+  {
+   "id": "nick-lasorte",
+   "name": "Nick LaSorte",
+   "short": "",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Engineering Chief in NTIA's Office of Spectrum Management. Recognized by Assistant Secretary Arielle Roth on December 10, 2026 for work on the 7 GHz study that cleared 275 MHz for commercial 6G use.",
+   "role": "Engineering Chief, NTIA Office of Spectrum Management",
+   "org": "ntia-osm",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://www.ntia.gov/speech/testimony/2026/remarks-assistant-secretary-arielle-roth-2026-ntia-spectrum-policy-symposium"
+   ]
+  },
+  {
+   "id": "lynna-mcgrath",
+   "name": "Lynna McGrath",
+   "short": "",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Oversees all spectrum band studies in NTIA's Office of Spectrum Management. Recognized by Assistant Secretary Arielle Roth on December 10, 2026 for work on the 7 GHz study.",
+   "role": "Oversees band studies, NTIA Office of Spectrum Management",
+   "org": "ntia-osm",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://www.ntia.gov/speech/testimony/2026/remarks-assistant-secretary-arielle-roth-2026-ntia-spectrum-policy-symposium"
+   ]
+  },
+  {
+   "id": "peter-beck",
+   "name": "Peter Beck",
+   "short": "",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Founder and CEO of Rocket Lab, which completed its roughly $8 billion acquisition of McLean-based Iridium on December 17, 2026.",
+   "role": "Founder and CEO, Rocket Lab",
+   "org": "rocket-lab",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://rocketlabcorp.com/updates/rocket-lab-completes-iridium-acquisition-creating-an-end-to-end-space-company-that-builds-launches-and-operates-satellite-constellations/",
+    "https://virginiabusiness.com/rocket-lab-completes-8b-acquisition-iridium/"
+   ]
+  },
+  {
+   "id": "patrick-markus",
+   "name": "Patrick Markus",
+   "short": "",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Vice President of the Hughes Defense business unit. In December 2026 Hughes won a FutureG-funded agreement for a hybrid public and private 5G network at Naval Air Station Whidbey Island.",
+   "role": "Vice President, Hughes Defense",
+   "org": "hughes",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://intelligencecommunitynews.com/hughes-secures-5g-hybrid-network-contract/",
+    "https://asdnews.com/news/defense/2026/12/11/hughes-awarded-5g-hybrid-network-contract-department-war"
+   ]
+  },
+  {
+   "id": "parth-trivedi",
+   "name": "Parth Trivedi",
+   "short": "",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "CEO and co-founder of Skylo Technologies, which runs a standards-based satellite network for phones, wearables and IoT devices.",
+   "role": "CEO and Co-founder, Skylo Technologies",
+   "org": "skylo",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://www.telecomtv.com/content/access-evolution/skylo-announces-commercial-availability-of-its-full-d2d-telco-stack-56897/amp/"
+   ]
+  },
+  {
+   "id": "jeff-cole",
+   "name": "Jeff Cole",
+   "short": "",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Founder and CEO of Hidden Level, a passive radar and RF sensing company that monitors airspace for drones and aircraft.",
+   "role": "Founder and CEO, Hidden Level",
+   "org": "hidden-level",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://dronelife.com/2026/12/17/hidden-level-airspace-monitoring-services"
    ]
   }
  ],
@@ -46220,8 +46372,8 @@
    "from": "rocket-lab",
    "to": "iridium",
    "type": "Testbed / Trial / Consortium project",
-   "label": "Agreed to acquire Iridium for about $8B (pending; close expected by mid-2027)",
-   "source": "https://virginiabusiness.com/iridium-stockholders-approval-rocket-lab-acquisition-aerospace/"
+   "label": "Acquired Iridium for about $8B (closed December 17, 2026)",
+   "source": "https://virginiabusiness.com/rocket-lab-completes-8b-acquisition-iridium/"
   },
   {
    "from": "christopher-ling",
@@ -47295,90 +47447,6 @@
    "source": "https://assets.noviams.com/novi-file-uploads/shlbc/AnchorNets/2025-SHLB-conference-program-DIGITAL-final.pdf"
   },
   {
-   "from": "nga",
-   "to": "nga-6g-tlc",
-   "type": "Testbed / Trial / Consortium project",
-   "label": "Launched and convenes the coalition (Dec 2026)",
-   "source": "https://finance.yahoo.com/technology/articles/next-g-alliance-launches-coalition-150000726.html"
-  },
-  {
-   "from": "att",
-   "to": "nga-6g-tlc",
-   "type": "Membership",
-   "label": "Convening member",
-   "source": "https://finance.yahoo.com/technology/articles/next-g-alliance-launches-coalition-150000726.html"
-  },
-  {
-   "from": "verizon",
-   "to": "nga-6g-tlc",
-   "type": "Membership",
-   "label": "Convening member",
-   "source": "https://finance.yahoo.com/technology/articles/next-g-alliance-launches-coalition-150000726.html"
-  },
-  {
-   "from": "aws",
-   "to": "nga-6g-tlc",
-   "type": "Membership",
-   "label": "Convening member",
-   "source": "https://finance.yahoo.com/technology/articles/next-g-alliance-launches-coalition-150000726.html"
-  },
-  {
-   "from": "apple",
-   "to": "nga-6g-tlc",
-   "type": "Membership",
-   "label": "Convening member",
-   "source": "https://finance.yahoo.com/technology/articles/next-g-alliance-launches-coalition-150000726.html"
-  },
-  {
-   "from": "ericsson",
-   "to": "nga-6g-tlc",
-   "type": "Membership",
-   "label": "Convening member",
-   "source": "https://finance.yahoo.com/technology/articles/next-g-alliance-launches-coalition-150000726.html"
-  },
-  {
-   "from": "intel",
-   "to": "nga-6g-tlc",
-   "type": "Membership",
-   "label": "Convening member",
-   "source": "https://finance.yahoo.com/technology/articles/next-g-alliance-launches-coalition-150000726.html"
-  },
-  {
-   "from": "interdigital",
-   "to": "nga-6g-tlc",
-   "type": "Membership",
-   "label": "Convening member",
-   "source": "https://finance.yahoo.com/technology/articles/next-g-alliance-launches-coalition-150000726.html"
-  },
-  {
-   "from": "keysight",
-   "to": "nga-6g-tlc",
-   "type": "Membership",
-   "label": "Convening member",
-   "source": "https://finance.yahoo.com/technology/articles/next-g-alliance-launches-coalition-150000726.html"
-  },
-  {
-   "from": "nokia",
-   "to": "nga-6g-tlc",
-   "type": "Membership",
-   "label": "Convening member",
-   "source": "https://finance.yahoo.com/technology/articles/next-g-alliance-launches-coalition-150000726.html"
-  },
-  {
-   "from": "qualcomm",
-   "to": "nga-6g-tlc",
-   "type": "Membership",
-   "label": "Convening member",
-   "source": "https://finance.yahoo.com/technology/articles/next-g-alliance-launches-coalition-150000726.html"
-  },
-  {
-   "from": "samsung",
-   "to": "nga-6g-tlc",
-   "type": "Membership",
-   "label": "Convening member",
-   "source": "https://finance.yahoo.com/technology/articles/next-g-alliance-launches-coalition-150000726.html"
-  },
-  {
    "from": "viasat",
    "to": "equatys",
    "type": "Testbed / Trial / Consortium project",
@@ -47944,6 +48012,104 @@
    "type": "Testbed / Trial / Consortium project",
    "label": "5G digital battle network R&D for DoD (2022)",
    "source": "https://www.rcrwireless.com/?p=200550"
+  },
+  {
+   "from": "ajit-pai",
+   "to": "ctia",
+   "type": "Role",
+   "label": "President and CEO, CTIA",
+   "source": "https://www.fierce-network.com/wireless/fcc-advances-7-ghz-auction-5g-and-6g"
+  },
+  {
+   "from": "joel-taubenblatt",
+   "to": "fcc",
+   "type": "Role",
+   "label": "Chief, Wireless Telecommunications Bureau, FCC",
+   "source": "https://www.fcc.gov/wireless/office-bureau-chief-wtb"
+  },
+  {
+   "from": "nick-lasorte",
+   "to": "ntia-osm",
+   "type": "Role",
+   "label": "Engineering Chief, NTIA Office of Spectrum Management",
+   "source": "https://www.ntia.gov/speech/testimony/2026/remarks-assistant-secretary-arielle-roth-2026-ntia-spectrum-policy-symposium"
+  },
+  {
+   "from": "lynna-mcgrath",
+   "to": "ntia-osm",
+   "type": "Role",
+   "label": "Oversees band studies, NTIA Office of Spectrum Management",
+   "source": "https://www.ntia.gov/speech/testimony/2026/remarks-assistant-secretary-arielle-roth-2026-ntia-spectrum-policy-symposium"
+  },
+  {
+   "from": "peter-beck",
+   "to": "rocket-lab",
+   "type": "Role",
+   "label": "Founder and CEO, Rocket Lab",
+   "source": "https://rocketlabcorp.com/updates/rocket-lab-completes-iridium-acquisition-creating-an-end-to-end-space-company-that-builds-launches-and-operates-satellite-constellations/"
+  },
+  {
+   "from": "patrick-markus",
+   "to": "hughes",
+   "type": "Role",
+   "label": "Vice President, Hughes Defense",
+   "source": "https://intelligencecommunitynews.com/hughes-secures-5g-hybrid-network-contract/"
+  },
+  {
+   "from": "parth-trivedi",
+   "to": "skylo",
+   "type": "Role",
+   "label": "CEO and Co-founder, Skylo Technologies",
+   "source": "https://www.telecomtv.com/content/access-evolution/skylo-announces-commercial-availability-of-its-full-d2d-telco-stack-56897/amp/"
+  },
+  {
+   "from": "jeff-cole",
+   "to": "hidden-level",
+   "type": "Role",
+   "label": "Founder and CEO, Hidden Level",
+   "source": "https://dronelife.com/2026/12/17/hidden-level-airspace-monitoring-services"
+  },
+  {
+   "from": "viasat",
+   "to": "eleosys",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Leads the program from London (Dec 2026)",
+   "source": "https://globenewswire.com/news-release/2026/12/15/3421389/0/en/esa-and-viasat-launch-eleosys-d2d-technology-development-engine-for-europe.html"
+  },
+  {
+   "from": "esa",
+   "to": "eleosys",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Program partner (Dec 2026)",
+   "source": "https://globenewswire.com/news-release/2026/12/15/3421389/0/en/esa-and-viasat-launch-eleosys-d2d-technology-development-engine-for-europe.html"
+  },
+  {
+   "from": "futureg",
+   "to": "hughes",
+   "type": "Grant / Contract / Award",
+   "label": "Funds hybrid 5G network at NAS Whidbey Island (Dec 2026)",
+   "source": "https://intelligencecommunitynews.com/hughes-secures-5g-hybrid-network-contract/"
+  },
+  {
+   "from": "tmobile",
+   "to": "hughes",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Public 5G and Edge Control for the NAS Whidbey Island network",
+   "source": "https://intelligencecommunitynews.com/hughes-secures-5g-hybrid-network-contract/"
+  },
+  {
+   "from": "amazon-leo",
+   "to": "globalstar",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Amazon agreed to acquire Globalstar (pending; close expected in 2027)",
+   "source": "https://press.aboutamazon.com/2026/4/amazon-to-acquire-globalstar-and-expand-amazon-leo-satellite-network"
+  },
+  {
+   "from": "nokia",
+   "to": "att",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Supplies 600 MHz radios for AT&T's open RAN (Dec 2026)",
+   "source": "https://www.lightreading.com/open-ran/at-t-brings-nokia-back-in-cozy-open-ran-with-ericsson"
   }
  ]
 }
