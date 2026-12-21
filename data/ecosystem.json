@@ -22550,13 +22550,14 @@
    "region": "Rest of US & global",
    "role": "",
    "org": null,
-   "address": null,
-   "lat": null,
-   "lng": null,
-   "precision": null,
-   "description": "Industry body for CBRS shared spectrum. Staff spoke at Network X Americas 2026.",
+   "address": "Beaverton, OR",
+   "lat": 45.4871,
+   "lng": -122.8037,
+   "precision": "City",
+   "description": "Industry body behind CBRS shared spectrum, based in Beaverton, Oregon. In June 2026 it expanded its mission to industry spectrum worldwide. Board members include Google, Ericsson, American Tower and Federated Wireless.",
    "sources": [
-    "https://tmt.knect365.com/network-x-americas/speakers/"
+    "https://www.einpresswire.com/article/918705699?promo=4400",
+    "https://ongoalliance.org/leaders"
    ]
   },
   {
@@ -22717,16 +22718,18 @@
    "name": "WISPA",
    "short": "WISPA",
    "category": "Associations & alliances",
-   "region": "Rest of US & global",
+   "region": "Washington DC & Maryland",
    "role": "",
    "org": null,
-   "address": null,
-   "lat": null,
-   "lng": null,
-   "precision": null,
-   "description": "Association of US fixed wireless internet service providers. Staff spoke at Network X Americas 2026.",
+   "address": "200 Massachusetts Ave NW, Suite 700, Washington, DC 20001",
+   "lat": 38.8984,
+   "lng": -77.0113,
+   "precision": "Street address",
+   "description": "Washington, DC association for fixed wireless and other community internet service providers, led by President and CEO David Zumwalt. A strong defender of CBRS shared spectrum, which its members rely on for rural fixed wireless.",
    "sources": [
-    "https://tmt.knect365.com/network-x-americas/speakers/"
+    "https://www.wispa.org/wispa-staff/",
+    "https://www.wispa.org/team/keefe-john/",
+    "https://rcrwireless.com/20260810/analyst-angle/hometown-isps-wispa-bead-starlink-cbrs"
    ]
   },
   {
@@ -24599,10 +24602,10 @@
    "region": "Rest of US & global",
    "role": "Executive Director",
    "org": "ongo",
-   "address": "",
+   "address": "Beaverton, OR",
    "lat": null,
    "lng": null,
-   "precision": null,
+   "precision": "City",
    "description": "Executive Director, OnGo Alliance. Speaker at Network X Americas 2026.",
    "sources": [
     "https://tmt.knect365.com/network-x-americas/speakers/"
@@ -24868,16 +24871,17 @@
    "name": "David Zumwalt",
    "short": "David Zumwalt",
    "category": "Person",
-   "region": "Rest of US & global",
+   "region": "Washington DC & Maryland",
    "role": "President & CEO",
    "org": "wispa",
-   "address": "",
+   "address": "200 Massachusetts Ave NW, Suite 700, Washington, DC 20001",
    "lat": null,
    "lng": null,
-   "precision": null,
-   "description": "President & CEO, WISPA. Speaker at Network X Americas 2026.",
+   "precision": "Street address",
+   "description": "President and CEO of WISPA. Says rural broadband has moved to the center of telecom policy, and defends CBRS shared spectrum.",
    "sources": [
-    "https://tmt.knect365.com/network-x-americas/speakers/"
+    "https://www.wispa.org/wispa-staff/",
+    "https://rcrwireless.com/20260810/analyst-angle/hometown-isps-wispa-bead-starlink-cbrs"
    ]
   },
   {
@@ -31993,6 +31997,425 @@
    "sources": [
     "https://mocoshow.com/?p=125678"
    ]
+  },
+  {
+   "id": "ntca",
+   "name": "NTCA - The Rural Broadband Association",
+   "short": "NTCA",
+   "category": "Associations & alliances",
+   "region": "Northern Virginia",
+   "description": "Arlington-based association representing nearly 850 independent, community-based broadband providers in rural America. Mike Romano became CEO in March 2026, succeeding Shirley Bloomfield. Advocates on spectrum, the Universal Service Fund, BEAD and permitting, so it speaks for the rural providers who will need 6G coverage.",
+   "address": "4121 Wilson Blvd, Suite 1000, Arlington, VA 22203",
+   "lat": 38.8829,
+   "lng": -77.1092,
+   "precision": "Street address",
+   "sources": [
+    "https://www.ntca.org/sites/default/files/documents/2026-07/bandwidth-7-3-26.pdf",
+    "https://broadbandbreakfast.com/rural-broadband-association-announces-mike-romano-as-new-ceo/"
+   ],
+   "website": "https://www.ntca.org",
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "ustelecom",
+   "name": "USTelecom - The Broadband Association",
+   "short": "USTelecom",
+   "category": "Associations & alliances",
+   "region": "Washington DC & Maryland",
+   "description": "Washington, DC trade association for the broadband industry. Led by President and CEO Jonathan Spalter since 2017. Campaigns on permitting reform, network modernization and cybersecurity, the rules 6G networks will be built under.",
+   "address": "Washington, DC",
+   "lat": 38.8977,
+   "lng": -77.0119,
+   "precision": "City",
+   "sources": [
+    "https://ustelecom.org/ustelecom-ceo-outlines-path-to-americas-connected-future-in-keynote-at-connected-america-conference/",
+    "https://www.lightreading.com/broadband/us-broadband-investment-hit-92-6b-in-2025-study"
+   ],
+   "website": "https://www.ustelecom.org",
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "cca",
+   "name": "Competitive Carriers Association (CCA)",
+   "short": "CCA",
+   "category": "Associations & alliances",
+   "region": "Washington DC & Maryland",
+   "description": "Washington, DC association for competitive and regional wireless carriers. CEO Tim Donovan says regional carriers need spectrum access and continued network investment, including finishing 5G standalone and preparing for 6G.",
+   "address": "601 New Jersey Ave NW, Suite 820, Washington, DC 20001",
+   "lat": 38.8977,
+   "lng": -77.0119,
+   "precision": "Street address",
+   "sources": [
+    "https://www.ccamobile.org/bylaws",
+    "https://rcrwireless.com/?p=434548"
+   ],
+   "website": "https://www.ccamobile.org",
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "ncta",
+   "name": "NCTA - The Internet & Television Association",
+   "short": "NCTA",
+   "category": "Associations & alliances",
+   "region": "Washington DC & Maryland",
+   "description": "Washington, DC association for the cable broadband industry. Former US Senator Cory Gardner has been President and CEO since September 2025, as cable faces growing competition and spectrum-access challenges. A key voice for unlicensed and shared spectrum in the debates over which bands 6G will use.",
+   "address": "25 Massachusetts Ave NW, Suite 100, Washington, DC 20001",
+   "lat": 38.8985,
+   "lng": -77.0103,
+   "precision": "Street address",
+   "sources": [
+    "https://www.ncta.com/?p=19147",
+    "https://broadbandbreakfast.com/sen-cory-gardner-picked-to-run-ncta-as-competitive-and-spectrum-access-challenges-mount/"
+   ],
+   "website": "https://www.ncta.com",
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "incompas",
+   "name": "INCOMPAS",
+   "short": "INCOMPAS",
+   "category": "Associations & alliances",
+   "region": "Washington DC & Maryland",
+   "description": "Washington, DC association for competitive communications and AI infrastructure providers, led by CEO Chip Pickering. Joined the April 2026 industry coalition letter urging the House to pass the American Broadband Deployment Act.",
+   "address": "Washington, DC",
+   "lat": 38.9007,
+   "lng": -77.0367,
+   "precision": "City",
+   "sources": [
+    "https://incompas.org/news-post/incompas-and-broadband-coalition-push-to-accelerate-infrastructure-through-american-broadband-deployment-act/"
+   ],
+   "website": "https://incompas.org",
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "sia",
+   "name": "Satellite Industry Association (SIA)",
+   "short": "SIA",
+   "category": "Associations & alliances",
+   "region": "Washington DC & Maryland",
+   "description": "Washington, DC trade association for satellite operators, manufacturers, launch providers and ground equipment suppliers, led by President Tom Stroup. Argues that satellites will be a vital part of 6G and that the spectrum pipeline must include non-terrestrial networks.",
+   "address": "1200 18th St NW, Suite 975, Washington, DC 20036",
+   "lat": 38.9054,
+   "lng": -77.0417,
+   "precision": "Street address",
+   "sources": [
+    "https://www.ntia.doc.gov/sites/default/files/publications/satellite_industry_association_sia.pdf",
+    "https://democrats-energycommerce.house.gov/sites/evo-subsites/democrats-energycommerce.house.gov/files/evo-media-document/witness-testimony_stroup_04.21.2026.pdf"
+   ],
+   "website": "https://sia.org",
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "spaceconnect",
+   "name": "SpaceConnect Association",
+   "short": "SpaceConnect",
+   "category": "Associations & alliances",
+   "region": "Washington DC & Maryland",
+   "description": "Washington, DC trade association for non-geostationary (NGSO) satellite operators, launched in June 2026 by Amazon, Iridium, Telesat and Globalstar. Led by Executive Director David Redl (former NTIA head). Advocates for efficient spectrum access and a competitive multi-provider market; LEO direct-to-device service is expected to be part of 6G non-terrestrial networks.",
+   "address": "Washington, DC",
+   "lat": 38.9037,
+   "lng": -77.0363,
+   "precision": "City",
+   "sources": [
+    "https://satnews.com/2026/06/24/new-lobbying-force-top-ngso-operators-unveil-spaceconnect-association-in-washington/",
+    "https://www.telecompetitor.com/four-players-form-the-spaceconnect-association-for-ngsos/"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "apco",
+   "name": "APCO International (Alexandria office)",
+   "short": "APCO",
+   "category": "Associations & alliances",
+   "region": "Alexandria",
+   "description": "The Association of Public-Safety Communications Officials, the largest organization of public safety communications professionals (45,000+ members), headquartered in Daytona Beach, Florida, with executive offices in Alexandria. Led by CEO Mel Maier. The user voice for public safety in future networks, championing FirstNet reauthorization and public safety spectrum.",
+   "address": "1426 Prince St, Alexandria, VA 22314",
+   "lat": 38.8043,
+   "lng": -77.0497,
+   "precision": "Street address",
+   "sources": [
+    "https://apcointl.org/about",
+    "https://www.apcointl.org/psc/apco-joins-public-safety-leaders-to-champion-firstnet-reauthorization/"
+   ],
+   "website": "https://www.apcointl.org",
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "utc",
+   "name": "Utilities Technology Council (UTC)",
+   "short": "UTC",
+   "category": "Associations & alliances",
+   "region": "Northern Virginia",
+   "description": "Arlington-based global trade association for electric, water and gas utilities and their telecommunications networks, led by President and CEO Rusty Williams. Advocates for utility access to spectrum for private broadband and grid communications; utilities are potential 6G problem owners.",
+   "address": "2550 S Clark St, Suite 960, Arlington, VA 22202",
+   "lat": 38.8507,
+   "lng": -77.051,
+   "precision": "Street address",
+   "sources": [
+    "https://builtin.com/company/utilities-technology-council",
+    "https://greatriverenergy.com/?p=5443"
+   ],
+   "website": "https://utc.org",
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "ewa",
+   "name": "Enterprise Wireless Alliance (EWA)",
+   "short": "EWA",
+   "category": "Associations & alliances",
+   "region": "Northern Virginia",
+   "description": "National nonprofit association for business enterprise wireless users, dealers and manufacturers, founded in 1953, with offices in Herndon, Virginia and Emmitsburg, Maryland. Led by President and CEO Robin Cohen; relevant to private networks and spectrum for business users.",
+   "address": "Herndon, VA",
+   "lat": 38.9696,
+   "lng": -77.3861,
+   "precision": "City",
+   "sources": [
+    "https://www.enterprisewireless.org/files/EWA_Ex_Parte_re_7-1-26_Trusty_mtg.pdf"
+   ],
+   "website": "https://www.enterprisewireless.org",
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "mike-romano",
+   "name": "Mike Romano",
+   "short": "Mike Romano",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "CEO",
+   "org": "ntca",
+   "address": "4121 Wilson Blvd, Suite 1000, Arlington, VA 22203",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "description": "CEO of NTCA - The Rural Broadband Association since March 2026. With NTCA since 2010, previously leading its public policy and government affairs.",
+   "sources": [
+    "https://broadbandbreakfast.com/rural-broadband-association-announces-mike-romano-as-new-ceo/"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "jonathan-spalter",
+   "name": "Jonathan Spalter",
+   "short": "Jonathan Spalter",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "President & CEO",
+   "org": "ustelecom",
+   "address": "Washington, DC",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "President and CEO of USTelecom since January 2017. Formerly founding chair of Mobile Future, with earlier national security roles at the National Security Council and the Pentagon.",
+   "sources": [
+    "https://www.terrapinn.com/conference/connected-america/speaker-jonathan-SPALTER.stm"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "tim-donovan",
+   "name": "Tim Donovan",
+   "short": "Tim Donovan",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "President & CEO",
+   "org": "cca",
+   "address": "601 New Jersey Ave NW, Suite 820, Washington, DC 20001",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "description": "President and CEO of the Competitive Carriers Association. Says regional carriers must keep investing in spectrum and networks, including preparing for 6G.",
+   "sources": [
+    "https://rcrwireless.com/?p=434548",
+    "https://ccamobile.org/"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "cory-gardner",
+   "name": "Cory Gardner",
+   "short": "Cory Gardner",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "President & CEO",
+   "org": "ncta",
+   "address": "25 Massachusetts Ave NW, Suite 100, Washington, DC 20001",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "description": "Former US Senator and Congressman from Colorado, named President and CEO of NCTA in September 2025.",
+   "sources": [
+    "https://www.ncta.com/?p=19147"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "chip-pickering",
+   "name": "Chip Pickering",
+   "short": "Chip Pickering",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "CEO",
+   "org": "incompas",
+   "address": "Washington, DC",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "CEO of INCOMPAS. Has argued publicly for opening more mid-band spectrum for mobile networks.",
+   "sources": [
+    "https://incompas.org/news-post/incompas-and-broadband-coalition-push-to-accelerate-infrastructure-through-american-broadband-deployment-act/",
+    "https://www.rcrwireless.com/20220207/opinion/readerforum/the-fcc-is-looking-for-more-mid-band-spectrum-it-must-use-its-authority-to-unleash-12-ghz-for-5g-when-we-need-it-most%ef%bf%bc"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "tom-stroup",
+   "name": "Tom Stroup",
+   "short": "Tom Stroup",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "President",
+   "org": "sia",
+   "address": "1200 18th St NW, Suite 975, Washington, DC 20036",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "description": "President of the Satellite Industry Association. Testified to the House Energy and Commerce Committee in April 2026.",
+   "sources": [
+    "https://democrats-energycommerce.house.gov/sites/evo-subsites/democrats-energycommerce.house.gov/files/evo-media-document/witness-testimony_stroup_04.21.2026.pdf"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "david-redl",
+   "name": "David Redl",
+   "short": "David Redl",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "Executive Director",
+   "org": "spaceconnect",
+   "address": "Washington, DC",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Executive Director of the SpaceConnect Association since June 2026. Former head of the NTIA.",
+   "sources": [
+    "https://satnews.com/2026/06/24/new-lobbying-force-top-ngso-operators-unveil-spaceconnect-association-in-washington/",
+    "https://payloadspace.com/?p=30400"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "julie-kearney",
+   "name": "Julie Kearney",
+   "short": "Julie Kearney",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "General Counsel",
+   "org": "spaceconnect",
+   "address": "Washington, DC",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "General Counsel of the SpaceConnect Association. Previously the first chief of the FCC's Space Bureau.",
+   "sources": [
+    "https://payloadspace.com/?p=30400"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "mel-maier",
+   "name": "Mel Maier",
+   "short": "Mel Maier",
+   "category": "Person",
+   "region": "Alexandria",
+   "role": "CEO & Executive Director",
+   "org": "apco",
+   "address": "1426 Prince St, Alexandria, VA 22314",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "description": "CEO and Executive Director of APCO International since July 2023, after serving as its CTO. Testified to the Senate in January 2026 on FirstNet reauthorization.",
+   "sources": [
+    "https://www.commerce.senate.gov/index.php/services/files/5B3BDC6E-E386-4C15-818A-CFB3E829CAA2"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "rusty-williams",
+   "name": "Rusty Williams",
+   "short": "Rusty Williams",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "President & CEO",
+   "org": "utc",
+   "address": "2550 S Clark St, Suite 960, Arlington, VA 22202",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "description": "President and CEO of the Utilities Technology Council.",
+   "sources": [
+    "https://greatriverenergy.com/?p=5443",
+    "https://www.energycentral.com/podcasts/post/this-ceo-wants-you-to-talk-to-the-grid-GBOIxbnT56McnIc"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "robin-cohen",
+   "name": "Robin Cohen",
+   "short": "Robin Cohen",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "President & CEO",
+   "org": "ewa",
+   "address": "Herndon, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "President and CEO of the Enterprise Wireless Alliance. Met FCC Commissioner Olivia Trusty in July 2026.",
+   "sources": [
+    "https://www.enterprisewireless.org/files/EWA_Ex_Parte_re_7-1-26_Trusty_mtg.pdf"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "mark-crosby",
+   "name": "Mark Crosby",
+   "short": "Mark Crosby",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Chief Strategy Officer",
+   "org": "ewa",
+   "address": "Herndon, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Chief Strategy Officer of the Enterprise Wireless Alliance.",
+   "sources": [
+    "https://www.enterprisewireless.org/files/EWA_Ex_Parte_re_7-1-26_Trusty_mtg.pdf"
+   ],
+   "hub": [],
+   "chal": []
   }
  ],
  "edges": [
@@ -49600,6 +50023,146 @@
    "type": "Role",
    "label": "Vice President, Business Development, Montgomery County Economic Development Corporation",
    "source": "https://mocoshow.com/?p=125678"
+  },
+  {
+   "from": "mike-romano",
+   "to": "ntca",
+   "type": "Role",
+   "label": "CEO, NTCA",
+   "source": "https://broadbandbreakfast.com/rural-broadband-association-announces-mike-romano-as-new-ceo/"
+  },
+  {
+   "from": "jonathan-spalter",
+   "to": "ustelecom",
+   "type": "Role",
+   "label": "President & CEO, USTelecom",
+   "source": "https://www.terrapinn.com/conference/connected-america/speaker-jonathan-SPALTER.stm"
+  },
+  {
+   "from": "tim-donovan",
+   "to": "cca",
+   "type": "Role",
+   "label": "President & CEO, CCA",
+   "source": "https://rcrwireless.com/?p=434548"
+  },
+  {
+   "from": "cory-gardner",
+   "to": "ncta",
+   "type": "Role",
+   "label": "President & CEO, NCTA",
+   "source": "https://www.ncta.com/?p=19147"
+  },
+  {
+   "from": "chip-pickering",
+   "to": "incompas",
+   "type": "Role",
+   "label": "CEO, INCOMPAS",
+   "source": "https://incompas.org/news-post/incompas-and-broadband-coalition-push-to-accelerate-infrastructure-through-american-broadband-deployment-act/"
+  },
+  {
+   "from": "tom-stroup",
+   "to": "sia",
+   "type": "Role",
+   "label": "President, SIA",
+   "source": "https://democrats-energycommerce.house.gov/sites/evo-subsites/democrats-energycommerce.house.gov/files/evo-media-document/witness-testimony_stroup_04.21.2026.pdf"
+  },
+  {
+   "from": "david-redl",
+   "to": "spaceconnect",
+   "type": "Role",
+   "label": "Executive Director, SpaceConnect",
+   "source": "https://satnews.com/2026/06/24/new-lobbying-force-top-ngso-operators-unveil-spaceconnect-association-in-washington/"
+  },
+  {
+   "from": "julie-kearney",
+   "to": "spaceconnect",
+   "type": "Role",
+   "label": "General Counsel, SpaceConnect",
+   "source": "https://payloadspace.com/?p=30400"
+  },
+  {
+   "from": "mel-maier",
+   "to": "apco",
+   "type": "Role",
+   "label": "CEO & Executive Director, APCO",
+   "source": "https://www.commerce.senate.gov/index.php/services/files/5B3BDC6E-E386-4C15-818A-CFB3E829CAA2"
+  },
+  {
+   "from": "rusty-williams",
+   "to": "utc",
+   "type": "Role",
+   "label": "President & CEO, UTC",
+   "source": "https://greatriverenergy.com/?p=5443"
+  },
+  {
+   "from": "robin-cohen",
+   "to": "ewa",
+   "type": "Role",
+   "label": "President & CEO, EWA",
+   "source": "https://www.enterprisewireless.org/files/EWA_Ex_Parte_re_7-1-26_Trusty_mtg.pdf"
+  },
+  {
+   "from": "mark-crosby",
+   "to": "ewa",
+   "type": "Role",
+   "label": "Chief Strategy Officer, EWA",
+   "source": "https://www.enterprisewireless.org/files/EWA_Ex_Parte_re_7-1-26_Trusty_mtg.pdf"
+  },
+  {
+   "from": "iridium",
+   "to": "spaceconnect",
+   "type": "Membership",
+   "label": "Founding member of SpaceConnect (June 2026)",
+   "source": "https://satnews.com/2026/06/24/new-lobbying-force-top-ngso-operators-unveil-spaceconnect-association-in-washington/"
+  },
+  {
+   "from": "iridium",
+   "to": "sia",
+   "type": "Membership",
+   "label": "SpaceConnect founders remain SIA members",
+   "source": "https://www.advanced-television.com/?p=287671"
+  },
+  {
+   "from": "globalstar",
+   "to": "spaceconnect",
+   "type": "Membership",
+   "label": "Founding member of SpaceConnect (June 2026)",
+   "source": "https://satnews.com/2026/06/24/new-lobbying-force-top-ngso-operators-unveil-spaceconnect-association-in-washington/"
+  },
+  {
+   "from": "globalstar",
+   "to": "sia",
+   "type": "Membership",
+   "label": "SpaceConnect founders remain SIA members",
+   "source": "https://www.advanced-television.com/?p=287671"
+  },
+  {
+   "from": "amazon-leo",
+   "to": "spaceconnect",
+   "type": "Membership",
+   "label": "Founding member of SpaceConnect (June 2026)",
+   "source": "https://satnews.com/2026/06/24/new-lobbying-force-top-ngso-operators-unveil-spaceconnect-association-in-washington/"
+  },
+  {
+   "from": "amazon-leo",
+   "to": "sia",
+   "type": "Membership",
+   "label": "SpaceConnect founders remain SIA members",
+   "source": "https://www.advanced-television.com/?p=287671"
+  },
+  {
+   "from": "apco",
+   "to": "firstnet",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "APCO leads public safety push to reauthorize FirstNet; CEO testified to Senate (Jan 2026)",
+   "source": "https://www.apcointl.org/psc/apco-joins-public-safety-leaders-to-champion-firstnet-reauthorization/"
+  },
+  {
+   "from": "federated-wireless",
+   "to": "ongo",
+   "type": "Membership",
+   "label": "Federated Wireless sits on the OnGo Alliance board",
+   "source": "https://ongoalliance.org/leaders"
   }
  ]
 }
