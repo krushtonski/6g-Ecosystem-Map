@@ -32416,6 +32416,629 @@
    ],
    "hub": [],
    "chal": []
+  },
+  {
+   "id": "arlington-county",
+   "name": "Arlington County Government",
+   "short": "Arlington County",
+   "category": "Government & funders",
+   "region": "Northern Virginia",
+   "description": "Arlington County government, run by an elected five-member County Board and an appointed County Manager. Home to National Landing, Amazon HQ2 and the Pentagon. Board Chair for 2026 is Matt de Ferranti. A natural local partner for a 6G hub alongside Arlington Economic Development.",
+   "address": "2100 Clarendon Blvd, Arlington, VA 22201",
+   "lat": 38.8899,
+   "lng": -77.0884,
+   "precision": "Street address",
+   "sources": [
+    "https://www.arlingtonva.us/About-Arlington/Newsroom/Articles/2026/County-Board-Elects-New-Chair-Vice-Chair-Shares-2026-Priorities",
+    "https://www.arlingtonva.us/Government/County-Leadership/Executive-Bios"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.arlingtonva.us"
+  },
+  {
+   "id": "fairfax-county",
+   "name": "Fairfax County Government",
+   "short": "Fairfax County",
+   "category": "Government & funders",
+   "region": "Northern Virginia",
+   "description": "Fairfax County government, led by County Executive Bryan Hill. Its Council for Economic Opportunity brings company CEOs, George Mason University, NOVA, NVTC and the Fairfax County Economic Development Authority together to advise the Board of Supervisors.",
+   "address": "12000 Government Center Pkwy, Fairfax, VA 22035",
+   "lat": 38.8536,
+   "lng": -77.3577,
+   "precision": "Street address",
+   "sources": [
+    "https://www.fairfaxcounty.gov/economic-initiatives/sites/economic-initiatives/files/Assets/CEO/June%202026/CEO%20Meeting%20Agenda%20with%20participant%20list%2006.16.2026.pdf"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.fairfaxcounty.gov"
+  },
+  {
+   "id": "mwcog",
+   "name": "Metropolitan Washington Council of Governments (COG)",
+   "short": "MWCOG",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "description": "Regional association of 24 local governments across DC, suburban Maryland and Northern Virginia, led by Executive Director Clark Mercer. Hired Sakina Khan in February 2026 to lead community and economic services, and co-founded the Potomac Regional Alliance in September 2026.",
+   "address": "777 N Capitol St NE, Suite 300, Washington, DC 20002",
+   "lat": 38.9007,
+   "lng": -77.009,
+   "precision": "Street address",
+   "sources": [
+    "https://www.mwcog.org/newsroom/2026/02/26/sakina-khan-begins-new-cog-regional-role-in-planning-economic-development/",
+    "https://virginiabusiness.com/greater-washington-leaders-form-econ-dev-alliance/"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.mwcog.org"
+  },
+  {
+   "id": "nvrc",
+   "name": "Northern Virginia Regional Commission (NVRC)",
+   "short": "NVRC",
+   "category": "Government & funders",
+   "region": "Northern Virginia",
+   "description": "Planning district commission for 13 Northern Virginia local governments. Serves as the fiscal support organization for the GO Virginia Region 7 Council, so it is a key route for GO Virginia funding in the region.",
+   "address": "Fairfax, VA",
+   "lat": 38.8462,
+   "lng": -77.3064,
+   "precision": "City",
+   "sources": [
+    "https://alexandrialivingmagazine.com/news/former-alexandria-city-employee-appointed-to/",
+    "https://www.dhcd.virginia.gov/sites/default/files/DocX/gova/region-seven/gova-r7-annual-report-25.pdf"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "loudoun-ed",
+   "name": "Loudoun County Department of Economic Development",
+   "short": "Loudoun Economic Development",
+   "category": "Economic development & place",
+   "region": "Northern Virginia",
+   "description": "Loudoun County's economic development department, led by Buddy Rizer for 19 years. Built \"Data Center Alley\" into the world's largest concentration of data centers, the compute backbone AI-native 6G will lean on, and broke ground in April 2026 on Rivana at Innovation Station near Dulles Airport.",
+   "address": "Loudoun County, VA",
+   "lat": 39.0438,
+   "lng": -77.4874,
+   "precision": "City",
+   "sources": [
+    "https://virginiabusiness.com/economic-development-2026-buddy-rizer/",
+    "https://biz.loudoun.gov/staff-directory/buddy-rizer"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://biz.loudoun.gov"
+  },
+  {
+   "id": "pwc-ed",
+   "name": "Prince William County Department of Economic Development and Tourism",
+   "short": "Prince William Economic Development",
+   "category": "Economic development & place",
+   "region": "Northern Virginia",
+   "description": "Prince William County's economic development department, led by Executive Director Christina Winn. Named 2026 Economic Development Organization of the Year by the International Economic Development Council in its largest population category.",
+   "address": "Gainesville, VA",
+   "lat": 38.7957,
+   "lng": -77.6139,
+   "precision": "City",
+   "sources": [
+    "https://virginiabusiness.com/economic-development-2026-christina-winn/",
+    "https://www.vabio.org/?p=7505"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.pwcded.org"
+  },
+  {
+   "id": "nova-chamber",
+   "name": "Northern Virginia Chamber of Commerce",
+   "short": "NoVA Chamber",
+   "category": "Economic development & place",
+   "region": "Northern Virginia",
+   "description": "The largest regional chamber of commerce in Virginia, representing 650+ businesses and 500,000 employees, led by President and CEO Julie Coons since 2018.",
+   "address": "Tysons, VA",
+   "lat": 38.9187,
+   "lng": -77.2311,
+   "precision": "City",
+   "sources": [
+    "https://virginiabusiness.com/economic-development-2026-julie-coons/",
+    "https://en.wikipedia.org/wiki/Northern_Virginia_Chamber_of_Commerce"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://novachamber.org"
+  },
+  {
+   "id": "arlington-chamber",
+   "name": "Arlington Chamber of Commerce",
+   "short": "Arlington Chamber",
+   "category": "Economic development & place",
+   "region": "Northern Virginia",
+   "description": "Arlington's 100-year-old chamber of commerce, led by President and CEO Kate Bates. Its 2026 chair-elect is Andrea Fava, Amazon's vice president of public policy.",
+   "address": "Arlington, VA 22201",
+   "lat": 38.8816,
+   "lng": -77.091,
+   "precision": "City",
+   "sources": [
+    "https://www.arlnow.com/?p=411310",
+    "https://www.arlnow.com/?p=394430"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.arlingtonchamber.org"
+  },
+  {
+   "id": "alexandria-chamber",
+   "name": "Alexandria Chamber of Commerce (The Chamber ALX)",
+   "short": "Chamber ALX",
+   "category": "Economic development & place",
+   "region": "Alexandria",
+   "description": "Advocacy-based nonprofit representing more than 890 Alexandria businesses, led by President and CEO Joe Haggerty. Its board includes Virginia Tech, AT&T, Crown Castle and Amazon.",
+   "address": "333 N Fairfax St, Suite 302, Alexandria, VA 22314",
+   "lat": 38.8063,
+   "lng": -77.043,
+   "precision": "Street address",
+   "sources": [
+    "https://thechamberalx.com/about-us",
+    "https://www.thelandlawyers.com/walsh-colucci-shareholder-bob-brant-inducted-as-2026-chair-of-the-alexandria-chamber-of-commerce/"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://thechamberalx.com"
+  },
+  {
+   "id": "loudoun-chamber",
+   "name": "Loudoun County Chamber of Commerce",
+   "short": "Loudoun Chamber",
+   "category": "Economic development & place",
+   "region": "Northern Virginia",
+   "description": "Loudoun County's chamber of commerce, led by President and CEO Tony Howard.",
+   "address": "Loudoun County, VA",
+   "lat": 39.0806,
+   "lng": -77.5205,
+   "precision": "City",
+   "sources": [
+    "https://www.loudounchamber.org/press-release-chauvon-mcfadden-of-crimson-wealth-strategies-will-serve-as-loudoun-chambers-2026-chair-of-the-board-of-directors/"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.loudounchamber.org"
+  },
+  {
+   "id": "gwp",
+   "name": "Greater Washington Partnership",
+   "short": "GWP",
+   "category": "Economic development & place",
+   "region": "Washington DC & Maryland",
+   "description": "CEO-led nonprofit alliance of nearly 50 leading employers, universities and nonprofits from Baltimore through Washington to Richmond, led by CEO Kathy Hollinger. Its February 2026 \"Region Rising\" roadmap sets out how the corridor can compete as federal spending shifts. Northrop Grumman CEO Kathy Warden chairs its board.",
+   "address": "Washington, DC",
+   "lat": 38.9035,
+   "lng": -77.0402,
+   "precision": "City",
+   "sources": [
+    "https://greaterwashingtonpartnership.com/press_release/2026/02/26/ceos-call-for-coordinated-action-to-strengthen-regional-competitiveness-in-new-region-rising-economic-roadmap/",
+    "https://greaterwashingtonpartnership.com/?p=9002"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://greaterwashingtonpartnership.com"
+  },
+  {
+   "id": "gwbot",
+   "name": "Greater Washington Board of Trade",
+   "short": "Board of Trade",
+   "category": "Economic development & place",
+   "region": "Washington DC & Maryland",
+   "description": "The region's nonpartisan business organization since 1889, representing industry, nonprofits, universities and government agencies, led by President and CEO Jack McDougle. Co-founded the Potomac Regional Alliance in 2026.",
+   "address": "Washington, DC",
+   "lat": 38.9029,
+   "lng": -77.0336,
+   "precision": "City",
+   "sources": [
+    "https://www.bot.org/featured-programs-events/potomac-conference/",
+    "https://www.bot.org/?p=103"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.bot.org"
+  },
+  {
+   "id": "potomac-regional-alliance",
+   "name": "Potomac Regional Alliance",
+   "short": "Potomac Regional Alliance",
+   "category": "Economic development & place",
+   "region": "Washington DC & Maryland",
+   "description": "Year-round regional economic collaboration launched in September 2026 by the Greater Washington Board of Trade, Greater Washington Partnership, Metropolitan Washington Council of Governments and Consortium of Universities, responding to federal job and spending cuts. Plans a regional economic development strategy in 2027.",
+   "address": "Washington, DC",
+   "lat": 38.9,
+   "lng": -77.03,
+   "precision": "City",
+   "sources": [
+    "https://virginiabusiness.com/greater-washington-leaders-form-econ-dev-alliance/",
+    "https://www.bot.org/featured-programs-events/potomac-conference/"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "rand",
+   "name": "RAND Corporation (Arlington office)",
+   "short": "RAND",
+   "category": "Academic & research",
+   "region": "Northern Virginia",
+   "description": "Nonprofit research institution with a major Arlington office. Its National Defense Research Institute published \"The U.S. Mobile Network Industrial Base\" in November 2026, recommending a public-private partnership between government, tech firms, carriers and radio access network suppliers to build a US 6G ecosystem serving commercial and defense users.",
+   "address": "Arlington, VA",
+   "lat": 38.8628,
+   "lng": -77.0636,
+   "precision": "City",
+   "sources": [
+    "https://www.rand.org/pubs/research_reports/RRA4368-1.html",
+    "https://www.rand.org/policy-currents/2026/11/24.html"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.rand.org"
+  },
+  {
+   "id": "vedp",
+   "name": "Virginia Economic Development Partnership (VEDP)",
+   "short": "VEDP",
+   "category": "Government & funders",
+   "region": "Rest of US & global",
+   "description": "Virginia's state economic development agency, based in Richmond and led by President and CEO Jason El Koubi.",
+   "address": "Richmond, VA",
+   "lat": 37.5407,
+   "lng": -77.436,
+   "precision": "City",
+   "sources": [
+    "https://virginiabusiness.com/2026-virginia-500-economic-development/",
+    "https://www.arlingtonva.us/About-Arlington/Newsroom/Articles/2026/Anna-Nissinen-Appointed-to-Head-Arlington-Economic-Development"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.vedp.org"
+  },
+  {
+   "id": "mark-schwartz",
+   "name": "Mark Schwartz",
+   "short": "Mark Schwartz",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "County Manager",
+   "org": "arlington-county",
+   "address": "2100 Clarendon Blvd, Arlington, VA 22201",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "description": "Arlington County Manager. Proposed the county's FY2027 budget and FY2027-2036 Capital Improvement Plan in 2026.",
+   "sources": [
+    "https://www.arlingtonva.us/About-Arlington/Newsroom/Articles/2026/Proposed-FY-2027-Budget"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "matt-de-ferranti",
+   "name": "Matt de Ferranti",
+   "short": "Matt de Ferranti",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Chair, Arlington County Board (2026)",
+   "org": "arlington-county",
+   "address": "2100 Clarendon Blvd, Arlington, VA 22201",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "description": "Elected Chair of the Arlington County Board for 2026. Has also chaired the Northern Virginia Regional Commission.",
+   "sources": [
+    "https://www.arlingtonva.us/About-Arlington/Newsroom/Articles/2026/County-Board-Elects-New-Chair-Vice-Chair-Shares-2026-Priorities"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "bryan-hill",
+   "name": "Bryan Hill",
+   "short": "Bryan Hill",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "County Executive",
+   "org": "fairfax-county",
+   "address": "12000 Government Center Pkwy, Fairfax, VA 22035",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "description": "Fairfax County Executive; advisory member of the county's Council for Economic Opportunity.",
+   "sources": [
+    "https://www.fairfaxcounty.gov/economic-initiatives/sites/economic-initiatives/files/Assets/CEO/June%202026/CEO%20Meeting%20Agenda%20with%20participant%20list%2006.16.2026.pdf"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "clark-mercer",
+   "name": "Clark Mercer",
+   "short": "Clark Mercer",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "Executive Director",
+   "org": "mwcog",
+   "address": "777 N Capitol St NE, Suite 300, Washington, DC 20002",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "description": "Executive Director of the Metropolitan Washington Council of Governments. Led the DMVMoves regional transit plan with Metro.",
+   "sources": [
+    "https://www.wmata.com/news/metro-and-cog-mark-one-year-of-dmvmoves--look-to-2027-for-dedica.html"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "sakina-khan",
+   "name": "Sakina Khan",
+   "short": "Sakina Khan",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "Director of Community and Economic Services",
+   "org": "mwcog",
+   "address": "777 N Capitol St NE, Suite 300, Washington, DC 20002",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "description": "Director of Community and Economic Services at the Metropolitan Washington Council of Governments since February 2026.",
+   "sources": [
+    "https://www.mwcog.org/newsroom/2026/02/26/sakina-khan-begins-new-cog-regional-role-in-planning-economic-development/"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "craig-fifer",
+   "name": "Craig Fifer",
+   "short": "Craig Fifer",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Executive Director",
+   "org": "nvrc",
+   "address": "Fairfax, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Executive Director of the Northern Virginia Regional Commission, succeeding Robert Lazaro. Previously Alexandria's director of communications for 18 years.",
+   "sources": [
+    "https://alexandrialivingmagazine.com/news/former-alexandria-city-employee-appointed-to/"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "buddy-rizer",
+   "name": "Buddy Rizer",
+   "short": "Buddy Rizer",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Executive Director",
+   "org": "loudoun-ed",
+   "address": "Loudoun County, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Executive Director of Loudoun County Economic Development for 19 years, credited with building Data Center Alley. Founding member of the Northern Virginia Economic Development Alliance.",
+   "sources": [
+    "https://virginiabusiness.com/economic-development-2026-buddy-rizer/"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "sarah-k-miller",
+   "name": "Sarah K. Miller",
+   "short": "Sarah K. Miller",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Deputy Director",
+   "org": "loudoun-ed",
+   "address": "Loudoun County, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Deputy Director of Loudoun County Economic Development since August 2026; previously at the Montgomery County Economic Development Corporation.",
+   "sources": [
+    "https://www.thechasongroup.com/uploads/2/4/1/7/24172169/sarah_miller_loudoun_county_economic_development_approved_announcement_-_aug_2026_web_version.pdf"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "christina-winn",
+   "name": "Christina Winn",
+   "short": "Christina Winn",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Executive Director",
+   "org": "pwc-ed",
+   "address": "Gainesville, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Executive Director of the Prince William County Department of Economic Development and Tourism since 2019. Previously led Arlington Economic Development's Business Investment Group during the Amazon HQ2 recruitment.",
+   "sources": [
+    "https://virginiabusiness.com/christina-winn/"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "julie-coons",
+   "name": "Julie Coons",
+   "short": "Julie Coons",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "President & CEO",
+   "org": "nova-chamber",
+   "address": "Tysons, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "President and CEO of the Northern Virginia Chamber of Commerce since 2018. Previously CEO of the Maryland Tech Council.",
+   "sources": [
+    "https://virginiabusiness.com/economic-development-2026-julie-coons/"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "kate-bates",
+   "name": "Kate Bates",
+   "short": "Kate Bates",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "President & CEO",
+   "org": "arlington-chamber",
+   "address": "Arlington, VA 22201",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "President and CEO of the Arlington Chamber of Commerce.",
+   "sources": [
+    "https://www.arlnow.com/?p=411310"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "joe-haggerty",
+   "name": "Joe Haggerty",
+   "short": "Joe Haggerty",
+   "category": "Person",
+   "region": "Alexandria",
+   "role": "President & CEO",
+   "org": "alexandria-chamber",
+   "address": "333 N Fairfax St, Suite 302, Alexandria, VA 22314",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "description": "President and CEO of the Alexandria Chamber of Commerce.",
+   "sources": [
+    "https://thechamberalx.com/about-us"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "maria-ciarrocchi",
+   "name": "Maria Ciarrocchi",
+   "short": "Maria Ciarrocchi",
+   "category": "Person",
+   "region": "Alexandria",
+   "role": "Chief Operating Officer & VP of Public Policy",
+   "org": "alexandria-chamber",
+   "address": "333 N Fairfax St, Suite 302, Alexandria, VA 22314",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "description": "Chief Operating Officer and Vice President of Public Policy at the Alexandria Chamber of Commerce.",
+   "sources": [
+    "https://thechamberalx.com/about-us"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "tony-howard",
+   "name": "Tony Howard",
+   "short": "Tony Howard",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "President & CEO",
+   "org": "loudoun-chamber",
+   "address": "Loudoun County, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "President and CEO of the Loudoun County Chamber of Commerce.",
+   "sources": [
+    "https://www.loudounchamber.org/press-release-chauvon-mcfadden-of-crimson-wealth-strategies-will-serve-as-loudoun-chambers-2026-chair-of-the-board-of-directors/"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "kathy-hollinger",
+   "name": "Kathy Hollinger",
+   "short": "Kathy Hollinger",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "CEO",
+   "org": "gwp",
+   "address": "Washington, DC",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "CEO of the Greater Washington Partnership since October 2022.",
+   "sources": [
+    "https://greaterwashingtonpartnership.com/press_release/2026/02/26/ceos-call-for-coordinated-action-to-strengthen-regional-competitiveness-in-new-region-rising-economic-roadmap/"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "jack-mcdougle",
+   "name": "Jack McDougle",
+   "short": "Jack McDougle",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "President & CEO",
+   "org": "gwbot",
+   "address": "Washington, DC",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "President and CEO of the Greater Washington Board of Trade.",
+   "sources": [
+    "https://www.bot.org/?p=103"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "timothy-bonds",
+   "name": "Timothy M. Bonds",
+   "short": "Timothy M. Bonds",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Lead author, US Mobile Network Industrial Base report",
+   "org": "rand",
+   "address": "Arlington, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "RAND researcher and lead author of \"The U.S. Mobile Network Industrial Base\" (November 2026), which sets out a public-private plan for a US 6G ecosystem.",
+   "sources": [
+    "https://www.rand.org/pubs/research_reports/RRA4368-1.html"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "jason-el-koubi",
+   "name": "Jason El Koubi",
+   "short": "Jason El Koubi",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "President & CEO",
+   "org": "vedp",
+   "address": "Richmond, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "President and CEO of the Virginia Economic Development Partnership.",
+   "sources": [
+    "https://virginiabusiness.com/2026-virginia-500-economic-development/"
+   ],
+   "hub": [],
+   "chal": []
   }
  ],
  "edges": [
@@ -50163,6 +50786,195 @@
    "type": "Membership",
    "label": "Federated Wireless sits on the OnGo Alliance board",
    "source": "https://ongoalliance.org/leaders"
+  },
+  {
+   "from": "mark-schwartz",
+   "to": "arlington-county",
+   "type": "Role",
+   "label": "County Manager, Arlington County",
+   "source": "https://www.arlingtonva.us/About-Arlington/Newsroom/Articles/2026/Proposed-FY-2027-Budget"
+  },
+  {
+   "from": "matt-de-ferranti",
+   "to": "arlington-county",
+   "type": "Role",
+   "label": "Chair, Arlington County Board (2026), Arlington County",
+   "source": "https://www.arlingtonva.us/About-Arlington/Newsroom/Articles/2026/County-Board-Elects-New-Chair-Vice-Chair-Shares-2026-Priorities"
+  },
+  {
+   "from": "bryan-hill",
+   "to": "fairfax-county",
+   "type": "Role",
+   "label": "County Executive, Fairfax County",
+   "source": "https://www.fairfaxcounty.gov/economic-initiatives/sites/economic-initiatives/files/Assets/CEO/June%202026/CEO%20Meeting%20Agenda%20with%20participant%20list%2006.16.2026.pdf"
+  },
+  {
+   "from": "clark-mercer",
+   "to": "mwcog",
+   "type": "Role",
+   "label": "Executive Director, MWCOG",
+   "source": "https://www.wmata.com/news/metro-and-cog-mark-one-year-of-dmvmoves--look-to-2027-for-dedica.html"
+  },
+  {
+   "from": "sakina-khan",
+   "to": "mwcog",
+   "type": "Role",
+   "label": "Director of Community and Economic Services, MWCOG",
+   "source": "https://www.mwcog.org/newsroom/2026/02/26/sakina-khan-begins-new-cog-regional-role-in-planning-economic-development/"
+  },
+  {
+   "from": "craig-fifer",
+   "to": "nvrc",
+   "type": "Role",
+   "label": "Executive Director, NVRC",
+   "source": "https://alexandrialivingmagazine.com/news/former-alexandria-city-employee-appointed-to/"
+  },
+  {
+   "from": "buddy-rizer",
+   "to": "loudoun-ed",
+   "type": "Role",
+   "label": "Executive Director, Loudoun Economic Development",
+   "source": "https://virginiabusiness.com/economic-development-2026-buddy-rizer/"
+  },
+  {
+   "from": "sarah-k-miller",
+   "to": "loudoun-ed",
+   "type": "Role",
+   "label": "Deputy Director, Loudoun Economic Development",
+   "source": "https://www.thechasongroup.com/uploads/2/4/1/7/24172169/sarah_miller_loudoun_county_economic_development_approved_announcement_-_aug_2026_web_version.pdf"
+  },
+  {
+   "from": "christina-winn",
+   "to": "pwc-ed",
+   "type": "Role",
+   "label": "Executive Director, Prince William Economic Development",
+   "source": "https://virginiabusiness.com/christina-winn/"
+  },
+  {
+   "from": "julie-coons",
+   "to": "nova-chamber",
+   "type": "Role",
+   "label": "President & CEO, NoVA Chamber",
+   "source": "https://virginiabusiness.com/economic-development-2026-julie-coons/"
+  },
+  {
+   "from": "kate-bates",
+   "to": "arlington-chamber",
+   "type": "Role",
+   "label": "President & CEO, Arlington Chamber",
+   "source": "https://www.arlnow.com/?p=411310"
+  },
+  {
+   "from": "joe-haggerty",
+   "to": "alexandria-chamber",
+   "type": "Role",
+   "label": "President & CEO, Chamber ALX",
+   "source": "https://thechamberalx.com/about-us"
+  },
+  {
+   "from": "maria-ciarrocchi",
+   "to": "alexandria-chamber",
+   "type": "Role",
+   "label": "Chief Operating Officer & VP of Public Policy, Chamber ALX",
+   "source": "https://thechamberalx.com/about-us"
+  },
+  {
+   "from": "tony-howard",
+   "to": "loudoun-chamber",
+   "type": "Role",
+   "label": "President & CEO, Loudoun Chamber",
+   "source": "https://www.loudounchamber.org/press-release-chauvon-mcfadden-of-crimson-wealth-strategies-will-serve-as-loudoun-chambers-2026-chair-of-the-board-of-directors/"
+  },
+  {
+   "from": "kathy-hollinger",
+   "to": "gwp",
+   "type": "Role",
+   "label": "CEO, GWP",
+   "source": "https://greaterwashingtonpartnership.com/press_release/2026/02/26/ceos-call-for-coordinated-action-to-strengthen-regional-competitiveness-in-new-region-rising-economic-roadmap/"
+  },
+  {
+   "from": "jack-mcdougle",
+   "to": "gwbot",
+   "type": "Role",
+   "label": "President & CEO, Board of Trade",
+   "source": "https://www.bot.org/?p=103"
+  },
+  {
+   "from": "timothy-bonds",
+   "to": "rand",
+   "type": "Role",
+   "label": "Lead author, US Mobile Network Industrial Base report, RAND",
+   "source": "https://www.rand.org/pubs/research_reports/RRA4368-1.html"
+  },
+  {
+   "from": "jason-el-koubi",
+   "to": "vedp",
+   "type": "Role",
+   "label": "President & CEO, VEDP",
+   "source": "https://virginiabusiness.com/2026-virginia-500-economic-development/"
+  },
+  {
+   "from": "nvrc",
+   "to": "go-va-r7",
+   "type": "Funding",
+   "label": "NVRC is the fiscal support organization for the GO Virginia Region 7 Council",
+   "source": "https://www.dhcd.virginia.gov/sites/default/files/DocX/gova/region-seven/gova-r7-annual-report-25.pdf"
+  },
+  {
+   "from": "gwbot",
+   "to": "potomac-regional-alliance",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Founding partner (Sept 2026)",
+   "source": "https://virginiabusiness.com/greater-washington-leaders-form-econ-dev-alliance/"
+  },
+  {
+   "from": "gwp",
+   "to": "potomac-regional-alliance",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Founding partner (Sept 2026)",
+   "source": "https://virginiabusiness.com/greater-washington-leaders-form-econ-dev-alliance/"
+  },
+  {
+   "from": "mwcog",
+   "to": "potomac-regional-alliance",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Founding partner (Sept 2026)",
+   "source": "https://virginiabusiness.com/greater-washington-leaders-form-econ-dev-alliance/"
+  },
+  {
+   "from": "northrop",
+   "to": "gwp",
+   "type": "Membership",
+   "label": "Northrop CEO Kathy Warden chairs the GWP board through December 2026",
+   "source": "https://greaterwashingtonpartnership.com/?p=9002"
+  },
+  {
+   "from": "gwu",
+   "to": "gwbot",
+   "type": "Membership",
+   "label": "GW President Ellen Granberg sits on the 2026 Board of Trade board",
+   "source": "https://www.bot.org/?p=103"
+  },
+  {
+   "from": "virginia-tech",
+   "to": "alexandria-chamber",
+   "type": "Membership",
+   "label": "Virginia Tech's Lauren Augustine chairs the Chamber's government relations committee",
+   "source": "https://thechamberalx.com/about-us"
+  },
+  {
+   "from": "att",
+   "to": "alexandria-chamber",
+   "type": "Membership",
+   "label": "AT&T represented on the Alexandria Chamber board",
+   "source": "https://thechamberalx.com/?p=30"
+  },
+  {
+   "from": "arlington-chamber",
+   "to": "nova-chamber",
+   "type": "Event participation",
+   "label": "Co-sponsor the annual Elected Leaders Summit (Aug 2026)",
+   "source": "https://www.ffxnow.com/2026/08/31/mckay-other-regional-leaders-say-streamlining-bureaucracy-will-boost-economic-growth/"
   }
  ]
 }
