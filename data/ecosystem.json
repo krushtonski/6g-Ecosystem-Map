@@ -34255,6 +34255,207 @@
    "chal": [],
    "role": "Director, WiCI; ARA project lead",
    "org": "iowa-state"
+  },
+  {
+   "id": "data-center-alley",
+   "name": "Data Center Alley (Loudoun County)",
+   "short": "Data Center Alley",
+   "category": "Economic development & place",
+   "region": "Northern Virginia",
+   "description": "The Ashburn and Sterling corridor of eastern Loudoun County, which the county calls the largest concentration of data centers in the world. It grew from the MAE-East internet exchange, one of the first in the US, which moved to Loudoun in 1998. The county issued permits for over 10 million square feet of data center space in 2025, and its FY2027 budget expects $1.3 billion in data center revenue, about 40% of the total. The often-quoted claim that 70% of world internet traffic passes through it has no published source.",
+   "address": "Ashburn, VA",
+   "lat": 39.0168,
+   "lng": -77.4597,
+   "precision": "City",
+   "sources": [
+    "https://www.loudoun.gov/6408/Data-Centers-The-Loudoun-Story",
+    "https://www.loudoun.gov/DocumentCenter/View/222193",
+    "https://online.engineering.gwu.edu/node/1606",
+    "https://www.worldatlas.com/county/the-county-with-more-data-centers-than-anywhere-on-earth.html"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.loudoun.gov/6408/Data-Centers-The-Loudoun-Story"
+  },
+  {
+   "id": "equinix-ashburn",
+   "name": "Equinix (Ashburn campus)",
+   "short": "Equinix Ashburn",
+   "category": "Equipment & tech vendors",
+   "region": "Northern Virginia",
+   "description": "The world's largest data center company. Its Ashburn campus on Filigree Court is its biggest anywhere and the core of North America's largest peering point, with tens of thousands of cross connects and direct on-ramps to the major clouds. Equinix also built a 5G and Edge Technology Development Center in Dallas with a live Nokia 5G network, where operators test edge computing, network slicing and RAN-adjacent services.",
+   "address": "21715 Filigree Court, Ashburn, VA 20147",
+   "lat": 39.0161,
+   "lng": -77.4589,
+   "precision": "Street address",
+   "sources": [
+    "https://www.peeringdb.com/fac/1",
+    "https://www.equinix.com/locations/united-states-colocation/washington-dc-data-centers",
+    "https://www.eweek.com/enterprise-apps/equinix-d-c-data-center-expands-capital-presence/",
+    "https://investor.equinix.com/news-events/press-releases/detail/36/equinix-boosts-5g-and-edge-ecosystem-innovation-with-nokia"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.equinix.com"
+  },
+  {
+   "id": "digital-realty-ashburn",
+   "name": "Digital Realty (Digital Loudoun campus)",
+   "short": "Digital Realty",
+   "category": "Equipment & tech vendors",
+   "region": "Northern Virginia",
+   "description": "Global data center REIT. Its 98-acre Digital Loudoun campus in Ashburn has around ten data centers, powered from an on-site substation, and it is building more at its Dulles campus in Sterling. Northern Virginia is one of the hubs anchoring its enterprise and AI demand.",
+   "address": "43881 Devin Shafron Drive, Ashburn, VA 20147",
+   "lat": 39.0019,
+   "lng": -77.4822,
+   "precision": "Street address",
+   "sources": [
+    "https://baxtel.com/campus/digital-realty-loudoun-ashburn-campus",
+    "https://baxtel.com/data-center/digital-realty-iad45",
+    "https://reit.com/news/video/digital-realty-positions-ai-driven-growth"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.digitalrealty.com"
+  },
+  {
+   "id": "ntt-gdc-ashburn",
+   "name": "NTT Global Data Centers (Ashburn campus)",
+   "short": "NTT GDC Ashburn",
+   "category": "Equipment & tech vendors",
+   "region": "Northern Virginia",
+   "description": "NTT DATA's data center business, which bills itself as the third-largest provider in the world. Its 224 MW Ashburn campus is its largest US footprint. Part of NTT Group, whose Yokosuka R&D center is also on the map.",
+   "address": "Ashburn, VA",
+   "lat": 39.0225,
+   "lng": -77.4555,
+   "precision": "City",
+   "sources": [
+    "https://services.global.ntt/en-us/services-and-products/global-data-centers/global-locations/americas/ashburn-data-centers",
+    "https://services.global.ntt/en-nz/services-and-products/global-data-centers/global-locations/americas/ashburn-va11-data-center",
+    "https://datacenterdynamics.com/en/analysis/dougs-secret-weapons"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://services.global.ntt/en-us/services-and-products/global-data-centers"
+  },
+  {
+   "id": "data-center-coalition",
+   "name": "Data Center Coalition (DCC)",
+   "short": "DCC",
+   "category": "Associations & alliances",
+   "region": "Rest of US & global",
+   "description": "The data center industry's main trade association, headquartered in Virginia. Its board includes leaders from Amazon, Microsoft, Meta, Google and data center operators. In December 2026 it made six community and power standards a condition of membership.",
+   "address": "Virginia",
+   "lat": 37.5,
+   "lng": -78.8,
+   "precision": "City",
+   "sources": [
+    "https://www.datacentercoalition.org/josh-levi",
+    "https://www.influencewatch.org/non-profit/data-center-coalition-dcc/",
+    "https://baxtel.com/news/data-center-coalition-makes-six-community-standards-a-condition-of-membership"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.datacentercoalition.org"
+  },
+  {
+   "id": "adaire-fox-martin",
+   "name": "Adaire Fox-Martin",
+   "short": "Adaire Fox-Martin",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "CEO and President of Equinix since June 2024 and a board member since 2020; previously president of go-to-market at Google Cloud.",
+   "address": "21715 Filigree Court, Ashburn, VA 20147",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "sources": [
+    "https://www.equinix.com/about/leadership",
+    "https://investor.equinix.com/board-governance"
+   ],
+   "hub": [],
+   "chal": [],
+   "role": "CEO and President, Equinix",
+   "org": "equinix-ashburn"
+  },
+  {
+   "id": "andy-power",
+   "name": "Andy Power",
+   "short": "Andy Power",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "President and CEO of Digital Realty; joined as CFO in 2015, became president in 2021 and CEO in late 2022.",
+   "address": "43881 Devin Shafron Drive, Ashburn, VA 20147",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "sources": [
+    "https://www.reit.com/news/video/digital-realty-sees-move-toward-larger-facilities-runway-continued-growth",
+    "https://investor.digitalrealty.com/esg/board-of-directors"
+   ],
+   "hub": [],
+   "chal": [],
+   "role": "President and CEO, Digital Realty",
+   "org": "digital-realty-ashburn"
+  },
+  {
+   "id": "doug-adams",
+   "name": "Doug Adams",
+   "short": "Doug Adams",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "CEO and President of NTT Global Data Centers; led its US business from 2020 before taking the global role in 2023.",
+   "address": "Ashburn, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://services.global.ntt/en-us/newsroom/ntt-data-continues-data-center-momentum",
+    "https://datacenterdynamics.com/en/analysis/dougs-secret-weapons"
+   ],
+   "hub": [],
+   "chal": [],
+   "role": "CEO and President, NTT Global Data Centers",
+   "org": "ntt-gdc-ashburn"
+  },
+  {
+   "id": "josh-levi",
+   "name": "Josh Levi",
+   "short": "Josh Levi",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "President and CEO of the Data Center Coalition and the industry's main voice on power costs and ratepayer protection.",
+   "address": "Virginia",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://broadbandbreakfast.com/data-center-coalitions-josh-levi-manages-a-new-political-reality/",
+    "https://www.datacentercoalition.org/josh-levi"
+   ],
+   "hub": [],
+   "chal": [],
+   "role": "President and CEO, Data Center Coalition",
+   "org": "data-center-coalition"
+  },
+  {
+   "id": "dan-diorio",
+   "name": "Dan Diorio",
+   "short": "Dan Diorio",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Leads the Data Center Coalition's state and government affairs, including its new community standards for members.",
+   "address": "Virginia",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://baxtel.com/news/data-center-coalition-makes-six-community-standards-a-condition-of-membership"
+   ],
+   "hub": [],
+   "chal": [],
+   "role": "EVP, State and Government Affairs, Data Center Coalition",
+   "org": "data-center-coalition"
   }
  ],
  "edges": [
@@ -52562,6 +52763,104 @@
    "type": "Funding",
    "label": "ARA is a PAWR platform (NSF $7M plus USDA support)",
    "source": "https://icsi.berkeley.edu/?p=1096"
+  },
+  {
+   "from": "adaire-fox-martin",
+   "to": "equinix-ashburn",
+   "type": "Role",
+   "label": "CEO and President, Equinix",
+   "source": "https://www.equinix.com/about/leadership"
+  },
+  {
+   "from": "andy-power",
+   "to": "digital-realty-ashburn",
+   "type": "Role",
+   "label": "President and CEO, Digital Realty",
+   "source": "https://www.reit.com/news/video/digital-realty-sees-move-toward-larger-facilities-runway-continued-growth"
+  },
+  {
+   "from": "doug-adams",
+   "to": "ntt-gdc-ashburn",
+   "type": "Role",
+   "label": "CEO and President, NTT Global Data Centers",
+   "source": "https://services.global.ntt/en-us/newsroom/ntt-data-continues-data-center-momentum"
+  },
+  {
+   "from": "josh-levi",
+   "to": "data-center-coalition",
+   "type": "Role",
+   "label": "President and CEO, Data Center Coalition",
+   "source": "https://broadbandbreakfast.com/data-center-coalitions-josh-levi-manages-a-new-political-reality/"
+  },
+  {
+   "from": "dan-diorio",
+   "to": "data-center-coalition",
+   "type": "Role",
+   "label": "EVP, State and Government Affairs, Data Center Coalition",
+   "source": "https://baxtel.com/news/data-center-coalition-makes-six-community-standards-a-condition-of-membership"
+  },
+  {
+   "from": "loudoun-ed",
+   "to": "data-center-alley",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "County economic development office that markets and tracks Data Center Alley",
+   "source": "https://www.loudoun.gov/6408/Data-Centers-The-Loudoun-Story"
+  },
+  {
+   "from": "equinix-ashburn",
+   "to": "data-center-alley",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Runs its largest campus worldwide in Ashburn",
+   "source": "https://www.eweek.com/enterprise-apps/equinix-d-c-data-center-expands-capital-presence/"
+  },
+  {
+   "from": "digital-realty-ashburn",
+   "to": "data-center-alley",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Runs the 98-acre Digital Loudoun campus in Ashburn",
+   "source": "https://baxtel.com/campus/digital-realty-loudoun-ashburn-campus"
+  },
+  {
+   "from": "ntt-gdc-ashburn",
+   "to": "data-center-alley",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Runs a 224 MW campus in Ashburn",
+   "source": "https://services.global.ntt/en-us/services-and-products/global-data-centers/global-locations/americas/ashburn-data-centers"
+  },
+  {
+   "from": "aws",
+   "to": "data-center-alley",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Major Loudoun data center owner via Amazon Data Services",
+   "source": "https://therealdeal.com/national/washington-dc/2026/03/04/gw-cashes-out-in-loudoun-with-427m-land-sale-to-amazon"
+  },
+  {
+   "from": "aws",
+   "to": "gwu",
+   "type": "Grant / Contract / Award",
+   "label": "Bought GW's 122-acre Ashburn campus for $427M (2026); dropped data center plans for housing in October",
+   "source": "https://virginiabusiness.com/amazon-cancels-data-centers-for-gw-ashburn-campus/"
+  },
+  {
+   "from": "data-center-coalition",
+   "to": "data-center-alley",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Industry trade group headquartered in Virginia, home to the world's largest data center market",
+   "source": "https://www.datacentercoalition.org/josh-levi"
+  },
+  {
+   "from": "equinix-ashburn",
+   "to": "nokia",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "5G and edge test center with a live Nokia 5G network",
+   "source": "https://investor.equinix.com/news-events/press-releases/detail/36/equinix-boosts-5g-and-edge-ecosystem-innovation-with-nokia"
+  },
+  {
+   "from": "ntt",
+   "to": "ntt-gdc-ashburn",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "NTT Group's data center business (NTT DATA)",
+   "source": "https://services.global.ntt/en-us/newsroom/ntt-data-continues-data-center-momentum"
   }
  ]
 }
