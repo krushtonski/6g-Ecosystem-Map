@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-22",
  "nodes": [
   {
    "id": "vt-iac",
@@ -3664,7 +3664,7 @@
    "region": "Rest of US & global",
    "role": "President and CEO, Nokia Federal Solutions",
    "org": "nokia-federal",
-   "address": "Chantilly, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -3737,7 +3737,7 @@
    "name": "O-RAN Development Company (ODC)",
    "category": "Equipment & tech vendors",
    "description": "AI-native RAN company (Odyssey RAN platform) for 5G and emerging 6G, led by former Altiostar engineers. Its RANIQ platform (March 2026) runs beside the RAN stack and exposes real-time RF data to edge applications. Seeded by affiliates of Cerberus; $45M Series A (Mar 2026) from Booz Allen, Cisco Investments, Nokia, NVIDIA, AT&T, MTN, Telecom Italia and Phoenix Venture Partners. Works with Booz Allen (McLean) on AI-WIN; OCUDU general member.",
-   "website": "https://www.orandevco.com/"
+   "website": "https://www.orandev.com/"
   },
   {
    "short": "",
@@ -21662,7 +21662,7 @@
    "region": "Northern Virginia",
    "role": "Chief Technology Officer, Nokia Federal Solutions",
    "org": "nokia-federal",
-   "address": "Chantilly, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -21699,7 +21699,7 @@
    "region": "Northern Virginia",
    "role": "Founding and Managing Partner",
    "org": "blu-venture",
-   "address": "1577 Spring Hill Rd, Suite 405, Vienna, VA 22182",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
@@ -22563,7 +22563,8 @@
    "description": "Industry body behind CBRS shared spectrum, based in Beaverton, Oregon. In June 2026 it expanded its mission to industry spectrum worldwide. Board members include Google, Ericsson, American Tower and Federated Wireless.",
    "sources": [
     "https://www.einpresswire.com/article/918705699?promo=4400",
-    "https://ongoalliance.org/leaders"
+    "https://ongoalliance.org/leaders",
+    "https://tmt.knect365.com/network-x-americas/speakers/alan-ewing"
    ]
   },
   {
@@ -22731,11 +22732,12 @@
    "lat": 38.8984,
    "lng": -77.0113,
    "precision": "Street address",
-   "description": "Washington, DC association for fixed wireless and other community internet service providers, led by President and CEO David Zumwalt. A strong defender of CBRS shared spectrum, which its members rely on for rural fixed wireless.",
+   "description": "Washington, DC association for fixed wireless and other community internet service providers (\"Broadband Without Boundaries\"), led by President and CEO David Zumwalt. A strong defender of CBRS shared spectrum, which its members rely on for rural fixed wireless.",
    "sources": [
     "https://www.wispa.org/wispa-staff/",
     "https://www.wispa.org/team/keefe-john/",
-    "https://rcrwireless.com/20260810/analyst-angle/hometown-isps-wispa-bead-starlink-cbrs"
+    "https://rcrwireless.com/20260810/analyst-angle/hometown-isps-wispa-bead-starlink-cbrs",
+    "https://www.wispa.org/news/"
    ]
   },
   {
@@ -24301,7 +24303,7 @@
    "region": "Northern Virginia",
    "role": "Sr. Standards Engineer, Ecosystem and Standards Engagement",
    "org": "firstnet",
-   "address": "Reston, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -24608,7 +24610,7 @@
    "region": "Rest of US & global",
    "role": "Executive Director",
    "org": "ongo",
-   "address": "Beaverton, OR",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -24880,11 +24882,11 @@
    "region": "Washington DC & Maryland",
    "role": "President & CEO",
    "org": "wispa",
-   "address": "200 Massachusetts Ave NW, Suite 700, Washington, DC 20001",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
-   "description": "President and CEO of WISPA. Says rural broadband has moved to the center of telecom policy, and defends CBRS shared spectrum.",
+   "description": "President and CEO of WISPA since about 2022. Says rural broadband has moved to the center of telecom policy, and defends CBRS shared spectrum.",
    "sources": [
     "https://www.wispa.org/wispa-staff/",
     "https://rcrwireless.com/20260810/analyst-angle/hometown-isps-wispa-bead-starlink-cbrs"
@@ -30925,7 +30927,7 @@
    "role": "Assistant Professor, Electrical and Computer Engineering, University of Maryland",
    "org": "university-of-maryland-college-park-42a2",
    "description": "Assistant Professor of Electrical and Computer Engineering in UMD's Clark School of Engineering. His group works on 5G+/6G and beyond: physical-layer and cross-layer wireless security, millimeter-wave and terahertz networking and sensing, intelligent surfaces, and wireless systems for mobile robots. PhD, Rice University (2024). Awards include the Northrop Grumman Award (2025, 2026) and best demo awards at ACM HotMobile 2023 and ACM WiSec 2022.",
-   "address": "College Park, MD 20742",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Campus",
@@ -31060,7 +31062,7 @@
    "role": "Professor, ECE, George Mason University; Associate Director, Wireless Cyber Center",
    "org": "gmu",
    "description": "Professor of Electrical and Computer Engineering at George Mason since 2000 and associate director of the Wireless Cyber Center. Researches the design and performance of communication networks; recent work on dynamic spectrum sharing protocols for future wireless networks and statistical inference for network performance. Lead PI on a WISPER project. Formerly at NEC Labs.",
-   "address": "Fairfax campus, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Campus",
@@ -31079,7 +31081,7 @@
    "role": "Professor, ECE, George Mason University; Associate Director, Wireless Cyber Center",
    "org": "gmu",
    "description": "Professor of Electrical and Computer Engineering and associate director of the Wireless Cyber Center. IEEE Fellow. Research covers statistical signal processing, distributed machine learning, decentralized network optimization, compressed sensing, cognitive radio and millimeter-wave 5G. Former NSF program director (2011-2014).",
-   "address": "Fairfax campus, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Campus",
@@ -31098,7 +31100,7 @@
    "role": "Professor, Cyber Security Engineering, George Mason University",
    "org": "gmu",
    "description": "Professor of Cyber Security Engineering and Commonwealth Cyber Initiative Fellow. Works on machine learning, cybersecurity, communications, signal processing and information theory. IEEE Fellow and IEEE Marconi Prize Paper Award winner. Joined from Iowa State in 2023; NSF program director in Electrical, Communications and Cyber Systems (2020-2022).",
-   "address": "Fairfax campus, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Campus",
@@ -31116,7 +31118,7 @@
    "role": "Assistant Professor, Cyber Security Engineering, George Mason University",
    "org": "gmu",
    "description": "Assistant Professor of Cyber Security Engineering. Contributed to an ARL-sponsored, UMD-led project on anti-jamming defenses for military 5G. Also studies attacks on 5G and Wi-Fi sharing the 5 GHz band and jamming of 5G control channels. PhD, UNC Charlotte (2020); previously at Towson University.",
-   "address": "Fairfax campus, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Campus",
@@ -31134,7 +31136,7 @@
    "role": "Associate Professor, Computer Science, George Mason University",
    "org": "gmu",
    "description": "Associate Professor of Computer Science and CCI Fellow. Works on wireless networking and mobile computing: multi-gigabit millimeter-wave networks for AR/VR, ML for wireless sensing, non-contact vital-sign monitoring and low-power IoT. An Army Research Office grant ($660K) funds his mmWave radar sensing for robots in smoke and fog.",
-   "address": "Fairfax campus, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Campus",
@@ -31153,7 +31155,7 @@
    "role": "Associate Professor, Computer Science, George Mason University",
    "org": "gmu",
    "description": "Associate Professor of Computer Science. Researches immersive content delivery, multi-user extended reality, 5G and beyond, and edge computing. Leads CoMIC, an NSF-funded collaborative mobile immersive computing infrastructure for multi-user XR. Formerly a principal inventive scientist at AT&T Labs Research; co-inventor on 40+ US patents.",
-   "address": "Fairfax campus, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Campus",
@@ -31172,7 +31174,7 @@
    "role": "Professor and Chair, Computer Science, George Mason University",
    "org": "gmu",
    "description": "Chair of George Mason's Department of Computer Science (from 2026), on the faculty since 2004. Works on Internet content delivery and streaming, measurement and modeling, mobile, edge and cloud computing, and security and privacy. Co-investigator on the NSF CoMIC immersive computing infrastructure.",
-   "address": "Fairfax campus, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Campus",
@@ -31191,7 +31193,7 @@
    "role": "Assistant Professor, Geography and Geoinformation Science, College of Science, George Mason University",
    "org": "gmu",
    "description": "Assistant Professor in George Mason's College of Science and Wireless Cyber Center affiliate. Known for spatial decision-support models of broadband infrastructure and techno-economic work on 6G, including a review of 6G versus Wi-Fi 7 and 8. Has led projects for NSF, the IMF, the World Bank, Cisco and Meta. PhD, Cambridge; honorary position at Oxford.",
-   "address": "Fairfax campus, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Campus",
@@ -31210,7 +31212,7 @@
    "role": "Associate Professor, ECE, George Mason University",
    "org": "gmu",
    "description": "Associate Professor of Electrical and Computer Engineering. Interests include computer networks, statistical signal processing, and wireless and optical communications.",
-   "address": "Fairfax campus, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Campus",
@@ -31227,7 +31229,7 @@
    "role": "CEO, Telecommunications Industry Association (TIA)",
    "org": "tia",
    "description": "Chief executive of the Telecommunications Industry Association in Arlington.",
-   "address": "Arlington, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -31353,7 +31355,7 @@
    "role": "Associate Professor, Electrical Engineering and Computer Science, Howard University",
    "org": "howard",
    "description": "Associate Professor of Electrical Engineering and Computer Science at Howard, leading its wireless lab. Works on wireless communications, signal processing and networks, with a focus on 5G and beyond-5G systems, AI-assisted physical-layer design and RIS-assisted networks. Previously a wireless systems engineer at Intel working on LTE and 5G NR.",
-   "address": "2400 Sixth St NW, Washington, DC 20059",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Campus",
@@ -31371,7 +31373,7 @@
    "role": "Professor, Howard University",
    "org": "howard",
    "description": "Howard University engineering professor working on wireless networking, cybersecurity and AI. AAAS Fellow. Received a $700,000 NSF award for AI research in 2026. Co-author with Imtiaz Ahmed on AI-driven resource allocation for RIS-assisted networks.",
-   "address": "2400 Sixth St NW, Washington, DC 20059",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Campus",
@@ -31390,7 +31392,7 @@
    "role": "Executive Director, Research Institute for Tactical Autonomy (RITA); Professor of Mechanical Engineering, Howard University",
    "org": "howard-rita",
    "description": "Executive director of Howard's Research Institute for Tactical Autonomy, the Air Force-funded UARC, since 2024, and professor of mechanical engineering. First Black woman to earn a PhD in mechanical and aerospace engineering. AAAS Fellow and AIAA Fellow (2026).",
-   "address": "1328 Florida Ave NW, Washington, DC 20009",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
@@ -31409,7 +31411,7 @@
    "role": "Professor of Electrical and Computer Engineering and Vice Provost for Graduate and Postdoctoral Affairs, George Washington University",
    "org": "gwu",
    "description": "Professor of Electrical and Computer Engineering at GW since 1997 and Vice Provost for Graduate and Postdoctoral Affairs. Researches communication networks, including network slicing for beyond-5G and 6G (an NSF US-Japan project), Open RAN and optical networking.",
-   "address": "800 22nd St NW, Washington, DC 20052",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Campus",
@@ -31428,7 +31430,7 @@
    "role": "Program Manager, Defense Sciences Office, DARPA",
    "org": "darpa",
    "description": "DARPA program manager in the Defense Sciences Office since November 2026. Previously professor of Electrical and Computer Engineering at George Washington University, leading research on machine learning, distributed optimization and networked systems. IEEE Fellow (2026) and former member of the FCC Technological Advisory Council.",
-   "address": "675 North Randolph Street, Arlington, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
@@ -31447,7 +31449,7 @@
    "role": "Engineering Program Manager, Johns Hopkins APL (SOAR tactical 5G)",
    "org": "johns-hopkins-applied-physics-laboratory-42a2",
    "description": "Engineering program manager at Johns Hopkins APL on SOAR (Standalone On-the-Move Advanced Relay), a DoD-backed program building a 5G cellular relay small enough to fly on a Group 2 drone, with NxGenComm.",
-   "address": "11100 Johns Hopkins Rd, Laurel, MD 20723",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Campus",
@@ -31466,7 +31468,7 @@
    "role": "Professor and Executive Director, Center for Business and Public Policy, Georgetown McDonough School of Business",
    "org": "georgetown-university-42a2",
    "description": "Professor at Georgetown's McDonough School of Business and founder (2002) and executive director of its Center for Business and Public Policy, which convenes on telecoms, spectrum and broadband policy. An economist working on antitrust and regulation; spoke in 2026 on 30 years of the Telecommunications Act.",
-   "address": "37th and O St NW, Washington, DC 20057",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Campus",
@@ -31485,7 +31487,7 @@
    "role": "Director, Defense Information Systems Agency (DISA), and Commander, JFHQ-DODIN",
    "org": "disa",
    "description": "US Army lieutenant general leading DISA and the Joint Force Headquarters-DoD Information Network. Champions operationalizing zero trust and resilient, commercially routed connectivity for forces, as set out in his March 2026 Senate testimony.",
-   "address": "Fort George G. Meade, MD",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Campus",
@@ -31503,7 +31505,7 @@
    "role": "Deputy Director, Defense Information Systems Agency (DISA)",
    "org": "disa",
    "description": "Deputy director of DISA. Leads its Mission Network-as-a-Service effort in 2026, built on a zero trust baseline drawn from the Thunderdome architecture.",
-   "address": "Fort George G. Meade, MD",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Campus",
@@ -31521,7 +31523,7 @@
    "role": "5G Lead and Deputy Acquisition Manager for 5G, DEVCOM C5ISR Center",
    "org": "c5isr-center",
    "description": "Leads the Army C5ISR Center's 5G work, adapting commercial 5G for tactical use, and is principal investigator for Army 5G Tactical Mobility. Previously project lead for Secure Wireless under PdM Network Modernization.",
-   "address": "Aberdeen Proving Ground, MD",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Campus",
@@ -31768,7 +31770,7 @@
    "role": "Director, BizLaunch, Arlington Economic Development",
    "org": "aed",
    "description": "Director of BizLaunch, Arlington Economic Development's small business and entrepreneur support network, which she started in 2002. Runs the annual BizLaunch Transformational Challenge and PitchFest, a prize competition whose 2026 finale was held at Amazon HQ2.",
-   "address": "1100 N Glebe Rd #1500, Arlington, VA 22201",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
@@ -31787,7 +31789,7 @@
    "role": "Startup Ecosystem Manager, Arlington Economic Development",
    "org": "aed",
    "description": "Startup Ecosystem Manager in Arlington Economic Development's Business Investment Group, working on Arlington's startup ecosystem and National Landing's growth as an innovation hub with the National Landing BID and AEDP.",
-   "address": "1100 N Glebe Rd #1500, Arlington, VA 22201",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
@@ -31804,7 +31806,7 @@
    "role": "President and CEO, Fairfax County Economic Development Authority",
    "org": "fceda",
    "description": "President and CEO of the Fairfax County Economic Development Authority since August 2026, succeeding Victor Hoskins. Co-founder of Connected DMV, with more than 25 years in economic development, technology, infrastructure and investment attraction.",
-   "address": "Tysons, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -31823,7 +31825,7 @@
    "role": "Chief Federal Engagement Officer, TEDCO",
    "org": "tedco",
    "description": "TEDCO's Chief Federal Engagement Officer, responsible for engagement with federal laboratories and growing federal grant and contract revenue for TEDCO and Maryland's innovation ecosystem. More than 15 years at TEDCO running technology transfer, commercialization and investment programs; previously technology transfer at UMBC and Johns Hopkins.",
-   "address": "Columbia, MD",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -31841,7 +31843,7 @@
    "role": "President, TEDCO",
    "org": "tedco",
    "description": "President of TEDCO since May 2026, after nearly a decade as chief marketing officer and chief development and marketing officer. Led TEDCO's Entrepreneur Expo and its international collaboration work, including Taiwan and South Korea.",
-   "address": "Columbia, MD",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -31859,7 +31861,7 @@
    "role": "Director, Innovation & Entrepreneurship, Prince George's County EDC",
    "org": "pgcedc",
    "description": "Director of Innovation & Entrepreneurship at the Prince George's County Economic Development Corporation, leading its Innovation Station Business Incubator and entrepreneur programming.",
-   "address": "Largo, MD",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -31877,7 +31879,7 @@
    "role": "Executive Director, Business Development, Prince George's County EDC",
    "org": "pgcedc",
    "description": "Executive Director for Business Development at the Prince George's County Economic Development Corporation.",
-   "address": "Largo, MD",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -31894,7 +31896,7 @@
    "role": "Head of Business Development, Howard County Economic Development Authority",
    "org": "hceda",
    "description": "Head of Business Development at the Howard County Economic Development Authority and organizer of the Cyber Howard Accelerator for early-stage cyber companies. Has also led its international business work.",
-   "address": "6751 Columbia Gateway Dr, Suite 300, Columbia, MD 21046",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
@@ -31912,7 +31914,7 @@
    "role": "Deputy Mayor for Planning and Economic Development, Washington, DC",
    "org": "dmped",
    "description": "Deputy Mayor for Planning and Economic Development in Washington, DC, leading DMPED, including the DC Venture Fund and the District's growth agenda.",
-   "address": "John A. Wilson Building, 1350 Pennsylvania Ave NW, Suite 317, Washington, DC 20004",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
@@ -31930,7 +31932,7 @@
    "role": "Director of Economic Policy and Business Development, DMPED",
    "org": "dmped",
    "description": "Director of Economic Policy and Business Development in DC's Office of the Deputy Mayor for Planning and Economic Development.",
-   "address": "John A. Wilson Building, 1350 Pennsylvania Ave NW, Suite 317, Washington, DC 20004",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
@@ -31947,7 +31949,7 @@
    "role": "Deputy Director of Business Development, DMPED",
    "org": "dmped",
    "description": "Deputy Director of Business Development in DC's Office of the Deputy Mayor for Planning and Economic Development.",
-   "address": "John A. Wilson Building, 1350 Pennsylvania Ave NW, Suite 317, Washington, DC 20004",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
@@ -31964,7 +31966,7 @@
    "role": "Director of Technology and Innovation, DMPED",
    "org": "dmped",
    "description": "Director of Technology and Innovation at DC's DMPED, advising the Deputy Mayor on programs, incentives and partnerships to grow the District's tech and startup economy.",
-   "address": "John A. Wilson Building, 1350 Pennsylvania Ave NW, Suite 317, Washington, DC 20004",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
@@ -31981,7 +31983,7 @@
    "role": "President and CEO, Montgomery County Economic Development Corporation",
    "org": "mcedc",
    "description": "President and CEO of the Montgomery County Economic Development Corporation since December 2025, previously head of economic development for Henderson, Nevada. Leading MCEDC's new countywide economic development strategic plan; named to the Washington Business Journal's Power 250 (2026).",
-   "address": "Rockville, MD",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -31999,7 +32001,7 @@
    "role": "Vice President, Business Development, Montgomery County Economic Development Corporation",
    "org": "mcedc",
    "description": "Vice President of Business Development at the Montgomery County Economic Development Corporation since May 2026.",
-   "address": "Rockville, MD",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -32013,14 +32015,15 @@
    "short": "NTCA",
    "category": "Associations & alliances",
    "region": "Northern Virginia",
-   "description": "Arlington-based association representing nearly 850 independent, community-based broadband providers in rural America. Mike Romano became CEO in March 2026, succeeding Shirley Bloomfield. Advocates on spectrum, the Universal Service Fund, BEAD and permitting, so it speaks for the rural providers who will need 6G coverage.",
+   "description": "Arlington-based association representing nearly 850 independent, community-based broadband providers in rural America. Mike Romano became CEO in March 2026, succeeding Shirley Bloomfield. Advocates on spectrum, the Universal Service Fund, BEAD and permitting.",
    "address": "4121 Wilson Blvd, Suite 1000, Arlington, VA 22203",
    "lat": 38.8829,
    "lng": -77.1092,
    "precision": "Street address",
    "sources": [
     "https://www.ntca.org/sites/default/files/documents/2026-07/bandwidth-7-3-26.pdf",
-    "https://broadbandbreakfast.com/rural-broadband-association-announces-mike-romano-as-new-ceo/"
+    "https://broadbandbreakfast.com/rural-broadband-association-announces-mike-romano-as-new-ceo/",
+    "https://www.isemag.com/professional-development-leadership/news/55343017/ntca-names-twin-valley-president-and-ceo-ben-foster-as-2026-board-chair"
    ],
    "website": "https://www.ntca.org",
    "hub": [],
@@ -32032,14 +32035,15 @@
    "short": "USTelecom",
    "category": "Associations & alliances",
    "region": "Washington DC & Maryland",
-   "description": "Washington, DC trade association for the broadband industry. Led by President and CEO Jonathan Spalter since 2017. Campaigns on permitting reform, network modernization and cybersecurity, the rules 6G networks will be built under.",
+   "description": "Washington, DC trade association for the broadband industry, formerly the United States Telephone Association. Led by President and CEO Jonathan Spalter since 2017. Publishes the annual Broadband Capex Report and campaigns on permitting reform, network modernization and cybersecurity.",
    "address": "Washington, DC",
    "lat": 38.8977,
    "lng": -77.0119,
    "precision": "City",
    "sources": [
     "https://ustelecom.org/ustelecom-ceo-outlines-path-to-americas-connected-future-in-keynote-at-connected-america-conference/",
-    "https://www.lightreading.com/broadband/us-broadband-investment-hit-92-6b-in-2025-study"
+    "https://www.lightreading.com/broadband/us-broadband-investment-hit-92-6b-in-2025-study",
+    "https://lightreading.com/broadband/ustelecom-to-new-congress-let-us-build"
    ],
    "website": "https://www.ustelecom.org",
    "hub": [],
@@ -32051,14 +32055,15 @@
    "short": "CCA",
    "category": "Associations & alliances",
    "region": "Washington DC & Maryland",
-   "description": "Washington, DC association for competitive and regional wireless carriers. CEO Tim Donovan says regional carriers need spectrum access and continued network investment, including finishing 5G standalone and preparing for 6G.",
+   "description": "Washington, DC association for competitive and regional wireless carriers, from rural operators with under 5,000 customers to nationwide players. CEO Tim Donovan says regional carriers need spectrum access and continued network investment, including finishing 5G standalone and preparing for 6G.",
    "address": "601 New Jersey Ave NW, Suite 820, Washington, DC 20001",
    "lat": 38.8977,
    "lng": -77.0119,
    "precision": "Street address",
    "sources": [
     "https://www.ccamobile.org/bylaws",
-    "https://rcrwireless.com/?p=434548"
+    "https://rcrwireless.com/?p=434548",
+    "https://www.ccamobile.org/press-releases"
    ],
    "website": "https://www.ccamobile.org",
    "hub": [],
@@ -32070,14 +32075,15 @@
    "short": "NCTA",
    "category": "Associations & alliances",
    "region": "Washington DC & Maryland",
-   "description": "Washington, DC association for the cable broadband industry. Former US Senator Cory Gardner has been President and CEO since September 2025, as cable faces growing competition and spectrum-access challenges. A key voice for unlicensed and shared spectrum in the debates over which bands 6G will use.",
+   "description": "Washington, DC association for the cable broadband industry. Former US Senator Cory Gardner has been President and CEO since September 2025, succeeding Michael Powell, as cable faces growing competition and spectrum-access challenges. A key voice for unlicensed and shared spectrum in the debates over which bands 6G will use.",
    "address": "25 Massachusetts Ave NW, Suite 100, Washington, DC 20001",
    "lat": 38.8985,
    "lng": -77.0103,
    "precision": "Street address",
    "sources": [
     "https://www.ncta.com/?p=19147",
-    "https://broadbandbreakfast.com/sen-cory-gardner-picked-to-run-ncta-as-competitive-and-spectrum-access-challenges-mount/"
+    "https://broadbandbreakfast.com/sen-cory-gardner-picked-to-run-ncta-as-competitive-and-spectrum-access-challenges-mount/",
+    "https://www.ncta.com/news/charters-winfrey-elected-chairman-of-the-board-commisso-and-dold-join-board"
    ],
    "website": "https://www.ncta.com",
    "hub": [],
@@ -32107,14 +32113,15 @@
    "short": "SIA",
    "category": "Associations & alliances",
    "region": "Washington DC & Maryland",
-   "description": "Washington, DC trade association for satellite operators, manufacturers, launch providers and ground equipment suppliers, led by President Tom Stroup. Argues that satellites will be a vital part of 6G and that the spectrum pipeline must include non-terrestrial networks.",
+   "description": "Washington, DC trade association for satellite operators, service providers, manufacturers, launch providers and ground equipment suppliers, led by President Tom Stroup. Argues that satellites will be a vital part of 5G and even more of 6G, and that the spectrum pipeline must include non-terrestrial networks.",
    "address": "1200 18th St NW, Suite 975, Washington, DC 20036",
    "lat": 38.9054,
    "lng": -77.0417,
    "precision": "Street address",
    "sources": [
     "https://www.ntia.doc.gov/sites/default/files/publications/satellite_industry_association_sia.pdf",
-    "https://democrats-energycommerce.house.gov/sites/evo-subsites/democrats-energycommerce.house.gov/files/evo-media-document/witness-testimony_stroup_04.21.2026.pdf"
+    "https://democrats-energycommerce.house.gov/sites/evo-subsites/democrats-energycommerce.house.gov/files/evo-media-document/witness-testimony_stroup_04.21.2026.pdf",
+    "https://sia.org/fcc-space-bureau-chief-jay-schwarz-delivers-keynote-address-at-27th-annual-satellite-industry-association-leadership-dinner/"
    ],
    "website": "https://sia.org",
    "hub": [],
@@ -32126,14 +32133,15 @@
    "short": "SpaceConnect",
    "category": "Associations & alliances",
    "region": "Washington DC & Maryland",
-   "description": "Washington, DC trade association for non-geostationary (NGSO) satellite operators, launched in June 2026 by Amazon, Iridium, Telesat and Globalstar. Led by Executive Director David Redl (former NTIA head). Advocates for efficient spectrum access and a competitive multi-provider market; LEO direct-to-device service is expected to be part of 6G non-terrestrial networks.",
+   "description": "Washington, DC trade association for non-geostationary (NGSO) satellite operators, launched in June 2026 by Amazon, Iridium, Telesat and Globalstar. Led by Executive Director David Redl (former NTIA head) with General Counsel Julie Kearney (first chief of the FCC Space Bureau). Advocates for efficient spectrum access, updated licensing and a competitive multi-provider market; SpaceX is not a member.",
    "address": "Washington, DC",
    "lat": 38.9037,
    "lng": -77.0363,
    "precision": "City",
    "sources": [
     "https://satnews.com/2026/06/24/new-lobbying-force-top-ngso-operators-unveil-spaceconnect-association-in-washington/",
-    "https://www.telecompetitor.com/four-players-form-the-spaceconnect-association-for-ngsos/"
+    "https://www.telecompetitor.com/four-players-form-the-spaceconnect-association-for-ngsos/",
+    "https://payloadspace.com/?p=30400"
    ],
    "hub": [],
    "chal": []
@@ -32144,14 +32152,16 @@
    "short": "APCO",
    "category": "Associations & alliances",
    "region": "Alexandria",
-   "description": "The Association of Public-Safety Communications Officials, the largest organization of public safety communications professionals (45,000+ members), headquartered in Daytona Beach, Florida, with executive offices in Alexandria. Led by CEO Mel Maier. The user voice for public safety in future networks, championing FirstNet reauthorization and public safety spectrum.",
+   "description": "The Association of Public-Safety Communications Officials, the largest organization of public safety communications professionals (45,000+ members), headquartered in Daytona Beach, Florida, with executive offices in Alexandria. Led by CEO and Executive Director Mel Maier. Champions FirstNet reauthorization and public safety spectrum, including 4.9 GHz, and supports 5G direct device-to-device (sidelink) for first responders.",
    "address": "1426 Prince St, Alexandria, VA 22314",
    "lat": 38.8043,
    "lng": -77.0497,
    "precision": "Street address",
    "sources": [
     "https://apcointl.org/about",
-    "https://www.apcointl.org/psc/apco-joins-public-safety-leaders-to-champion-firstnet-reauthorization/"
+    "https://www.apcointl.org/psc/apco-joins-public-safety-leaders-to-champion-firstnet-reauthorization/",
+    "https://www.apcointl.org/tag/public-filings/",
+    "https://www.cbinsights.com/company/apco-international"
    ],
    "website": "https://www.apcointl.org",
    "hub": [],
@@ -32163,14 +32173,15 @@
    "short": "UTC",
    "category": "Associations & alliances",
    "region": "Northern Virginia",
-   "description": "Arlington-based global trade association for electric, water and gas utilities and their telecommunications networks, led by President and CEO Rusty Williams. Advocates for utility access to spectrum for private broadband and grid communications; utilities are potential 6G problem owners.",
+   "description": "Arlington-based global trade association for electric, water and gas utilities and their telecommunications networks, led by President and CEO Rusty Williams. Advocates for utility access to spectrum for private broadband and grid communications, and is a frequency coordinator for private land mobile radio.",
    "address": "2550 S Clark St, Suite 960, Arlington, VA 22202",
    "lat": 38.8507,
    "lng": -77.051,
    "precision": "Street address",
    "sources": [
     "https://builtin.com/company/utilities-technology-council",
-    "https://greatriverenergy.com/?p=5443"
+    "https://greatriverenergy.com/?p=5443",
+    "https://cambridgewireless.co.uk/membership/members/4183-utility-technology-council"
    ],
    "website": "https://utc.org",
    "hub": [],
@@ -32182,13 +32193,14 @@
    "short": "EWA",
    "category": "Associations & alliances",
    "region": "Northern Virginia",
-   "description": "National nonprofit association for business enterprise wireless users, dealers and manufacturers, founded in 1953, with offices in Herndon, Virginia and Emmitsburg, Maryland. Led by President and CEO Robin Cohen; relevant to private networks and spectrum for business users.",
+   "description": "National nonprofit association for business enterprise wireless users, dealers and manufacturers, founded in 1953, with offices in Herndon, Virginia and Emmitsburg, Maryland. Led by President and CEO Robin Cohen; met FCC Commissioner Olivia Trusty in July 2026.",
    "address": "Herndon, VA",
    "lat": 38.9696,
    "lng": -77.3861,
    "precision": "City",
    "sources": [
-    "https://www.enterprisewireless.org/files/EWA_Ex_Parte_re_7-1-26_Trusty_mtg.pdf"
+    "https://www.enterprisewireless.org/files/EWA_Ex_Parte_re_7-1-26_Trusty_mtg.pdf",
+    "https://www.enterprisewireless.org/wls"
    ],
    "website": "https://www.enterprisewireless.org",
    "hub": [],
@@ -32202,13 +32214,14 @@
    "region": "Northern Virginia",
    "role": "CEO",
    "org": "ntca",
-   "address": "4121 Wilson Blvd, Suite 1000, Arlington, VA 22203",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
-   "description": "CEO of NTCA - The Rural Broadband Association since March 2026. With NTCA since 2010, previously leading its public policy and government affairs.",
+   "description": "CEO of NTCA - The Rural Broadband Association since March 2026, succeeding Shirley Bloomfield. With NTCA since 2010, previously leading its public policy and government affairs.",
    "sources": [
-    "https://broadbandbreakfast.com/rural-broadband-association-announces-mike-romano-as-new-ceo/"
+    "https://broadbandbreakfast.com/rural-broadband-association-announces-mike-romano-as-new-ceo/",
+    "https://www.ntca.org/newsroom"
    ],
    "hub": [],
    "chal": []
@@ -32221,13 +32234,14 @@
    "region": "Washington DC & Maryland",
    "role": "President & CEO",
    "org": "ustelecom",
-   "address": "Washington, DC",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
-   "description": "President and CEO of USTelecom since January 2017. Formerly founding chair of Mobile Future, with earlier national security roles at the National Security Council and the Pentagon.",
+   "description": "President and CEO of USTelecom - The Broadband Association since January 2017. Formerly founding chair of Mobile Future, with earlier national security roles at the White House National Security Council and the Pentagon.",
    "sources": [
-    "https://www.terrapinn.com/conference/connected-america/speaker-jonathan-SPALTER.stm"
+    "https://www.terrapinn.com/conference/connected-america/speaker-jonathan-SPALTER.stm",
+    "https://ustelecom.org/ustelecom-ceo-outlines-path-to-americas-connected-future-in-keynote-at-connected-america-conference/"
    ],
    "hub": [],
    "chal": []
@@ -32240,11 +32254,11 @@
    "region": "Washington DC & Maryland",
    "role": "President & CEO",
    "org": "cca",
-   "address": "601 New Jersey Ave NW, Suite 820, Washington, DC 20001",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
-   "description": "President and CEO of the Competitive Carriers Association. Says regional carriers must keep investing in spectrum and networks, including preparing for 6G.",
+   "description": "President and CEO of the Competitive Carriers Association. Says regional carriers need continued spectrum and network investment, including completing 5G standalone and preparing for 6G. Named a top lobbyist by The Hill in December 2026.",
    "sources": [
     "https://rcrwireless.com/?p=434548",
     "https://ccamobile.org/"
@@ -32260,13 +32274,14 @@
    "region": "Washington DC & Maryland",
    "role": "President & CEO",
    "org": "ncta",
-   "address": "25 Massachusetts Ave NW, Suite 100, Washington, DC 20001",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
-   "description": "Former US Senator and Congressman from Colorado, named President and CEO of NCTA in September 2025.",
+   "description": "Former US Senator and Congressman from Colorado, named President and CEO of NCTA - The Internet & Television Association in September 2025.",
    "sources": [
-    "https://www.ncta.com/?p=19147"
+    "https://www.ncta.com/?p=19147",
+    "https://broadbandbreakfast.com/ncta-names-former-sen-cory-gardner-as-new-ceo/"
    ],
    "hub": [],
    "chal": []
@@ -32279,11 +32294,11 @@
    "region": "Washington DC & Maryland",
    "role": "CEO",
    "org": "incompas",
-   "address": "Washington, DC",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
-   "description": "CEO of INCOMPAS. Has argued publicly for opening more mid-band spectrum for mobile networks.",
+   "description": "CEO of INCOMPAS, the association for competitive communications and AI infrastructure providers. Has argued publicly for opening more mid-band spectrum for mobile networks.",
    "sources": [
     "https://incompas.org/news-post/incompas-and-broadband-coalition-push-to-accelerate-infrastructure-through-american-broadband-deployment-act/",
     "https://www.rcrwireless.com/20220207/opinion/readerforum/the-fcc-is-looking-for-more-mid-band-spectrum-it-must-use-its-authority-to-unleash-12-ghz-for-5g-when-we-need-it-most%ef%bf%bc"
@@ -32299,13 +32314,14 @@
    "region": "Washington DC & Maryland",
    "role": "President",
    "org": "sia",
-   "address": "1200 18th St NW, Suite 975, Washington, DC 20036",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
-   "description": "President of the Satellite Industry Association. Testified to the House Energy and Commerce Committee in April 2026.",
+   "description": "President of the Satellite Industry Association. Testified to the House Energy and Commerce Committee in April 2026 and regularly makes the case that satellites belong in the spectrum pipeline for next-generation networks.",
    "sources": [
-    "https://democrats-energycommerce.house.gov/sites/evo-subsites/democrats-energycommerce.house.gov/files/evo-media-document/witness-testimony_stroup_04.21.2026.pdf"
+    "https://democrats-energycommerce.house.gov/sites/evo-subsites/democrats-energycommerce.house.gov/files/evo-media-document/witness-testimony_stroup_04.21.2026.pdf",
+    "https://sia.org/wp-content/uploads/2026/02/Presidents-Rep26-SIA-News-Page-Feb-V1.0.pdf"
    ],
    "hub": [],
    "chal": []
@@ -32318,11 +32334,11 @@
    "region": "Washington DC & Maryland",
    "role": "Executive Director",
    "org": "spaceconnect",
-   "address": "Washington, DC",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
-   "description": "Executive Director of the SpaceConnect Association since June 2026. Former head of the NTIA.",
+   "description": "Executive Director of the SpaceConnect Association since its June 2026 launch. Former head of the National Telecommunications and Information Administration (NTIA). Guides the association's global policy, government engagement and market access strategy.",
    "sources": [
     "https://satnews.com/2026/06/24/new-lobbying-force-top-ngso-operators-unveil-spaceconnect-association-in-washington/",
     "https://payloadspace.com/?p=30400"
@@ -32338,13 +32354,14 @@
    "region": "Washington DC & Maryland",
    "role": "General Counsel",
    "org": "spaceconnect",
-   "address": "Washington, DC",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
    "description": "General Counsel of the SpaceConnect Association. Previously the first chief of the FCC's Space Bureau.",
    "sources": [
-    "https://payloadspace.com/?p=30400"
+    "https://payloadspace.com/?p=30400",
+    "https://www.telecompetitor.com/four-players-form-the-spaceconnect-association-for-ngsos/"
    ],
    "hub": [],
    "chal": []
@@ -32357,13 +32374,14 @@
    "region": "Alexandria",
    "role": "CEO & Executive Director",
    "org": "apco",
-   "address": "1426 Prince St, Alexandria, VA 22314",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
-   "description": "CEO and Executive Director of APCO International since July 2023, after serving as its CTO. Testified to the Senate in January 2026 on FirstNet reauthorization.",
+   "description": "CEO and Executive Director of APCO International since July 2023, after serving as its Chief Technology Officer. Testified to the Senate in January 2026 on FirstNet reauthorization.",
    "sources": [
-    "https://www.commerce.senate.gov/index.php/services/files/5B3BDC6E-E386-4C15-818A-CFB3E829CAA2"
+    "https://www.commerce.senate.gov/index.php/services/files/5B3BDC6E-E386-4C15-818A-CFB3E829CAA2",
+    "https://www.apcointl.org/psc/apco-joins-public-safety-leaders-to-champion-firstnet-reauthorization/"
    ],
    "hub": [],
    "chal": []
@@ -32376,11 +32394,11 @@
    "region": "Northern Virginia",
    "role": "President & CEO",
    "org": "utc",
-   "address": "2550 S Clark St, Suite 960, Arlington, VA 22202",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
-   "description": "President and CEO of the Utilities Technology Council.",
+   "description": "President and CEO of the Utilities Technology Council. Moderated a utility executives keynote panel at the 2026 UTC Telecom & Technology Conference in Minneapolis.",
    "sources": [
     "https://greatriverenergy.com/?p=5443",
     "https://www.energycentral.com/podcasts/post/this-ceo-wants-you-to-talk-to-the-grid-GBOIxbnT56McnIc"
@@ -32396,13 +32414,14 @@
    "region": "Northern Virginia",
    "role": "President & CEO",
    "org": "ewa",
-   "address": "Herndon, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
    "description": "President and CEO of the Enterprise Wireless Alliance. Met FCC Commissioner Olivia Trusty in July 2026.",
    "sources": [
-    "https://www.enterprisewireless.org/files/EWA_Ex_Parte_re_7-1-26_Trusty_mtg.pdf"
+    "https://www.enterprisewireless.org/files/EWA_Ex_Parte_re_7-1-26_Trusty_mtg.pdf",
+    "https://www.enterprisewireless.org/wls"
    ],
    "hub": [],
    "chal": []
@@ -32415,7 +32434,7 @@
    "region": "Northern Virginia",
    "role": "Chief Strategy Officer",
    "org": "ewa",
-   "address": "Herndon, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -32432,7 +32451,7 @@
    "short": "Arlington County",
    "category": "Government & funders",
    "region": "Northern Virginia",
-   "description": "Arlington County government, run by an elected five-member County Board and an appointed County Manager. Home to National Landing, Amazon HQ2 and the Pentagon. Board Chair for 2026 is Matt de Ferranti. A natural local partner for a 6G hub alongside Arlington Economic Development.",
+   "description": "Arlington County government, run by an elected five-member County Board and an appointed County Manager. Home to National Landing, Amazon HQ2 and the Pentagon. Board Chair for 2026 is Matt de Ferranti; Board member Takis Karantonis has made economic resiliency his 2026 priority. A natural local partner for a 6G hub alongside Arlington Economic Development.",
    "address": "2100 Clarendon Blvd, Arlington, VA 22201",
    "lat": 38.8899,
    "lng": -77.0884,
@@ -32457,7 +32476,8 @@
    "lng": -77.3577,
    "precision": "Street address",
    "sources": [
-    "https://www.fairfaxcounty.gov/economic-initiatives/sites/economic-initiatives/files/Assets/CEO/June%202026/CEO%20Meeting%20Agenda%20with%20participant%20list%2006.16.2026.pdf"
+    "https://www.fairfaxcounty.gov/economic-initiatives/sites/economic-initiatives/files/Assets/CEO/June%202026/CEO%20Meeting%20Agenda%20with%20participant%20list%2006.16.2026.pdf",
+    "https://www.fairfaxcounty.gov/news/jennifer-l-miller-appointed-deputy-county-executive"
    ],
    "hub": [],
    "chal": [],
@@ -32469,14 +32489,15 @@
    "short": "MWCOG",
    "category": "Government & funders",
    "region": "Washington DC & Maryland",
-   "description": "Regional association of 24 local governments across DC, suburban Maryland and Northern Virginia, led by Executive Director Clark Mercer. Hired Sakina Khan in February 2026 to lead community and economic services, and co-founded the Potomac Regional Alliance in September 2026.",
+   "description": "Regional association of 24 local governments across DC, suburban Maryland and Northern Virginia, led by Executive Director Clark Mercer. Hired Sakina Khan in February 2026 to lead community and economic services, and co-founded the Potomac Regional Alliance in September 2026. Runs Talent Capital, an AI-powered regional job search engine.",
    "address": "777 N Capitol St NE, Suite 300, Washington, DC 20002",
    "lat": 38.9007,
    "lng": -77.009,
    "precision": "Street address",
    "sources": [
     "https://www.mwcog.org/newsroom/2026/02/26/sakina-khan-begins-new-cog-regional-role-in-planning-economic-development/",
-    "https://virginiabusiness.com/greater-washington-leaders-form-econ-dev-alliance/"
+    "https://virginiabusiness.com/greater-washington-leaders-form-econ-dev-alliance/",
+    "https://msa.maryland.gov/msa/mdmanual/38inters/html/10mco.html"
    ],
    "hub": [],
    "chal": [],
@@ -32488,7 +32509,7 @@
    "short": "NVRC",
    "category": "Government & funders",
    "region": "Northern Virginia",
-   "description": "Planning district commission for 13 Northern Virginia local governments. Serves as the fiscal support organization for the GO Virginia Region 7 Council, so it is a key route for GO Virginia funding in the region.",
+   "description": "Planning district commission for 13 Northern Virginia local governments, a political subdivision of the Commonwealth. Serves as the fiscal support organization for the GO Virginia Region 7 Council, so it is a key route for GO Virginia funding in the region.",
    "address": "Fairfax, VA",
    "lat": 38.8462,
    "lng": -77.3064,
@@ -32498,7 +32519,8 @@
     "https://www.dhcd.virginia.gov/sites/default/files/DocX/gova/region-seven/gova-r7-annual-report-25.pdf"
    ],
    "hub": [],
-   "chal": []
+   "chal": [],
+   "website": "https://www.novaregion.org"
   },
   {
    "id": "loudoun-ed",
@@ -32506,7 +32528,7 @@
    "short": "Loudoun Economic Development",
    "category": "Economic development & place",
    "region": "Northern Virginia",
-   "description": "Loudoun County's economic development department, led by Buddy Rizer for 19 years. Built \"Data Center Alley\" into the world's largest concentration of data centers, the compute backbone AI-native 6G will lean on, and broke ground in April 2026 on Rivana at Innovation Station near Dulles Airport.",
+   "description": "Loudoun County's economic development department, led by Buddy Rizer for 19 years. Built \"Data Center Alley\" into the world's largest concentration of data centers, and broke ground in April 2026 on Rivana at Innovation Station, a 6.4 million square foot development near Dulles Airport.",
    "address": "Loudoun County, VA",
    "lat": 39.0438,
    "lng": -77.4874,
@@ -32525,7 +32547,7 @@
    "short": "Prince William Economic Development",
    "category": "Economic development & place",
    "region": "Northern Virginia",
-   "description": "Prince William County's economic development department, led by Executive Director Christina Winn. Named 2026 Economic Development Organization of the Year by the International Economic Development Council in its largest population category.",
+   "description": "Prince William County's economic development department, based in Gainesville and led by Executive Director Christina Winn. Named 2026 Economic Development Organization of the Year by the International Economic Development Council in its largest population category.",
    "address": "Gainesville, VA",
    "lat": 38.7957,
    "lng": -77.6139,
@@ -32544,14 +32566,15 @@
    "short": "NoVA Chamber",
    "category": "Economic development & place",
    "region": "Northern Virginia",
-   "description": "The largest regional chamber of commerce in Virginia, representing 650+ businesses and 500,000 employees, led by President and CEO Julie Coons since 2018.",
+   "description": "The largest regional chamber of commerce in Virginia, representing 650+ businesses and 500,000 employees, led by President and CEO Julie Coons since 2018. Co-hosts the annual Elected Leaders Summit with the Arlington Chamber.",
    "address": "Tysons, VA",
    "lat": 38.9187,
    "lng": -77.2311,
    "precision": "City",
    "sources": [
     "https://virginiabusiness.com/economic-development-2026-julie-coons/",
-    "https://en.wikipedia.org/wiki/Northern_Virginia_Chamber_of_Commerce"
+    "https://en.wikipedia.org/wiki/Northern_Virginia_Chamber_of_Commerce",
+    "https://www.ffxnow.com/2026/08/31/mckay-other-regional-leaders-say-streamlining-bureaucracy-will-boost-economic-growth/"
    ],
    "hub": [],
    "chal": [],
@@ -32570,7 +32593,8 @@
    "precision": "City",
    "sources": [
     "https://www.arlnow.com/?p=411310",
-    "https://www.arlnow.com/?p=394430"
+    "https://www.arlnow.com/?p=394430",
+    "https://www.arlingtonchamber.org/state-of-the-county--public-safety-awards.html"
    ],
    "hub": [],
    "chal": [],
@@ -32582,14 +32606,15 @@
    "short": "Chamber ALX",
    "category": "Economic development & place",
    "region": "Alexandria",
-   "description": "Advocacy-based nonprofit representing more than 890 Alexandria businesses, led by President and CEO Joe Haggerty. Its board includes Virginia Tech, AT&T, Crown Castle and Amazon.",
+   "description": "Advocacy-based nonprofit representing more than 890 Alexandria businesses, led by President and CEO Joe Haggerty. Its board includes Virginia Tech, AT&T, Crown Castle and Amazon, and its 2026 legislative agenda calls for closer collaboration with Alexandria economic development.",
    "address": "333 N Fairfax St, Suite 302, Alexandria, VA 22314",
    "lat": 38.8063,
    "lng": -77.043,
    "precision": "Street address",
    "sources": [
     "https://thechamberalx.com/about-us",
-    "https://www.thelandlawyers.com/walsh-colucci-shareholder-bob-brant-inducted-as-2026-chair-of-the-alexandria-chamber-of-commerce/"
+    "https://www.thelandlawyers.com/walsh-colucci-shareholder-bob-brant-inducted-as-2026-chair-of-the-alexandria-chamber-of-commerce/",
+    "https://files.constantcontact.com/4c36e982401/3b3cc1c1-c88e-46fa-84c4-330ebb7ce434.pdf"
    ],
    "hub": [],
    "chal": [],
@@ -32619,14 +32644,15 @@
    "short": "GWP",
    "category": "Economic development & place",
    "region": "Washington DC & Maryland",
-   "description": "CEO-led nonprofit alliance of nearly 50 leading employers, universities and nonprofits from Baltimore through Washington to Richmond, led by CEO Kathy Hollinger. Its February 2026 \"Region Rising\" roadmap sets out how the corridor can compete as federal spending shifts. Northrop Grumman CEO Kathy Warden chairs its board.",
+   "description": "CEO-led nonprofit alliance of nearly 50 leading employers, universities and nonprofits from Baltimore through Washington to Richmond, led by CEO Kathy Hollinger. Its February 2026 \"Region Rising\" roadmap, built with McKinsey, sets out how the corridor can compete as federal spending shifts. Northrop Grumman CEO Kathy Warden chairs its board.",
    "address": "Washington, DC",
    "lat": 38.9035,
    "lng": -77.0402,
    "precision": "City",
    "sources": [
     "https://greaterwashingtonpartnership.com/press_release/2026/02/26/ceos-call-for-coordinated-action-to-strengthen-regional-competitiveness-in-new-region-rising-economic-roadmap/",
-    "https://greaterwashingtonpartnership.com/?p=9002"
+    "https://greaterwashingtonpartnership.com/?p=9002",
+    "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1quG6zeeDyI8mVkQwRtlsdXHEbxiMjlwK.pdf"
    ],
    "hub": [],
    "chal": [],
@@ -32638,14 +32664,15 @@
    "short": "Board of Trade",
    "category": "Economic development & place",
    "region": "Washington DC & Maryland",
-   "description": "The region's nonpartisan business organization since 1889, representing industry, nonprofits, universities and government agencies, led by President and CEO Jack McDougle. Co-founded the Potomac Regional Alliance in 2026.",
+   "description": "The region's nonpartisan business organization since 1889, representing industry, nonprofits, universities and government agencies, led by President and CEO Jack McDougle. Hosted DMV regional leaders on AI adoption in 2026 and co-founded the Potomac Regional Alliance.",
    "address": "Washington, DC",
    "lat": 38.9029,
    "lng": -77.0336,
    "precision": "City",
    "sources": [
     "https://www.bot.org/featured-programs-events/potomac-conference/",
-    "https://www.bot.org/?p=103"
+    "https://www.bot.org/?p=103",
+    "https://www.bot.org/category/event-webinar-recaps/"
    ],
    "hub": [],
    "chal": [],
@@ -32657,7 +32684,7 @@
    "short": "Potomac Regional Alliance",
    "category": "Economic development & place",
    "region": "Washington DC & Maryland",
-   "description": "Year-round regional economic collaboration launched in September 2026 by the Greater Washington Board of Trade, Greater Washington Partnership, Metropolitan Washington Council of Governments and Consortium of Universities, responding to federal job and spending cuts. Plans a regional economic development strategy in 2027.",
+   "description": "Year-round regional economic collaboration launched in September 2026 by the Greater Washington Board of Trade, Greater Washington Partnership, Metropolitan Washington Council of Governments and Consortium of Universities of the Washington Metropolitan Area, to respond to federal job and spending cuts. Plans to publish a regional economic development strategy in 2027.",
    "address": "Washington, DC",
    "lat": 38.9,
    "lng": -77.03,
@@ -32694,7 +32721,7 @@
    "short": "VEDP",
    "category": "Government & funders",
    "region": "Rest of US & global",
-   "description": "Virginia's state economic development agency, based in Richmond and led by President and CEO Jason El Koubi.",
+   "description": "Virginia's state economic development agency, based in Richmond and led by President and CEO Jason El Koubi. Handles major business attraction and incentive packages; El Koubi publicly welcomed Anna Nissinen's 2026 appointment to lead Arlington Economic Development.",
    "address": "Richmond, VA",
    "lat": 37.5407,
    "lng": -77.436,
@@ -32715,13 +32742,14 @@
    "region": "Northern Virginia",
    "role": "County Manager",
    "org": "arlington-county",
-   "address": "2100 Clarendon Blvd, Arlington, VA 22201",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
-   "description": "Arlington County Manager. Proposed the county's FY2027 budget and FY2027-2036 Capital Improvement Plan in 2026.",
+   "description": "Arlington County Manager. Proposed the county's FY2027 budget and its FY2027-2036 Capital Improvement Plan in 2026.",
    "sources": [
-    "https://www.arlingtonva.us/About-Arlington/Newsroom/Articles/2026/Proposed-FY-2027-Budget"
+    "https://www.arlingtonva.us/About-Arlington/Newsroom/Articles/2026/Proposed-FY-2027-Budget",
+    "https://content.govdelivery.com/accounts/VAARLINGTON/bulletins/418322a"
    ],
    "hub": [],
    "chal": []
@@ -32734,13 +32762,14 @@
    "region": "Northern Virginia",
    "role": "Chair, Arlington County Board (2026)",
    "org": "arlington-county",
-   "address": "2100 Clarendon Blvd, Arlington, VA 22201",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
    "description": "Elected Chair of the Arlington County Board for 2026. Has also chaired the Northern Virginia Regional Commission.",
    "sources": [
-    "https://www.arlingtonva.us/About-Arlington/Newsroom/Articles/2026/County-Board-Elects-New-Chair-Vice-Chair-Shares-2026-Priorities"
+    "https://www.arlingtonva.us/About-Arlington/Newsroom/Articles/2026/County-Board-Elects-New-Chair-Vice-Chair-Shares-2026-Priorities",
+    "https://alexandrialivingmagazine.com/news/former-alexandria-city-employee-appointed-to/"
    ],
    "hub": [],
    "chal": []
@@ -32753,7 +32782,7 @@
    "region": "Northern Virginia",
    "role": "County Executive",
    "org": "fairfax-county",
-   "address": "12000 Government Center Pkwy, Fairfax, VA 22035",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
@@ -32772,13 +32801,14 @@
    "region": "Washington DC & Maryland",
    "role": "Executive Director",
    "org": "mwcog",
-   "address": "777 N Capitol St NE, Suite 300, Washington, DC 20002",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
-   "description": "Executive Director of the Metropolitan Washington Council of Governments. Led the DMVMoves regional transit plan with Metro.",
+   "description": "Executive Director of the Metropolitan Washington Council of Governments. Led the DMVMoves regional transit plan with Metro in 2026.",
    "sources": [
-    "https://www.wmata.com/news/metro-and-cog-mark-one-year-of-dmvmoves--look-to-2027-for-dedica.html"
+    "https://www.wmata.com/news/metro-and-cog-mark-one-year-of-dmvmoves--look-to-2027-for-dedica.html",
+    "https://msa.maryland.gov/msa/mdmanual/38inters/html/10mco.html"
    ],
    "hub": [],
    "chal": []
@@ -32791,11 +32821,11 @@
    "region": "Washington DC & Maryland",
    "role": "Director of Community and Economic Services",
    "org": "mwcog",
-   "address": "777 N Capitol St NE, Suite 300, Washington, DC 20002",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
-   "description": "Director of Community and Economic Services at the Metropolitan Washington Council of Governments since February 2026.",
+   "description": "Director of Community and Economic Services at the Metropolitan Washington Council of Governments since February 2026; an urban planning and economic development leader.",
    "sources": [
     "https://www.mwcog.org/newsroom/2026/02/26/sakina-khan-begins-new-cog-regional-role-in-planning-economic-development/"
    ],
@@ -32810,13 +32840,14 @@
    "region": "Northern Virginia",
    "role": "Executive Director",
    "org": "nvrc",
-   "address": "Fairfax, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
-   "description": "Executive Director of the Northern Virginia Regional Commission, succeeding Robert Lazaro. Previously Alexandria's director of communications for 18 years.",
+   "description": "Executive Director of the Northern Virginia Regional Commission, succeeding Robert Lazaro. Previously Alexandria's director of communications for 18 years and Virginia's Director of Intergovernmental Affairs.",
    "sources": [
-    "https://alexandrialivingmagazine.com/news/former-alexandria-city-employee-appointed-to/"
+    "https://alexandrialivingmagazine.com/news/former-alexandria-city-employee-appointed-to/",
+    "https://thezebra.org/2021/10/16/alexandrias-communications-director-appointed/"
    ],
    "hub": [],
    "chal": []
@@ -32829,13 +32860,14 @@
    "region": "Northern Virginia",
    "role": "Executive Director",
    "org": "loudoun-ed",
-   "address": "Loudoun County, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
-   "description": "Executive Director of Loudoun County Economic Development for 19 years, credited with building Data Center Alley. Founding member of the Northern Virginia Economic Development Alliance.",
+   "description": "Executive Director of Loudoun County Economic Development for 19 years, credited with building Data Center Alley. Founding member and past chair of the Northern Virginia Economic Development Alliance.",
    "sources": [
-    "https://virginiabusiness.com/economic-development-2026-buddy-rizer/"
+    "https://virginiabusiness.com/economic-development-2026-buddy-rizer/",
+    "https://biz.loudoun.gov/staff-directory/buddy-rizer"
    ],
    "hub": [],
    "chal": []
@@ -32848,7 +32880,7 @@
    "region": "Northern Virginia",
    "role": "Deputy Director",
    "org": "loudoun-ed",
-   "address": "Loudoun County, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -32867,13 +32899,14 @@
    "region": "Northern Virginia",
    "role": "Executive Director",
    "org": "pwc-ed",
-   "address": "Gainesville, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
    "description": "Executive Director of the Prince William County Department of Economic Development and Tourism since 2019. Previously led Arlington Economic Development's Business Investment Group during the Amazon HQ2 recruitment.",
    "sources": [
-    "https://virginiabusiness.com/christina-winn/"
+    "https://virginiabusiness.com/christina-winn/",
+    "https://www.vabio.org/?p=7505"
    ],
    "hub": [],
    "chal": []
@@ -32886,11 +32919,11 @@
    "region": "Northern Virginia",
    "role": "President & CEO",
    "org": "nova-chamber",
-   "address": "Tysons, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
-   "description": "President and CEO of the Northern Virginia Chamber of Commerce since 2018. Previously CEO of the Maryland Tech Council.",
+   "description": "President and CEO of the Northern Virginia Chamber of Commerce since 2018. Previously CEO of the Maryland Tech Council and the Electronic Retailing Association.",
    "sources": [
     "https://virginiabusiness.com/economic-development-2026-julie-coons/"
    ],
@@ -32905,13 +32938,14 @@
    "region": "Northern Virginia",
    "role": "President & CEO",
    "org": "arlington-chamber",
-   "address": "Arlington, VA 22201",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
    "description": "President and CEO of the Arlington Chamber of Commerce.",
    "sources": [
-    "https://www.arlnow.com/?p=411310"
+    "https://www.arlnow.com/?p=411310",
+    "https://www.ffxnow.com/2026/08/31/mckay-other-regional-leaders-say-streamlining-bureaucracy-will-boost-economic-growth/"
    ],
    "hub": [],
    "chal": []
@@ -32924,7 +32958,7 @@
    "region": "Alexandria",
    "role": "President & CEO",
    "org": "alexandria-chamber",
-   "address": "333 N Fairfax St, Suite 302, Alexandria, VA 22314",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
@@ -32943,13 +32977,14 @@
    "region": "Alexandria",
    "role": "Chief Operating Officer & VP of Public Policy",
    "org": "alexandria-chamber",
-   "address": "333 N Fairfax St, Suite 302, Alexandria, VA 22314",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
    "description": "Chief Operating Officer and Vice President of Public Policy at the Alexandria Chamber of Commerce.",
    "sources": [
-    "https://thechamberalx.com/about-us"
+    "https://thechamberalx.com/about-us",
+    "https://thezebra.org/?p=190602"
    ],
    "hub": [],
    "chal": []
@@ -32962,7 +32997,7 @@
    "region": "Northern Virginia",
    "role": "President & CEO",
    "org": "loudoun-chamber",
-   "address": "Loudoun County, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -32981,13 +33016,14 @@
    "region": "Washington DC & Maryland",
    "role": "CEO",
    "org": "gwp",
-   "address": "Washington, DC",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
-   "description": "CEO of the Greater Washington Partnership since October 2022.",
+   "description": "CEO of the Greater Washington Partnership since October 2022; previously led the Restaurant Association of Metropolitan Washington.",
    "sources": [
-    "https://greaterwashingtonpartnership.com/press_release/2026/02/26/ceos-call-for-coordinated-action-to-strengthen-regional-competitiveness-in-new-region-rising-economic-roadmap/"
+    "https://greaterwashingtonpartnership.com/press_release/2026/02/26/ceos-call-for-coordinated-action-to-strengthen-regional-competitiveness-in-new-region-rising-economic-roadmap/",
+    "https://thedailyrecord.com/2022/08/02/kathy-hollinger-greater-washington-partnership/"
    ],
    "hub": [],
    "chal": []
@@ -33000,13 +33036,14 @@
    "region": "Washington DC & Maryland",
    "role": "President & CEO",
    "org": "gwbot",
-   "address": "Washington, DC",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
    "description": "President and CEO of the Greater Washington Board of Trade.",
    "sources": [
-    "https://www.bot.org/?p=103"
+    "https://www.bot.org/?p=103",
+    "https://www.bot.org/category/event-webinar-recaps/"
    ],
    "hub": [],
    "chal": []
@@ -33019,13 +33056,14 @@
    "region": "Northern Virginia",
    "role": "Lead author, US Mobile Network Industrial Base report",
    "org": "rand",
-   "address": "Arlington, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
-   "description": "RAND researcher and lead author of \"The U.S. Mobile Network Industrial Base\" (November 2026), which sets out a public-private plan for a US 6G ecosystem.",
+   "description": "RAND researcher and lead author of \"The U.S. Mobile Network Industrial Base\" (November 2026), which sets out a public-private plan for a US 6G ecosystem. Also led RAND's earlier work on 5G-era innovation for defense.",
    "sources": [
-    "https://www.rand.org/pubs/research_reports/RRA4368-1.html"
+    "https://www.rand.org/pubs/research_reports/RRA4368-1.html",
+    "https://www.rand.org/pubs/research_reports/RRA2125-1.html"
    ],
    "hub": [],
    "chal": []
@@ -33038,7 +33076,7 @@
    "region": "Rest of US & global",
    "role": "President & CEO",
    "org": "vedp",
-   "address": "Richmond, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -33116,7 +33154,7 @@
    "region": "Rest of US & global",
    "role": "Director",
    "org": "diu",
-   "address": "Mountain View, CA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -33135,11 +33173,11 @@
    "region": "Northern Virginia",
    "role": "Program Officer, Communications and Networking (ONR Code 311)",
    "org": "onr",
-   "address": "One Liberty Center, 875 N Randolph St, Arlington, VA 22203",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
-   "description": "Program officer for the Office of Naval Research's FY2026 Communications and Networking applied research call, covering antennas, radio communications and mobile wireless networking for naval operations.",
+   "description": "Program officer for the Office of Naval Research's FY2026 Communications and Networking applied research call, which covers antennas, radio communications and mobile wireless networking for naval operations, including 5G and commercial technology.",
    "sources": [
     "https://bidbanana.thebidlab.com/bid/0PUpSXj2StW0XsNf5lFx",
     "https://www.onr.navy.mil/organization/departments/code-31/division-311/communications-and-networking"
@@ -33294,7 +33332,8 @@
     "https://www.cbinsights.com/investor/bloc-ventures"
    ],
    "hub": [],
-   "chal": []
+   "chal": [],
+   "website": "https://www.accelercomm.com"
   },
   {
    "id": "steve-smoot",
@@ -33304,7 +33343,7 @@
    "region": "Northern Virginia",
    "role": "Managing Partner & Co-Founder",
    "org": "lavrock",
-   "address": "1765 Greensboro Station Pl, Suite 900, McLean, VA 22102",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
@@ -33324,7 +33363,7 @@
    "region": "Northern Virginia",
    "role": "Managing Partner & Co-Founder",
    "org": "lavrock",
-   "address": "1765 Greensboro Station Pl, Suite 900, McLean, VA 22102",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
@@ -33344,7 +33383,7 @@
    "region": "Northern Virginia",
    "role": "Lavrock Ventures (joined Dec 2025)",
    "org": "lavrock",
-   "address": "1765 Greensboro Station Pl, Suite 900, McLean, VA 22102",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
@@ -33363,13 +33402,14 @@
    "region": "Northern Virginia",
    "role": "Founder & Managing Partner",
    "org": "veteran-ventures",
-   "address": "Tysons, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
    "description": "Founder and managing partner of Veteran Ventures Capital; led its move to Tysons and its second fund raise.",
    "sources": [
-    "https://Prnewswire.com/news-releases/veteran-ventures-capital-reinforces-commitment-to-defense-tech-innovation-and-entrepreneurship-with-headquarters-relocation-to-tysons-virginia-302109487.html"
+    "https://Prnewswire.com/news-releases/veteran-ventures-capital-reinforces-commitment-to-defense-tech-innovation-and-entrepreneurship-with-headquarters-relocation-to-tysons-virginia-302109487.html",
+    "https://prnewswire.com/news-releases/veteran-ventures-capital-announces-first-close-of-fund-ii-302169696.html"
    ],
    "hub": [],
    "chal": []
@@ -33382,7 +33422,7 @@
    "region": "Northern Virginia",
    "role": "General Partner",
    "org": "veteran-ventures",
-   "address": "Tysons, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -33401,13 +33441,14 @@
    "region": "Washington DC & Maryland",
    "role": "Founder & Managing Partner",
    "org": "paladin",
-   "address": "2000 K St NW, Suite 500, Washington, DC 20006",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
    "description": "Founder and managing partner of Paladin Capital Group, which he co-founded in 2001 with Mark Maloney.",
    "sources": [
-    "https://www.paladincapgroup.com/?p=61"
+    "https://www.paladincapgroup.com/?p=61",
+    "https://www.paladincapgroup.com/?p=11236"
    ],
    "hub": [],
    "chal": []
@@ -33420,13 +33461,14 @@
    "region": "Washington DC & Maryland",
    "role": "Managing Director",
    "org": "paladin",
-   "address": "2000 K St NW, Suite 500, Washington, DC 20006",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
    "description": "Managing director at Paladin Capital Group from 2026. Former first US National Cyber Director and former Deputy Director of the NSA (2006-2014).",
    "sources": [
-    "https://www.paladincapgroup.com/?p=11477"
+    "https://www.paladincapgroup.com/?p=11477",
+    "https://www.paladincapgroup.com/2026/08/05/"
    ],
    "hub": [],
    "chal": []
@@ -33439,7 +33481,7 @@
    "region": "Rest of US & global",
    "role": "Co-Founder & Managing Partner",
    "org": "dcvc",
-   "address": "Palo Alto, CA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -33459,13 +33501,14 @@
    "region": "Rest of US & global",
    "role": "Co-Founder & Managing Partner",
    "org": "dcvc",
-   "address": "Palo Alto, CA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
    "description": "Co-founder and managing partner of DCVC; sits on the board of Planet.",
    "sources": [
-    "https://siliconvalleyinvestclub.com/zh-TW/investors/dcvc/"
+    "https://siliconvalleyinvestclub.com/zh-TW/investors/dcvc/",
+    "https://fortune.com/2019/09/18/venture-capital-firm-dcvc-raises-new-fund/"
    ],
    "hub": [],
    "chal": []
@@ -33478,7 +33521,7 @@
    "region": "Washington DC & Maryland",
    "role": "Co-CEO",
    "org": "nea",
-   "address": "Chevy Chase, MD",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -33497,7 +33540,7 @@
    "region": "Rest of US & global",
    "role": "Co-Founder & Managing Partner",
    "org": "bloc-ventures",
-   "address": "London, UK",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -33516,13 +33559,14 @@
    "region": "Rest of US & global",
    "role": "Co-Founder & Managing Partner",
    "org": "iq-capital",
-   "address": "Cambridge, UK",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
    "description": "Co-founder and managing partner of IQ Capital; has invested in deep tech since 1998, specializing in commercializing university spinouts.",
    "sources": [
-    "https://www.uktech.news/funding/vc-funding/iq-capital-fund-20230605"
+    "https://www.uktech.news/funding/vc-funding/iq-capital-fund-20230605",
+    "https://yespress.io/iq-capital"
    ],
    "hub": [],
    "chal": []
@@ -33535,7 +33579,7 @@
    "region": "Rest of US & global",
    "role": "Co-Founder & Managing Partner",
    "org": "iq-capital",
-   "address": "Cambridge, UK",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -33576,13 +33620,14 @@
    "region": "Rest of US & global",
    "role": "Founder & Managing Partner",
    "org": "scalewolf",
-   "address": "Vilnius, Lithuania",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
    "description": "Founder and managing partner of ScaleWolf; former vice minister of defense of Lithuania.",
    "sources": [
-    "https://www.baltictimes.com/scalewolf_founder_edvinas_kerza___i_expect_underground_automatic_drones_to_be_lithuania_s_next_security_threat_/"
+    "https://www.baltictimes.com/scalewolf_founder_edvinas_kerza___i_expect_underground_automatic_drones_to_be_lithuania_s_next_security_threat_/",
+    "https://inforcapital.com/companies/scalewolfvc/"
    ],
    "hub": [],
    "chal": []
@@ -33595,7 +33640,7 @@
    "region": "Rest of US & global",
    "role": "Partner, ScaleWolf; Managing Partner, Outpost Ventures",
    "org": "scalewolf",
-   "address": "Vilnius, Lithuania",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -33615,13 +33660,14 @@
    "region": "Rest of US & global",
    "role": "SVP & Global Head",
    "org": "qualcomm-ventures",
-   "address": "San Diego, CA, USA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
    "description": "Senior vice president and global head of Qualcomm Ventures, overseeing a portfolio of about 360 companies and $2 billion under management.",
    "sources": [
-    "https://globalventuring.com/corporate/awards/powerlist-2025-quinn-li/?format=md"
+    "https://globalventuring.com/corporate/awards/powerlist-2025-quinn-li/?format=md",
+    "https://nvca.org/member-spotlight-qualcomm-ventures/"
    ],
    "hub": [],
    "chal": []
@@ -33634,7 +33680,7 @@
    "region": "Rest of US & global",
    "role": "Managing Director, North America",
    "org": "qualcomm-ventures",
-   "address": "San Diego, CA, USA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -33653,7 +33699,7 @@
    "region": "Rest of US & global",
    "role": "Head of Intel Capital (CVP & Managing Partner)",
    "org": "intel-capital",
-   "address": "Santa Clara, CA, USA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -33672,7 +33718,7 @@
    "region": "Rest of US & global",
    "role": "Head of Samsung Next",
    "org": "samsung-next",
-   "address": "Mountain View, CA, USA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -33691,13 +33737,14 @@
    "region": "Rest of US & global",
    "role": "VP & Managing Director",
    "org": "samsung-next",
-   "address": "Mountain View, CA, USA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
    "description": "Vice president and founding managing director at Samsung Next.",
    "sources": [
-    "https://www.4yfn.com/agenda/speakers/16714-raymond-liao"
+    "https://www.4yfn.com/agenda/speakers/16714-raymond-liao",
+    "https://f4.fund/firms/samsung-next"
    ],
    "hub": [],
    "chal": []
@@ -33710,7 +33757,7 @@
    "region": "Rest of US & global",
    "role": "Venture Investments and Corporate Development",
    "org": "tmobile-ventures",
-   "address": "Bellevue, WA, USA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -33729,7 +33776,7 @@
    "region": "Rest of US & global",
    "role": "Venture Investments and Operations",
    "org": "tmobile-ventures",
-   "address": "Bellevue, WA, USA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -33748,7 +33795,7 @@
    "region": "Northern Virginia",
    "role": "CEO & Co-Founder",
    "org": "americas-frontier-fund",
-   "address": "Arlington, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -33768,7 +33815,7 @@
    "region": "Northern Virginia",
    "role": "Co-Founder & Managing Partner",
    "org": "americas-frontier-fund",
-   "address": "Arlington, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -33787,7 +33834,7 @@
    "region": "Northern Virginia",
    "role": "Founder & Managing Partner",
    "org": "sinewave-ventures",
-   "address": "2231 Crystal Drive, Suite 201, Arlington, VA 22202",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
@@ -33807,13 +33854,14 @@
    "region": "Northern Virginia",
    "role": "General Partner",
    "org": "sinewave-ventures",
-   "address": "2231 Crystal Drive, Suite 201, Arlington, VA 22202",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
    "description": "General partner at SineWave Ventures; former chief of the NSA's Trusted Systems Group.",
    "sources": [
-    "https://www.cbinsights.com/investor/sinewave-ventures"
+    "https://www.cbinsights.com/investor/sinewave-ventures",
+    "https://hub.waveup.com/funds/sinewave-ventures"
    ],
    "hub": [],
    "chal": []
@@ -33826,13 +33874,14 @@
    "region": "Northern Virginia",
    "role": "Co-Founder & Managing Partner",
    "org": "razors-edge",
-   "address": "1875 Explorer St, Suite 560, Reston, VA 20190",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
    "description": "Co-founder and managing partner of Razor's Edge, focused on growth-stage and national security technology companies.",
    "sources": [
-    "https://virginiabusiness.com/reston-growth-equity-razors-edge-560m-investment-fund"
+    "https://virginiabusiness.com/reston-growth-equity-razors-edge-560m-investment-fund",
+    "https://www.acg.org/node/136028"
    ],
    "hub": [],
    "chal": []
@@ -33845,13 +33894,14 @@
    "region": "Northern Virginia",
    "role": "Co-Founder & Managing Partner",
    "org": "razors-edge",
-   "address": "1875 Explorer St, Suite 560, Reston, VA 20190",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
    "description": "Co-founder and managing partner of Razor's Edge; previously COO and general counsel of Blackbird Technologies.",
    "sources": [
-    "https://www.businesswire.com/news/home/20250925756725/en/Razor%E2%80%99s-Edge-Closes-560-Million-Fund-To-Accelerate-Mission-Critical-National-Security-Innovation"
+    "https://www.businesswire.com/news/home/20250925756725/en/Razor%E2%80%99s-Edge-Closes-560-Million-Fund-To-Accelerate-Mission-Critical-National-Security-Innovation",
+    "https://crunchbase.com/person/jack-kerrigan"
    ],
    "hub": [],
    "chal": []
@@ -33864,13 +33914,14 @@
    "region": "Northern Virginia",
    "role": "Co-Founder & Managing Partner",
    "org": "razors-edge",
-   "address": "1875 Explorer St, Suite 560, Reston, VA 20190",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
    "description": "Co-founder and managing partner of Razor's Edge; former board member of Ursa Space Systems.",
    "sources": [
-    "https://www.businesswire.com/news/home/20250925756725/en"
+    "https://www.businesswire.com/news/home/20250925756725/en",
+    "https://crunchbase.com/person/mark-spoto"
    ],
    "hub": [],
    "chal": []
@@ -33883,13 +33934,14 @@
    "region": "Rest of US & global",
    "role": "Deputy Director, VT National Security Institute",
    "org": "vt-nsi",
-   "address": "Blacksburg, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Campus",
    "description": "Deputy director of the Virginia Tech National Security Institute; represented Virginia Tech at the February 2026 launch of National IQ.",
    "sources": [
-    "https://news.vt.edu/articles/2026/02/national-innovation-quarter.html"
+    "https://news.vt.edu/articles/2026/02/national-innovation-quarter.html",
+    "https://www.arlingtonva.us/About-Arlington/Newsroom/Articles/2026/National-Innovation-Quarter-National-IQ-Launches-in-Northern-Virginia-to-Accelerate-Breakthroughs-at-the-Intersection-of-National-Competitiveness-and-Technology"
    ],
    "hub": [],
    "chal": []
@@ -51617,7 +51669,7 @@
    "from": "amazon-leo",
    "to": "spaceconnect",
    "type": "Membership",
-   "label": "Founding member of SpaceConnect (June 2026)",
+   "label": "Amazon is a founding member of SpaceConnect (June 2026)",
    "source": "https://satnews.com/2026/06/24/new-lobbying-force-top-ngso-operators-unveil-spaceconnect-association-in-washington/"
   },
   {
@@ -51843,13 +51895,6 @@
    "type": "Role",
    "label": "Program Officer, Communications and Networking (ONR Code 311), ONR",
    "source": "https://bidbanana.thebidlab.com/bid/0PUpSXj2StW0XsNf5lFx"
-  },
-  {
-   "from": "keysight",
-   "to": "verizon-6g-forum",
-   "type": "Membership",
-   "label": "Joined to accelerate pre-standard 6G validation (Sept 2026)",
-   "source": "https://www.keysight.com/in/en/about/newsroom/news-releases.html"
   },
   {
    "from": "steve-smoot",
