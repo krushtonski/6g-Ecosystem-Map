@@ -33945,6 +33945,316 @@
    ],
    "hub": [],
    "chal": []
+  },
+  {
+   "id": "cisa",
+   "name": "Cybersecurity and Infrastructure Security Agency (CISA)",
+   "short": "CISA",
+   "category": "Government & funders",
+   "region": "Northern Virginia",
+   "description": "DHS agency for cyber and critical infrastructure security, working from several leased offices in Arlington while a new headquarters is built at DHS's St. Elizabeths West Campus in Washington, DC. Co-runs the Enduring Security Framework with NSA, which has published 5G security guidance, and runs the Secure and Resilient Mobile Network Infrastructure program with DHS S&T. Its Emergency Communications Division leads public safety and national security communications, including wireless priority services. Led by acting director Nick Andersen since February 2026.",
+   "address": "Arlington, VA",
+   "lat": 38.8816,
+   "lng": -77.091,
+   "precision": "City",
+   "sources": [
+    "https://www.cybersecuritydive.com/news/cisa-heaquarters-dhs-campus/725103",
+    "https://www.securityweek.com/nick-andersen-appointed-acting-director-of-cisa/amp/",
+    "https://www.cisa.gov/oec",
+    "https://nsa.gov/About/Cybersecurity-Collaboration-Center/Enduring-Security-Framework"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.cisa.gov"
+  },
+  {
+   "id": "ericsson-plano",
+   "name": "Ericsson Americas HQ (Plano)",
+   "short": "Ericsson Plano",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "description": "Ericsson's US headquarters in Plano, Texas, a hub for advanced wireless R&D, standards and customer work. In February 2026 it hosted what Ericsson calls the world's first pre-standard 6G over-the-air session, using 400 MHz of 7 GHz spectrum to run AI robotics and live video. It also ran a live ISAC drone-detection trial on its campus. Ericsson makes 5G radios at its Lewisville, Texas factory and plans to build 6G equipment there.",
+   "address": "Plano, TX",
+   "lat": 33.0198,
+   "lng": -96.6989,
+   "precision": "City",
+   "sources": [
+    "https://www.ericsson.com/en/press-releases/2026/2/u-s--at-the-forefront-with-worlds-first-live-6g-trial-by-ericsson-in-texas-powering-ai-robotics-and-real-time-video-streaming",
+    "https://www.ericsson.com/en/blog/north-america/2026/ericsson-research-and-development-in-the-us",
+    "https://www.ericsson.com/en/news/2026/7/as-the-us-turns-250-ericsson-congratulates-the-nation"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "ericsson-d15",
+   "name": "Ericsson D15 Innovation Hub (Santa Clara)",
+   "short": "Ericsson D15",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "description": "Ericsson's Silicon Valley innovation hub in Santa Clara, where it works with partners and operators on programmable networks, network slicing and AI-driven automation.",
+   "address": "Santa Clara, CA",
+   "lat": 37.3541,
+   "lng": -121.9552,
+   "precision": "City",
+   "sources": [
+    "https://www.ericsson.com/en/news/2026/7/as-the-us-turns-250-ericsson-congratulates-the-nation",
+    "https://www.telecomstechnews.com/news/ericsson-cloud-ran-network-infrastructure-across-us/"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "columbia",
+   "name": "Columbia University (Electrical Engineering, WiMNet Lab)",
+   "short": "Columbia",
+   "category": "Academic & research",
+   "region": "Rest of US & global",
+   "description": "Columbia Engineering co-leads the COSMOS testbed in West Harlem with Rutgers. Gil Zussman and Zoran Kostic share a $3.8 million NSF grant (COSMOS³) to expand the testbed for 6G, smart cities, edge AI and optical networking research. Part of the NTIA-funded ACCoRD Open RAN consortium.",
+   "address": "New York, NY",
+   "lat": 40.8075,
+   "lng": -73.9626,
+   "precision": "City",
+   "sources": [
+    "https://www.engineering.columbia.edu/about/news/expanding-nsf-cosmos-testbed-next-generation-wireless-research",
+    "https://www.ee.columbia.edu/news/cosmos-joins-consortium-advance-flexibility-and-innovation-deployment-wireless-technologies"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://wimnet.ee.columbia.edu"
+  },
+  {
+   "id": "rutgers-winlab",
+   "name": "Rutgers WINLAB",
+   "short": "WINLAB",
+   "category": "Academic & research",
+   "region": "Rest of US & global",
+   "description": "Rutgers University's Wireless Information Network Laboratory in North Brunswick, New Jersey, directed by Narayan Mandayam. Leads the COSMOS testbed (indoor ORBIT lab plus outdoor nodes in Harlem), is one of the few O-RAN Test and Integration Centers in North America, and tests upper mid-band (FR3) hardware for NYU's NTIA-funded SALSA project.",
+   "address": "671 US Route 1, North Brunswick, NJ",
+   "lat": 40.4687,
+   "lng": -74.4853,
+   "precision": "Street address",
+   "sources": [
+    "https://winlab.rutgers.edu/winlab-research-review/",
+    "https://www.winlab.rutgers.edu/winlab-ntia-funding",
+    "https://soe.rutgers.edu/news/rutgers-joins-ntia-consortium-lead-next-generation-wireless-network-innovation"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://winlab.rutgers.edu"
+  },
+  {
+   "id": "nokia-bell-labs-nj",
+   "name": "Nokia Bell Labs (Murray Hill, NJ)",
+   "short": "Bell Labs NJ",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "description": "Nokia Bell Labs' historic US research home in Murray Hill, New Jersey, which researches 6G, AI, photonics and quantum. Bell Labs plans to move to a new R&D hub in New Brunswick, New Jersey by 2028.",
+   "address": "Murray Hill, NJ",
+   "lat": 40.6845,
+   "lng": -74.4013,
+   "precision": "City",
+   "sources": [
+    "https://nokia.com/bell-labs/about/locations/new-brunswick-new-jersey-us",
+    "https://www.nokia.com/bell-labs/research/6g-networks/"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.nokia.com/bell-labs/"
+  },
+  {
+   "id": "bwrc",
+   "name": "Berkeley Wireless Research Center (UC Berkeley)",
+   "short": "BWRC",
+   "category": "Academic & research",
+   "region": "Rest of US & global",
+   "description": "UC Berkeley's industry-funded wireless and circuits research center, working on mmWave to sub-THz signal processing in silicon. In 2026 Keysight began backing Professor Aditya Muppala's BWRC research into faster over-the-air testing for 6G and upper mid-band (FR3) devices.",
+   "address": "Berkeley, CA",
+   "lat": 37.8719,
+   "lng": -122.2585,
+   "precision": "City",
+   "sources": [
+    "https://bwrc.berkeley.edu/",
+    "https://iconnect007.com/article/151738/keysight-enables-uc-berkeley-research-to-advance-6g-overtheair-testing/151735/smt"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://bwrc.berkeley.edu"
+  },
+  {
+   "id": "iowa-state",
+   "name": "Iowa State University",
+   "short": "Iowa State",
+   "category": "Academic & research",
+   "region": "Rest of US & global",
+   "description": "Land-grant university in Ames, Iowa that runs the ARA Wireless Living Lab for rural broadband, through its Center for Wireless, Communities and Innovation (WiCI) led by Hongwei Zhang.",
+   "address": "Ames, IA",
+   "lat": 42.0267,
+   "lng": -93.6465,
+   "precision": "City",
+   "sources": [
+    "https://www.engineering.iastate.edu/research/?p=9536",
+    "https://www.eurekalert.org/news-releases/1152677"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.iastate.edu"
+  },
+  {
+   "id": "ara",
+   "name": "ARA Wireless Living Lab",
+   "short": "ARA",
+   "category": "Programmes & testbeds",
+   "region": "Rest of US & global",
+   "description": "$16 million PAWR platform for rural wireless research across Iowa State's campus, the city of Ames and surrounding farms, covering up to 500 square miles. Focuses on precision agriculture, rural education and ultra-reliable low-latency links, aiming to make rural broadband far cheaper. Also funded by USDA.",
+   "address": "Ames, IA",
+   "lat": 42.0308,
+   "lng": -93.6319,
+   "precision": "City",
+   "sources": [
+    "https://www.eurekalert.org/news-releases/1152677",
+    "https://research.iastate.edu/?p=8641",
+    "https://icsi.berkeley.edu/?p=1096"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "nick-andersen",
+   "name": "Nick Andersen",
+   "short": "Nick Andersen",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Acting director of CISA since February 2026; previously the agency's executive assistant director for cybersecurity.",
+   "address": "Arlington, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.securityweek.com/nick-andersen-appointed-acting-director-of-cisa/amp/",
+    "https://fedscoop.com/bio/nick-andersen/"
+   ],
+   "hub": [],
+   "chal": [],
+   "role": "Acting Director",
+   "org": "cisa"
+  },
+  {
+   "id": "brian-bonacci",
+   "name": "Brian Bonacci",
+   "short": "Brian Bonacci",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Appointed in November 2026 to lead CISA's Emergency Communications Division, which covers public safety communications and wireless priority services; he had been acting head earlier in the year.",
+   "address": "Arlington, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.executivegov.com/articles/cisa-brian-bonacci-brian-mazanec",
+    "https://www.cisa.gov/oec"
+   ],
+   "hub": [],
+   "chal": [],
+   "role": "Executive Assistant Director, Emergency Communications",
+   "org": "cisa"
+  },
+  {
+   "id": "gil-zussman",
+   "name": "Gil Zussman",
+   "short": "Gil Zussman",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Columbia electrical engineering professor who heads Columbia's COSMOS team and co-leads the COSMOS³ NSF grant.",
+   "address": "New York, NY",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.engineering.columbia.edu/about/news/expanding-nsf-cosmos-testbed-next-generation-wireless-research"
+   ],
+   "hub": [],
+   "chal": [],
+   "role": "Kenneth Brayer Professor of Electrical Engineering",
+   "org": "columbia"
+  },
+  {
+   "id": "narayan-mandayam",
+   "name": "Narayan Mandayam",
+   "short": "Narayan Mandayam",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Director of Rutgers WINLAB and a distinguished professor of electrical and computer engineering.",
+   "address": "671 US Route 1, North Brunswick, NJ",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "sources": [
+    "https://ece.rutgers.edu/news/rutgers-joins-ntia-consortium-lead-next-generation-wireless-network-innovation",
+    "https://winlab.rutgers.edu/winlab-research-review/"
+   ],
+   "hub": [],
+   "chal": [],
+   "role": "Director, WINLAB",
+   "org": "rutgers-winlab"
+  },
+  {
+   "id": "ivan-seskar",
+   "name": "Ivan Seskar",
+   "short": "Ivan Seskar",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "WINLAB chief technologist and program director of the COSMOS testbed; PI on the COSMOS³ NSF grant and Rutgers PI on NYU's SALSA project.",
+   "address": "671 US Route 1, North Brunswick, NJ",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "sources": [
+    "https://www.winlab.rutgers.edu/winlab-ntia-funding",
+    "https://wimnet.ee.columbia.edu/expanding-nsf-cosmos-testbed"
+   ],
+   "hub": [],
+   "chal": [],
+   "role": "Chief Technologist, WINLAB; COSMOS Program Director",
+   "org": "rutgers-winlab"
+  },
+  {
+   "id": "aditya-muppala",
+   "name": "Aditya Muppala",
+   "short": "Aditya Muppala",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "UC Berkeley assistant professor leading Keysight-backed BWRC research on over-the-air testing for 6G devices.",
+   "address": "Berkeley, CA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://iconnect007.com/article/151738/keysight-enables-uc-berkeley-research-to-advance-6g-overtheair-testing/151735/design"
+   ],
+   "hub": [],
+   "chal": [],
+   "role": "Assistant Professor, UC Berkeley (BWRC)",
+   "org": "bwrc"
+  },
+  {
+   "id": "hongwei-zhang",
+   "name": "Hongwei Zhang",
+   "short": "Hongwei Zhang",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Richardson Professor in Electrical and Computer Engineering at Iowa State, director of its Center for Wireless, Communities and Innovation, and leader of the ARA Wireless Living Lab.",
+   "address": "Ames, IA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.eurekalert.org/news-releases/1152677"
+   ],
+   "hub": [],
+   "chal": [],
+   "role": "Director, WiCI; ARA project lead",
+   "org": "iowa-state"
   }
  ],
  "edges": [
@@ -52133,6 +52443,125 @@
    "type": "Role",
    "label": "Deputy Director, VT National Security Institute, ",
    "source": "https://news.vt.edu/articles/2026/02/national-innovation-quarter.html"
+  },
+  {
+   "from": "nick-andersen",
+   "to": "cisa",
+   "type": "Role",
+   "label": "Acting Director",
+   "source": "https://www.securityweek.com/nick-andersen-appointed-acting-director-of-cisa/amp/"
+  },
+  {
+   "from": "brian-bonacci",
+   "to": "cisa",
+   "type": "Role",
+   "label": "Executive Assistant Director, Emergency Communications",
+   "source": "https://www.executivegov.com/articles/cisa-brian-bonacci-brian-mazanec"
+  },
+  {
+   "from": "gil-zussman",
+   "to": "columbia",
+   "type": "Role",
+   "label": "Kenneth Brayer Professor of Electrical Engineering",
+   "source": "https://www.engineering.columbia.edu/about/news/expanding-nsf-cosmos-testbed-next-generation-wireless-research"
+  },
+  {
+   "from": "narayan-mandayam",
+   "to": "rutgers-winlab",
+   "type": "Role",
+   "label": "Director, WINLAB",
+   "source": "https://ece.rutgers.edu/news/rutgers-joins-ntia-consortium-lead-next-generation-wireless-network-innovation"
+  },
+  {
+   "from": "ivan-seskar",
+   "to": "rutgers-winlab",
+   "type": "Role",
+   "label": "Chief Technologist, WINLAB; COSMOS Program Director",
+   "source": "https://www.winlab.rutgers.edu/winlab-ntia-funding"
+  },
+  {
+   "from": "aditya-muppala",
+   "to": "bwrc",
+   "type": "Role",
+   "label": "Assistant Professor, UC Berkeley (BWRC)",
+   "source": "https://iconnect007.com/article/151738/keysight-enables-uc-berkeley-research-to-advance-6g-overtheair-testing/151735/design"
+  },
+  {
+   "from": "hongwei-zhang",
+   "to": "iowa-state",
+   "type": "Role",
+   "label": "Director, WiCI; ARA project lead",
+   "source": "https://www.eurekalert.org/news-releases/1152677"
+  },
+  {
+   "from": "cisa",
+   "to": "nsa",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Co-run the Enduring Security Framework, which publishes 5G security guidance",
+   "source": "https://nsa.gov/About/Cybersecurity-Collaboration-Center/Enduring-Security-Framework"
+  },
+  {
+   "from": "cisa",
+   "to": "dhs-st",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Joint Secure and Resilient Mobile Network Infrastructure program",
+   "source": "https://www.dhs.gov/science-and-technology/secure-and-resilient-mobile-network-infrastructure-and-emergency"
+  },
+  {
+   "from": "ericsson",
+   "to": "ericsson-plano",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Ericsson's US headquarters; site of first pre-standard 6G OTA session (Feb 2026)",
+   "source": "https://www.ericsson.com/en/press-releases/2026/2/u-s--at-the-forefront-with-worlds-first-live-6g-trial-by-ericsson-in-texas-powering-ai-robotics-and-real-time-video-streaming"
+  },
+  {
+   "from": "ericsson",
+   "to": "ericsson-d15",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Ericsson's Silicon Valley innovation hub",
+   "source": "https://www.ericsson.com/en/news/2026/7/as-the-us-turns-250-ericsson-congratulates-the-nation"
+  },
+  {
+   "from": "nokia",
+   "to": "nokia-bell-labs-nj",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Nokia Bell Labs' US research home; moving to New Brunswick, NJ by 2028",
+   "source": "https://nokia.com/bell-labs/about/locations/new-brunswick-new-jersey-us"
+  },
+  {
+   "from": "rutgers-winlab",
+   "to": "cosmos",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Leads COSMOS (COSMOS³ NSF grant, PI Ivan Seskar)",
+   "source": "https://wimnet.ee.columbia.edu/expanding-nsf-cosmos-testbed"
+  },
+  {
+   "from": "columbia",
+   "to": "cosmos",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Co-leads COSMOS in West Harlem (COSMOS³ NSF grant)",
+   "source": "https://www.engineering.columbia.edu/about/news/expanding-nsf-cosmos-testbed-next-generation-wireless-research"
+  },
+  {
+   "from": "keysight",
+   "to": "bwrc",
+   "type": "Joint R&D / Co-publication",
+   "label": "Keysight backs BWRC research on 6G over-the-air testing (2026)",
+   "source": "https://www.eejournal.com/industry_news/keysight-enables-uc-berkeley-research-to-advance-6g-over-the-air-testing/"
+  },
+  {
+   "from": "iowa-state",
+   "to": "ara",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Builds and runs the ARA Wireless Living Lab",
+   "source": "https://www.engineering.iastate.edu/research/?p=9536"
+  },
+  {
+   "from": "pawr",
+   "to": "ara",
+   "type": "Funding",
+   "label": "ARA is a PAWR platform (NSF $7M plus USDA support)",
+   "source": "https://icsi.berkeley.edu/?p=1096"
   }
  ]
 }
