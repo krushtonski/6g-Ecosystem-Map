@@ -34458,47 +34458,6 @@
    "org": "data-center-coalition"
   },
   {
-   "id": "pickle",
-   "name": "Pickle",
-   "short": "Pickle",
-   "category": "Equipment & tech vendors",
-   "region": "Rest of US & global",
-   "description": "San Francisco AI startup founded in 2024 by Korean founders and backed by Y Combinator (W25). It builds a memory-based personal AI agent that can make calls and act for users, and its app topped Korea's free App Store chart within weeks of its October 2026 launch. In December 2026 KT and LG Uplus each signed an MoU with Pickle to explore collaboration on AI infrastructure, agent-based services and telecoms. It has adopted the Personal Agent Protocol so businesses can verify requests from its agents.",
-   "address": "San Francisco, CA",
-   "lat": 37.7749,
-   "lng": -122.4194,
-   "precision": "City",
-   "sources": [
-    "https://www.telecompaper.com/news/kt-and-lg-uplus-sign-ai-infrastructure-agreements-with-pickle--1592743",
-    "https://www.ycombinator.com/companies/pickle-2",
-    "https://www.koreatimes.co.kr/business/companies/20261130/korea-to-debut-govt-backed-ai-agents-heating-up-competition-with-pickle",
-    "https://sierra.ai/blog/pickle-joins-poppy"
-   ],
-   "website": "https://www.pickle.com",
-   "hub": [],
-   "chal": []
-  },
-  {
-   "id": "daniel-park-pickle",
-   "name": "Daniel Park",
-   "short": "Daniel Park",
-   "category": "Person",
-   "region": "Rest of US & global",
-   "description": "Co-founder and CEO of Pickle, a personal AI agent startup; left medical school to found it.",
-   "address": "San Francisco, CA",
-   "lat": null,
-   "lng": null,
-   "precision": "City",
-   "sources": [
-    "https://www.ycombinator.com/companies/pickle-2",
-    "https://sierra.ai/blog/pickle-joins-poppy"
-   ],
-   "hub": [],
-   "chal": [],
-   "role": "Co-founder and CEO, Pickle",
-   "org": "pickle"
-  },
-  {
    "id": "us-carrier-d2d-jv",
    "name": "AT&T, T-Mobile and Verizon D2D joint venture",
    "short": "Carrier D2D JV",
@@ -53004,27 +52963,6 @@
    "type": "Testbed / Trial / Consortium project",
    "label": "NTT Group's data center business (NTT DATA)",
    "source": "https://services.global.ntt/en-us/newsroom/ntt-data-continues-data-center-momentum"
-  },
-  {
-   "from": "daniel-park-pickle",
-   "to": "pickle",
-   "type": "Role",
-   "label": "Co-founder and CEO, Pickle",
-   "source": "https://www.ycombinator.com/companies/pickle-2"
-  },
-  {
-   "from": "kt",
-   "to": "pickle",
-   "type": "Testbed / Trial / Consortium project",
-   "label": "MoU on AI infrastructure, agent-based services and telecoms (Dec 2026)",
-   "source": "https://www.telecompaper.com/news/kt-and-lg-uplus-sign-ai-infrastructure-agreements-with-pickle--1592743"
-  },
-  {
-   "from": "lg-uplus",
-   "to": "pickle",
-   "type": "Testbed / Trial / Consortium project",
-   "label": "MoU on AI infrastructure, agent-based services and telecoms (Dec 2026)",
-   "source": "https://www.telecompaper.com/news/kt-and-lg-uplus-sign-ai-infrastructure-agreements-with-pickle--1592743"
   },
   {
    "from": "paul-roth",
