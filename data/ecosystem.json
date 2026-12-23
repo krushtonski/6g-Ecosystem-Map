@@ -34497,6 +34497,65 @@
    "chal": [],
    "role": "Co-founder and CEO, Pickle",
    "org": "pickle"
+  },
+  {
+   "id": "us-carrier-d2d-jv",
+   "name": "AT&T, T-Mobile and Verizon D2D joint venture",
+   "short": "Carrier D2D JV",
+   "category": "Network operators",
+   "region": "Rest of US & global",
+   "description": "Joint venture of AT&T, T-Mobile and Verizon, announced in May 2026 and formally launched in October, to end US mobile dead zones by pooling the carriers' spectrum for direct-to-device satellite service. It has no public name yet and is run by a board with one seat per carrier, with Paul Roth as interim CEO. It works with satellite operators on a non-exclusive basis and will also support rural mobile operators. In December 2026 it chose AST SpaceMobile as its first strategic D2D satellite partner; AST expects to start commercial service in 2027, subject to launches and regulatory approval.",
+   "address": "United States",
+   "lat": 39.8,
+   "lng": -98.6,
+   "precision": "City",
+   "sources": [
+    "https://about.att.com/story/2026/jv-help-end-dead-zones.html",
+    "https://www.telecomtv.com/content/access-evolution/us-telco-giants-put-pen-to-paper-on-notspot-jv-56383/",
+    "https://www.verizon.com/about/news/att-tmobile-verizon-jv-selects-ast-spacemobile-satellite-partner",
+    "https://www.satellitetoday.com/connectivity/2026/12/21/telco-jv-signs-first-satellite-d2d-partnership-with-ast-spacemoble/"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "paul-roth",
+   "name": "Paul Roth",
+   "short": "Paul Roth",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Wireless industry veteran named interim CEO of the carriers' D2D joint venture in October 2026 while the board searches for a permanent chief; previously held roles at AT&T, Cingular Wireless and Ameritech.",
+   "address": "United States",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://about.att.com/story/2026/jv-help-end-dead-zones.html",
+    "https://telcomagazine.com/news/at-t-t-mobile-and-verizon-launch-jv-to-end-dead-zones"
+   ],
+   "hub": [],
+   "chal": [],
+   "role": "Interim CEO, AT&T, T-Mobile and Verizon D2D joint venture",
+   "org": "us-carrier-d2d-jv"
+  },
+  {
+   "id": "wayne-thorsen",
+   "name": "Wayne Thorsen",
+   "short": "Wayne Thorsen",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "AST SpaceMobile's chief commercial officer; spoke for AST on its selection as the carrier joint venture's first D2D satellite partner.",
+   "address": "Midland, TX",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.androidheadlines.com/2026/12/att-t-mobile-verizon-carriers-ast-spacemobile-satellite-dead-zones.html"
+   ],
+   "hub": [],
+   "chal": [],
+   "role": "Chief Commercial Officer, AST SpaceMobile",
+   "org": "ast"
   }
  ],
  "edges": [
@@ -52923,6 +52982,48 @@
    "type": "Testbed / Trial / Consortium project",
    "label": "MoU on AI infrastructure, agent-based services and telecoms (Dec 2026)",
    "source": "https://www.telecompaper.com/news/kt-and-lg-uplus-sign-ai-infrastructure-agreements-with-pickle--1592743"
+  },
+  {
+   "from": "paul-roth",
+   "to": "us-carrier-d2d-jv",
+   "type": "Role",
+   "label": "Interim CEO, AT&T, T-Mobile and Verizon D2D joint venture",
+   "source": "https://about.att.com/story/2026/jv-help-end-dead-zones.html"
+  },
+  {
+   "from": "wayne-thorsen",
+   "to": "ast",
+   "type": "Role",
+   "label": "Chief Commercial Officer, AST SpaceMobile",
+   "source": "https://www.androidheadlines.com/2026/12/att-t-mobile-verizon-carriers-ast-spacemobile-satellite-dead-zones.html"
+  },
+  {
+   "from": "att",
+   "to": "us-carrier-d2d-jv",
+   "type": "Membership",
+   "label": "Founding member with a board seat",
+   "source": "https://about.att.com/story/2026/jv-help-end-dead-zones.html"
+  },
+  {
+   "from": "tmobile",
+   "to": "us-carrier-d2d-jv",
+   "type": "Membership",
+   "label": "Founding member with a board seat",
+   "source": "https://about.att.com/story/2026/jv-help-end-dead-zones.html"
+  },
+  {
+   "from": "verizon",
+   "to": "us-carrier-d2d-jv",
+   "type": "Membership",
+   "label": "Founding member with a board seat",
+   "source": "https://about.att.com/story/2026/jv-help-end-dead-zones.html"
+  },
+  {
+   "from": "us-carrier-d2d-jv",
+   "to": "ast",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "First strategic D2D satellite partner, using carrier spectrum (agreement in principle, Dec 2026)",
+   "source": "https://about.att.com/story/2026/jv-ast-satellite-partner.html"
   }
  ]
 }
