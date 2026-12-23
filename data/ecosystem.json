@@ -22474,10 +22474,13 @@
    "lat": 47.674,
    "lng": -122.1215,
    "precision": "City",
-   "description": "Amazon's low Earth orbit satellite broadband network. Amazon is acquiring Globalstar to add direct-to-device service, with closing expected in 2027 and its own next-generation direct-to-device satellites planned from 2028. Staff spoke at Network X Americas 2026.",
+   "description": "Amazon's low Earth orbit satellite broadband network, formerly Project Kuiper, headquartered in Redmond with satellites built in Kirkland. It had launched 396 satellites and built its 1,000th by October 2026, and expects to start commercial service before the end of 2026 after missing a mid-2026 target, with enterprise trials already running. In December 2026 Amazon booked 120 more Blue Origin New Glenn launches, starting in 2029, and it plans a new headquarters on a former Boeing campus in Bellevue plus a second satellite factory at the Port of Seattle. Amazon is acquiring Globalstar to add direct-to-device service, with closing expected in 2027 and its own next-generation direct-to-device satellites planned from 2028. Staff spoke at Network X Americas 2026.",
    "sources": [
     "https://tmt.knect365.com/network-x-americas/speakers/",
-    "https://press.aboutamazon.com/2026/4/amazon-to-acquire-globalstar-and-expand-amazon-leo-satellite-network"
+    "https://press.aboutamazon.com/2026/4/amazon-to-acquire-globalstar-and-expand-amazon-leo-satellite-network",
+    "https://lightreading.com/satellite/amazon-leo-still-tracking-for-2026-service-launch-as-satellite-production-ramps",
+    "https://www.techrepublic.com/article/news-amazon-leo-blue-origin-120-launches-starlink/",
+    "https://geekwire.com/2026/amazon-plans-nearly-2b-expansion-of-its-leo-satellite-business-with-new-hq-and-factory-in-seattle-region"
    ]
   },
   {
@@ -34558,6 +34561,89 @@
    "chal": [],
    "role": "Founder, Chairman and CEO, AST SpaceMobile",
    "org": "ast"
+  },
+  {
+   "id": "nokia-defense",
+   "name": "Nokia Defense",
+   "short": "Nokia Defense",
+   "category": "Defence & integrators",
+   "region": "Rest of US & global",
+   "description": "Nokia's defense unit, launched under its November 2025 strategy as an incubation unit and central go-to-market and R&D hub for its defense portfolio, with growth targeted in the US, Finland and allied countries. Its Banshee portfolio provides deployable 5G networks for forces and unmanned systems. In 2026 it integrated Banshee into KNDS armored vehicles, joined a Finnish Border Guard counter-drone consortium, began building AI-enabled defense capabilities with NestAI, and signed an MoU with UK firm C3IA, building on both firms' places on the UK MOD's tactical communications (TacSys) framework. Chaired by Mikko Hautala.",
+   "address": "Espoo, Finland",
+   "lat": 60.2055,
+   "lng": 24.6559,
+   "precision": "City",
+   "sources": [
+    "https://www.telecomtv.com/content/access-evolution/nokia-announces-new-strategy-evolution-of-its-operating-model-and-changes-to-its-group-leadership-team-54329/",
+    "https://www.nokia.com/newsroom/nokia-defense-and-knds-close-critical-connectivity-gap-for-soldiers-and-unmanned-systems/",
+    "https://www.nokia.com/newsroom/nokia-to-provide-intelligent-connectivity-for-finnish-border-guard-counter-drone-initiative-nationwide/",
+    "https://www.nokia.com/newsroom/nokia-and-nestai-build-capability-for-ai-enabled-defense-operations-with-resilient-connectivity-in-denied-environments/",
+    "https://www.nokia.com/newsroom/nokia-defense-and-c3ia-partner-to-accelerate-digital-transformation-across-uk-defense-operations/",
+    "https://www.nokia.com/about-us/what-we-do/group-leadership-team/federico-guillen-president-of-customer-operations-emea-apac"
+   ],
+   "website": "https://www.nokia.com/defense-communications",
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "mikko-viitaniemi",
+   "name": "Mikko Viitaniemi",
+   "short": "Mikko Viitaniemi",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Named as Vice President and Head of Nokia Defense in Nokia's September 2026 announcement of its UK partnership with C3IA.",
+   "address": "Espoo, Finland",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.generation-nt.com/communiques-presse/nokia-defense-and-c3ia-partner-to-accelerate-digital-transformation-2081273"
+   ],
+   "hub": [],
+   "chal": [],
+   "role": "Vice President and Head of Nokia Defense",
+   "org": "nokia-defense"
+  },
+  {
+   "id": "rajeev-badyal",
+   "name": "Rajeev Badyal",
+   "short": "Rajeev Badyal",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Leads Amazon Leo as its vice president, reporting to Panos Panay; previously SpaceX's vice president of satellites, in charge of Starlink.",
+   "address": "Redmond, WA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.techrepublic.com/article/news-amazon-leo-blue-origin-120-launches-starlink/",
+    "https://dnyuz.com/2026/07/21/amazon-taps-alexa-executive-as-leo-satellite-businesss-first-finance-vp/",
+    "https://www.nasa.gov/?p=262730"
+   ],
+   "hub": [],
+   "chal": [],
+   "role": "Vice President, Amazon Leo",
+   "org": "amazon-leo"
+  },
+  {
+   "id": "chris-weber-amazon-leo",
+   "name": "Chris Weber",
+   "short": "Chris Weber",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Amazon Leo's vice president for business, leading its enterprise, government and consumer go-to-market; previously chief revenue officer at GitLab.",
+   "address": "Redmond, WA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.geekwire.com/2026/amazon-leo-leaders-inside-look-satellite-past-future/",
+    "https://www.fierce-network.com/broadband/amazon-leo-ramps-aggressive-launch-schedule-commercial-service-nears"
+   ],
+   "hub": [],
+   "chal": [],
+   "role": "Vice President, Business and Product, Amazon Leo",
+   "org": "amazon-leo"
   }
  ],
  "edges": [
@@ -53040,6 +53126,41 @@
    "type": "Testbed / Trial / Consortium project",
    "label": "Satellite coverage for the JV will run on AST's BlueBirds",
    "source": "https://about.att.com/story/2026/jv-ast-satellite-partner.html"
+  },
+  {
+   "from": "mikko-viitaniemi",
+   "to": "nokia-defense",
+   "type": "Role",
+   "label": "Vice President and Head of Nokia Defense",
+   "source": "https://www.generation-nt.com/communiques-presse/nokia-defense-and-c3ia-partner-to-accelerate-digital-transformation-2081273"
+  },
+  {
+   "from": "rajeev-badyal",
+   "to": "amazon-leo",
+   "type": "Role",
+   "label": "Vice President, Amazon Leo",
+   "source": "https://www.techrepublic.com/article/news-amazon-leo-blue-origin-120-launches-starlink/"
+  },
+  {
+   "from": "chris-weber-amazon-leo",
+   "to": "amazon-leo",
+   "type": "Role",
+   "label": "Vice President, Business and Product, Amazon Leo",
+   "source": "https://www.geekwire.com/2026/amazon-leo-leaders-inside-look-satellite-past-future/"
+  },
+  {
+   "from": "nokia",
+   "to": "nokia-defense",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Nokia's defense incubation unit, launched under its 2025 strategy",
+   "source": "https://www.telecomtv.com/content/access-evolution/nokia-announces-new-strategy-evolution-of-its-operating-model-and-changes-to-its-group-leadership-team-54329/"
+  },
+  {
+   "from": "mikko-hautala",
+   "to": "nokia-defense",
+   "type": "Role",
+   "label": "Chairman, Nokia Defense",
+   "source": "https://www.nokia.com/about-us/what-we-do/group-leadership-team/federico-guillen-president-of-customer-operations-emea-apac"
   }
  ]
 }
