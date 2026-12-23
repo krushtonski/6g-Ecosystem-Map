@@ -34556,6 +34556,49 @@
    "chal": [],
    "role": "Chief Commercial Officer, AST SpaceMobile",
    "org": "ast"
+  },
+  {
+   "id": "bluebird",
+   "name": "BlueBird satellite constellation (AST SpaceMobile)",
+   "short": "BlueBird",
+   "category": "Programmes & testbeds",
+   "region": "Rest of US & global",
+   "description": "AST SpaceMobile's low Earth orbit satellites that connect directly to ordinary smartphones, built at its Midland, Texas plant. Twelve BlueBirds were operating in orbit by late 2026; BlueBird 7 was lost after reaching the wrong orbit. The Block 2 BlueBirds carry communications arrays of up to 2,400 square feet, the largest commercial arrays in low Earth orbit, with up to 10 times the capacity of Block 1 and peak speeds up to 120 Mbps. AST has a US DPAS priority rating for its dual-use program and launch agreements covering over 100 BlueBirds in 2027 and 2028, and plans its own Blacklift rocket from late 2028. Japan's MIC is providing $1 billion toward midband satellites. BlueBirds will deliver the AT&T, T-Mobile and Verizon joint venture's satellite coverage.",
+   "address": "Midland, TX",
+   "lat": 31.9973,
+   "lng": -102.0779,
+   "precision": "City",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453758/asts-ex99_2.htm",
+    "https://finviz.com/news/419591/ast-spacemobile-provides-business-update-and-third-quarter-2026-results",
+    "https://www.nextspaceflight.com/launches/details/8243/",
+    "https://www.fierce-network.com/wireless/ast-spacemobile-eyes-nationwide-intermittent-us-service-year-end",
+    "https://about.att.com/story/2026/jv-ast-satellite-partner.html"
+   ],
+   "website": "https://ast-science.com",
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "abel-avellan",
+   "name": "Abel Avellan",
+   "short": "Abel Avellan",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Founded AST SpaceMobile in 2017 and leads it as chairman and CEO; key architect of the BlueBird technology. In November 2026 he unveiled AST's plan to build its own Blacklift rocket.",
+   "address": "Midland, TX",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.advanced-television.com/2026/11/13/ast-spacemobile-shows-off-blacklift-rocket/",
+    "https://www.fierce-network.com/wireless/ast-spacemobile-eyes-nationwide-intermittent-us-service-year-end",
+    "https://broadband.itu.int/?p=7332"
+   ],
+   "hub": [],
+   "chal": [],
+   "role": "Founder, Chairman and CEO, AST SpaceMobile",
+   "org": "ast"
   }
  ],
  "edges": [
@@ -53023,6 +53066,41 @@
    "to": "ast",
    "type": "Testbed / Trial / Consortium project",
    "label": "First strategic D2D satellite partner, using carrier spectrum (agreement in principle, Dec 2026)",
+   "source": "https://about.att.com/story/2026/jv-ast-satellite-partner.html"
+  },
+  {
+   "from": "abel-avellan",
+   "to": "ast",
+   "type": "Role",
+   "label": "Founder, Chairman and CEO, AST SpaceMobile",
+   "source": "https://www.advanced-television.com/2026/11/13/ast-spacemobile-shows-off-blacklift-rocket/"
+  },
+  {
+   "from": "ast",
+   "to": "bluebird",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Designs, builds and operates the BlueBird satellites",
+   "source": "https://www.sec.gov/Archives/edgar/data/0001780312/000119312526453758/asts-ex99_2.htm"
+  },
+  {
+   "from": "spacex",
+   "to": "bluebird",
+   "type": "Grant / Contract / Award",
+   "label": "Launched BlueBirds 8 to 10 on Falcon 9 (June 2026); more launches planned",
+   "source": "https://aiaa.org/?p=33919"
+  },
+  {
+   "from": "mic-japan",
+   "to": "bluebird",
+   "type": "Funding",
+   "label": "$1 billion non-dilutive funding for midband satellite manufacturing and launch",
+   "source": "https://finviz.com/news/419591/ast-spacemobile-provides-business-update-and-third-quarter-2026-results"
+  },
+  {
+   "from": "us-carrier-d2d-jv",
+   "to": "bluebird",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Satellite coverage for the JV will run on AST's BlueBirds",
    "source": "https://about.att.com/story/2026/jv-ast-satellite-partner.html"
   }
  ]
