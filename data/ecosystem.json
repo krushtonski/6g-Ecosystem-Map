@@ -40251,6 +40251,24 @@
    ],
    "website": "https://www.accelevation.com",
    "sector": "Cloud, AI, and data center infrastructure"
+  },
+  {
+   "id": "katalyst",
+   "name": "Katalyst (Bolt Brands LLC)",
+   "short": "Katalyst",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "description": "Carrier-agnostic connectivity brand for North American small businesses, launched at CES 2025 as a joint venture between Richmond, Virginia-based Connected Solutions Group (CSG) and China-based manufacturer GL.iNet. Starts with 5G and LTE fixed wireless routers certified on Tier-1 carrier networks, with plans for a US factory.",
+   "address": "Richmond, VA",
+   "lat": 37.5407,
+   "lng": -77.436,
+   "precision": "City",
+   "sources": [
+    "https://www.gl-inet.com/blogs/blog/glinet-csg-launch-katalyst-for-smb-connectivity-in-2025",
+    "https://channelfutures.com/mobility-wireless/star-verizon-reseller-launches-connectivity-oem",
+    "https://www.t-mobile.com/business/solutions/iot/device-certification/katalyst-kat-k300nb"
+   ],
+   "sector": "Network equipment, semiconductor, and technology companies"
   }
  ],
  "edges": [
