@@ -39719,6 +39719,80 @@
     "https://www.alphaxiv.org/@purbesh-mitra"
    ],
    "sector": "Technical research, testing, and validation"
+  },
+  {
+   "id": "rice-wireless",
+   "name": "Rice Wireless (Rice University)",
+   "short": "Rice Wireless",
+   "category": "Academic & research",
+   "region": "Rest of US & global",
+   "description": "Rice University ECE lab in Houston working on sub-THz wireless networking, sensing and security, open to industry-sponsored research. Rice researchers demonstrated the first curved sub-terahertz data link, and Rice leads the NSF-funded Houdini open-access software-defined radio platform for 6G networking, imaging and sensing.",
+   "address": "Houston, TX",
+   "lat": 29.7174,
+   "lng": -95.4018,
+   "precision": "City",
+   "sources": [
+    "https://nextgalliance.org/6g_lab_surveys/rice-university-rice-wireless",
+    "https://news.rice.edu/news/2024/first-curved-data-link-side-steps-key-6g-wireless-challenge",
+    "https://news.rice.edu/news/2024/legos-wireless-research-rice-led-university-consortium-tackles-future-wireless-45m-nsf"
+   ],
+   "sector": "Technical research, testing, and validation"
+  },
+  {
+   "id": "susan-miller-atis",
+   "name": "Susan M. Miller",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "President and CEO of ATIS since 1999, and previously its vice president and general counsel. She has served on the U.S. delegation to 3GPP and on the ANSI Board of Directors.",
+   "role": "President and CEO, ATIS",
+   "org": "atis",
+   "address": "1200 G St NW, Washington, DC",
+   "lat": 38.8983,
+   "lng": -77.0286,
+   "precision": "Street address",
+   "sources": [
+    "https://atis.org/?p=1265",
+    "https://atis.org/about/leadership-team",
+    "https://roadmap.nextgalliance.org/?p=280"
+   ],
+   "sector": "Standards and industry associations"
+  },
+  {
+   "id": "david-young-atis",
+   "name": "David Young",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "ATIS Vice President of Technology and Solutions and managing director of the Next G Alliance, succeeding Mike Nawrocki. Previously spent eight years as Verizon's Vice President of Public Policy.",
+   "role": "Vice President of Technology and Solutions, ATIS; Managing Director, Next G Alliance",
+   "org": "atis",
+   "address": "1200 G St NW, Washington, DC",
+   "lat": 38.8983,
+   "lng": -77.0286,
+   "precision": "Street address",
+   "sources": [
+    "https://atis.org/?p=1959496",
+    "https://atis.org/about/leadership-team"
+   ],
+   "sector": "Standards and industry associations"
+  },
+  {
+   "id": "nuria-gonzalez-prelcic",
+   "name": "Nuria González-Prelcic",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "UC San Diego ECE professor and IEEE Fellow who pioneered sensor-aided wireless communications and joint communication and radar, the roots of integrated sensing and communications (ISAC). Her work covers localization, non-terrestrial links and AI/ML for next-generation cellular systems.",
+   "role": "Professor, Electrical and Computer Engineering, UC San Diego",
+   "org": "ucsd",
+   "address": "San Diego, CA",
+   "lat": 32.8801,
+   "lng": -117.234,
+   "precision": "Campus",
+   "sources": [
+    "https://jacobsschool.ucsd.edu/people/profile/nuria-gonzalez-prelcic",
+    "https://jacobs.ucsd.edu/people/profile/nuria-gonzalez-prelcic",
+    "https://en.wikipedia.org/wiki/Nuria_Gonz%C3%A1lez_Prelcic"
+   ],
+   "sector": "Technical research, testing, and validation"
   }
  ],
  "edges": [
@@ -59580,6 +59654,34 @@
    "type": "Membership",
    "label": "Center in Virginia Tech's College of Natural Resources",
    "source": "https://cardinalnews.org/2023/09/07/virginia-is-getting-an-extra-250-million-for-broadband-expansion-thanks-to-researchers-at-virginia-tech/"
+  },
+  {
+   "from": "susan-miller-atis",
+   "to": "atis",
+   "type": "Role",
+   "label": "President and CEO, ATIS",
+   "source": "https://atis.org/?p=1265"
+  },
+  {
+   "from": "david-young-atis",
+   "to": "atis",
+   "type": "Role",
+   "label": "Vice President of Technology and Solutions, ATIS; Managing Director, Next G Alliance",
+   "source": "https://atis.org/?p=1959496"
+  },
+  {
+   "from": "nuria-gonzalez-prelcic",
+   "to": "ucsd",
+   "type": "Role",
+   "label": "Professor, Electrical and Computer Engineering, UC San Diego",
+   "source": "https://jacobsschool.ucsd.edu/people/profile/nuria-gonzalez-prelcic"
+  },
+  {
+   "from": "rice-wireless",
+   "to": "nga",
+   "type": "Membership",
+   "label": "Listed in the Next G Alliance 6G lab survey",
+   "source": "https://nextgalliance.org/6g_lab_surveys/rice-university-rice-wireless"
   }
  ]
 }
