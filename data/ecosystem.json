@@ -39541,6 +39541,184 @@
     "https://mercatus.org/media/160566/download"
    ],
    "sector": "Standards and industry associations"
+  },
+  {
+   "id": "hudson",
+   "name": "Hudson Institute",
+   "short": "Hudson Institute",
+   "category": "Associations & alliances",
+   "region": "Washington DC & Maryland",
+   "description": "Washington think tank whose Center for the Economics of the Internet, founded and directed by former FCC commissioner Harold Furchtgott-Roth, holds events on spectrum policy, including a September 2026 session on moving spectrum from federal to non-federal use with NTIA.",
+   "address": "Washington, DC",
+   "lat": 38.8985,
+   "lng": -77.0295,
+   "precision": "City",
+   "sources": [
+    "https://www.hudson.org/experts/629-harold-furchtgott-roth?page=2",
+    "https://www.hudson.org/?page=36"
+   ],
+   "sector": "Standards and industry associations"
+  },
+  {
+   "id": "remcom",
+   "name": "Remcom",
+   "short": "Remcom",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "description": "State College, Pennsylvania, maker of Wireless InSite 3D ray-tracing software for predicting coverage, multipath and throughput in 5G, 6G and Wi-Fi networks. Its early validation work modeled the dense urban core of Rosslyn, Virginia.",
+   "address": "315 South Allen Street, Suite 416, State College, PA 16801",
+   "lat": 40.7915,
+   "lng": -77.8603,
+   "precision": "Street address",
+   "sources": [
+    "https://www.microwavejournal.com/directories/3337-buyer-s-guide/listing/152-remcom-inc",
+    "https://datasheets.globalspec.com/ds/remcom-usa/3d-wireless-prediction-software/7716acf3-ede2-47bf-b222-bddb890347dc",
+    "https://microwavejournal.com/articles/3157-a-new-approach-to-wireless-propagation-prediction"
+   ],
+   "sector": "Network equipment, semiconductor, and technology companies"
+  },
+  {
+   "id": "agi-synopsys",
+   "name": "Ansys Government Initiatives (AGI), part of Synopsys",
+   "short": "AGI (STK)",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "description": "U.S. national security subsidiary of Synopsys that develops Systems Tool Kit (STK), commercial mission modeling software for aerospace and defense, from Exton, Pennsylvania, with staff in the Washington, DC area. It supports Microelectronics Commons hubs whose focus areas include 5G/6G.",
+   "address": "Exton, PA",
+   "lat": 40.0287,
+   "lng": -75.6213,
+   "precision": "City",
+   "sources": [
+    "https://careers.synopsys.com/job/exton/staff-engineer-ansys-govt-initiatives/44408/96800773824",
+    "https://www.purpose.jobs/discover/companies/ansys/jobs/89850455-principal-program-manager-fa-d",
+    "https://www.ansys.com/it-it/news-center/press-releases/11-21-24-ansys-joins-me-commons"
+   ],
+   "sector": "Cybersecurity, defense, and national security"
+  },
+  {
+   "id": "vt-cgit",
+   "name": "Center for Geospatial Information Technology (CGIT), Virginia Tech",
+   "short": "VT CGIT",
+   "category": "Academic & research",
+   "region": "Rest of US & global",
+   "description": "Virginia Tech center that built Commonwealth Connection, Virginia's broadband availability map, with the Department of Housing and Community Development. Its map data helped Virginia secure an extra $250 million in BEAD funding through the FCC map challenge, and version 2.0 is in development.",
+   "address": "Blacksburg, VA",
+   "lat": 37.2296,
+   "lng": -80.4239,
+   "precision": "City",
+   "sources": [
+    "https://cgit.vt.edu/research.html",
+    "https://news.vt.edu/articles/2022/04/cnre-cgit-broadband-map.html",
+    "https://benton.org/headlines/constantly-moving-maps-virginia-broadband"
+   ],
+   "sector": "Technical research, testing, and validation"
+  },
+  {
+   "id": "esri",
+   "name": "Esri",
+   "short": "Esri",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "description": "Redlands, California, GIS company whose ArcGIS platform lets telecom providers build spatially accurate digital twins of their networks, combining inside and outside plant in 2D and 3D with existing operations and business support systems.",
+   "address": "380 New York Street, Redlands, CA 92373",
+   "lat": 34.0566,
+   "lng": -117.1953,
+   "precision": "Street address",
+   "sources": [
+    "https://www.esri.com/content/dam/esrisites/en-us/media/e-news/state---local-government-e-brief-archives/september-2026-state-local-ebrief.pdf",
+    "https://www.esri.com/content/dam/esrisites/en-us/media/posters/g948242-telecom-posters-0320/2020-telecommunications-poster-planning.pdf",
+    "https://www.esri.com/en-us/industries/blog/articles/comprehensive-understanding"
+   ],
+   "sector": "Cloud, AI, and data center infrastructure"
+  },
+  {
+   "id": "harold-furchtgott-roth",
+   "name": "Harold Furchtgott-Roth",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Former FCC commissioner and the only economist to have served on the Commission. Senior fellow at Hudson Institute, where he founded the Center for the Economics of the Internet, and president of the consulting firm Furchtgott-Roth Economic Enterprises.",
+   "role": "Senior Fellow and Director, Center for the Economics of the Internet, Hudson Institute",
+   "org": "hudson",
+   "address": "Washington, DC",
+   "lat": 38.8985,
+   "lng": -77.0295,
+   "precision": "City",
+   "sources": [
+    "https://www.hudson.org/experts/629-harold-furchtgott-roth?page=2",
+    "https://www.hudson.org/experts/629-harold-furchtgott-roth?page=8"
+   ],
+   "sector": "Standards and industry associations"
+  },
+  {
+   "id": "coleman-bazelon",
+   "name": "Coleman Bazelon",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Washington-based Brattle principal and economist who advises on and evaluates spectrum auction designs and regularly advises bidders in spectrum license auctions. Previously a principal analyst at the Congressional Budget Office working on spectrum management reform.",
+   "role": "Principal, The Brattle Group",
+   "org": "brattle",
+   "address": "Washington, DC",
+   "lat": 38.904,
+   "lng": -77.042,
+   "precision": "City",
+   "sources": [
+    "https://www.brattle.com/wp-content/uploads/2025/08/Bazelon-CV-July-2025.pdf",
+    "https://www.brattle.com/?p=27973",
+    "https://siliconflatirons.org/?p=4312"
+   ],
+   "sector": "Regional economic development and commercialization"
+  },
+  {
+   "id": "meredith-attwell-baker",
+   "name": "Meredith Attwell Baker",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "President and CEO of CTIA, leading the wireless industry's advocacy. A former FCC commissioner and senior NBC executive.",
+   "role": "President and CEO, CTIA",
+   "org": "ctia",
+   "address": "1400 16th St NW, Washington, DC",
+   "lat": 38.9087,
+   "lng": -77.0365,
+   "precision": "Street address",
+   "sources": [
+    "https://economicclub.org/officers-board-directors/meredith-baker-0"
+   ],
+   "sector": "Standards and industry associations"
+  },
+  {
+   "id": "brandon-herndon",
+   "name": "Brandon Herndon",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Director of Virginia Tech's Center for Geospatial Information Technology, which builds and maintains Virginia's Commonwealth Connection broadband map.",
+   "role": "Director, Center for Geospatial Information Technology, Virginia Tech",
+   "org": "vt-cgit",
+   "address": "Blacksburg, VA",
+   "lat": 37.2296,
+   "lng": -80.4239,
+   "precision": "City",
+   "sources": [
+    "https://news.vt.edu/articles/2023/08/cnre-cgit-broadband-map.html",
+    "https://benton.org/headlines/constantly-moving-maps-virginia-broadband"
+   ],
+   "sector": "Technical research, testing, and validation"
+  },
+  {
+   "id": "purbesh-mitra",
+   "name": "Purbesh Mitra",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "University of Maryland ECE PhD student advised by Prof. Sennur Ulukus, researching semantic communications, agentic AI and 6G networks, including distributed mixture-of-agents for edge inference with LLMs. Former MediaTek USA research intern on deep learning coordination for Wi-Fi 8.",
+   "role": "PhD student and Graduate Research Assistant, ECE, University of Maryland",
+   "org": "university-of-maryland-college-park-42a2",
+   "address": "College Park, MD 20742",
+   "lat": 38.9869,
+   "lng": -76.9426,
+   "precision": "Campus",
+   "sources": [
+    "https://www.alphaxiv.org/@purbesh-mitra"
+   ],
+   "sector": "Technical research, testing, and validation"
   }
  ],
  "edges": [
@@ -59360,6 +59538,48 @@
    "type": "Membership",
    "label": "Institute at GMU's Antonin Scalia Law School",
    "source": "https://nationalsecurity.gmu.edu/"
+  },
+  {
+   "from": "harold-furchtgott-roth",
+   "to": "hudson",
+   "type": "Role",
+   "label": "Senior Fellow and Director, Center for the Economics of the Internet, Hudson Institute",
+   "source": "https://www.hudson.org/experts/629-harold-furchtgott-roth?page=2"
+  },
+  {
+   "from": "coleman-bazelon",
+   "to": "brattle",
+   "type": "Role",
+   "label": "Principal, The Brattle Group",
+   "source": "https://www.brattle.com/wp-content/uploads/2025/08/Bazelon-CV-July-2025.pdf"
+  },
+  {
+   "from": "meredith-attwell-baker",
+   "to": "ctia",
+   "type": "Role",
+   "label": "President and CEO, CTIA",
+   "source": "https://economicclub.org/officers-board-directors/meredith-baker-0"
+  },
+  {
+   "from": "brandon-herndon",
+   "to": "vt-cgit",
+   "type": "Role",
+   "label": "Director, Center for Geospatial Information Technology, Virginia Tech",
+   "source": "https://news.vt.edu/articles/2023/08/cnre-cgit-broadband-map.html"
+  },
+  {
+   "from": "purbesh-mitra",
+   "to": "university-of-maryland-college-park-42a2",
+   "type": "Role",
+   "label": "PhD student and Graduate Research Assistant, ECE, University of Maryland",
+   "source": "https://www.alphaxiv.org/@purbesh-mitra"
+  },
+  {
+   "from": "vt-cgit",
+   "to": "virginia-tech",
+   "type": "Membership",
+   "label": "Center in Virginia Tech's College of Natural Resources",
+   "source": "https://cardinalnews.org/2023/09/07/virginia-is-getting-an-extra-250-million-for-broadband-expansion-thanks-to-researchers-at-virginia-tech/"
   }
  ]
 }
