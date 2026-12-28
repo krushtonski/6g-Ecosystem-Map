@@ -36080,6 +36080,288 @@
    "sources": [
     "https://advocate.montgomerycollege.edu/news/press-releases/2026-7-9-as-space-industry-expands-montgomery-college-builds-marylands-next-generation-workforce.html"
    ]
+  },
+  {
+   "id": "connected-dmv",
+   "name": "Connected DMV",
+   "short": "Connected DMV",
+   "category": "Economic development & place",
+   "region": "Washington DC & Maryland",
+   "role": null,
+   "org": null,
+   "address": "Washington, DC",
+   "lat": 38.9072,
+   "lng": -77.0369,
+   "precision": "City",
+   "description": "Greater Washington nonprofit (501(c)(3)) that builds new industry clusters across DC, suburban Maryland and Northern Virginia. Runs the Potomac Quantum Innovation Center and Quantum World Congress (the 2026 edition was at the University of Maryland), and the Potomac Center for the New Space Economy, whose spaceNEXT program has George Mason University as lead academic partner. George D. Thomas, its president and CEO since 2019, left in August 2026 to lead the Fairfax County Economic Development Authority.",
+   "sources": [
+    "https://flic.kr/people/quantumworldcongress/",
+    "https://www.pqic.org/about",
+    "https://umdphysics.umd.edu/about-us/news/department-news/qwc.html",
+    "https://www.gmu.edu/news/2026-02/george-mason-university-named-lead-academic-partner-connected-dmvs-spacenext",
+    "https://virginiabusiness.com/fairfax-hires-new-economic-development-ceo/"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.connecteddmv.org"
+  },
+  {
+   "id": "fedtech",
+   "name": "FedTech",
+   "short": "FedTech",
+   "category": "Consultancy",
+   "region": "Northern Virginia",
+   "role": null,
+   "org": null,
+   "address": "Arlington, VA",
+   "lat": 38.8816,
+   "lng": -77.091,
+   "precision": "City",
+   "description": "Arlington-based venture studio and innovation-services firm, founded in 2015, that pairs entrepreneurs with technologies from federal and university labs. Runs the Homeland Security Startup Studio, DOE Boost with Sandia National Laboratories, a NASA Startup Studio and the Navy-focused Crucible programs.",
+   "sources": [
+    "https://fedtech.io/",
+    "https://technical.ly/civics/fedtech-dhs-accelerators-arlington/",
+    "https://fedtech.io/resource/fedtech-and-sandia-national-laboratories-announce-the-2026-doe-boost-venture-building-program-applications-accepted-until-june-26",
+    "https://builtin.com/job/partner-corporate-innovation/8529490"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://fedtech.io"
+  },
+  {
+   "id": "icf",
+   "name": "ICF",
+   "short": "ICF",
+   "category": "Consultancy",
+   "region": "Northern Virginia",
+   "role": null,
+   "org": null,
+   "address": "Reston, VA",
+   "lat": 38.9586,
+   "lng": -77.357,
+   "precision": "City",
+   "description": "Reston-headquartered consulting and technology firm (NASDAQ: ICFI). In July 2026 it won a subcontract via Parsons, with a $25 million ceiling, to deliver cybersecurity and R&D services, including AI, machine learning and network science, for the Army Research Laboratory's work on secure, resilient tactical networks.",
+   "sources": [
+    "https://investor.icf.com/node/23511",
+    "https://www.barchart.com/story/news/3390451/icf-awarded-new-25-million-agreement-to-deliver-cyber-services-to-army-research-lab"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.icf.com"
+  },
+  {
+   "id": "guidehouse",
+   "name": "Guidehouse",
+   "short": "Guidehouse",
+   "category": "Consultancy",
+   "region": "Northern Virginia",
+   "role": null,
+   "org": null,
+   "address": "McLean, VA",
+   "lat": 38.9339,
+   "lng": -77.1773,
+   "precision": "City",
+   "description": "McLean-headquartered professional services firm created in 2018 from PwC's US public sector business, now owned by Bain Capital, with about 17,000 employees. Its Defense & Security segment added space and DoD technology leaders in 2025.",
+   "sources": [
+    "https://www.washingtontechnology.com/rankings/company/81/top-100/2026/",
+    "https://virginiabusiness.com/government-contractors-technology-2026-scott-mcintyre/",
+    "https://guidehouse.com/news/defense/2025/guidehouse-deepens-space-expertise-with-new-leaders"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://guidehouse.com"
+  },
+  {
+   "id": "deloitte-gps",
+   "name": "Deloitte (Government & Public Services, Rosslyn)",
+   "short": "Deloitte GPS",
+   "category": "Consultancy",
+   "region": "Northern Virginia",
+   "role": null,
+   "org": null,
+   "address": "1919 North Lynn Street, Suite 1500, Arlington, VA 22209",
+   "lat": 38.8962,
+   "lng": -77.0717,
+   "precision": "Street address",
+   "description": "Deloitte's federal Government & Public Services practice, based at 1919 North Lynn Street in Rosslyn, Arlington, where Deloitte renewed about 600,000 square feet in 2025. It has a dedicated GPS 5G/Edge lead and recruits wireless engineers with 5G core and spectrum management skills for defense clients.",
+   "sources": [
+    "https://www2.deloitte.com/us/en/footerlinks/office-locator",
+    "https://therealdeal.com/national/washington-dc/2026/01/13/deloitte-signs-dcs-largest-lease-of-2025",
+    "https://www.deloitte.com/global/en/about/people/profiles.bgreenberg.html",
+    "https://simplify.jobs/p/6c2bb367-1119-456f-b96a-e7112ebb6b67/Senior-Wireless-Network-Engineer"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.deloitte.com/us/en/Industries/government-public.html"
+  },
+  {
+   "id": "accenture-federal",
+   "name": "Accenture Federal Services",
+   "short": "AFS",
+   "category": "Consultancy",
+   "region": "Northern Virginia",
+   "role": null,
+   "org": null,
+   "address": "Arlington, VA",
+   "lat": 38.8816,
+   "lng": -77.091,
+   "precision": "City",
+   "description": "Accenture's US federal subsidiary, with offices in Arlington, Virginia. Works across defense, intelligence and civilian agencies, including AI, cyber and edge computing work for the Air Force.",
+   "sources": [
+    "https://job-boards.greenhouse.io/accenturefederalservices/jobs/4684305006",
+    "https://www.accenture.com/us-en/services/federal",
+    "https://www.businesswire.com/news/home/20230913807405/en"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.accenture.com/us-en/industries/afs-index"
+  },
+  {
+   "id": "mcallister-quinn",
+   "name": "McAllister & Quinn",
+   "short": "McAllister & Quinn",
+   "category": "Consultancy",
+   "region": "Washington DC & Maryland",
+   "role": null,
+   "org": null,
+   "address": "1625 Eye St NW, Suite 750, Washington, DC 20006",
+   "lat": 38.9013,
+   "lng": -77.0377,
+   "precision": "Street address",
+   "description": "Washington, DC federal grants consulting and government relations firm founded in 2004, with more than 200 clients. Its Defense & Advanced Technology practice helps engineering and technology companies, from startups to Fortune 500s, win federal R&D funding from agencies including NSF and DoD.",
+   "sources": [
+    "https://mtec-sc.org/members/mcallister-and-quinn-llc",
+    "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4208441",
+    "https://wms.arizona.edu/person/andrew-quinn",
+    "https://grabjobs.co/us/job/full-time/others/managing-director-of-federal-affairs-defense-and-advanced-technology-practice-biotech-focus-159389132"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "ferguson-group",
+   "name": "The Ferguson Group (TFG)",
+   "short": "TFG",
+   "category": "Consultancy",
+   "region": "Washington DC & Maryland",
+   "role": null,
+   "org": null,
+   "address": "1901 Pennsylvania Ave NW, Suite 700, Washington, DC 20006",
+   "lat": 38.8999,
+   "lng": -77.0436,
+   "precision": "Street address",
+   "description": "Washington, DC government relations and grants firm founded in 1982 that helps local governments, utilities, nonprofits and companies win federal funding. Its principals advise on technology and telecommunications policy, and it lobbies for the County of Loudoun, Virginia.",
+   "sources": [
+    "https://prnewswire.com/news-releases/tfg-a-one-stop-shop-for-communities-legislative-and-funding-needs-302185288.html",
+    "https://utc.org/?p=18877357",
+    "https://projects.propublica.org/represent/lobbying/r/301019253"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "stu-solomon",
+   "name": "Stu Solomon",
+   "short": "Stu Solomon",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "Founder and Vice Chair, Connected DMV",
+   "org": "connected-dmv",
+   "address": "Washington, DC",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Founder and vice chair of Connected DMV. Opened day two of Quantum World Congress 2026 in College Park, Maryland.",
+   "sources": [
+    "https://news.clearancejobs.com/?p=1165661",
+    "https://ces.tech/speakers/stu-solomon"
+   ]
+  },
+  {
+   "id": "ben-solomon-fedtech",
+   "name": "Ben Solomon",
+   "short": "Ben Solomon",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Founder and CEO, FedTech",
+   "org": "fedtech",
+   "address": "Arlington, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Founded FedTech in 2015 and leads it as CEO, growing it from a small regional venture into an international firm linking venture capital with the federal R&D community.",
+   "sources": [
+    "https://fedtech.io/team"
+   ]
+  },
+  {
+   "id": "jennifer-welham",
+   "name": "Jennifer Welham",
+   "short": "Jennifer Welham",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Senior Vice President, ICF",
+   "org": "icf",
+   "address": "Reston, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "ICF senior vice president quoted on its July 2026 Army Research Laboratory award for secure, resilient tactical networks.",
+   "sources": [
+    "https://www.barchart.com/story/news/3390451/icf-awarded-new-25-million-agreement-to-deliver-cyber-services-to-army-research-lab"
+   ]
+  },
+  {
+   "id": "shannon-white-guidehouse",
+   "name": "Shannon White",
+   "short": "Shannon White",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Segment Leader, Defense and Security, Guidehouse",
+   "org": "guidehouse",
+   "address": "McLean, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Leads Guidehouse's defense and security segment, listed in Washington Technology's 2026 Top 100.",
+   "sources": [
+    "https://www.washingtontechnology.com/rankings/company/81/top-100/2026/"
+   ]
+  },
+  {
+   "id": "brian-greenberg-deloitte",
+   "name": "Brian Greenberg",
+   "short": "Brian Greenberg",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Principal and GPS 5G/Edge Lead, Deloitte Consulting",
+   "org": "deloitte-gps",
+   "address": "1919 North Lynn Street, Suite 1500, Arlington, VA 22209",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "description": "Principal in Deloitte Consulting and Deloitte's Government and Public Services 5G/Edge lead. Also leads a number of Deloitte's GPS accounts.",
+   "sources": [
+    "https://www.deloitte.com/global/en/about/people/profiles.bgreenberg.html",
+    "https://www.deloitte.com/us/en/about/people/profiles.brian-greenberg+902f7104.html"
+   ]
+  },
+  {
+   "id": "ron-ash",
+   "name": "Ron Ash",
+   "short": "Ron Ash",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "CEO, Accenture Federal Services",
+   "org": "accenture-federal",
+   "address": "Arlington, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "CEO of Accenture Federal Services, named one of WashingtonExec's top public sector leaders to watch in 2026.",
+   "sources": [
+    "https://washingtonexec.com/2025/12/top-public-sector-leaders-to-watch-in-2026-accenture-federal-services-ron-ash"
+   ]
   }
  ],
  "edges": [
@@ -55164,6 +55446,69 @@
    "type": "Membership",
    "label": "UDC president holds a board seat",
    "source": "https://dcworks.dc.gov/am/page/workforce-investment-council-board-members"
+  },
+  {
+   "from": "stu-solomon",
+   "to": "connected-dmv",
+   "type": "Role",
+   "label": "Founder and Vice Chair",
+   "source": "https://news.clearancejobs.com/?p=1165661"
+  },
+  {
+   "from": "ben-solomon-fedtech",
+   "to": "fedtech",
+   "type": "Role",
+   "label": "Founder and CEO",
+   "source": "https://fedtech.io/team"
+  },
+  {
+   "from": "jennifer-welham",
+   "to": "icf",
+   "type": "Role",
+   "label": "Senior Vice President",
+   "source": "https://www.barchart.com/story/news/3390451/icf-awarded-new-25-million-agreement-to-deliver-cyber-services-to-army-research-lab"
+  },
+  {
+   "from": "shannon-white-guidehouse",
+   "to": "guidehouse",
+   "type": "Role",
+   "label": "Segment Leader, Defense and Security",
+   "source": "https://www.washingtontechnology.com/rankings/company/81/top-100/2026/"
+  },
+  {
+   "from": "brian-greenberg-deloitte",
+   "to": "deloitte-gps",
+   "type": "Role",
+   "label": "Principal and GPS 5G/Edge Lead",
+   "source": "https://www.deloitte.com/global/en/about/people/profiles.bgreenberg.html"
+  },
+  {
+   "from": "ron-ash",
+   "to": "accenture-federal",
+   "type": "Role",
+   "label": "CEO",
+   "source": "https://washingtonexec.com/2025/12/top-public-sector-leaders-to-watch-in-2026-accenture-federal-services-ron-ash"
+  },
+  {
+   "from": "army-research-lab",
+   "to": "icf",
+   "type": "Grant / Contract / Award",
+   "label": "Subcontract via Parsons, $25M ceiling, tactical network cyber R&D (July 2026)",
+   "source": "https://investor.icf.com/node/23511"
+  },
+  {
+   "from": "connected-dmv",
+   "to": "gmu",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Lead academic partner for spaceNEXT (2026)",
+   "source": "https://www.gmu.edu/news/2026-02/george-mason-university-named-lead-academic-partner-connected-dmvs-spacenext"
+  },
+  {
+   "from": "connected-dmv",
+   "to": "university-of-maryland-college-park-42a2",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Lead academic partner for Quantum World Congress 2026",
+   "source": "https://umdphysics.umd.edu/about-us/news/department-news/qwc.html"
   }
  ]
 }
