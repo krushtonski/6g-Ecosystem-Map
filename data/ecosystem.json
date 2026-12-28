@@ -35635,6 +35635,344 @@
    "sources": [
     "https://ir.supermicro.com/news/news-details/2026/Supermicro-Brings-NVIDIA-Aerial-RAN-Computer-Solutions-to-the-Network-Edge-with-Nokia-to-Enable-Low-latency-AI-Services/default.aspx"
    ]
+  },
+  {
+   "id": "tirap",
+   "name": "Telecommunications Industry Registered Apprenticeship Program (TIRAP)",
+   "short": "TIRAP",
+   "category": "Programs & testbeds",
+   "region": "Northern Virginia",
+   "role": null,
+   "org": null,
+   "address": "Arlington, VA",
+   "lat": 38.8816,
+   "lng": -77.091,
+   "precision": "City",
+   "description": "US Department of Labor registered apprenticeship program for telecommunications, with the Arlington-based Wireless Infrastructure Association as national sponsor. More than 100 employers and over 6,000 apprentices have taken part, and WIA is adding AI training to the program. Occupations include wireless technician, tower technician and in-building wireless installer.",
+   "sources": [
+    "https://wia.org/?p=22583",
+    "https://wia.org/?p=24285",
+    "https://www.apprenticeship.gov/telecommunications"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.tirap.org"
+  },
+  {
+   "id": "us-dol",
+   "name": "US Department of Labor (DOL)",
+   "short": "DOL",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "role": null,
+   "org": null,
+   "address": "Washington, DC",
+   "lat": 38.8936,
+   "lng": -77.0146,
+   "precision": "City",
+   "description": "Federal labor department whose Office of Apprenticeship registers telecom apprenticeships. In July 2026 it awarded the Wireless Infrastructure Association $29.9 million in pay-for-performance funding to help employers set up registered apprenticeships in telecommunications. Its apprenticeship site counts more than 12,968 registered telecom apprentices in 2026, up 24 percent in five years.",
+   "sources": [
+    "https://www.datacenterdynamics.com/en/news/wireless-infrastructure-association-secures-299m-for-telecoms-apprenticeships/",
+    "https://www.apprenticeship.gov/node/161"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.apprenticeship.gov/telecommunications"
+  },
+  {
+   "id": "montgomery-college",
+   "name": "Montgomery College",
+   "short": "Montgomery College",
+   "category": "Academic & research",
+   "region": "Washington DC & Maryland",
+   "role": null,
+   "org": null,
+   "address": "Rockville, MD",
+   "lat": 39.084,
+   "lng": -77.1528,
+   "precision": "City",
+   "description": "Maryland community college running a free 5G Broadband Bootcamp at its Gudelsky Institute for Technical Education with WorkSource Montgomery and Montgomery County. With the Wireless Infrastructure Association it launched a multi-year 5G Readiness Program in 2025 covering four credentials, from wireless broadband infrastructure to in-building wireless. Its Pinkney Innovation Complex in Germantown builds space-industry workforce partnerships.",
+   "sources": [
+    "https://www.montgomerycollege.edu/workforce-development-continuing-education/gite/gite-training-forms/5g-broadband-bootcamp.html",
+    "https://wia.org/?p=21468",
+    "https://advocate.montgomerycollege.edu/news/press-releases/2026-7-9-as-space-industry-expands-montgomery-college-builds-marylands-next-generation-workforce.html"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.montgomerycollege.edu"
+  },
+  {
+   "id": "worksource-montgomery",
+   "name": "WorkSource Montgomery",
+   "short": "WorkSource Montgomery",
+   "category": "Economic development & place",
+   "region": "Washington DC & Maryland",
+   "role": null,
+   "org": null,
+   "address": "Montgomery County, MD",
+   "lat": 39.084,
+   "lng": -77.1528,
+   "precision": "City",
+   "description": "Montgomery County, Maryland workforce board. Runs enrollment for the free 5G Broadband Bootcamp delivered by Montgomery College for unemployed and underemployed residents, and is a partner in the 5G Readiness Program with the Wireless Infrastructure Association.",
+   "sources": [
+    "https://www.montgomerycollege.edu/workforce-development-continuing-education/gite/gite-training-forms/5g-broadband-bootcamp.html",
+    "https://wia.org/?p=21468"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "udc",
+   "name": "University of the District of Columbia (UDC)",
+   "short": "UDC",
+   "category": "Academic & research",
+   "region": "Washington DC & Maryland",
+   "role": null,
+   "org": null,
+   "address": "Washington, DC",
+   "lat": 38.9437,
+   "lng": -77.0647,
+   "precision": "City",
+   "description": "DC's public land-grant HBCU. Its computer science department has run a webinar series on securely operating through 5G infrastructure, and it opened a Cybersecurity Tech Hub with a paid apprenticeship program at its Congress Heights campus. It received a $4.3 million in-kind gift from Cisco in 2025, and its president sits on the DC Workforce Investment Council board.",
+   "sources": [
+    "https://www.udc.edu/seas/computer-science/noteworthy",
+    "https://afro.com/?p=297706",
+    "https://www.udc.edu/news/2025/08/university-of-the-district-of-columbia-receives-4.3-million-in-kind-gift-from-cisco-to-advance-digital-transformation",
+    "https://dcworks.dc.gov/am/page/workforce-investment-council-board-members"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.udc.edu"
+  },
+  {
+   "id": "dc-does",
+   "name": "DC Department of Employment Services (DOES)",
+   "short": "DC DOES",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "role": null,
+   "org": null,
+   "address": "Washington, DC",
+   "lat": 38.9072,
+   "lng": -77.0369,
+   "precision": "City",
+   "description": "The District's labor and workforce agency. Its Office of Apprenticeship, Information and Training oversees DC's apprenticeship system and staffs the DC Apprenticeship Council. Works with the DC Workforce Investment Council under a WIOA memorandum of understanding.",
+   "sources": [
+    "https://www.does.dc.gov/service/apprenticeships",
+    "https://does.dc.gov/service/apprenticeship-council",
+    "https://dccouncil.gov/wp-content/uploads/2026/05/2026-BOH-Questions-Workforce-Investment-Council-Original-1.pdf"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://does.dc.gov"
+  },
+  {
+   "id": "dc-wic",
+   "name": "DC Workforce Investment Council (WIC)",
+   "short": "DC WIC",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "role": null,
+   "org": null,
+   "address": "Washington, DC",
+   "lat": 38.9072,
+   "lng": -77.0369,
+   "precision": "City",
+   "description": "DC's state workforce board (DC Works). Its board oversees the District's four-year WIOA plan and unified workforce strategy, and includes the president of the University of the District of Columbia.",
+   "sources": [
+    "https://oca.dc.gov/sites/default/files/dc/sites/oca/FY25%20PAR%20-%20WIC.pdf",
+    "https://dcworks.dc.gov/am/page/workforce-investment-council-board-members"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://dcworks.dc.gov"
+  },
+  {
+   "id": "virginia-works",
+   "name": "Virginia Works (Department of Workforce Development and Advancement)",
+   "short": "Virginia Works",
+   "category": "Government & funders",
+   "region": "Rest of US & global",
+   "role": null,
+   "org": null,
+   "address": "Richmond, VA",
+   "lat": 37.5407,
+   "lng": -77.436,
+   "precision": "City",
+   "description": "Virginia's central workforce agency, set up by 2023 legislation and consolidating 12 previously separate workforce programs. It coordinates workforce programs statewide and is affiliated with the Virginia Board of Workforce Development and the Virginia Apprenticeship Council. Its program catalog includes fiber optic technician training.",
+   "sources": [
+    "https://rga.lis.virginia.gov/Published/2026/RD30/PDF",
+    "https://dpb.virginia.gov/budget/buddoc26/partc/BiennialReportCoordinationofWorkforceDevelopment.pdf",
+    "https://virginiaworks.gov/Program-Catalog.pdf"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.virginiaworks.gov"
+  },
+  {
+   "id": "nps",
+   "name": "Naval Postgraduate School (NPS)",
+   "short": "NPS",
+   "category": "Academic & research",
+   "region": "Rest of US & global",
+   "role": null,
+   "org": null,
+   "address": "Monterey, CA",
+   "lat": 36.5969,
+   "lng": -121.8746,
+   "precision": "City",
+   "description": "Navy graduate university in Monterey, California. In 2024 the DoD FutureG Office approved $1.8 million over five years for its Active-Duty Open-Source Development (ADOSD) project, a graduate education and research program building 5G and FutureG expertise in active-duty officers using open-source software.",
+   "sources": [
+    "https://www.navy.mil/Press-Office/News-Stories/Article/3805567/dod-futureg-office-invests-in-nps-to-advance-5g-networks-workforce/",
+    "https://www.cto.mil/?p=13192"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://nps.edu"
+  },
+  {
+   "id": "baylor-smart-hub",
+   "name": "SMART Hub, Baylor University (Spectrum Sizzle)",
+   "short": "Baylor SMART Hub",
+   "category": "Academic & research",
+   "region": "Rest of US & global",
+   "role": null,
+   "org": null,
+   "address": "Waco, TX",
+   "lat": 31.5493,
+   "lng": -97.1467,
+   "precision": "City",
+   "description": "Spectrum research hub at Baylor University in Waco, Texas. In 2025 NSF gave it about $1 million over three years to turn its Spectrum Sizzle undergraduate workshops into a national, cohort-based spectrum workforce program with mentoring and internship placement, covering spectrum policy, wireless communications, radar and circuits.",
+   "sources": [
+    "https://smarthub.research.baylor.edu/news/story/2025/smart-hub-receives-1m-grant-national-spectrum-workforce-development",
+    "https://api.ai-analytics.org/grant/nsf/2525692"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://smarthub.research.baylor.edu"
+  },
+  {
+   "id": "deb-bennett",
+   "name": "Deb Bennett",
+   "short": "Deb Bennett",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Vice President, Apprenticeship, WIA",
+   "org": "wia",
+   "address": "2111 Wilson Blvd, Suite 210, Arlington, VA 22201",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "description": "Vice President of Apprenticeship at the Wireless Infrastructure Association, which sponsors TIRAP. Wrote on why TIRAP works for National Apprenticeship Week, April 2026.",
+   "sources": [
+    "https://wia.org/national-apprenticeship-week-why-tirap-works/"
+   ]
+  },
+  {
+   "id": "unique-morris-hughes",
+   "name": "Unique Morris-Hughes",
+   "short": "Unique Morris-Hughes",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "Director, DC Department of Employment Services",
+   "org": "dc-does",
+   "address": "Washington, DC",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Director of DC's Department of Employment Services. Testified at the DC Council's FY2025-2026 performance oversight hearing in February 2026 and heads the July 2026 org chart.",
+   "sources": [
+    "https://dccouncil.gov/wp-content/uploads/2026/04/DOES-2026-Performance-Oversight-Hearing-Testimony_2.26.2026vF.pdf",
+    "https://does.dc.gov/sites/default/files/dc/sites/does/page_content/attachments/DOES%20Org%20Chart%20-%20Program%20Names%20w%20Execs%20Website_0.pdf"
+   ]
+  },
+  {
+   "id": "drew-hubbard",
+   "name": "Drew Hubbard",
+   "short": "Drew Hubbard",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "Executive Director, DC Workforce Investment Council",
+   "org": "dc-wic",
+   "address": "Washington, DC",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Executive Director of the DC Workforce Investment Council. Testified to the DC Council's labor committee at its FY2025-FY2026 performance oversight hearing.",
+   "sources": [
+    "https://dccouncil.gov/wp-content/uploads/2026/04/WIC-POH-FY25_FY26-Testimony-002.pdf",
+    "https://dcworks.dc.gov/am/page/workforce-investment-council-board-members"
+   ]
+  },
+  {
+   "id": "nicole-overley",
+   "name": "Nicole Overley",
+   "short": "Nicole Overley",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Commissioner, Virginia Works",
+   "org": "virginia-works",
+   "address": "Richmond, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Commissioner of Virginia Works. Named on its 2026 press releases, including the April 2026 National Apprenticeship Week proclamation.",
+   "sources": [
+    "https://virginiaworks.gov/wp-content/uploads/2026/04/National-Apprenticeship-Week-Press-Release-Final.pdf",
+    "https://virginiaworks.gov/wp-content/uploads/2026/02/HIRED-grant-Feb-18-2026_APPROVED-1.pdf"
+   ]
+  },
+  {
+   "id": "maurice-edington",
+   "name": "Maurice D. Edington",
+   "short": "Maurice D. Edington",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "President, University of the District of Columbia",
+   "org": "udc",
+   "address": "Washington, DC",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "President of the University of the District of Columbia, marking three years in the role in 2026. Holds UDC's seat on the DC Workforce Investment Council board.",
+   "sources": [
+    "https://www.udc.edu/news/?p=3360",
+    "https://dcworks.dc.gov/am/page/workforce-investment-council-board-members"
+   ]
+  },
+  {
+   "id": "charles-baylis",
+   "name": "Charles Baylis",
+   "short": "Charles Baylis",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "Principal Investigator, Spectrum Sizzle workforce program (Baylor SMART Hub)",
+   "org": "baylor-smart-hub",
+   "address": "Waco, TX",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Principal investigator on NSF award 2525692 (2025 to 2028), growing Baylor's Spectrum Sizzle workshop into a national undergraduate spectrum workforce program.",
+   "sources": [
+    "https://api.ai-analytics.org/grant/nsf/2525692"
+   ]
+  },
+  {
+   "id": "tommy-luginbill",
+   "name": "Tommy Luginbill",
+   "short": "Tommy Luginbill",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "role": "Executive Director, Pinkney Innovation Complex for Science and Technology, Montgomery College",
+   "org": "montgomery-college",
+   "address": "Rockville, MD",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "Executive Director of Montgomery College's Pinkney Innovation Complex for Science and Technology (PIC MC), which builds industry workforce partnerships. Quoted in July 2026.",
+   "sources": [
+    "https://advocate.montgomerycollege.edu/news/press-releases/2026-7-9-as-space-industry-expands-montgomery-college-builds-marylands-next-generation-workforce.html"
+   ]
   }
  ],
  "edges": [
@@ -54614,6 +54952,111 @@
    "type": "Testbed / Trial / Consortium project",
    "label": "Multi-year enterprise AI partnership on Lumen's edge and fiber (reported $200M+)",
    "source": "https://techcrunch.com/2025/10/23/palantir-enters-200m-partnership-with-telco-lumen-for-enterprise-ai-services"
+  },
+  {
+   "from": "deb-bennett",
+   "to": "wia",
+   "type": "Role",
+   "label": "Vice President, Apprenticeship",
+   "source": "https://wia.org/national-apprenticeship-week-why-tirap-works/"
+  },
+  {
+   "from": "unique-morris-hughes",
+   "to": "dc-does",
+   "type": "Role",
+   "label": "Director",
+   "source": "https://dccouncil.gov/wp-content/uploads/2026/04/DOES-2026-Performance-Oversight-Hearing-Testimony_2.26.2026vF.pdf"
+  },
+  {
+   "from": "drew-hubbard",
+   "to": "dc-wic",
+   "type": "Role",
+   "label": "Executive Director",
+   "source": "https://dccouncil.gov/wp-content/uploads/2026/04/WIC-POH-FY25_FY26-Testimony-002.pdf"
+  },
+  {
+   "from": "nicole-overley",
+   "to": "virginia-works",
+   "type": "Role",
+   "label": "Commissioner",
+   "source": "https://virginiaworks.gov/wp-content/uploads/2026/04/National-Apprenticeship-Week-Press-Release-Final.pdf"
+  },
+  {
+   "from": "maurice-edington",
+   "to": "udc",
+   "type": "Role",
+   "label": "President",
+   "source": "https://www.udc.edu/news/?p=3360"
+  },
+  {
+   "from": "charles-baylis",
+   "to": "baylor-smart-hub",
+   "type": "Role",
+   "label": "Principal Investigator",
+   "source": "https://api.ai-analytics.org/grant/nsf/2525692"
+  },
+  {
+   "from": "tommy-luginbill",
+   "to": "montgomery-college",
+   "type": "Role",
+   "label": "Executive Director, PIC MC",
+   "source": "https://advocate.montgomerycollege.edu/news/press-releases/2026-7-9-as-space-industry-expands-montgomery-college-builds-marylands-next-generation-workforce.html"
+  },
+  {
+   "from": "us-dol",
+   "to": "wia",
+   "type": "Funding",
+   "label": "$29.9M to expand telecom registered apprenticeships (July 2026)",
+   "source": "https://www.datacenterdynamics.com/en/news/wireless-infrastructure-association-secures-299m-for-telecoms-apprenticeships/"
+  },
+  {
+   "from": "wia",
+   "to": "tirap",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "National sponsor of TIRAP",
+   "source": "https://wia.org/?p=24716"
+  },
+  {
+   "from": "wia",
+   "to": "montgomery-college",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "5G Readiness Program, four 5G credentials (2025)",
+   "source": "https://wia.org/montgomery-county-5g-readiness-program/"
+  },
+  {
+   "from": "worksource-montgomery",
+   "to": "montgomery-college",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Free 5G Broadband Bootcamp",
+   "source": "https://www.montgomerycollege.edu/workforce-development-continuing-education/gite/gite-training-forms/5g-broadband-bootcamp.html"
+  },
+  {
+   "from": "futureg",
+   "to": "nps",
+   "type": "Funding",
+   "label": "$1.8M over five years for 5G/FutureG education and research (ADOSD)",
+   "source": "https://www.cto.mil/?p=13192"
+  },
+  {
+   "from": "nsf",
+   "to": "baylor-smart-hub",
+   "type": "Funding",
+   "label": "$998K for national spectrum workforce program (2025 to 2028)",
+   "source": "https://smarthub.research.baylor.edu/news/story/2025/smart-hub-receives-1m-grant-national-spectrum-workforce-development"
+  },
+  {
+   "from": "dc-wic",
+   "to": "dc-does",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "WIOA memorandum of understanding",
+   "source": "https://dccouncil.gov/wp-content/uploads/2026/05/2026-BOH-Questions-Workforce-Investment-Council-Original-1.pdf"
+  },
+  {
+   "from": "udc",
+   "to": "dc-wic",
+   "type": "Membership",
+   "label": "UDC president holds a board seat",
+   "source": "https://dcworks.dc.gov/am/page/workforce-investment-council-board-members"
   }
  ]
 }
