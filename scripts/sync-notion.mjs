@@ -9,7 +9,7 @@
 //
 // Merge rules (so map-only data is never lost):
 // - Existing map entries are updated from Notion. An empty Notion field never blanks a map field.
-// - Extra map-only fields (hub, chal, funding, units, noscore) are kept.
+// - Extra map-only fields (hub, chal, funding, sector, units, noscore) are kept.
 // - Entries that are only in the map file, and not in Notion at all, are kept.
 // - Notion links are added or updated. Links are never deleted by the sync, except when
 //   one end has been made private.
