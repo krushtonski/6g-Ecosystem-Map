@@ -40171,6 +40171,25 @@
     "https://modev.com/spatial"
    ],
    "website": "https://modev.com/spatial"
+  },
+  {
+   "id": "airanaculus",
+   "name": "AiRANACULUS (A10 Systems LLC)",
+   "short": "AiRANACULUS",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "description": "Massachusetts company founded in 2019 that builds spectrum-aware RF and networking technology, from space to smart cities. Its work covers cross-layer optimization of 5G/6G and non-terrestrial networks, interference detection and geolocation, xApp/rApp development, and dynamic spectrum sharing between radar and commercial cellular.",
+   "address": "Burlington, MA",
+   "lat": 42.5047,
+   "lng": -71.1956,
+   "precision": "City",
+   "sources": [
+    "https://mtec-sc.org/members/a10-systems-llc-dba-airanaculus",
+    "https://mtec-sc.org/life-sciences/a10-systems-llc-dba-airanaculus",
+    "https://www.mwcbarcelona.com/exhibitors/32032-airanaculus"
+   ],
+   "website": "https://airanaculus.com",
+   "sector": "Network equipment, semiconductor, and technology companies"
   }
  ],
  "edges": [
