@@ -38648,6 +38648,753 @@
     "https://www.firstnet.gov/sites/default/files/March%202026%20Combined%20Board%20and%20Committees%20Meeting%20Transcript.pdf"
    ],
    "sector": "Federal government and public-sector partners"
+  },
+  {
+   "id": "forterra",
+   "name": "Forterra",
+   "short": "Forterra",
+   "category": "Defence & integrators",
+   "region": "Washington DC & Maryland",
+   "description": "Clarksburg, Maryland, company building autonomy and mission systems for military vehicles, with an office in Arlington. In 2025 it partnered with CHAOS Industries on an integrated autonomous counter-UAS capability, closed a $238 million Series C, and acquired mobile mesh network company goTenna.",
+   "address": "Clarksburg, MD",
+   "lat": 39.2387,
+   "lng": -77.2794,
+   "precision": "City",
+   "sources": [
+    "https://www.forterra.com/posts/chaos-industries-and-forterra-announce-partnership-to-deliver-integrated-autonomous-counter-uas-capabilities",
+    "https://www.forterra.com/posts/forterra-closes-238-million-series-c-cementing-leadership-in-autonomy-and-interoperable-systems",
+    "https://www.forterra.com/posts/forterra-secures-second-u-s-army-sandhills-prime-contract-enabling-the-armys-autonomous-breaching-and-terrain-shaping-operations"
+   ],
+   "sector": "Cybersecurity, defense, and national security"
+  },
+  {
+   "id": "platform-aerospace",
+   "name": "Platform Aerospace (Vanilla Unmanned)",
+   "short": "Platform Aerospace",
+   "category": "Defence & integrators",
+   "region": "Washington DC & Maryland",
+   "description": "Service-disabled veteran-owned UAS maker in St. Mary's County, near Naval Air Station Patuxent River. Its world-record Vanilla Group 3 ultra-long-endurance drone has flown more than 8 days unrefueled, acted as a communications relay at Valiant Shield 2024, and is on a Navy Phase III SBIR contract.",
+   "address": "43960 Airport View Drive, Hollywood, MD 20636",
+   "lat": 38.3155,
+   "lng": -76.55,
+   "precision": "Street address",
+   "sources": [
+    "https://www.defenceiq.com/events-c4isrglobal/sponsors/platform-aerospace",
+    "https://seapowermagazine.org/platform-aerospaces-vanilla-uas-communications-relay-at-valiant-shield-2024/",
+    "https://navysbir.com/success/docs/Platform_Aero-23.pdf"
+   ],
+   "sector": "Cybersecurity, defense, and national security"
+  },
+  {
+   "id": "dedrone",
+   "name": "Dedrone by Axon",
+   "short": "Dedrone",
+   "category": "Defence & integrators",
+   "region": "Northern Virginia",
+   "description": "Counter-drone and airspace security company headquartered in Sterling, Virginia, owned by Axon since 2024. Its Sterling site is a testing and demonstration center for federal and DoD customers, and in December 2026 TSA placed a delivery order under its 2026-2031 counter-UAS IDIQ.",
+   "address": "45662 Terminal Drive, Suite 110, Sterling, VA 20166",
+   "lat": 39.003,
+   "lng": -77.418,
+   "precision": "Street address",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dedrone_Holdings",
+    "https://www.dedrone.com/press/airspace-security-provider-dedrone-expands-federal-development-team-with-retention-of-lieutenant-general-keith-walker-u-s-army-40-retired-41",
+    "https://govtribe.com/award/federal-contract-award/delivery-order-70rda226d00000001-70t05027f6117n001"
+   ],
+   "sector": "Cybersecurity, defense, and national security"
+  },
+  {
+   "id": "d-fend",
+   "name": "D-Fend Solutions (U.S.)",
+   "short": "D-Fend Solutions",
+   "category": "Defence & integrators",
+   "region": "Northern Virginia",
+   "description": "Counter-UAS company whose EnforceAir system takes control of rogue drones rather than jamming them. Its U.S. entity is based in McLean, Virginia; customers include DoJ, DoD and DHS agencies, and a 2026 FCC waiver lets it supply deputized state and local police for events such as America250.",
+   "address": "McLean, VA",
+   "lat": 38.9339,
+   "lng": -77.1773,
+   "precision": "City",
+   "sources": [
+    "https://www.highergov.com/awardee/d-fend-solutions-ad-inc-10025067",
+    "https://www.washingtonexaminer.com/?p=3777411",
+    "https://docs.fcc.gov/public/attachments/DA-26-521A1.pdf"
+   ],
+   "sector": "Cybersecurity, defense, and national security"
+  },
+  {
+   "id": "relative-dynamics",
+   "name": "Relative Dynamics",
+   "short": "Relative Dynamics",
+   "category": "Equipment & tech vendors",
+   "region": "Washington DC & Maryland",
+   "description": "Maryland aerospace engineering firm specializing in laser and RF communications, astrodynamics and GNC, with staff supporting NASA Goddard in Greenbelt. It is building GOCArT, an optical ground terminal for Space Development Agency Tranche 2 and commercial satellites, under a Phase II SBIR.",
+   "address": "Laurel, MD",
+   "lat": 39.0993,
+   "lng": -76.8483,
+   "precision": "City",
+   "sources": [
+    "https://spacenews.com/?p=348508",
+    "https://www.highergov.com/awardee/relative-dynamics-inc-10022704",
+    "https://www.hirebase.org/company/relative-dynamics-inc/jobs/mechanical-design-engineer"
+   ],
+   "sector": "Network equipment, semiconductor, and technology companies"
+  },
+  {
+   "id": "scout-space",
+   "name": "Scout Space",
+   "short": "Scout Space",
+   "category": "Defence & integrators",
+   "region": "Northern Virginia",
+   "description": "Reston startup building in-space electro-optical sensors (Owl, Sparrow) and autonomy software for space domain awareness. It has Space Force and SpaceWERX contracts, including funding for a GEO space domain awareness sensor.",
+   "address": "2002 Edmund Halley Drive, Reston, VA 20191",
+   "lat": 38.953,
+   "lng": -77.353,
+   "precision": "Street address",
+   "sources": [
+    "https://www.cbinsights.com/investor/scout-2",
+    "https://spacenews.com/?p=441729",
+    "https://www.satellitetoday.com/government-military/2025/05/22/scout-space-wins-space-force-funding-for-geo-space-domain-awareness"
+   ],
+   "sector": "Cybersecurity, defense, and national security"
+  },
+  {
+   "id": "rkf-engineering",
+   "name": "RKF Engineering Solutions",
+   "short": "RKF Engineering",
+   "category": "Consultancy",
+   "region": "Washington DC & Maryland",
+   "description": "Bethesda engineering firm specializing in system capacity and intersystem coexistence between terrestrial and satellite networks, including widely cited 12 GHz and 6 GHz sharing studies. Acquired by Auria Space in January 2026.",
+   "address": "7500 Old Georgetown Road, Suite 1275, Bethesda, MD 20814",
+   "lat": 38.985,
+   "lng": -77.096,
+   "precision": "Street address",
+   "sources": [
+    "https://www.cbinsights.com/company/rkf-engineering-solutions",
+    "https://sspi.org/companies/rkf-engineering-llc",
+    "https://broadbandbreakfast.com/spacex-engineers-clash-over-whether-12-gigahertz-band-can-be-shared-with-5g-operators.md"
+   ],
+   "sector": "Technical research, testing, and validation"
+  },
+  {
+   "id": "quantum-space",
+   "name": "Quantum Space",
+   "short": "Quantum Space",
+   "category": "Equipment & tech vendors",
+   "region": "Washington DC & Maryland",
+   "description": "Rockville, Maryland, spacecraft company developing Ranger, a highly maneuverable vehicle for geostationary and cislunar missions, originally part of its QuantumNet cislunar architecture and now aimed at national security, civil and commercial uses.",
+   "address": "Rockville, MD",
+   "lat": 39.084,
+   "lng": -77.1528,
+   "precision": "City",
+   "sources": [
+    "https://job-boards.greenhouse.io/quantumspacellc/jobs/4193122009",
+    "https://app.dealroom.co/news/feed/quantum-space-raises-40m-for-ranger",
+    "https://qz.com/quantum-space-spac-merger-inflection-point-nasdaq-060826"
+   ],
+   "sector": "Cybersecurity, defense, and national security"
+  },
+  {
+   "id": "medstar",
+   "name": "MedStar Health",
+   "short": "MedStar Health",
+   "category": "Enterprise & end users",
+   "region": "Washington DC & Maryland",
+   "description": "Columbia, Maryland-based 10-hospital health system serving the Baltimore-Washington region, affiliated with Georgetown University Medical Center. Its CIO leads information systems and clinical engineering, and an Epic go-live is set for September 2027.",
+   "address": "Columbia, MD",
+   "lat": 39.2037,
+   "lng": -76.861,
+   "precision": "City",
+   "sources": [
+    "https://www.beckershospitalreview.com/healthcare-information-technology/ai/the-ai-taker-shaker-or-maker-balance-for-health-systems/",
+    "https://www.beckershospitalreview.com/executives/scott-maclean/"
+   ]
+  },
+  {
+   "id": "jhm",
+   "name": "Johns Hopkins Medicine",
+   "short": "Johns Hopkins Medicine",
+   "category": "Enterprise & end users",
+   "region": "Washington DC & Maryland",
+   "description": "Baltimore academic health system combining the Johns Hopkins Health System and School of Medicine, with an enterprise IT organization led by a senior vice president and CIO.",
+   "address": "Baltimore, MD",
+   "lat": 39.297,
+   "lng": -76.5929,
+   "precision": "City",
+   "sources": [
+    "https://www.hopkinsmedicine.org/about/leadership/johns-hopkins-medicine",
+    "https://hub.jhu.edu/2023/01/30/richard-mendola-vice-president-chief-information-officer"
+   ]
+  },
+  {
+   "id": "darksaber",
+   "name": "DarkSaber Labs",
+   "short": "DarkSaber Labs",
+   "category": "Defence & integrators",
+   "region": "Alexandria",
+   "description": "Alexandria, Virginia, startup founded in 2025 that builds electronic warfare systems based on agentic AI and edge computing. Its manpackable Yankee One is an AI-powered sensor fusion system that interprets signals, imagery and communications for dismounted troops.",
+   "address": "Alexandria, VA",
+   "lat": 38.806,
+   "lng": -77.048,
+   "precision": "City",
+   "sources": [
+    "https://www.janes.com/defence-intelligence-insights/defence-news/c4isr/darksaber-labs-develops-ew-system-for-dismounted-troops",
+    "https://app.swapcard.com/event/ndiaetc/exhibitor/RXhoaWJpdG9yXzI1NDU0NTU=",
+    "https://builtin.com/company/darksaber-labs/jobs"
+   ],
+   "sector": "Cybersecurity, defense, and national security"
+  },
+  {
+   "id": "opswat-cip-lab",
+   "name": "OPSWAT Critical Infrastructure Protection Lab (Arlington)",
+   "short": "OPSWAT CIP Lab",
+   "category": "Programs & testbeds",
+   "region": "Northern Virginia",
+   "description": "OPSWAT's Washington, D.C. office and critical infrastructure protection cybersecurity lab in Arlington, opened in May 2025, where visitors can work hands-on with IT, OT and ICS security scenarios.",
+   "address": "Arlington, VA",
+   "lat": 38.8816,
+   "lng": -77.091,
+   "precision": "City",
+   "sources": [
+    "https://www.opswat.com/labs/washington-dc",
+    "https://www.opswat.com/blog/opswat-opens-new-cybersecurity-lab-office-in-arlington-va"
+   ],
+   "sector": "Cybersecurity, defense, and national security"
+  },
+  {
+   "id": "blacklynx",
+   "name": "BlackLynx (Jacobs)",
+   "short": "BlackLynx",
+   "category": "Equipment & tech vendors",
+   "region": "Washington DC & Maryland",
+   "description": "Rockville, Maryland, provider of advanced edge processing and analytics for national security, formerly Ryft Systems, acquired by Jacobs in 2021. Its software is built for constrained, disconnected and edge environments.",
+   "address": "7362 Calhoun Place, Rockville, MD 20855",
+   "lat": 39.111,
+   "lng": -77.188,
+   "precision": "Street address",
+   "sources": [
+    "https://www.cbinsights.com/company/data-design-corporation",
+    "https://www.jacobs.com/technology/blackstack"
+   ],
+   "sector": "Cybersecurity, defense, and national security"
+  },
+  {
+   "id": "quantum-connect",
+   "name": "Quantum Connect (Quantum Park, Ashburn)",
+   "short": "Quantum Connect",
+   "category": "Equipment & tech vendors",
+   "region": "Northern Virginia",
+   "description": "Planned 20 MW data center at AREP's Quantum Park in Ashburn, the former UUNet site, offering 1-3 MW private suites and up to 30 kW racks for AI inference, edge caching and regional compute. Leasing is handled with PowerHouse Data Centers.",
+   "address": "22001 Loudoun County Parkway, Ashburn, VA 20147",
+   "lat": 39.014,
+   "lng": -77.462,
+   "precision": "Street address",
+   "sources": [
+    "https://www.datacenterdynamics.com/en/news/20mw-data-center-planned-at-areps-quantum-park-in-ashburn-virginia/",
+    "https://www.datacenterfrontier.com/site-selection/article/55263723/lets-go-build-some-data-centers-powerhouse-drives-hyperscale-and-ai-infrastructure-across-north-america",
+    "https://www.datacentermap.com/usa/virginia/ashburn/quantum-connect/"
+   ],
+   "sector": "Cloud, AI, and data center infrastructure"
+  },
+  {
+   "id": "yondr-nova",
+   "name": "Yondr Group (Northern Virginia)",
+   "short": "Yondr Group",
+   "category": "Equipment & tech vendors",
+   "region": "Northern Virginia",
+   "description": "Hyperscale data center developer with a 96 MW Loudoun County campus built with JK Land Holdings and 240 MW more planned next door. In 2026 it and Cerberus bought a 40-acre Manassas site for a 72 MW campus due in 2029.",
+   "address": "Aldie, VA",
+   "lat": 38.9757,
+   "lng": -77.6414,
+   "precision": "City",
+   "sources": [
+    "https://w.media/yondr-groups-second-northern-virginia-data-center-is-ready-for-service/",
+    "https://www.cerberus.com/media/cerberus-and-yondr-acquire-40-acres-in-northern-virginia-to-build-72mw-data-center/",
+    "https://www.datacentermap.com/usa/virginia/dulles/yondr-loundoun-county-dc2/"
+   ],
+   "sector": "Cloud, AI, and data center infrastructure"
+  },
+  {
+   "id": "brightline-interactive",
+   "name": "Brightline Interactive",
+   "short": "Brightline Interactive",
+   "category": "Equipment & tech vendors",
+   "region": "Alexandria",
+   "description": "Alexandria-founded studio that designs and builds immersive, interactive and virtual reality experiences, training scenarios and simulations for government and commercial customers, with a focus on spatial computing and 5G integration. Part of The Glimpse Group since 2022.",
+   "address": "Alexandria, VA",
+   "lat": 38.803,
+   "lng": -77.044,
+   "precision": "City",
+   "sources": [
+    "https://arborxr.com/content-creator/brightline-interactive",
+    "https://www.cbinsights.com/company/brightline-interactive",
+    "https://clutch.co/profile/brightline-interactive"
+   ],
+   "sector": "Network equipment, semiconductor, and technology companies"
+  },
+  {
+   "id": "arlington-digital-equity",
+   "name": "Arlington Digital Equity Coalition",
+   "short": "Digital Equity Coalition",
+   "category": "Associations & alliances",
+   "region": "Northern Virginia",
+   "description": "Coalition launched by Arlington County's Digital Equity Initiative in February 2025, convening nonprofits, technology providers, county and school staff. It meets quarterly, its 2026 meetings covered AI and community development, and county digital equity grantees must join it.",
+   "address": "Arlington, VA",
+   "lat": 38.88,
+   "lng": -77.1068,
+   "precision": "City",
+   "sources": [
+    "https://www.arlingtonva.us/Government/Departments/Community-Planning-Housing-Development/Digital-Equity-Initiative/Coalition",
+    "https://citizenportal.ai/articles/8878900/arlingtons-digital-equity-coalition-grows-county-plans-fall-digital-discovery-fa",
+    "https://www.eventbrite.com/e/artificial-intelligence-community-development-tickets-1988858652769"
+   ],
+   "sector": "Regional economic development and commercialization"
+  },
+  {
+   "id": "ae-ventures",
+   "name": "AE Ventures (AE Industrial Partners)",
+   "short": "AE Ventures",
+   "category": "Government & funders",
+   "region": "Rest of US & global",
+   "description": "Venture arm of Boca Raton-based AE Industrial Partners. In December 2026 it closed AE Ventures Fund III with more than $330 million of investable capital, including expected SBA leverage, for early-stage national security, advanced manufacturing and critical technology companies.",
+   "address": "Boca Raton, FL",
+   "lat": 26.3683,
+   "lng": -80.1289,
+   "precision": "City",
+   "sources": [
+    "https://www.govconwire.com/articles/ae-industrial-330m-venture-fund-iii-sbicct-dow-sba",
+    "https://citybiz.co/article/946875/ae-industrial-partners-closes-venture-fund-iii-with-over-330-million"
+   ],
+   "sector": "Regional economic development and commercialization"
+  },
+  {
+   "id": "tdf-ventures",
+   "name": "TDF Ventures",
+   "short": "TDF Ventures",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "description": "Chevy Chase, Maryland, early-stage venture firm investing at seed and Series A in enterprise infrastructure, software and services, including networks, cybersecurity and AI, from its $150 million Fund V.",
+   "address": "2 Wisconsin Circle, Suite 920, Chevy Chase, MD 20815",
+   "lat": 38.9625,
+   "lng": -77.0858,
+   "precision": "Street address",
+   "sources": [
+    "https://www.cbinsights.com/investor/tdf-ventures",
+    "https://www.datanyze.com/companies/tdf-ventures/117949029",
+    "https://builtworlds.com/companies/tdf-ventures/"
+   ],
+   "sector": "Regional economic development and commercialization"
+  },
+  {
+   "id": "new-north-ventures",
+   "name": "New North Ventures",
+   "short": "New North Ventures",
+   "category": "Government & funders",
+   "region": "Rest of US & global",
+   "description": "Early-stage venture fund investing in dual-use technologies across DoD critical technology areas, with first checks of $250,000 to $2.5 million. Its Fund II is backed by the Office of Strategic Capital and SBA SBICCT program.",
+   "address": "Portsmouth, NH",
+   "lat": 43.0718,
+   "lng": -70.7626,
+   "precision": "City",
+   "sources": [
+    "https://newnorthvc.com/pitch-us",
+    "https://www.openvc.app/fund/New%20North%20Ventures",
+    "https://www.newnorthvc.com/sbicct"
+   ],
+   "sector": "Regional economic development and commercialization"
+  },
+  {
+   "id": "seed-round-capital",
+   "name": "Seed Round Capital",
+   "short": "Seed Round Capital",
+   "category": "Government & funders",
+   "region": "Rest of US & global",
+   "description": "Houston-based pre-seed venture firm founded in 2021, investing $50,000 to $250,000 in U.S. deep tech and dual-use startups across defense, space, energy, materials and biotech.",
+   "address": "Houston, TX",
+   "lat": 29.7604,
+   "lng": -95.3698,
+   "precision": "City",
+   "sources": [
+    "https://venturecapitalcareers.com/companies/seed-round-capital"
+   ],
+   "sector": "Regional economic development and commercialization"
+  },
+  {
+   "id": "futureg-rapid",
+   "name": "RAPID: Real-world Application Prototyping for ISAC Demonstrations (FutureG)",
+   "short": "FutureG RAPID",
+   "category": "Programs & testbeds",
+   "region": "Northern Virginia",
+   "description": "DoD FutureG Office program, run with the National Spectrum Consortium, that in November 2026 made 11 awards worth more than $50 million to teams prototyping integrated sensing and communications (ISAC) for military and commercial use. Nearly 30 companies and universities take part, about two-thirds of them small or nontraditional contractors.",
+   "address": "Arlington, VA",
+   "lat": 38.8719,
+   "lng": -77.0563,
+   "precision": "City",
+   "sources": [
+    "https://militaryembedded.com/comms/spectrum-management/integrated-sensing-and-communications-awards-for-future-6g-tech-announced",
+    "https://www.militaryaerospace.com/communications/article/55417118/futureg-awards-more-than-50-million-for-integrated-sensing-and-communications-prototypes",
+    "https://www.telecomtv.com/content/5g/nokia-federal-solutions-awarded-department-of-war-rapid-contract-56684/amp/"
+   ],
+   "sector": "Federal government and public-sector partners"
+  },
+  {
+   "id": "talent-capital",
+   "name": "Talent Capital (TalentCapital.AI)",
+   "short": "Talent Capital",
+   "category": "Programs & testbeds",
+   "region": "Washington DC & Maryland",
+   "description": "Regional AI-powered workforce platform housed at the Metropolitan Washington Council of Governments, launched in October 2025 to match displaced federal workers with jobs, training and coaching across DC, Maryland and Virginia. By April 2026 it connected more than 83,000 users to 65,000 jobs.",
+   "address": "777 N Capitol St NE, Suite 300, Washington, DC 20002",
+   "lat": 38.9007,
+   "lng": -77.009,
+   "precision": "Street address",
+   "sources": [
+    "https://www.mwcog.org/newsroom/2025/10/01/greater-washington-region-unites-for-first-of-its-kind-workforce-digital-tool-for-displaced-federal-workers-/",
+    "https://www.mwcog.org/newsroom/2026/04/27/cog-analysis-shows-disproportionate-impact-of-federal-job-cuts-in-metropolitan-washington-region/",
+    "https://www.mwcog.org/newsroom/2026/04/15/talent-capital-april-update/"
+   ],
+   "sector": "Workforce and talent development"
+  },
+  {
+   "id": "wiley-rein",
+   "name": "Wiley Rein LLP",
+   "short": "Wiley",
+   "category": "Consultancy",
+   "region": "Washington DC & Maryland",
+   "description": "Washington law firm whose Telecom, Media & Technology practice, with more than 60 attorneys, policy advisors and engineers, covers wireless and spectrum, space and satellite, equipment authorization and Team Telecom matters.",
+   "address": "2050 M Street NW, Washington, DC 20036",
+   "lat": 38.9057,
+   "lng": -77.0457,
+   "precision": "Street address",
+   "sources": [
+    "https://www.wiley.law/about-contact.html",
+    "https://www.wiley.law/pressrelease-Wiley-Broadens-TMT-Practice-with-Arrival-of-Space-and-Spectrum-Policy-Leader-Shiva-Goel",
+    "https://www.wiley.law/legacy-practices-1"
+   ],
+   "sector": "Regional economic development and commercialization"
+  },
+  {
+   "id": "latham-dc",
+   "name": "Latham & Watkins (Washington, D.C.)",
+   "short": "Latham & Watkins",
+   "category": "Consultancy",
+   "region": "Washington DC & Maryland",
+   "description": "Washington office of Latham & Watkins, home to the global chair of its Communications Law practice, which advises wireless carriers, satellite companies and investors on FCC regulation, spectrum strategy and transactions.",
+   "address": "555 Eleventh Street NW, Suite 1000, Washington, DC 20004",
+   "lat": 38.896,
+   "lng": -77.027,
+   "precision": "Street address",
+   "sources": [
+    "https://lw.com/en/offices/washington-dc",
+    "https://legal500.com/firms/50571-latham-watkins-llp/50803-washington-dc-usa/lawyers/614462-matthew-a-brill",
+    "https://www.lw.com/es/practices/communications"
+   ],
+   "sector": "Regional economic development and commercialization"
+  },
+  {
+   "id": "hogan-lovells-dc",
+   "name": "Hogan Lovells (Washington, D.C.)",
+   "short": "Hogan Lovells",
+   "category": "Consultancy",
+   "region": "Washington DC & Maryland",
+   "description": "Washington-based telecoms and space and satellite practice advising network operators, equipment makers and investors on spectrum policy, satellite licensing and space transactions, including hybrid satellite-terrestrial and drone systems.",
+   "address": "Washington, DC",
+   "lat": 38.899,
+   "lng": -77.031,
+   "precision": "City",
+   "sources": [
+    "https://www.legal500.com/rankings/ranking/c-united-states/media-technology-and-telecoms/telecoms-and-broadcast-transactions/2116-hogan-lovells-us-llp",
+    "https://www.hlc.com/-/media/project/capabilities/service/pdfs/hogan-lovells-space-and-satellite-brochure.pdf"
+   ],
+   "sector": "Regional economic development and commercialization"
+  },
+  {
+   "id": "covington-dc",
+   "name": "Covington & Burling (Washington, D.C.)",
+   "short": "Covington",
+   "category": "Consultancy",
+   "region": "Washington DC & Maryland",
+   "description": "Washington law firm with a Band 1 national security practice covering CFIUS, export controls and sanctions, cybersecurity, defense contracting and Team Telecom reviews, alongside a telecom, broadcast and satellite practice.",
+   "address": "Washington, DC",
+   "lat": 38.901,
+   "lng": -77.025,
+   "precision": "City",
+   "sources": [
+    "https://www.cov.com/en/news-and-insights/news/2026/09/covingtons-market-leading-national-security-practice-announces-integrated-offering",
+    "https://www.cov.com/pt-br/practices-and-industries/practices/regulatory-and-public-policy/national-security",
+    "https://www.cov.com/de-de/practices-and-industries/industries/aerospace-defense-and-national-security"
+   ],
+   "sector": "Regional economic development and commercialization"
+  },
+  {
+   "id": "wbk",
+   "name": "Wilkinson Barker Knauer, LLP",
+   "short": "WBK",
+   "category": "Consultancy",
+   "region": "Washington DC & Maryland",
+   "description": "One of the largest U.S. law firms focused on communications and technology, advising on spectrum management, wireless regulation and transactions. Best Lawyers named it Law Firm of the Year in communications law six times, most recently in 2025.",
+   "address": "1800 M Street NW, Suite 800N, Washington, DC 20036",
+   "lat": 38.9056,
+   "lng": -77.042,
+   "precision": "Street address",
+   "sources": [
+    "https://chambers.com/law-firm/wilkinson-barker-knauer-llp-usa-5:2529",
+    "https://www.wbklaw.com/about/",
+    "https://legal500.com/rankings/ranking/c-united-states/media-technology-and-telecoms/telecoms-and-broadcast-regulatory/52293-wilkinson-barker-knauer-llp"
+   ],
+   "sector": "Regional economic development and commercialization"
+  },
+  {
+   "id": "intellectual-point",
+   "name": "Intellectual Point",
+   "short": "Intellectual Point",
+   "category": "Academic & research",
+   "region": "Northern Virginia",
+   "description": "Sterling, Virginia, IT training and workforce development company offering instructor-led certification courses in cybersecurity, cloud, Cisco CCNA/CCNP networking and data. It is a Preferred VET TEC 2.0 provider for in-person training in Northern Virginia, a SkillBridge option for transitioning service members, and a 2024 Platinum HIRE Vets Medallion recipient.",
+   "address": "46175 Westlake Drive, Suite 250, Sterling, VA 20165",
+   "lat": 39.0115,
+   "lng": -77.4006,
+   "precision": "Street address",
+   "sources": [
+    "https://vettec.intellectualpoint.com/",
+    "https://niccs.cisa.gov/training/catalog/intellectual-point",
+    "https://www.military.com/veteran-jobs/how-veterans-can-get-same-reskilling-training-open-civilians.html",
+    "https://intellectualpoint.com/blog/"
+   ],
+   "sector": "Workforce and talent development"
+  },
+  {
+   "id": "ata-herndon",
+   "name": "Applied Technology Academy (Herndon)",
+   "short": "Applied Technology Academy",
+   "category": "Academic & research",
+   "region": "Northern Virginia",
+   "description": "Woman-owned training provider, in business since 2008, offering instructor-led CompTIA, cybersecurity, cloud, AI and project management certifications to military units, veterans and DoD contractors. It accepts VA VR&E (Chapter 31) and GI Bill benefits, hosts DoD SkillBridge internships, and has a Herndon, Virginia, location.",
+   "address": "620 Herndon Parkway, Suite 120A, Herndon, VA 20170",
+   "lat": 38.966,
+   "lng": -77.388,
+   "precision": "Street address",
+   "sources": [
+    "https://appliedtechnologyacademy.com/?p=99178",
+    "https://appliedtechnologyacademy.com/?p=10261",
+    "https://unf.appliedtechnologyacademy.com/?p=20579",
+    "https://appliedtechnologyacademy.com/wp-content/uploads/2026/06/ATA_VA_Approved_Training_Programs.pdf"
+   ],
+   "sector": "Workforce and talent development"
+  },
+  {
+   "id": "vet-tec-2",
+   "name": "VET TEC 2.0 (VA high-tech training program)",
+   "short": "VET TEC 2.0",
+   "category": "Programs & testbeds",
+   "region": "Washington DC & Maryland",
+   "description": "Department of Veterans Affairs program that pays approved providers the full cost of high-tech, non-degree training for veterans and gives students a monthly housing allowance. It is capped at 4,000 participants a year, payments began in July 2026, and veterans need no remaining GI Bill eligibility to use it.",
+   "address": "Washington, DC",
+   "lat": 38.9005,
+   "lng": -77.0345,
+   "precision": "City",
+   "sources": [
+    "https://www.va.gov/education/other-va-education-benefits/vet-tec-2/",
+    "https://content.govdelivery.com/attachments/USVAVBA/2026/05/06/file_attachments/3641652/VET%20TEC%202.0%20Webinar%20Slides.pdf",
+    "https://content.govdelivery.com/attachments/USVAVBA/2026/04/29/file_attachments/3633092/VT2.0_TrainingProvider_Roadmap.pdf",
+    "https://news.clearancejobs.com/2026/08/13/fast-track-a-career-in-tech-with-vet-tec-2-0/"
+   ],
+   "sector": "Workforce and talent development"
+  },
+  {
+   "id": "gw-5g-cert",
+   "name": "GW Graduate Certificate in 5G and Beyond",
+   "short": "GW 5G and Beyond Certificate",
+   "category": "Programs & testbeds",
+   "region": "Washington DC & Maryland",
+   "description": "George Washington University School of Engineering graduate certificate for telecom professionals, wireless engineers and researchers, with courses including wireless networks and propagation modeling. Credits can transfer into a GW master's program.",
+   "address": "800 22nd St NW, Washington, DC 20052",
+   "lat": 38.8997,
+   "lng": -77.0486,
+   "precision": "Street address",
+   "sources": [
+    "https://graduate.engineering.gwu.edu/node/1866",
+    "https://bulletin.gwu.edu/engineering-applied-science/electrical-computer-engineering/5g-and-beyond-certificate/",
+    "https://ece.engineering.gwu.edu/node/2426"
+   ],
+   "sector": "Workforce and talent development"
+  },
+  {
+   "id": "iec-chesapeake",
+   "name": "IEC Chesapeake",
+   "short": "IEC Chesapeake",
+   "category": "Academic & research",
+   "region": "Washington DC & Maryland",
+   "description": "Mid-Atlantic chapter of the Independent Electrical Contractors, training electrical and low-voltage apprentices for over 40 years. Its BICSI-recognized Telecommunications Technician registered apprenticeship is approved in Maryland, DC and Virginia.",
+   "address": "8751 Freestate Drive, Suite 250, Laurel, MD 20723",
+   "lat": 39.119,
+   "lng": -76.841,
+   "precision": "Street address",
+   "sources": [
+    "https://www.cbinsights.com/company/iec-chesapeake/",
+    "https://files.constantcontact.com/0a4e6706201/300f7075-ba43-4212-8c37-8aa8283c168a.pdf",
+    "https://www.ecmweb.com/contractor/district-columbia-office-apprenticeship-information-and-training-approves-iec-chesapeake-",
+    "https://virginiaworks.gov/wp-content/uploads/2025/09/IEC-Chesapeake-Modification-Request-Form-1-signed.pdf"
+   ],
+   "sector": "Workforce and talent development"
+  },
+  {
+   "id": "josh-araujo",
+   "name": "Josh Araujo",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "CEO of Forterra, which builds modular autonomy for military vehicles. He announced the company's 2025 counter-UAS partnership with CHAOS Industries.",
+   "role": "CEO, Forterra",
+   "org": "forterra",
+   "address": "Clarksburg, MD",
+   "lat": 39.2387,
+   "lng": -77.2794,
+   "precision": "City",
+   "sources": [
+    "https://markets.financialcontent.com/pennwell.cabling/article/bizwire-2025-10-15-chaos-industries-and-forterra-announce-partnership-to-deliver-integrated-autonomous-counteruas-capabilities"
+   ],
+   "sector": "Cybersecurity, defense, and national security"
+  },
+  {
+   "id": "scott-maclean",
+   "name": "Scott MacLean",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Senior vice president and CIO of MedStar Health, leading information systems and clinical engineering across the 10-hospital system. Former board chair of CHIME and HIMSS, and named one of Becker's 2026 Great Leaders in Healthcare.",
+   "role": "Senior Vice President and CIO, MedStar Health",
+   "org": "medstar",
+   "address": "Columbia, MD",
+   "lat": 39.2037,
+   "lng": -76.861,
+   "precision": "City",
+   "sources": [
+    "https://www.beckershospitalreview.com/executives/scott-maclean/",
+    "https://www.beckershospitalreview.com/recognition/great-leaders-in-healthcare/scott-maclean-2/",
+    "https://medstarhealth.org/about/medstar-health-leadership/scott-t-maclean"
+   ]
+  },
+  {
+   "id": "richard-mendola",
+   "name": "Richard Mendola",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Senior vice president and CIO at Johns Hopkins Medicine, responsible for enterprise IT systems and infrastructure across Johns Hopkins University and Medicine since 2023. Previously spent 17 years at Emory University.",
+   "role": "Senior Vice President and CIO, Johns Hopkins Medicine",
+   "org": "jhm",
+   "address": "Baltimore, MD",
+   "lat": 39.297,
+   "lng": -76.5929,
+   "precision": "City",
+   "sources": [
+    "https://www.hopkinsmedicine.org/about/leadership/johns-hopkins-medicine",
+    "https://hub.jhu.edu/2023/01/30/richard-mendola-vice-president-chief-information-officer"
+   ]
+  },
+  {
+   "id": "brian-oconnor-darksaber",
+   "name": "Brian O'Connor",
+   "category": "Person",
+   "region": "Alexandria",
+   "description": "CEO of DarkSaber Labs, which builds the manpackable Yankee One AI electronic warfare system. He has discussed testing and procurement with the Pentagon, focused on SOCOM and JSOC units.",
+   "role": "CEO, DarkSaber Labs",
+   "org": "darksaber",
+   "address": "Alexandria, VA",
+   "lat": 38.806,
+   "lng": -77.048,
+   "precision": "City",
+   "sources": [
+    "https://www.janes.com/defence-intelligence-insights/defence-news/c4isr/darksaber-labs-develops-ew-system-for-dismounted-troops"
+   ],
+   "sector": "Cybersecurity, defense, and national security"
+  },
+  {
+   "id": "daniel-golding",
+   "name": "Daniel Golding",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "CTO of Appleby Strategy Group, who announced and represents the Quantum Connect data center at Quantum Park in Ashburn, designed for AI inference and high-density deployments between retail colocation and full-building leases.",
+   "role": "CTO, Appleby Strategy Group (Quantum Connect)",
+   "org": "quantum-connect",
+   "address": "22001 Loudoun County Parkway, Ashburn, VA 20147",
+   "lat": 39.014,
+   "lng": -77.462,
+   "precision": "Street address",
+   "sources": [
+    "https://direct.datacenterdynamics.com/en/news/20mw-data-center-planned-at-areps-quantum-park-in-ashburn-virginia",
+    "https://www.buzzsprout.com/860047/episodes/16073297-dan-golding-cto-of-appleby-strategy-group-on-behalf-of-quantum-connect-discusses-ai-ml-infrastructure-and-high-density-data-center-design"
+   ],
+   "sector": "Cloud, AI, and data center infrastructure"
+  },
+  {
+   "id": "matthew-brill",
+   "name": "Matthew Brill",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Global chair of Latham & Watkins' Communications Law practice in Washington, representing wireless carriers, satellite carriers and cable operators before the FCC and courts.",
+   "role": "Global Chair, Communications Law Practice, Latham & Watkins",
+   "org": "latham-dc",
+   "address": "555 Eleventh Street NW, Suite 1000, Washington, DC 20004",
+   "lat": 38.896,
+   "lng": -77.027,
+   "precision": "Street address",
+   "sources": [
+    "https://legal500.com/firms/50571-latham-watkins-llp/50803-washington-dc-usa/lawyers/614462-matthew-a-brill",
+    "https://www.lw.com/en/offices/Washington-DC"
+   ],
+   "sector": "Regional economic development and commercialization"
+  },
+  {
+   "id": "jennifer-hindin",
+   "name": "Jennifer Hindin",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Co-chair of Wiley's Telecom, Media & Technology practice and chair of its space and satellite group.",
+   "role": "Co-chair, Telecom, Media & Technology Practice, Wiley",
+   "org": "wiley-rein",
+   "address": "2050 M Street NW, Washington, DC 20036",
+   "lat": 38.9057,
+   "lng": -77.0457,
+   "precision": "Street address",
+   "sources": [
+    "https://www.wiley.law/pressrelease-Wiley-Promotes-Jennifer-Hindin-to-Co-Chair-Telecom-Media-and-Technology-Practice",
+    "https://chambers.com/department/wiley-rein-llp-telecom-broadcast-satellite-usa-5:641:12246:1:2865"
+   ],
+   "sector": "Regional economic development and commercialization"
+  },
+  {
+   "id": "bryan-tramont",
+   "name": "Bryan Tramont",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Co-leads Wilkinson Barker Knauer's telecoms regulatory team, advising on spectrum management, transactions and strategic advocacy before regulators.",
+   "role": "Co-lead, Telecoms Regulatory Practice, Wilkinson Barker Knauer",
+   "org": "wbk",
+   "address": "1800 M Street NW, Suite 800N, Washington, DC 20036",
+   "lat": 38.9056,
+   "lng": -77.042,
+   "precision": "Street address",
+   "sources": [
+    "https://www.legal500.fr/rankings/ranking/c-united-states/media-technology-and-telecoms/telecoms-and-broadcast-regulatory/52293-wilkinson-barker-knauer-llp",
+    "https://chambers.com/department/wilkinson-barker-knauer-llp-telecom-broadcast-satellite-usa-5:641:12246:1:2529"
+   ],
+   "sector": "Regional economic development and commercialization"
+  },
+  {
+   "id": "ari-fitzgerald",
+   "name": "Ari Fitzgerald",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Washington-based Hogan Lovells partner who leads its telecoms practice, advising network operators, equipment makers, trade associations and investors on communications and spectrum policy.",
+   "role": "Partner, Communications and Spectrum Policy, Hogan Lovells",
+   "org": "hogan-lovells-dc",
+   "address": "Washington, DC",
+   "lat": 38.899,
+   "lng": -77.031,
+   "precision": "City",
+   "sources": [
+    "https://www.legal500.com/rankings/ranking/c-united-states/media-technology-and-telecoms/telecoms-and-broadcast-transactions/2116-hogan-lovells-us-llp",
+    "https://www.legal500.de/rankings/ranking/c-united-states/media-technology-and-telecoms/telecoms-and-broadcast-transactions/2116-hogan-lovells-us-llp"
+   ],
+   "sector": "Regional economic development and commercialization"
   }
  ],
  "edges": [
@@ -58313,6 +59060,132 @@
    "type": "Contract or award",
    "label": "Nokia private 5G network across Exelon utilities incl. Pepco",
    "source": "https://tecknexus.com/nokia-exelon-private-5g-grid-modernization/"
+  },
+  {
+   "from": "josh-araujo",
+   "to": "forterra",
+   "type": "Role",
+   "label": "CEO, Forterra",
+   "source": "https://markets.financialcontent.com/pennwell.cabling/article/bizwire-2025-10-15-chaos-industries-and-forterra-announce-partnership-to-deliver-integrated-autonomous-counteruas-capabilities"
+  },
+  {
+   "from": "scott-maclean",
+   "to": "medstar",
+   "type": "Role",
+   "label": "Senior Vice President and CIO, MedStar Health",
+   "source": "https://www.beckershospitalreview.com/executives/scott-maclean/"
+  },
+  {
+   "from": "richard-mendola",
+   "to": "jhm",
+   "type": "Role",
+   "label": "Senior Vice President and CIO, Johns Hopkins Medicine",
+   "source": "https://www.hopkinsmedicine.org/about/leadership/johns-hopkins-medicine"
+  },
+  {
+   "from": "brian-oconnor-darksaber",
+   "to": "darksaber",
+   "type": "Role",
+   "label": "CEO, DarkSaber Labs",
+   "source": "https://www.janes.com/defence-intelligence-insights/defence-news/c4isr/darksaber-labs-develops-ew-system-for-dismounted-troops"
+  },
+  {
+   "from": "daniel-golding",
+   "to": "quantum-connect",
+   "type": "Role",
+   "label": "CTO, Appleby Strategy Group (Quantum Connect)",
+   "source": "https://direct.datacenterdynamics.com/en/news/20mw-data-center-planned-at-areps-quantum-park-in-ashburn-virginia"
+  },
+  {
+   "from": "matthew-brill",
+   "to": "latham-dc",
+   "type": "Role",
+   "label": "Global Chair, Communications Law Practice, Latham & Watkins",
+   "source": "https://legal500.com/firms/50571-latham-watkins-llp/50803-washington-dc-usa/lawyers/614462-matthew-a-brill"
+  },
+  {
+   "from": "jennifer-hindin",
+   "to": "wiley-rein",
+   "type": "Role",
+   "label": "Co-chair, Telecom, Media & Technology Practice, Wiley",
+   "source": "https://www.wiley.law/pressrelease-Wiley-Promotes-Jennifer-Hindin-to-Co-Chair-Telecom-Media-and-Technology-Practice"
+  },
+  {
+   "from": "bryan-tramont",
+   "to": "wbk",
+   "type": "Role",
+   "label": "Co-lead, Telecoms Regulatory Practice, Wilkinson Barker Knauer",
+   "source": "https://www.legal500.fr/rankings/ranking/c-united-states/media-technology-and-telecoms/telecoms-and-broadcast-regulatory/52293-wilkinson-barker-knauer-llp"
+  },
+  {
+   "from": "ari-fitzgerald",
+   "to": "hogan-lovells-dc",
+   "type": "Role",
+   "label": "Partner, Communications and Spectrum Policy, Hogan Lovells",
+   "source": "https://www.legal500.com/rankings/ranking/c-united-states/media-technology-and-telecoms/telecoms-and-broadcast-transactions/2116-hogan-lovells-us-llp"
+  },
+  {
+   "from": "blacklynx",
+   "to": "jacobs",
+   "type": "Membership",
+   "label": "Acquired by Jacobs (2021)",
+   "source": "https://www.cbinsights.com/company/data-design-corporation"
+  },
+  {
+   "from": "arlington-digital-equity",
+   "to": "arlington-county",
+   "type": "Membership",
+   "label": "Convened by the County's Digital Equity Initiative",
+   "source": "https://arlingtonva.us/Government/Departments/Community-Planning-Housing-Development/Digital-Equity-Initiative"
+  },
+  {
+   "from": "futureg-rapid",
+   "to": "futureg",
+   "type": "Funding",
+   "label": "Run and funded by the FutureG Office",
+   "source": "https://militaryembedded.com/comms/spectrum-management/integrated-sensing-and-communications-awards-for-future-6g-tech-announced"
+  },
+  {
+   "from": "futureg-rapid",
+   "to": "nsc",
+   "type": "Partnership / project",
+   "label": "Awards made through the National Spectrum Consortium",
+   "source": "https://militaryembedded.com/comms/spectrum-management/integrated-sensing-and-communications-awards-for-future-6g-tech-announced"
+  },
+  {
+   "from": "nokia-federal",
+   "to": "futureg-rapid",
+   "type": "Contract or award",
+   "label": "RAPID ISAC award (November 2026)",
+   "source": "https://www.telecomtv.com/content/5g/nokia-federal-solutions-awarded-department-of-war-rapid-contract-56684/amp/"
+  },
+  {
+   "from": "talent-capital",
+   "to": "mwcog",
+   "type": "Membership",
+   "label": "Housed at COG",
+   "source": "https://www.mwcog.org/newsroom/2025/10/01/greater-washington-region-unites-for-first-of-its-kind-workforce-digital-tool-for-displaced-federal-workers-/"
+  },
+  {
+   "from": "heather-mcgaffin",
+   "to": "city-of-alexandria",
+   "type": "Role",
+   "label": "Leads Alexandria emergency communications from January 4, 2027",
+   "source": "https://wjla.com/news/local/dc-911-director-leaving-for-alexandria-as-agency-improvements-accountability-questions"
+  },
+  {
+   "from": "intellectual-point",
+   "to": "vet-tec-2",
+   "type": "Membership",
+   "label": "Preferred VET TEC 2.0 provider",
+   "source": "https://vettec.intellectualpoint.com/"
+  },
+  {
+   "from": "gw-5g-cert",
+   "to": "gwu",
+   "type": "Membership",
+   "label": "GW School of Engineering certificate",
+   "source": "https://graduate.engineering.gwu.edu/node/1866"
   }
  ]
 }
