@@ -39395,6 +39395,61 @@
     "https://www.legal500.de/rankings/ranking/c-united-states/media-technology-and-telecoms/telecoms-and-broadcast-transactions/2116-hogan-lovells-us-llp"
    ],
    "sector": "Regional economic development and commercialization"
+  },
+  {
+   "id": "parsons",
+   "name": "Parsons Corporation",
+   "short": "Parsons",
+   "category": "Defence & integrators",
+   "region": "Northern Virginia",
+   "description": "Technology-focused defense, intelligence, security and infrastructure engineering firm headquartered in Chantilly, Virginia. In 2026 it advertised a 6G Security Program Manager role leading 6G security R&D for the Department of War, including 6G RAN sharing with coalition partners and a 6G security test range.",
+   "address": "Chantilly, VA",
+   "lat": 38.8946,
+   "lng": -77.4316,
+   "precision": "City",
+   "sources": [
+    "https://www.Wikipedia.org/wiki/3D/International",
+    "https://jobs.parsons.com/jobs/6-g-security-program-manager-virtual-r-180674-jobs--project-program-management--",
+    "https://www.careerbuilder.com/job-details/6g-security-program-manager-ashburn-va--91787f72-d611-4d2c-9adf-7d14b6b339f6"
+   ],
+   "sector": "Cybersecurity, defense, and national security"
+  },
+  {
+   "id": "corvus-consulting",
+   "name": "Corvus Consulting (Castellum)",
+   "short": "Corvus Consulting",
+   "category": "Defence & integrators",
+   "region": "Washington DC & Maryland",
+   "description": "Cyber, spectrum and electronic warfare consultancy for defense customers, part of Castellum Inc., registered in Hollywood, Maryland, with a Washington-area office in Vienna, Virginia. It has subcontracted to Peraton, Booz Allen and CACI, and advertised a 5G/6G military network integration program manager role in 2026.",
+   "address": "Hollywood, MD",
+   "lat": 38.344,
+   "lng": -76.5636,
+   "precision": "City",
+   "sources": [
+    "https://govtribe.com/vendors/corvus-consulting-llc-6ryp8",
+    "https://www.sweetspot.so/markets/federal/contractors/corvus-consulting-llc-mvgngad1jbs5/",
+    "https://www.corvus-consulting-llc.com/contact",
+    "https://jobs.defensedaily.com/job/program-manager-pm-5g6g-military-network-integration/84157436/"
+   ],
+   "sector": "Cybersecurity, defense, and national security"
+  },
+  {
+   "id": "circet-usa",
+   "name": "Circet USA",
+   "short": "Circet USA",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "description": "U.S. arm of global network infrastructure services group Circet, headquartered in Kennesaw, Georgia. It designs, builds, upgrades and maintains fiber, wireless and data center infrastructure for carriers, and in 2026 hired RF optimization engineers in Baltimore for 4G/5G rollouts.",
+   "address": "Kennesaw, GA",
+   "lat": 34.0234,
+   "lng": -84.6155,
+   "precision": "City",
+   "sources": [
+    "https://builtin.com/company/circet-usa",
+    "https://simplify.jobs/c/Circet-USA",
+    "https://to.indeed.com/aa6kfvwllfdl"
+   ],
+   "sector": "Telecommunications operators and network providers"
   }
  ],
  "edges": [
