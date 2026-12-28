@@ -21132,10 +21132,10 @@
    "region": "Northern Virginia",
    "role": null,
    "org": null,
-   "address": null,
-   "lat": null,
-   "lng": null,
-   "precision": null,
+   "address": "Fairfax, VA",
+   "lat": 38.8701,
+   "lng": -77.2297,
+   "precision": "City",
    "description": "Business-led state economic development program council for Northern Virginia. Its largest 2026 award, nearly $4M, launched National IQ programming including an Alexandria innovation lab.",
    "sources": [
     "https://www.dhcd.virginia.gov/governor-spanberger-announces-56-million-go-virginia-funding-support-innovation-economic-growth",
@@ -34872,6 +34872,27 @@
    "chal": [],
    "role": "Director of Economic Development, City of Manassas",
    "org": "manassas-ed"
+  },
+  {
+   "id": "lisa-shapiro",
+   "name": "Lisa Shapiro",
+   "short": "Lisa Shapiro",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Lead Managing Director of the GO Virginia Region 7 Council since 2025, leading its strategy, grants and innovation initiatives across Northern Virginia. Previously ran entrepreneurship programs at George Mason University and supported startups through Virginia's ICAP program.",
+   "address": "Fairfax, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.dhcd.virginia.gov/region-seven",
+    "https://www.gonorthernva.com/post/go-virginia-region-7-announces-new-managing-director",
+    "https://www.gonorthernva.com/news"
+   ],
+   "hub": [],
+   "chal": [],
+   "role": "Lead Managing Director, GO Virginia Region 7",
+   "org": "go-va-r7"
   }
  ],
  "edges": [
@@ -53550,6 +53571,13 @@
    "type": "Testbed / Trial / Consortium project",
    "label": "PAWR platforms hold and use the zones; PAWR filed the Iowa State proposal",
    "source": "https://broadbandbreakfast.com/fcc-opens-rural-innovation-zones-to-speed-up-5g-and-ag-tech-testing/"
+  },
+  {
+   "from": "lisa-shapiro",
+   "to": "go-va-r7",
+   "type": "Role",
+   "label": "Lead Managing Director, GO Virginia Region 7",
+   "source": "https://www.dhcd.virginia.gov/region-seven"
   }
  ]
 }
