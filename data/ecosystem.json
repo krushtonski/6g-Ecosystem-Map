@@ -38359,6 +38359,295 @@
    "website": "https://www.arlnow.com/",
    "hub": [],
    "chal": []
+  },
+  {
+   "id": "dc-hsema",
+   "name": "DC Homeland Security and Emergency Management Agency (HSEMA)",
+   "short": "DC HSEMA",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "description": "The District's emergency management agency, running the 24/7 all-hazards operations center, fusion center and emergency operations center. It plans communications for major events such as presidential inaugurations, and is home to the District's Statewide Interoperability Coordinator. The District opted in to FirstNet, citing capacity for large numbers of federal users and quick access to deployables.",
+   "address": "2720 Martin Luther King Jr Avenue SE, Washington, DC 20032",
+   "lat": 38.8456,
+   "lng": -76.9947,
+   "precision": "Street address",
+   "sources": [
+    "https://hsema.dc.gov/node/1687256",
+    "https://dccouncil.gov/wp-content/uploads/2026/05/FY27-HSEMA-Budget-Oversight-Question-Responses.pdf",
+    "https://www.cisa.gov/safecom/ncswic-dc",
+    "https://firstnet.gov/public-safety/firstnet-for/district-columbia"
+   ],
+   "sector": "Federal government and public-sector partners"
+  },
+  {
+   "id": "dc-ouc",
+   "name": "DC Office of Unified Communications (OUC)",
+   "short": "DC 911 (OUC)",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "description": "Runs the District's 911 and 311 centers. Its budget funds the radios, mobile data terminals and other public safety communications tools used across the city by MPD and FEMS, including a FY27 replacement of 500 portable radios.",
+   "address": "2720 Martin Luther King Jr Avenue SE, Washington, DC 20032",
+   "lat": 38.8452,
+   "lng": -76.9951,
+   "precision": "Street address",
+   "sources": [
+    "https://dccouncil.gov/wp-content/uploads/2026/05/OUC-FY27-Budget-Testimony.pdf"
+   ],
+   "sector": "Federal government and public-sector partners"
+  },
+  {
+   "id": "fairfax-dpsc",
+   "name": "Fairfax County Department of Public Safety Communications (Fairfax County 9-1-1)",
+   "short": "Fairfax County 9-1-1",
+   "category": "Government & funders",
+   "region": "Northern Virginia",
+   "description": "Fairfax County's 911 center, the largest public safety answering point in Virginia and one of the 10 largest in the United States. It uses AI within its computer-aided dispatch system to modernize emergency communications.",
+   "address": "4890 Alliance Drive, Fairfax, VA 22030",
+   "lat": 38.8597,
+   "lng": -77.3566,
+   "precision": "Street address",
+   "sources": [
+    "https://www.fairfaxcounty.gov/911/node/167",
+    "https://www.fairfaxcounty.gov/news/node/676",
+    "https://www.vaco.org/wp-content/uploads/2026/04/Fairfax911ArtificalIntelligence26.pdf"
+   ],
+   "sector": "Federal government and public-sector partners",
+   "funding": [
+    "GO Virginia Funding Eligibility"
+   ]
+  },
+  {
+   "id": "port-of-baltimore",
+   "name": "Maryland Port Administration (Port of Baltimore)",
+   "short": "Port of Baltimore",
+   "category": "Enterprise & end users",
+   "region": "Washington DC & Maryland",
+   "description": "State agency that runs the public terminals of the Helen Delich Bentley Port of Baltimore, which is tied to more than 273,000 Maryland jobs. It has an Office of Navigation, Innovation & Stewardship, and in 2025 its public terminals handled more roll-on/roll-off farm and construction equipment than any other U.S. port.",
+   "address": "Baltimore, MD",
+   "lat": 39.2655,
+   "lng": -76.5784,
+   "precision": "City",
+   "sources": [
+    "https://mpa.maryland.gov/Documents/port-commission/May52026OpenSessionMinutes.pdf",
+    "https://governor.maryland.gov/news/press/pages/governor-moore-announces-banner-year-for-handling-cargo-at-the-helen-delich-bentley-port-of-baltimore.aspx"
+   ],
+   "sector": "Federal government and public-sector partners"
+  },
+  {
+   "id": "pepco",
+   "name": "Pepco (Exelon)",
+   "short": "Pepco",
+   "category": "Enterprise & end users",
+   "region": "Washington DC & Maryland",
+   "description": "Exelon utility supplying electricity to Washington, D.C., and nearby Maryland, headquartered at Edison Place. Exelon has chosen Nokia to design, deploy and manage a private 5G network across its utilities, including Pepco and BGE, using hundreds of radio sites to consolidate grid communications.",
+   "address": "701 Ninth Street NW, Washington, DC 20068",
+   "lat": 38.8992,
+   "lng": -77.0236,
+   "precision": "Street address",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pepco",
+    "https://commercialobserver.com/2025/04/exelon-pepco-holdings-dc-hq",
+    "https://tecknexus.com/nokia-exelon-private-5g-grid-modernization/"
+   ],
+   "sector": "Telecommunications operators and network providers"
+  },
+  {
+   "id": "dawn-zimmer",
+   "name": "Dawn Zimmer",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Named in December 2026 as WMATA's Executive Vice President and Chief Digital Officer, leading Metro's digital modernization and AI programs. Previously Chief Information Officer at the U.S. Department of Energy from November 2025.",
+   "role": "Executive Vice President and Chief Digital Officer, WMATA (announced December 2026)",
+   "org": "wmata",
+   "address": "Washington, DC",
+   "lat": 38.8951,
+   "lng": -77.0219,
+   "precision": "City",
+   "sources": [
+    "https://federalnewsnetwork.com/cio-news/2026/12/zimmer-to-become-fourth-energy-cio-to-leave-in-2-years/",
+    "https://www.wmata.com/about/board/meetings/board-pdfs/upload/3A-Digital-AI-Ecosystem-Acceleration-Update.pdf"
+   ],
+   "sector": "Federal government and public-sector partners"
+  },
+  {
+   "id": "goutam-kundu",
+   "name": "Goutam Kundu",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Technology chief at the Metropolitan Washington Airports Authority since 2013, now chief information and digital officer. His team built Queue Hub, an in-house AI and computer-vision platform that optimizes operations at Dulles and Reagan National.",
+   "role": "Chief Information and Digital Officer, MWAA",
+   "org": "mwaa",
+   "address": "Ronald Reagan Washington National Airport, Arlington, VA",
+   "lat": 38.8512,
+   "lng": -77.0402,
+   "precision": "Campus",
+   "sources": [
+    "https://getcoai.com/news/dc-airports-cut-wait-times-20-with-homegrown-ai-system/",
+    "https://www.constellationr.com/user/goutam-kundu"
+   ],
+   "sector": "Federal government and public-sector partners"
+  },
+  {
+   "id": "holly-miller-mpa",
+   "name": "Holly Miller",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Leads the Maryland Port Administration's Office of Navigation, Innovation & Stewardship, and briefed the Maryland Port Commission on port projects in 2026.",
+   "role": "Director, Office of Navigation, Innovation & Stewardship, Maryland Port Administration",
+   "org": "port-of-baltimore",
+   "address": "Baltimore, MD",
+   "lat": 39.2655,
+   "lng": -76.5784,
+   "precision": "City",
+   "sources": [
+    "https://mpa.maryland.gov/Documents/port-commission/May52026OpenSessionMinutes.pdf",
+    "https://mpa.maryland.gov/Documents/port-commission/OpenSessionMinutes120925.pdf"
+   ],
+   "sector": "Federal government and public-sector partners"
+  },
+  {
+   "id": "john-russell-dominion",
+   "name": "John Russell",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Named Dominion Energy's Chief AI and Digital Officer in July 2026, after serving as vice president and chief technology officer from April 2025. Earlier held leadership roles at Northrop Grumman and Leidos.",
+   "role": "Chief AI and Digital Officer, Dominion Energy",
+   "org": "dominion-energy",
+   "address": "120 Tredegar Street, Richmond, VA 23219",
+   "lat": 37.5352,
+   "lng": -77.4456,
+   "precision": "Street address",
+   "sources": [
+    "https://aimmediahouse.com/leadership-moves/dominion-energy-appoints-john-russell-as-chief-ai-and-digital-officer",
+    "https://www.datacenterdynamics.com/en/news/dominion-energy-appoints-new-chief-ai-and-digital-officer/"
+   ]
+  },
+  {
+   "id": "russ-ehrlich",
+   "name": "Russ Ehrlich",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Senior Manager for Digital Grid at Exelon, quoted on the Nokia private wireless network being rolled out across Exelon's utilities, including Pepco and BGE.",
+   "role": "Senior Manager, Digital Grid, Exelon",
+   "org": "pepco",
+   "address": "701 Ninth Street NW, Washington, DC 20068",
+   "lat": 38.8992,
+   "lng": -77.0236,
+   "precision": "Street address",
+   "sources": [
+    "https://tecknexus.com/nokia-exelon-private-5g-grid-modernization/"
+   ],
+   "sector": "Telecommunications operators and network providers"
+  },
+  {
+   "id": "clint-osborn",
+   "name": "Clint Osborn",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Director of DC HSEMA, formerly its deputy director and chief of operations and intelligence. Worked on the 2021 Presidential Inauguration and sits on the National Capital Region Homeland Security Executive Committee.",
+   "role": "Director, DC Homeland Security and Emergency Management Agency",
+   "org": "dc-hsema",
+   "address": "2720 Martin Luther King Jr Avenue SE, Washington, DC 20032",
+   "lat": 38.8456,
+   "lng": -76.9947,
+   "precision": "Street address",
+   "sources": [
+    "https://hsema.dc.gov/node/1687256",
+    "https://dccouncil.gov/wp-content/uploads/2026/05/FY27-HSEMA-Budget-Oversight-Question-Responses.pdf"
+   ],
+   "sector": "Federal government and public-sector partners"
+  },
+  {
+   "id": "charles-guddemi",
+   "name": "Charles Guddemi",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "The District of Columbia's Statewide Interoperability Coordinator, coordinating voice, data and video interoperability projects. Chairs the District's Interoperable Communications Committee and its Cellular Industry/WiFi Provider Working Group.",
+   "role": "Statewide Interoperability Coordinator (SWIC), DC HSEMA",
+   "org": "dc-hsema",
+   "address": "2720 Martin Luther King Jr Avenue SE, Washington, DC 20032",
+   "lat": 38.8456,
+   "lng": -76.9947,
+   "precision": "Street address",
+   "sources": [
+    "https://www.cisa.gov/safecom/ncswic-dc",
+    "https://agenda.iwceexpo.com/speaker/guddemi-charlie.73019"
+   ],
+   "sector": "Federal government and public-sector partners"
+  },
+  {
+   "id": "heather-mcgaffin",
+   "name": "Heather McGaffin",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Director of DC's Office of Unified Communications, which runs 911, 311 and public safety radio. Selected to lead Alexandria's emergency communications department from January 4, 2027.",
+   "role": "Director, DC Office of Unified Communications (leaving January 2027)",
+   "org": "dc-ouc",
+   "address": "2720 Martin Luther King Jr Avenue SE, Washington, DC 20032",
+   "lat": 38.8452,
+   "lng": -76.9951,
+   "precision": "Street address",
+   "sources": [
+    "https://dccouncil.gov/wp-content/uploads/2026/05/OUC-FY27-Budget-Testimony.pdf",
+    "https://wjla.com/news/local/dc-911-director-leaving-for-alexandria-as-agency-improvements-accountability-questions"
+   ],
+   "sector": "Federal government and public-sector partners"
+  },
+  {
+   "id": "scott-brillman",
+   "name": "Scott Brillman",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Director of Fairfax County 9-1-1 since 2023, leading its use of AI in dispatch to modernize emergency communications.",
+   "role": "Director, Fairfax County Department of Public Safety Communications",
+   "org": "fairfax-dpsc",
+   "address": "4890 Alliance Drive, Fairfax, VA 22030",
+   "lat": 38.8597,
+   "lng": -77.3566,
+   "precision": "Street address",
+   "sources": [
+    "https://www.fairfaxcounty.gov/news/node/676",
+    "https://www.vaco.org/wp-content/uploads/2026/04/Fairfax911ArtificalIntelligence26.pdf"
+   ],
+   "sector": "Federal government and public-sector partners"
+  },
+  {
+   "id": "scott-boggs",
+   "name": "Scott Boggs",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Leads COG's homeland security and public safety work, coordinating police chiefs, fire chiefs and emergency managers across the region. In 2026 he briefed the COG Board on America250 event security and regional drone sensor deployment.",
+   "role": "Managing Director, Homeland Security and Public Safety, Metropolitan Washington Council of Governments",
+   "org": "mwcog",
+   "address": "777 N Capitol St NE, Suite 300, Washington, DC 20002",
+   "lat": 38.9007,
+   "lng": -77.009,
+   "precision": "Street address",
+   "sources": [
+    "https://www.mwcog.org/newsroom/2026/04/14/planning-events-and-safety-highlighted-during-america250-briefing-to-cog-board-/",
+    "https://wtop.com/dc/2026/04/security-is-part-of-the-picture-for-dcs-local-governments-ahead-of-america250s-celebration-on-the-national-mall",
+    "https://www.mwcog.org/about-us/execstaff"
+   ],
+   "sector": "Regional economic development and commercialization"
+  },
+  {
+   "id": "mike-cannon-firstnet",
+   "name": "Mike Cannon",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Executive Director and CEO of the FirstNet Authority, previously its Chief Counsel. The Authority oversees the nationwide public safety broadband network built with AT&T, including deployable assets used at events such as presidential inaugurations.",
+   "role": "Executive Director and CEO, FirstNet Authority",
+   "org": "firstnet",
+   "address": "Reston, VA",
+   "lat": 38.9586,
+   "lng": -77.357,
+   "precision": "City",
+   "sources": [
+    "https://www.ntia.gov/press-release/2025/mike-cannon-named-firstnet-authority-executive-director-and-ceo",
+    "https://firstnet.gov/sites/default/files/FirstNetAuthority_AnnualReport_FY2025_V1.pdf",
+    "https://www.firstnet.gov/sites/default/files/March%202026%20Combined%20Board%20and%20Committees%20Meeting%20Transcript.pdf"
+   ],
+   "sector": "Federal government and public-sector partners"
   }
  ],
  "edges": [
@@ -57926,6 +58215,104 @@
    "type": "Event participation",
    "label": "Broadband and AI in the Next Congress, December 2026",
    "source": "https://broadbandbreakfast.com/looking-ahead-to-broadband-ai-in-the-next-congress/"
+  },
+  {
+   "from": "dawn-zimmer",
+   "to": "wmata",
+   "type": "Role",
+   "label": "Executive Vice President and Chief Digital Officer, WMATA (announced December 2026)",
+   "source": "https://federalnewsnetwork.com/cio-news/2026/12/zimmer-to-become-fourth-energy-cio-to-leave-in-2-years/"
+  },
+  {
+   "from": "goutam-kundu",
+   "to": "mwaa",
+   "type": "Role",
+   "label": "Chief Information and Digital Officer, MWAA",
+   "source": "https://getcoai.com/news/dc-airports-cut-wait-times-20-with-homegrown-ai-system/"
+  },
+  {
+   "from": "holly-miller-mpa",
+   "to": "port-of-baltimore",
+   "type": "Role",
+   "label": "Director, Office of Navigation, Innovation & Stewardship, Maryland Port Administration",
+   "source": "https://mpa.maryland.gov/Documents/port-commission/May52026OpenSessionMinutes.pdf"
+  },
+  {
+   "from": "john-russell-dominion",
+   "to": "dominion-energy",
+   "type": "Role",
+   "label": "Chief AI and Digital Officer, Dominion Energy",
+   "source": "https://aimmediahouse.com/leadership-moves/dominion-energy-appoints-john-russell-as-chief-ai-and-digital-officer"
+  },
+  {
+   "from": "russ-ehrlich",
+   "to": "pepco",
+   "type": "Role",
+   "label": "Senior Manager, Digital Grid, Exelon",
+   "source": "https://tecknexus.com/nokia-exelon-private-5g-grid-modernization/"
+  },
+  {
+   "from": "clint-osborn",
+   "to": "dc-hsema",
+   "type": "Role",
+   "label": "Director, DC Homeland Security and Emergency Management Agency",
+   "source": "https://hsema.dc.gov/node/1687256"
+  },
+  {
+   "from": "charles-guddemi",
+   "to": "dc-hsema",
+   "type": "Role",
+   "label": "Statewide Interoperability Coordinator (SWIC), DC HSEMA",
+   "source": "https://www.cisa.gov/safecom/ncswic-dc"
+  },
+  {
+   "from": "heather-mcgaffin",
+   "to": "dc-ouc",
+   "type": "Role",
+   "label": "Director, DC Office of Unified Communications (leaving January 2027)",
+   "source": "https://dccouncil.gov/wp-content/uploads/2026/05/OUC-FY27-Budget-Testimony.pdf"
+  },
+  {
+   "from": "scott-brillman",
+   "to": "fairfax-dpsc",
+   "type": "Role",
+   "label": "Director, Fairfax County Department of Public Safety Communications",
+   "source": "https://www.fairfaxcounty.gov/news/node/676"
+  },
+  {
+   "from": "scott-boggs",
+   "to": "mwcog",
+   "type": "Role",
+   "label": "Managing Director, Homeland Security and Public Safety, Metropolitan Washington Council of Governments",
+   "source": "https://www.mwcog.org/newsroom/2026/04/14/planning-events-and-safety-highlighted-during-america250-briefing-to-cog-board-/"
+  },
+  {
+   "from": "mike-cannon-firstnet",
+   "to": "firstnet",
+   "type": "Role",
+   "label": "Executive Director and CEO, FirstNet Authority",
+   "source": "https://www.ntia.gov/press-release/2025/mike-cannon-named-firstnet-authority-executive-director-and-ceo"
+  },
+  {
+   "from": "dc-hsema",
+   "to": "firstnet",
+   "type": "Partnership / project",
+   "label": "District opted in to FirstNet (plan sized for many federal users, quick access to deployables)",
+   "source": "https://firstnet.gov/public-safety/firstnet-for/district-columbia"
+  },
+  {
+   "from": "clint-osborn",
+   "to": "mwcog",
+   "type": "Membership",
+   "label": "Member, NCR Homeland Security Executive Committee; co-chair, Regional ESF 5",
+   "source": "https://hsema.dc.gov/node/1687256"
+  },
+  {
+   "from": "pepco",
+   "to": "nokia",
+   "type": "Contract or award",
+   "label": "Nokia private 5G network across Exelon utilities incl. Pepco",
+   "source": "https://tecknexus.com/nokia-exelon-private-5g-grid-modernization/"
   }
  ]
 }
