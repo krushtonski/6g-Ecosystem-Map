@@ -38075,6 +38075,290 @@
     "https://public-inspection.federalregister.gov/2026-24014.pdf"
    ],
    "sector": "Federal government and public-sector partners"
+  },
+  {
+   "id": "station-dc",
+   "name": "STATION DC",
+   "short": "",
+   "category": "Venues",
+   "region": "Washington DC & Maryland",
+   "role": null,
+   "org": null,
+   "address": "1323 4th St NE, Suite 200, Washington, DC 20002",
+   "lat": 38.9084,
+   "lng": -76.9985,
+   "precision": "Street address",
+   "description": "Tech hub near Union Market launched in 2024 by Capital Factory in partnership with the District of Columbia, with a $2 million government grant. Offers purpose-built convening space for strategic discussions, board meetings and private events where technology and policy meet, with a focus on dual-use innovation.",
+   "sources": [
+    "https://www.businesswire.com/news/home/20250318599369/en/DCs-New-Innovation-Hub-STATION-DC-Opens-Membership-Applications",
+    "https://technical.ly/startups/station-dc-tech-hub-union-market-capital-factory/",
+    "https://luma.com/stationdc-ootu"
+   ],
+   "website": "",
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "capital-one-hall",
+   "name": "Capital One Hall",
+   "short": "",
+   "category": "Venues",
+   "region": "Northern Virginia",
+   "role": null,
+   "org": null,
+   "address": "1600 Capital One Drive North, Tysons, VA 22102",
+   "lat": 38.9244,
+   "lng": -77.2155,
+   "precision": "Street address",
+   "description": "Performing arts center and corporate event facility in Tysons, opened in 2021. Has more than 70,000 square feet of event space across seven spaces for 10 to 1,500 guests, suited to keynotes and trade shows, with a 1,600-seat main theater.",
+   "sources": [
+    "https://issuu.com/capitalonehall/docs/capital_one_hall_private_events.pptx",
+    "https://www.wikiwand.com/en/Capital_One_Hall"
+   ],
+   "website": "https://www.capitalonehall.com/",
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "jbg-concorde",
+   "name": "Concorde (JBG SMITH)",
+   "short": "Concorde",
+   "category": "Venues",
+   "region": "Northern Virginia",
+   "role": null,
+   "org": null,
+   "address": "2011 Crystal Dr, Arlington, VA 22202",
+   "lat": 38.8556,
+   "lng": -77.0496,
+   "precision": "Street address",
+   "description": "JBG SMITH event venue in National Landing with a divisible forum seating up to 300, a studio for 144 and meeting rooms, for more than 470 guests in total. A main venue for Deep Tech Week Washington in September 2026.",
+   "sources": [
+    "https://www.deep-tech-week.com/venues/e96341f6-9393-48c3-86dd-045ce1b4316d",
+    "https://liquidspace.com/us/va/arlington/concorde-arlington",
+    "https://www.arlingtoneconomicdevelopment.com/News-Resources/Events/Deep-Tech-Week-Washington-2026"
+   ],
+   "website": "",
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "hopkins-bloomberg-center",
+   "name": "Johns Hopkins University Bloomberg Center",
+   "short": "Hopkins Bloomberg Center",
+   "category": "Venues",
+   "region": "Washington DC & Maryland",
+   "role": null,
+   "org": null,
+   "address": "555 Pennsylvania Ave NW, Washington, DC 20001",
+   "lat": 38.8931,
+   "lng": -77.0192,
+   "precision": "Street address",
+   "description": "Johns Hopkins University's Washington home in the former Newseum, with a 375-seat theater, three floors of conference center space and roof terraces. Hosted DC Startup & Tech Week events in 2025 and a space discussion series with SpaceNews.",
+   "sources": [
+    "https://hub.jhu.edu/2023/10/19/hopkins-bloomberg-center-dedication",
+    "https://hub.jhu.edu/2025/11/12/hopkins-bloomberg-center-dc-startup-tech-week/",
+    "https://jhu.edu/about/hopkins-in-d-c"
+   ],
+   "website": "https://washingtondc.jhu.edu/",
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "national-press-club",
+   "name": "National Press Club",
+   "short": "",
+   "category": "Venues",
+   "region": "Washington DC & Maryland",
+   "role": null,
+   "org": null,
+   "address": "529 14th St NW, 13th Floor, Washington, DC 20045",
+   "lat": 38.8968,
+   "lng": -77.0318,
+   "precision": "Street address",
+   "description": "Downtown conference center and journalists' club with about 14,000 square feet of meeting space, seating up to 400 theater-style, plus in-house broadcast and webcasting. Hosts more than 2,500 events a year, including news conferences and policy briefings. Broadband Breakfast held its December 2026 'Broadband and AI in the Next Congress' event there.",
+   "sources": [
+    "https://washington.org/meetings/find-dc-listings/national-press-club",
+    "https://cvent.com/venues/washington/special-event-venue/national-press-club/venue-e25d247b-ea25-4fd8-bed9-536cf350d38b",
+    "https://broadbandbreakfast.com/looking-ahead-to-broadband-ai-in-the-next-congress/"
+   ],
+   "website": "https://www.press.org/",
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "communications-daily",
+   "name": "Communications Daily (Warren Communications News)",
+   "short": "Communications Daily",
+   "category": "Press",
+   "region": "Washington DC & Maryland",
+   "role": null,
+   "org": null,
+   "address": "Washington, DC",
+   "lat": 38.9072,
+   "lng": -77.0369,
+   "precision": "City",
+   "description": "Daily telecom regulation, legislation and policy newsletter from Washington-based Warren Communications News, read across the FCC, carriers, law firms and associations. Has covered U.S. 6G policy, including the 6G Symposium in Washington.",
+   "sources": [
+    "https://communicationsdaily.com/about",
+    "https://communicationsdaily.com/article/2024/09/25/white-house-committed-to-us-leadership-on-6g-2409240032"
+   ],
+   "website": "https://communicationsdaily.com/",
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "broadband-breakfast",
+   "name": "Broadband Breakfast",
+   "short": "",
+   "category": "Press",
+   "region": "Washington DC & Maryland",
+   "role": null,
+   "org": null,
+   "address": "1750 K Street NW, Suite 1200, Washington, DC 20006",
+   "lat": 38.9025,
+   "lng": -77.0405,
+   "precision": "Street address",
+   "description": "Washington broadband and telecom policy news site, newsletter and events series from Breakfast Media LLC, led by CEO Drew Clark. Covers 6G and spectrum policy, including NTIA's 2026 global 6G leadership initiative, and hosts in-person policy events in Washington.",
+   "sources": [
+    "https://broadbandbreakfast.com/aboutz/",
+    "https://broadbandbreakfast.com/ntia-launches-global-6g-leadership-initiative/",
+    "https://broadbandbreakfast.com/about-us"
+   ],
+   "website": "https://broadbandbreakfast.com/",
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "govexec",
+   "name": "GovExec (Washington Technology, Nextgov/FCW, Defense One)",
+   "short": "GovExec",
+   "category": "Press",
+   "region": "Washington DC & Maryland",
+   "role": null,
+   "org": null,
+   "address": "600 New Hampshire Ave NW, Suite 510, Washington, DC 20037",
+   "lat": 38.8988,
+   "lng": -77.0555,
+   "precision": "Street address",
+   "description": "Washington media company behind Government Executive, Nextgov/FCW, Defense One and Washington Technology, covering federal technology, defense and government contracting through news, newsletters and events such as the Defense One Tech Summit.",
+   "sources": [
+    "https://nextgov.com/about/contact/",
+    "https://www.defenseone.com/about/staff/",
+    "https://www.washingtontechnology.com/contact/",
+    "https://about.govexec.com/company/about"
+   ],
+   "website": "https://www.govexec.com/",
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "washington-business-journal",
+   "name": "Washington Business Journal",
+   "short": "WBJ",
+   "category": "Press",
+   "region": "Northern Virginia",
+   "role": null,
+   "org": null,
+   "address": "Arlington, VA",
+   "lat": 38.896,
+   "lng": -77.072,
+   "precision": "City",
+   "description": "Arlington-based business news outlet covering Washington, D.C., and neighboring Virginia and Maryland, including technology and government contracting, with newsletters and events.",
+   "sources": [
+    "https://www.dclibrary.org/research-and-learn/washington-business-journal",
+    "https://business.loudounchamber.org/list/member/washington-business-journal-arlington-2190"
+   ],
+   "website": "https://www.bizjournals.com/washington",
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "scoop-news-group",
+   "name": "Scoop News Group (FedScoop, DefenseScoop, CyberScoop)",
+   "short": "Scoop News Group",
+   "category": "Press",
+   "region": "Washington DC & Maryland",
+   "role": null,
+   "org": null,
+   "address": "Washington, DC",
+   "lat": 38.9072,
+   "lng": -77.0369,
+   "precision": "City",
+   "description": "Washington-headquartered public-sector tech media company publishing FedScoop, DefenseScoop, CyberScoop, AIScoop and StateScoop, with daily newsletters and events on federal and defense technology.",
+   "sources": [
+    "https://scoopnewsgroup.com/workhere",
+    "https://fedscoop.com/about",
+    "https://prnewswire.com/news-releases/scoop-news-group-unveils-latest-publication-defensescoop-on-the-first-day-of-defense-tech-week-301623246.html"
+   ],
+   "website": "https://scoopnewsgroup.com/",
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "federal-news-network",
+   "name": "Federal News Network",
+   "short": "",
+   "category": "Press",
+   "region": "Washington DC & Maryland",
+   "role": null,
+   "org": null,
+   "address": "5425 Wisconsin Ave, 5th Floor, Chevy Chase, MD 20815",
+   "lat": 38.9618,
+   "lng": -77.086,
+   "precision": "Street address",
+   "description": "Hubbard Radio news outlet for federal agencies and contractors, broadcasting on 1500 AM across the Washington area and online, with newsletters, podcasts and shows such as The Federal Drive.",
+   "sources": [
+    "https://federalnewsnetwork.com/contact-us/",
+    "https://hubbardbroadcasting.com/company/federal-news-network/"
+   ],
+   "website": "https://federalnewsnetwork.com/",
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "spacenews",
+   "name": "SpaceNews",
+   "short": "",
+   "category": "Press",
+   "region": "Alexandria",
+   "role": null,
+   "org": null,
+   "address": "Alexandria, VA",
+   "lat": 38.8048,
+   "lng": -77.0469,
+   "precision": "City",
+   "description": "Space and satellite industry publication founded in 1989 and based in Alexandria, with newsletters including First Up Satcom and SN Military.Space. Launched a space discussion series with Johns Hopkins at the Hopkins Bloomberg Center in 2025.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/SpaceNews",
+    "https://origin-production.wikiwand.com/en/SpaceNews",
+    "https://jhu.edu/about/hopkins-in-d-c"
+   ],
+   "website": "https://spacenews.com/",
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "local-news-now",
+   "name": "Local News Now (ARLnow, ALXnow, FFXnow)",
+   "short": "Local News Now",
+   "category": "Press",
+   "region": "Northern Virginia",
+   "role": null,
+   "org": null,
+   "address": "Ballston, Arlington, VA",
+   "lat": 38.8821,
+   "lng": -77.1111,
+   "precision": "City",
+   "description": "Arlington-based publisher of ARLnow, ALXnow and FFXnow, local news sites for Arlington, Alexandria and Fairfax County. Runs a local business beat and a B2B email newsletter, The Ground Floor.",
+   "sources": [
+    "https://www.arlnow.com/about/",
+    "https://www.arlnow.com/our-staff/",
+    "https://alxnow.com/about/",
+    "https://www.Wikipedia.org/wiki/ARLnow"
+   ],
+   "website": "https://www.arlnow.com/",
+   "hub": [],
+   "chal": []
   }
  ],
  "edges": [
@@ -57621,6 +57905,27 @@
    "type": "Membership",
    "label": "FCC advisory committee",
    "source": "https://public-inspection.federalregister.gov/2026-24014.pdf"
+  },
+  {
+   "from": "jbg-concorde",
+   "to": "jbg",
+   "type": "Membership",
+   "label": "JBG SMITH venue in National Landing",
+   "source": "https://www.deep-tech-week.com/venues/e96341f6-9393-48c3-86dd-045ce1b4316d"
+  },
+  {
+   "from": "spacenews",
+   "to": "hopkins-bloomberg-center",
+   "type": "Event participation",
+   "label": "Space discussion series hosted at the center (2025)",
+   "source": "https://jhu.edu/about/hopkins-in-d-c"
+  },
+  {
+   "from": "broadband-breakfast",
+   "to": "national-press-club",
+   "type": "Event participation",
+   "label": "Broadband and AI in the Next Congress, December 2026",
+   "source": "https://broadbandbreakfast.com/looking-ahead-to-broadband-ai-in-the-next-congress/"
   }
  ]
 }
