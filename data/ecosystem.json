@@ -39994,6 +39994,95 @@
     "https://www.princegeorgescountymd.gov/departments-offices/news-events/news/prince-georges-county-executive-aisha-braveboy-delivers-incredible-keynote-address-state-economy"
    ],
    "sector": "Regional economic development and commercialization"
+  },
+  {
+   "id": "arlington-central-library",
+   "name": "Arlington Central Library",
+   "short": "Arlington Central Library",
+   "category": "Venues",
+   "region": "Northern Virginia",
+   "description": "Arlington Public Library's central branch, with small and large meeting rooms and the Barbara M. Donnellan Auditorium. Meeting rooms are free to the community, first come first served; events in large rooms must be open to the public with no attendee fees.",
+   "address": "1015 N Quincy St, Arlington, VA 22201",
+   "lat": 38.8832,
+   "lng": -77.1077,
+   "precision": "Street address",
+   "sources": [
+    "https://library.arlingtonva.us/locations/Central%20Library",
+    "https://library.arlingtonva.us/services/meeting-rooms/",
+    "https://library.arlingtonva.us/about-us/policies/meeting-room-policy-and-guidelines/"
+   ],
+   "website": "https://library.arlingtonva.us"
+  },
+  {
+   "id": "barrett-library",
+   "name": "Kate Waller Barrett Branch Library (Alexandria Library)",
+   "short": "Barrett Library",
+   "category": "Venues",
+   "region": "Alexandria",
+   "description": "Alexandria Library branch in Old Town, opened in 1937 as the city's first free public library. Houses the library's Local History/Special Collections and runs public programs on its second floor.",
+   "address": "717 Queen St, Alexandria, VA 22314",
+   "lat": 38.8072,
+   "lng": -77.0461,
+   "precision": "Street address",
+   "sources": [
+    "https://www.alexlibraryva.org/barrett",
+    "https://alexlibraryva.org/event/7207848",
+    "https://snaccooperative.org/sources/87977310/12151317"
+   ],
+   "website": "https://www.alexlibraryva.org/barrett"
+  },
+  {
+   "id": "reston-regional-library",
+   "name": "Reston Regional Library (Fairfax County Public Library)",
+   "short": "Reston Regional Library",
+   "category": "Venues",
+   "region": "Northern Virginia",
+   "description": "Fairfax County Public Library regional branch in the heart of Reston, one of the system's busiest. A new, bond-approved Reston Regional Library facility is planned.",
+   "address": "11925 Bowman Towne Dr, Reston, VA 20190",
+   "lat": 38.9585,
+   "lng": -77.358,
+   "precision": "Street address",
+   "sources": [
+    "https://www.fairfaxcounty.gov/library/branches/reston-regional",
+    "https://local.aarp.org/place/reston-regional-library-reston-va.html",
+    "https://www.fairfaxcounty.gov/library/node/1311"
+   ],
+   "website": "https://www.fairfaxcounty.gov/library/branches/reston-regional"
+  },
+  {
+   "id": "mlk-library",
+   "name": "Martin Luther King Jr. Memorial Library (DC Public Library)",
+   "short": "MLK Library",
+   "category": "Venues",
+   "region": "Washington DC & Maryland",
+   "description": "Central library of DC Public Library downtown. Its meeting rooms are free with a library card for events open to the public, and the Great Hall, auditorium, rooftop terrace and conference rooms can be rented for private events. Also home to The Labs and Adult Learning.",
+   "address": "901 G St NW, Washington, DC 20001",
+   "lat": 38.8986,
+   "lng": -77.0247,
+   "precision": "Street address",
+   "sources": [
+    "https://dclibrary.org/MLK",
+    "https://www.dclibrary.org/reserve-room/meeting-and-study-room-guide",
+    "https://washington.org/index%2ephp/meetings/find-dc-listings/martin-luther-king-jr-memorial-library"
+   ],
+   "website": "https://dclibrary.org/mlk"
+  },
+  {
+   "id": "rockville-memorial-library",
+   "name": "Rockville Memorial Library (Montgomery County Public Libraries)",
+   "short": "Rockville Memorial Library",
+   "category": "Venues",
+   "region": "Washington DC & Maryland",
+   "description": "Montgomery County Public Libraries branch in Rockville Town Center with meeting rooms, collaboration spaces and a makerspace. It is a Federal Depository Library for U.S. government documents.",
+   "address": "21 Maryland Ave, Rockville, MD 20850",
+   "lat": 39.0848,
+   "lng": -77.1508,
+   "precision": "Street address",
+   "sources": [
+    "https://montgomerycountymd.gov/Library/branches/Rockville.html",
+    "https://montgomerycountymd.gov/library/collection/index.html"
+   ],
+   "website": "https://montgomerycountymd.gov/Library/branches/Rockville.html"
   }
  ],
  "edges": [
