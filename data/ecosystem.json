@@ -34709,6 +34709,169 @@
    "sources": [
     "https://finviz.com/news/434386/ast-spacemobile-and-firstnet-built-with-att-advance-public-safety-service-readiness-with-seamless-voice-and-data-handoff-integration"
    ]
+  },
+  {
+   "id": "bae-manassas",
+   "name": "BAE Systems Manassas (Space Systems microelectronics)",
+   "short": "BAE Manassas",
+   "category": "Defence & integrators",
+   "region": "Northern Virginia",
+   "description": "BAE Systems' Space Systems group in Manassas designs and produces radiation-hardened integrated circuits and processors for satellites and defense, and is a DoD Category 1A Microelectronics Trusted Source. In 2026 its Endura space processor passed strategic radiation testing, it won $16 million in Defense Production Act Title III funding to qualify its RH45 chip technology, and it won a place on the Defense Microelectronics Activity's $500 million Rapid Assured Access contract for trusted semiconductor foundry access.",
+   "address": "Manassas, VA",
+   "lat": 38.7522,
+   "lng": -77.4974,
+   "precision": "City",
+   "sources": [
+    "https://www.businesswire.com/news/home/20211206005088/en/BAE-Systems-to-advance-cutting-edge-integrated-circuit-technology-for-the-space-industry",
+    "https://www.nasdaq.com/press-release/bae-systems-enduratm-processor-demonstrates-strategic-radiation-hardened-capability",
+    "https://www.baesystems.com/en/article/bae-systems-receives-16-million-to-qualify-rh45-technology-for-radiation-hardened-space-missions",
+    "https://www.highergov.com/news/bae-systems-wins-spot-on-500-million-rapid-assure-6506285/",
+    "https://www.gmu.edu/news/2025-07/george-mason-part-northern-virginias-first-innovation-district-launched"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.baesystems.com"
+  },
+  {
+   "id": "nal-research",
+   "name": "NAL Research Corporation",
+   "short": "NAL Research",
+   "category": "Equipment & tech vendors",
+   "region": "Northern Virginia",
+   "description": "Manassas-based satellite communications firm founded in 1997 that designs and builds military-grade Iridium satellite modems and tracking terminals, plus assured positioning, navigation and timing (APNT) products, for defense, research and commercial users. One of Iridium's first value-added manufacturers; Iridium named a satellite after it. Merged with Blue Sky Network in 2024; owned by The Jordan Company through ACR Holdings.",
+   "address": "11100 Endeavor Court, Suite 300, Manassas, VA 20109",
+   "lat": 38.7565,
+   "lng": -77.5132,
+   "precision": "City",
+   "sources": [
+    "https://iridium.com/company/nal-research-corporation",
+    "https://www.nalresearch.com/about/",
+    "https://satnews.com/2024/05/07/nal-research-merges-with-blue-sky-network-delivering-enhanced-satcom/",
+    "https://www.gmu.edu/news/2025-07/george-mason-part-northern-virginias-first-innovation-district-launched"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.nalresearch.com"
+  },
+  {
+   "id": "lockheed-manassas",
+   "name": "Lockheed Martin Rotary and Mission Systems (Manassas)",
+   "short": "Lockheed Manassas",
+   "category": "Defence & integrators",
+   "region": "Northern Virginia",
+   "description": "Lockheed Martin's Rotary and Mission Systems campus in Manassas, home to undersea warfare and C6ISR work such as the Navy's SQQ-89 anti-submarine combat system, and to the RMS artificial intelligence team and its high-performance compute cluster.",
+   "address": "Manassas, VA",
+   "lat": 38.7556,
+   "lng": -77.4886,
+   "precision": "City",
+   "sources": [
+    "https://www.defensedaily.com/contract-awards/contract-award-lockheed-martin-rotary-and-mission-systems-manassas-virginia-55544062/",
+    "https://www.lockheedmartinjobs.com/job/manassas/systems-engineering-manager/694/96474300432",
+    "https://www.lockheedmartinjobs.com/job/manassas/machine-learning-production-and-deployment-engineer/694/94699737888"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.lockheedmartin.com/rms"
+  },
+  {
+   "id": "aurora-flight-sciences",
+   "name": "Aurora Flight Sciences (a Boeing company)",
+   "short": "Aurora Flight Sciences",
+   "category": "Defence & integrators",
+   "region": "Northern Virginia",
+   "description": "Boeing subsidiary headquartered at Manassas Regional Airport that designs, builds and flies advanced aircraft, autonomous systems and unmanned aircraft. It is DARPA's sole contractor on the CRANE active flow control program, whose X-65 demonstrator was due to begin ground testing at Manassas in late 2026 before first flight in 2027.",
+   "address": "9950 Wakeman Drive, Manassas, VA 20110",
+   "lat": 38.7214,
+   "lng": -77.5154,
+   "precision": "Street address",
+   "sources": [
+    "https://www.aurora.aero/?p=3692",
+    "https://aurora.aero/about/",
+    "https://defence-blog.com/?p=97492"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.aurora.aero"
+  },
+  {
+   "id": "manassas-ed",
+   "name": "City of Manassas Economic Development",
+   "short": "Manassas Economic Development",
+   "category": "Economic development & place",
+   "region": "Northern Virginia",
+   "description": "The City of Manassas economic development office. A founding partner, with George Mason University and Prince William County, of the Nexus234 Innovation District, which is backed by a $2.6 million GO Virginia grant. The city is home to Micron's Manassas fab, BAE Systems and the Manassas Regional Airport.",
+   "address": "Manassas, VA",
+   "lat": 38.7509,
+   "lng": -77.4753,
+   "precision": "City",
+   "sources": [
+    "https://virginiabusiness.com/iridium-growth-rocket-merger-northern-virginia-space/",
+    "https://virginiabusiness.com/nexus234-innovation-district-launches-manassas/",
+    "https://www.gmu.edu/news/2025-07/george-mason-part-northern-virginias-first-innovation-district-launched"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "fcc-innovation-zones",
+   "name": "FCC Innovation Zones",
+   "short": "FCC Innovation Zones",
+   "category": "Programs & testbeds",
+   "region": "Washington DC & Maryland",
+   "description": "FCC program, run by its Office of Engineering and Technology, that designates areas where holders of experimental program licenses can run wireless tests beyond their own licensed areas, with controlled access to set spectrum bands and power levels. The first zones, in New York City (COSMOS) and Salt Lake City (POWDER), were created in 2019, followed in 2021 by Raleigh (AERPAW, at NC State) and Boston (Northeastern, home of Colosseum and Open6G). In August 2026 the FCC added a fifth zone at Iowa State for rural and agricultural wireless (ARA), expanded the Boston, Raleigh and Salt Lake City zones, and renewed all four original zones for five years. Mapped at the FCC; the zones themselves sit at each testbed.",
+   "address": "45 L St NE, Washington, DC",
+   "lat": 38.9035,
+   "lng": -77.0081,
+   "precision": "City",
+   "sources": [
+    "https://docs.fcc.gov/public/attachments/DOC-424457A1.pdf",
+    "https://docs.fcc.gov/public/attachments/DA-26-911A1.pdf",
+    "https://www.fcc.gov/document/fcc-established-two-new-innovation-zones-boston-and-raleigh",
+    "https://www.benton.org/headlines/fcc-establishes-first-two-5g-innovation-zones-nyc-and-salt-lake-city",
+    "https://www.us-ignite.org/news/pawr-wireless-testbeds-earn-new-spectrum-access-rights-with-fcc-innovation-zone-awards/"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.fcc.gov/document/oet-announces-updates-innovation-zones"
+  },
+  {
+   "id": "joe-dziezynski",
+   "name": "Joe Dziezynski",
+   "short": "Joe Dziezynski",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Leads BAE Systems' space systems product line, including its radiation-hardened Endura processor and RH45 chip technology.",
+   "address": "Manassas, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.nasdaq.com/press-release/bae-systems-enduratm-processor-demonstrates-strategic-radiation-hardened-capability",
+    "https://www.edrmagazine.eu/?p=54334"
+   ],
+   "hub": [],
+   "chal": [],
+   "role": "Space Systems Product Line Director, BAE Systems",
+   "org": "bae-manassas"
+  },
+  {
+   "id": "patrick-small",
+   "name": "Patrick Small",
+   "short": "Patrick Small",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Director of economic development for the City of Manassas; makes the case for Northern Virginia as a base for the growing aerospace and space sector.",
+   "address": "Manassas, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://virginiabusiness.com/iridium-growth-rocket-merger-northern-virginia-space/"
+   ],
+   "hub": [],
+   "chal": [],
+   "role": "Director of Economic Development, City of Manassas",
+   "org": "manassas-ed"
   }
  ],
  "edges": [
@@ -53261,6 +53424,132 @@
    "type": "Role",
    "label": "President, FirstNet, AT&T",
    "source": "https://finviz.com/news/434386/ast-spacemobile-and-firstnet-built-with-att-advance-public-safety-service-readiness-with-seamless-voice-and-data-handoff-integration"
+  },
+  {
+   "from": "joe-dziezynski",
+   "to": "bae-manassas",
+   "type": "Role",
+   "label": "Space Systems Product Line Director, BAE Systems",
+   "source": "https://www.nasdaq.com/press-release/bae-systems-enduratm-processor-demonstrates-strategic-radiation-hardened-capability"
+  },
+  {
+   "from": "patrick-small",
+   "to": "manassas-ed",
+   "type": "Role",
+   "label": "Director of Economic Development, City of Manassas",
+   "source": "https://virginiabusiness.com/iridium-growth-rocket-merger-northern-virginia-space/"
+  },
+  {
+   "from": "bae",
+   "to": "bae-manassas",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "BAE's Space Systems microelectronics site, a DoD Category 1A Trusted Source",
+   "source": "https://www.businesswire.com/news/home/20211206005088/en/BAE-Systems-to-advance-cutting-edge-integrated-circuit-technology-for-the-space-industry"
+  },
+  {
+   "from": "nal-research",
+   "to": "iridium",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Iridium value-added manufacturer and reseller since 2003",
+   "source": "https://www.nalresearch.com/about/"
+  },
+  {
+   "from": "lockheed",
+   "to": "lockheed-manassas",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Rotary and Mission Systems campus in Manassas",
+   "source": "https://www.defensedaily.com/contract-awards/contract-award-lockheed-martin-rotary-and-mission-systems-manassas-virginia-55544062/"
+  },
+  {
+   "from": "boeing",
+   "to": "aurora-flight-sciences",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Boeing subsidiary since 2017",
+   "source": "https://aurora.aero/about/"
+  },
+  {
+   "from": "darpa",
+   "to": "aurora-flight-sciences",
+   "type": "Grant / Contract / Award",
+   "label": "Sole contractor on DARPA's CRANE program (X-65 demonstrator)",
+   "source": "https://defence-blog.com/?p=97492"
+  },
+  {
+   "from": "manassas-ed",
+   "to": "nexus234",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Founding partner with George Mason and Prince William County",
+   "source": "https://virginiabusiness.com/nexus234-innovation-district-launches-manassas/"
+  },
+  {
+   "from": "nal-research",
+   "to": "nexus234",
+   "type": "Membership",
+   "label": "Innovation Park employer within the innovation district",
+   "source": "https://www.gmu.edu/news/2025-07/george-mason-part-northern-virginias-first-innovation-district-launched"
+  },
+  {
+   "from": "bae-manassas",
+   "to": "nexus234",
+   "type": "Membership",
+   "label": "Global employer on Godwin Drive within the innovation district",
+   "source": "https://www.gmu.edu/news/2025-07/george-mason-part-northern-virginias-first-innovation-district-launched"
+  },
+  {
+   "from": "fcc",
+   "to": "fcc-innovation-zones",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "FCC Office of Engineering and Technology program (ET Docket 19-257)",
+   "source": "https://docs.fcc.gov/public/attachments/DA-26-911A1.pdf"
+  },
+  {
+   "from": "fcc-innovation-zones",
+   "to": "cosmos",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "New York City Innovation Zone (2019; renewed 2026)",
+   "source": "https://docs.fcc.gov/public/attachments/DOC-424457A1.pdf"
+  },
+  {
+   "from": "fcc-innovation-zones",
+   "to": "powder",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Salt Lake City Innovation Zone (2019; expanded and renewed 2026)",
+   "source": "https://docs.fcc.gov/public/attachments/DOC-424457A1.pdf"
+  },
+  {
+   "from": "fcc-innovation-zones",
+   "to": "aerpaw",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "NC State Innovation Zone in Raleigh (2021; expanded and renewed 2026)",
+   "source": "https://docs.fcc.gov/public/attachments/DOC-424457A1.pdf"
+  },
+  {
+   "from": "fcc-innovation-zones",
+   "to": "colosseum",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Northeastern Innovation Zone, Boston and Burlington (2021; new bands for Colosseum in 2026)",
+   "source": "https://docs.fcc.gov/public/attachments/DA-26-911A1.pdf"
+  },
+  {
+   "from": "fcc-innovation-zones",
+   "to": "open6g",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Expanded zone designations for two Northeastern Open6G sites (2026)",
+   "source": "https://www.us-ignite.org/news/pawr-wireless-testbeds-earn-new-spectrum-access-rights-with-fcc-innovation-zone-awards/"
+  },
+  {
+   "from": "fcc-innovation-zones",
+   "to": "ara",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Iowa State Innovation Zone for rural and agricultural wireless (new, August 2026)",
+   "source": "https://docs.fcc.gov/public/attachments/DOC-424457A1.pdf"
+  },
+  {
+   "from": "pawr",
+   "to": "fcc-innovation-zones",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "PAWR platforms hold and use the zones; PAWR filed the Iowa State proposal",
+   "source": "https://broadbandbreakfast.com/fcc-opens-rural-innovation-zones-to-speed-up-5g-and-ag-tech-testing/"
   }
  ]
 }
