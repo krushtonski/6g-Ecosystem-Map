@@ -40083,6 +40083,94 @@
     "https://montgomerycountymd.gov/library/collection/index.html"
    ],
    "website": "https://montgomerycountymd.gov/Library/branches/Rockville.html"
+  },
+  {
+   "id": "xrvzn",
+   "name": "XRVZN",
+   "short": "XRVZN",
+   "category": "Equipment & tech vendors",
+   "region": "Washington DC & Maryland",
+   "description": "Small virtual reality training company in Lanham, Maryland, founded in 2018. Builds VR training simulations for sectors including healthcare, aerospace, military and construction.",
+   "address": "4600 Forbes Blvd, Lanham, MD 20706",
+   "lat": 38.9621,
+   "lng": -76.8413,
+   "precision": "Street address",
+   "sources": [
+    "https://clutch.co/profile/xrvzn",
+    "https://elearningindustry.com/directory/elearning-companies/xrvzn"
+   ],
+   "sector": "Workforce and talent development"
+  },
+  {
+   "id": "va-immersive",
+   "name": "VA Immersive (Veterans Health Administration)",
+   "short": "VA Immersive",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "description": "Veterans Health Administration program, set up in 2019 within VHA's Office of Healthcare Innovation and Learning, that brings VR and AR to veterans and VA staff, mainly for pain, mental health and rehabilitation. Runs the VHA XR Network and has hosted Immersive Demo Days, including at the Washington DC VA Medical Center.",
+   "address": "810 Vermont Ave NW, Washington, DC 20420",
+   "lat": 38.9008,
+   "lng": -77.0346,
+   "precision": "Street address",
+   "sources": [
+    "https://marketplace.va.gov/communities/va-immersive/about",
+    "https://www.innovation.va.gov/hil/assets/documents/va-immersive-playbook-summer-2024-508-public.pdf",
+    "https://news.va.gov/150373/how-immersive-technology-reshaping-veteran-care/"
+   ],
+   "sector": "Federal government and public-sector partners"
+  },
+  {
+   "id": "skillsnation-dc",
+   "name": "SkillsNation DC (Capital Workforce Innovation Consortium)",
+   "short": "SkillsNation",
+   "category": "Programs & testbeds",
+   "region": "Washington DC & Maryland",
+   "description": "DC's online hub where residents apply for training, on-the-job training and apprenticeships with companies in the Capital Workforce Innovation Consortium. DC's Department of Employment Services launched it in October 2024 with a $1.2 million investment, including incentives for startups that hire DC residents as apprentices. Its free IT Accelerator Trainings cover AI and software.",
+   "address": "Washington, DC",
+   "lat": 38.9072,
+   "lng": -77.0369,
+   "precision": "City",
+   "sources": [
+    "https://does.dc.gov/release/department-employment-services-announces-12-million-investment-new-capital-workforce",
+    "https://technical.ly/civic-news/dc-skillsnation-tech-talent-gaps/",
+    "https://opportunitiesforyouth.org/2026/10/08/skills-nation-2026-free-career-training-paid-apprenticeships-fellowships-it-courses-and-job-opportunities-in-washingtondc/"
+   ],
+   "website": "https://skillsnation.org",
+   "sector": "Workforce and talent development"
+  },
+  {
+   "id": "dcpl-ai-upskilling",
+   "name": "DC Public Library AI Upskilling Cohort",
+   "short": "DCPL AI Upskilling Cohort",
+   "category": "Programs & testbeds",
+   "region": "Washington DC & Maryland",
+   "description": "Free DC Public Library pilot that builds AI skills for residents in job transitions, designed in response to mass federal layoffs. Mid-career participants learn through peer support, hands-on projects and group capstones. Featured by the Urban Libraries Council as an innovation in workforce and economic development.",
+   "address": "901 G St NW, Washington, DC 20001",
+   "lat": 38.8986,
+   "lng": -77.0247,
+   "precision": "Street address",
+   "sources": [
+    "https://www.urbanlibraries.org/innovations/the-ai-upskilling-lab-inaugural-cohort",
+    "https://www.dclibrary.org/news/future-proof-your-career-dc-public-library-launches-ai-upskilling-cohort",
+    "https://technical.ly/workforce/ai-upskilling-cohort-dc-workforce/"
+   ],
+   "sector": "Workforce and talent development"
+  },
+  {
+   "id": "modev-spatial",
+   "name": "Modev Spatial (Arlington)",
+   "short": "Modev Spatial",
+   "category": "Events",
+   "region": "Northern Virginia",
+   "description": "Spatial computing event run by Modev as part of its SPTL.DO professional development series, with keynotes and workshops on AR, VR and mixed reality. Held at Upside on Moore in Rosslyn, Arlington.",
+   "address": "1700 N Moore St, Arlington, VA 22209",
+   "lat": 38.8961,
+   "lng": -77.0715,
+   "precision": "Street address",
+   "sources": [
+    "https://modev.com/spatial"
+   ],
+   "website": "https://modev.com/spatial"
   }
  ],
  "edges": [
@@ -60049,6 +60137,20 @@
    "type": "Partnership / project",
    "label": "County Executive keynoted PGCEDC's State of the Economy",
    "source": "https://www.princegeorgescountymd.gov/departments-offices/news-events/news/prince-georges-county-executive-aisha-braveboy-delivers-incredible-keynote-address-state-economy"
+  },
+  {
+   "from": "dc-does",
+   "to": "skillsnation-dc",
+   "type": "Funding",
+   "label": "$1.2M investment in the Capital Workforce Innovation Consortium and SkillsNation (Oct 2024)",
+   "source": "https://does.dc.gov/release/department-employment-services-announces-12-million-investment-new-capital-workforce"
+  },
+  {
+   "from": "dcpl-ai-upskilling",
+   "to": "mlk-library",
+   "type": "Partnership / project",
+   "label": "Run by DC Public Library",
+   "source": "https://www.dclibrary.org/news/future-proof-your-career-dc-public-library-launches-ai-upskilling-cohort"
   }
  ]
 }
