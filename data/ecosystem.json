@@ -24337,13 +24337,14 @@
    "region": "Northern Virginia",
    "role": "",
    "org": null,
-   "address": "McLean, VA",
-   "lat": 38.9339,
-   "lng": -77.1773,
-   "precision": "City",
+   "address": "11911 Freedom Drive, Suite 200, Reston, VA 20190",
+   "lat": 38.9587,
+   "lng": -77.3592,
+   "precision": "Street address",
    "description": "3D positioning, navigation and timing company. Exhibited at Network X Americas 2026.",
    "sources": [
-    "https://welcome.informaengage.com/sponsorships-2026/network-x-americas-2026-must-see-b/"
+    "https://welcome.informaengage.com/sponsorships-2026/network-x-americas-2026-must-see-b/",
+    "https://s28.q4cdn.com/906934827/files/content_files/v2/Proxy-Statement-2026.pdf"
    ],
    "website": "https://nextnav.com",
    "sector": "Network equipment, semiconductor, and technology companies"
@@ -40210,6 +40211,26 @@
     "https://theorg.com/org/darpa/org-chart/stefano-galli"
    ],
    "sector": "Federal government and public-sector partners"
+  },
+  {
+   "id": "mariam-sorond",
+   "name": "Mariam Sorond",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Board Chair and CEO of NextNav since November 2023, leading its terrestrial 3D positioning, navigation and timing (PNT) work as a backup and complement to GPS. Previously led technology at VMware and CableLabs and helped architect DISH's wireless network. Has advised NTIA and the FCC on spectrum policy and joined CTIA's board in January 2026.",
+   "role": "Board Chair and CEO, NextNav",
+   "org": "nextnav",
+   "address": "11911 Freedom Drive, Suite 200, Reston, VA 20190",
+   "lat": 38.9587,
+   "lng": -77.3592,
+   "precision": "Street address",
+   "sources": [
+    "https://ir.nextnav.com/governance/executive-management/default.aspx",
+    "https://milkeninstitute.org/events/global-conference-2026/speakers/mariam-sorond",
+    "https://insidegnss.com/nextnav-announces-mariam-sorond-as-new-ceo/",
+    "https://www.cbinsights.com/investor/nextnav"
+   ],
+   "sector": "Network equipment, semiconductor, and technology companies"
   }
  ],
  "edges": [
@@ -60211,6 +60232,20 @@
    "type": "Partnership / project",
    "label": "Former chief scientist, wireless and optical department, Peraton Labs (2021–2024)",
    "source": "https://www.darpa.mil/about/people/stefano-galli"
+  },
+  {
+   "from": "mariam-sorond",
+   "to": "nextnav",
+   "type": "Role",
+   "label": "Board Chair and CEO, NextNav",
+   "source": "https://ir.nextnav.com/governance/executive-management/default.aspx"
+  },
+  {
+   "from": "mariam-sorond",
+   "to": "ctia",
+   "type": "Membership",
+   "label": "Board of Directors (since January 2026)",
+   "source": "https://www.cbinsights.com/investor/nextnav"
   }
  ]
 }
