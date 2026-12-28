@@ -39450,6 +39450,97 @@
     "https://to.indeed.com/aa6kfvwllfdl"
    ],
    "sector": "Telecommunications operators and network providers"
+  },
+  {
+   "id": "mercatus",
+   "name": "Mercatus Center at George Mason University",
+   "short": "Mercatus Center",
+   "category": "Associations & alliances",
+   "region": "Northern Virginia",
+   "description": "Free-market-oriented research center on George Mason University's Arlington and Fairfax campuses, founded in 1980 and led by faculty director Tyler Cowen. Its technology and innovation work includes telecommunications, broadband and wireless policy, and in 2026 it pushed for adaptive, innovation-friendly approaches to AI governance.",
+   "address": "3434 Washington Blvd., 4th Floor, Arlington, VA 22201",
+   "lat": 38.8857,
+   "lng": -77.1018,
+   "precision": "Street address",
+   "sources": [
+    "https://mercatus.org/about",
+    "https://www.Wikipedia.org/wiki/Mercatus_Center",
+    "https://www.mercatus.org/research/policy-spotlights/broadband-deployment-recommendations-united-states.md",
+    "https://politicalemails.org/messages/2088484"
+   ],
+   "sector": "Standards and industry associations"
+  },
+  {
+   "id": "gmu-nsi",
+   "name": "National Security Institute (NSI), George Mason University Scalia Law School",
+   "short": "GMU National Security Institute",
+   "category": "Academic & research",
+   "region": "Northern Virginia",
+   "description": "Arlington-based institute at George Mason University's Antonin Scalia Law School working on practical national security law and policy. It runs the NSI Cyber & Tech Center, hosts the National Cyber Innovation Forum, and has an industry council that briefs policymakers on national security and technology strategy.",
+   "address": "3301 Fairfax Drive, Arlington, VA 22201",
+   "lat": 38.8833,
+   "lng": -77.1,
+   "precision": "Street address",
+   "sources": [
+    "https://nationalsecurity.gmu.edu/",
+    "https://nationalsecurity.gmu.edu/2026-national-cyber-innovation-forum-convenes-top-leaders-for-event-at-the-u-s-capitol-this-may/",
+    "https://nationalsecurity.gmu.edu/?p=16722",
+    "https://nslj.org/"
+   ],
+   "sector": "Cybersecurity, defense, and national security"
+  },
+  {
+   "id": "cato",
+   "name": "Cato Institute",
+   "short": "Cato Institute",
+   "category": "Associations & alliances",
+   "region": "Washington DC & Maryland",
+   "description": "Washington think tank whose Robert A. Levy Center for Constitutional Studies includes legal fellow Brent Skorup, who works on broadband, wireless and transportation technology policy.",
+   "address": "Washington, DC",
+   "lat": 38.9047,
+   "lng": -77.0261,
+   "precision": "City",
+   "sources": [
+    "https://fedsoc.org/bio/brent-skorup/commentary?page=3"
+   ],
+   "sector": "Standards and industry associations"
+  },
+  {
+   "id": "clete-johnson",
+   "name": "Clete Johnson",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Writes for CSIS's Strategic Technologies Program, including a November 2026 report on the risks of Chinese memory chips co-authored with program director Matt Pearl.",
+   "role": "Strategic Technologies Program, CSIS",
+   "org": "csis",
+   "address": "1616 Rhode Island Avenue NW, Washington, DC",
+   "lat": 38.9097,
+   "lng": -77.0396,
+   "precision": "Street address",
+   "sources": [
+    "https://www.csis.org/topics/technology",
+    "https://www.csis.org/blogs"
+   ],
+   "sector": "Standards and industry associations"
+  },
+  {
+   "id": "brent-skorup",
+   "name": "Brent Skorup",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Legal fellow at the Cato Institute and former senior research fellow at the Mercatus Center, where he researched telecommunications, wireless and transportation technology policy. He served on the FCC's Broadband Deployment Advisory Committee from 2017 to 2021.",
+   "role": "Legal Fellow, Robert A. Levy Center for Constitutional Studies, Cato Institute",
+   "org": "cato",
+   "address": "Washington, DC",
+   "lat": 38.9047,
+   "lng": -77.0261,
+   "precision": "City",
+   "sources": [
+    "https://fedsoc.org/bio/brent-skorup/commentary?page=3",
+    "https://mercatus.org/people/brent-skorup",
+    "https://mercatus.org/media/160566/download"
+   ],
+   "sector": "Standards and industry associations"
   }
  ],
  "edges": [
@@ -59241,6 +59332,34 @@
    "type": "Membership",
    "label": "GW School of Engineering certificate",
    "source": "https://graduate.engineering.gwu.edu/node/1866"
+  },
+  {
+   "from": "clete-johnson",
+   "to": "csis",
+   "type": "Role",
+   "label": "Strategic Technologies Program, CSIS",
+   "source": "https://www.csis.org/topics/technology"
+  },
+  {
+   "from": "brent-skorup",
+   "to": "cato",
+   "type": "Role",
+   "label": "Legal Fellow, Robert A. Levy Center for Constitutional Studies, Cato Institute",
+   "source": "https://fedsoc.org/bio/brent-skorup/commentary?page=3"
+  },
+  {
+   "from": "mercatus",
+   "to": "gmu",
+   "type": "Membership",
+   "label": "Research center affiliated with George Mason University",
+   "source": "https://www.mercatus.org/about-mercatus"
+  },
+  {
+   "from": "gmu-nsi",
+   "to": "gmu",
+   "type": "Membership",
+   "label": "Institute at GMU's Antonin Scalia Law School",
+   "source": "https://nationalsecurity.gmu.edu/"
   }
  ]
 }
