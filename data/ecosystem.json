@@ -5184,10 +5184,12 @@
    "id": "sachin-shetty",
    "name": "Sachin Shetty",
    "category": "Person",
-   "description": "Professor of ECE and Executive Director of ODU's Center for Secure and Intelligent Critical Systems. Researches 6G security, including AI-driven RAN slicing being manipulated by adversaries. Named a 2026–2027 ODU Eminent Scholar.",
+   "description": "University Eminent Scholar, Professor of Electrical and Computer Engineering, and Executive Director of ODU's Center for Secure and Intelligent Critical Systems (CSICS) at VMASC. Researches cyber resilience, blockchain and data provenance, 5G/6G security and trustworthy AI for critical infrastructure, including adversarial attacks on AI-driven RAN slicing. His lab has drawn about $22 million since 2016 from NSF, DoD, DOE, DHS and others. Won a VIPC Commonwealth Commercialization Fund grant for a 5G system to be commercialized with Lockheed Martin.",
    "sources": [
     "https://www.odu.edu/article/keeping-tomorrows-wireless-networks-safe-when-it-matters-most",
-    "https://ww2.odu.edu/~sshetty/"
+    "https://ww2.odu.edu/~sshetty/",
+    "https://www.odu.edu/directory/sachin-shetty",
+    "https://www.odu.edu/index%2ephp/node/849996"
    ],
    "sector": "Workforce and talent development"
   },
@@ -60170,6 +60172,13 @@
    "type": "Partnership / project",
    "label": "Run by DC Public Library",
    "source": "https://www.dclibrary.org/news/future-proof-your-career-dc-public-library-launches-ai-upskilling-cohort"
+  },
+  {
+   "from": "sachin-shetty",
+   "to": "vipc",
+   "type": "Funding",
+   "label": "Commonwealth Commercialization Fund grant for a 5G system with Lockheed Martin",
+   "source": "https://www.odu.edu/index%2ephp/node/849996"
   }
  ]
 }
