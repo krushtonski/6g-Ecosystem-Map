@@ -37681,6 +37681,400 @@
    ],
    "website": "https://commerce.maryland.gov",
    "sector": "Regional economic development and commercialization"
+  },
+  {
+   "id": "fcc-wac27",
+   "name": "FCC WRC-27 Advisory Committee (WAC-27)",
+   "short": "WAC-27",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "address": "45 L St NE, Washington, DC 20554",
+   "lat": 38.9033,
+   "lng": -77.0083,
+   "precision": "Street address",
+   "description": "Federal advisory committee that advises the FCC on U.S. proposals and positions for the 2027 World Radiocommunication Conference (WRC-27), which sets global spectrum rules. Its four informal working groups cover maritime, aeronautical and radar services; mobile and fixed services; fixed-satellite service and regulatory matters; and mobile-satellite and space science services. A November 2026 notice scheduled meetings into early 2027.",
+   "sources": [
+    "https://public-inspection.federalregister.gov/2026-24014.pdf",
+    "https://docs.fcc.gov/public/attachments/DA-26-498A1.pdf",
+    "https://www.federalregister.gov/documents/2025/12/22/2025-23558/informal-working-group-1-iwg-1-informal-working-group-2-iwg-2-informal-working-group-3-iwg-3-and"
+   ],
+   "website": "https://www.fcc.gov/wrc-27",
+   "sector": "Federal government and public-sector partners",
+   "role": null,
+   "org": null,
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "asri",
+   "name": "Aviation Spectrum Resources, Inc. (ASRI)",
+   "short": "ASRI",
+   "category": "Associations & alliances",
+   "region": "Washington DC & Maryland",
+   "address": "180 Admiral Cochrane Drive, Suite 300, Annapolis, MD 21401",
+   "lat": 38.9784,
+   "lng": -76.4922,
+   "precision": "City",
+   "description": "Manages and coordinates aviation radio licensing in the United States and its territories, including the aeronautical enroute spectrum. Its staff serve as vice chair of the FCC WRC-27 Advisory Committee's working group on maritime, aeronautical and radar services.",
+   "sources": [
+    "https://asri.aero/",
+    "https://asri.aero/?p=13",
+    "https://public-inspection.federalregister.gov/2026-24014.pdf"
+   ],
+   "website": "https://asri.aero/",
+   "sector": "Standards and industry associations",
+   "role": null,
+   "org": null,
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "blue-origin",
+   "name": "Blue Origin",
+   "category": "Equipment & tech vendors",
+   "region": "Northern Virginia",
+   "address": "1530 Wilson Blvd, Arlington, VA 22209",
+   "lat": 38.8947,
+   "lng": -77.0738,
+   "precision": "Street address",
+   "description": "Space company headquartered in Kent, Washington, with a government relations and regulatory office in Arlington. In 2026 it filed with the FCC for TeraWave, a non-geostationary satellite network, and for an orbital data center system. Its staff serve as vice chair of the FCC WRC-27 Advisory Committee's fixed-satellite and regulatory working group.",
+   "sources": [
+    "https://www.fcc.report/IBFS/SAT-AMD-20260905-00360/e80247833bcb8b50ccebaff764e45a5d.pdf?raw=1",
+    "https://www.justjobs.com/career/13592011/Government-Relations-Manager-Virginia-Arlington",
+    "https://pac.org/job/manager-national-security-government-relations",
+    "https://public-inspection.federalregister.gov/2026-24014.pdf"
+   ],
+   "website": "https://www.blueorigin.com/",
+   "sector": "Network equipment, semiconductor, and technology companies",
+   "short": "",
+   "role": null,
+   "org": null,
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "hwg",
+   "name": "HWG LLP",
+   "short": "HWG",
+   "category": "Consultancy",
+   "region": "Washington DC & Maryland",
+   "address": "1919 M Street NW, Eighth Floor, Washington, DC 20036",
+   "lat": 38.9058,
+   "lng": -77.0446,
+   "precision": "Street address",
+   "description": "Washington law firm focused on telecom and technology regulation, including satellite and commercial space, and international work at the ITU. It advised SpaceX on its plan to buy EchoStar spectrum. Its policy advisor chairs the FCC WRC-27 Advisory Committee's mobile-satellite and space science working group.",
+   "sources": [
+    "https://hwglaw.com/?p=614",
+    "https://mergr.com/advisor/legal/hwg/offices",
+    "https://news.bloomberglaw.com/tech-and-telecom-law/law-firms-steer-spacex-17-billion-plan-to-buy-echostar-spectrum",
+    "https://www.legal500.com/firms/263148-hwg/c-united-states/about"
+   ],
+   "website": "https://hwglaw.com/",
+   "sector": "Regional economic development and commercialization",
+   "role": null,
+   "org": null,
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "kim-kolb",
+   "name": "Kim Kolb",
+   "short": "",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Associate Technical Fellow at Boeing. Chairs the WRC-27 Advisory Committee's Informal Working Group 1 on maritime, aeronautical and radar services.",
+   "role": "Associate Technical Fellow, Boeing; Chair, IWG-1, FCC WRC-27 Advisory Committee",
+   "org": "boeing",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://public-inspection.federalregister.gov/2026-24014.pdf",
+    "https://fcc.gov/sites/default/files/IWG-1_009R1%20-%20Minutes%20of%20the%202nd%20Meeting.pdf"
+   ],
+   "sector": "Cybersecurity, defense, and national security"
+  },
+  {
+   "id": "nicholas-shrout",
+   "name": "Nicholas Shrout",
+   "short": "",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Spectrum management lead at Aviation Spectrum Resources. Vice chair of the WRC-27 Advisory Committee's Informal Working Group 1 on maritime, aeronautical and radar services.",
+   "role": "Senior Manager, Spectrum Management & Development, ASRI; Vice Chair, IWG-1, FCC WRC-27 Advisory Committee",
+   "org": "asri",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://public-inspection.federalregister.gov/2026-24014.pdf",
+    "https://fcc.gov/sites/default/files/IWG-1_012%20-%20Minutes%20of%20the%203rd%20Meeting.pdf"
+   ],
+   "sector": "Standards and industry associations"
+  },
+  {
+   "id": "daudeline-meme",
+   "name": "Daudeline Meme",
+   "short": "",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Vice President of Regulatory Affairs at Verizon. Chairs the WRC-27 Advisory Committee's Informal Working Group 2 on mobile and fixed services, the group covering terrestrial mobile spectrum.",
+   "role": "Vice President of Regulatory Affairs, Verizon; Chair, IWG-2, FCC WRC-27 Advisory Committee",
+   "org": "verizon",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://public-inspection.federalregister.gov/2026-24014.pdf",
+    "https://fcc.gov/sites/default/files/IWG-1_012%20-%20Minutes%20of%20the%203rd%20Meeting.pdf"
+   ],
+   "sector": "Telecommunications operators and network providers"
+  },
+  {
+   "id": "reza-arefi",
+   "name": "Reza Arefi",
+   "short": "",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Works on emerging spectrum strategies and engineering at Apple. Vice chair of the WRC-27 Advisory Committee's Informal Working Group 2 on mobile and fixed services.",
+   "role": "Emerging Spectrum Strategies & Engineering, Apple; Vice Chair, IWG-2, FCC WRC-27 Advisory Committee",
+   "org": "apple",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://public-inspection.federalregister.gov/2026-24014.pdf",
+    "https://fcc.gov/sites/default/files/IWG-2_005_Meeting_1_Minutes%20%2807.17.24%29.pdf"
+   ],
+   "sector": "Network equipment, semiconductor, and technology companies"
+  },
+  {
+   "id": "alex-epshteyn",
+   "name": "Alex Epshteyn",
+   "short": "",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Leads international regulatory affairs and spectrum engineering work for Amazon's satellite network, listed in 2024 as a manager at Project Kuiper (now Amazon Leo). Chairs the WRC-27 Advisory Committee's Informal Working Group 3 on fixed-satellite service and regulatory matters.",
+   "role": "International regulatory affairs and spectrum engineering, Amazon Leo; Chair, IWG-3, FCC WRC-27 Advisory Committee",
+   "org": "amazon-leo",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://public-inspection.federalregister.gov/2026-24014.pdf",
+    "https://fcc.gov/sites/default/files/IWG-1_005%20-%20Minutes%20of%20the%201st%20Meeting.pdf"
+   ],
+   "sector": "Telecommunications operators and network providers"
+  },
+  {
+   "id": "ryan-henry",
+   "name": "Ryan Henry",
+   "short": "",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Senior Regulatory Engineer at Blue Origin, named on its March 2026 FCC application for an orbital data center system. Vice chair of the WRC-27 Advisory Committee's Informal Working Group 3 on fixed-satellite service and regulatory matters.",
+   "role": "Senior Regulatory Engineer, Blue Origin; Vice Chair, IWG-3, FCC WRC-27 Advisory Committee",
+   "org": "blue-origin",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://public-inspection.federalregister.gov/2026-24014.pdf",
+    "https://pub-92a1d770e9be416e8558d475b4b5b847.r2.dev/6586011b-2cf6-49a5-857d-bdf1333f63b6.pdf"
+   ],
+   "sector": "Network equipment, semiconductor, and technology companies"
+  },
+  {
+   "id": "damon-ladson",
+   "name": "Damon Ladson",
+   "short": "",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Technology policy advisor and engineer at HWG, specializing in spectrum management and satellite coordination. A former senior engineer in the FCC's Office of Engineering and Technology, where he coordinated FCC preparations for ITU conferences. Chairs the WRC-27 Advisory Committee's Informal Working Group 4 on mobile-satellite and space science services.",
+   "role": "Policy Advisor, HWG LLP; Chair, IWG-4, FCC WRC-27 Advisory Committee",
+   "org": "hwg",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://public-inspection.federalregister.gov/2026-24014.pdf",
+    "https://hwglaw.com/members/damon-c-ladson/"
+   ],
+   "sector": "Regional economic development and commercialization"
+  },
+  {
+   "id": "ben-wagner",
+   "name": "Ben Wagner",
+   "short": "",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Director of Regulatory Engineering at AST SpaceMobile, signing its July 2026 FCC technical analysis. Vice chair of the WRC-27 Advisory Committee's Informal Working Group 4 on mobile-satellite and space science services.",
+   "role": "Director, Regulatory Engineering, AST SpaceMobile; Vice Chair, IWG-4, FCC WRC-27 Advisory Committee",
+   "org": "ast",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://public-inspection.federalregister.gov/2026-24014.pdf",
+    "https://www.fcc.report/IBFS/SAT-AMD-20260909-00365/ebb428a0cf138710960df56b1f851c45.pdf?raw=1"
+   ],
+   "sector": "Telecommunications operators and network providers"
+  },
+  {
+   "id": "gregory-baker",
+   "name": "Gregory Baker",
+   "short": "",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Designated Federal Official for the FCC's WRC-27 Advisory Committee, in the Office of International Affairs' Global Strategy and Negotiation Division. FCC representative to all four of its working groups.",
+   "role": "Designated Federal Official, WRC-27 Advisory Committee; FCC Office of International Affairs",
+   "org": "fcc",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://public-inspection.federalregister.gov/2026-24014.pdf",
+    "https://docs.fcc.gov/public/attachments/DA-26-498A1.pdf"
+   ],
+   "sector": "Federal government and public-sector partners"
+  },
+  {
+   "id": "sarah-van-valzah",
+   "name": "Sarah Van Valzah",
+   "short": "",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Assistant Chief of the FCC's Office of International Affairs. Signed the November 2026 notice of WRC-27 Advisory Committee working group meetings.",
+   "role": "Assistant Chief, FCC Office of International Affairs",
+   "org": "fcc",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://public-inspection.federalregister.gov/2026-24014.pdf"
+   ],
+   "sector": "Federal government and public-sector partners"
+  },
+  {
+   "id": "louis-bell",
+   "name": "Louis Bell",
+   "short": "",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "FCC representative to the WRC-27 Advisory Committee's working groups on maritime, aeronautical and radar services and on mobile and fixed services.",
+   "role": "FCC representative to IWG-1 and IWG-2, WRC-27 Advisory Committee",
+   "org": "fcc",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://public-inspection.federalregister.gov/2026-24014.pdf",
+    "https://public-inspection.federalregister.gov/2026-10943.pdf"
+   ],
+   "sector": "Federal government and public-sector partners"
+  },
+  {
+   "id": "allen-yang",
+   "name": "Allen Yang",
+   "short": "",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "FCC representative to the WRC-27 Advisory Committee's working group on maritime, aeronautical and radar services.",
+   "role": "FCC representative to IWG-1, WRC-27 Advisory Committee",
+   "org": "fcc",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://public-inspection.federalregister.gov/2026-24014.pdf"
+   ],
+   "sector": "Federal government and public-sector partners"
+  },
+  {
+   "id": "dante-ibarra",
+   "name": "Dante Ibarra",
+   "short": "",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "FCC representative to all four WRC-27 Advisory Committee working groups, and listed as alternate Designated Federal Official in 2024 minutes.",
+   "role": "FCC representative to IWG-1 to IWG-4, WRC-27 Advisory Committee",
+   "org": "fcc",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://public-inspection.federalregister.gov/2026-24014.pdf",
+    "https://fcc.gov/sites/default/files/IWG-2_005_Meeting_1_Minutes%20%2807.17.24%29.pdf"
+   ],
+   "sector": "Federal government and public-sector partners"
+  },
+  {
+   "id": "clay-decell",
+   "name": "Clay DeCell",
+   "short": "",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "FCC representative to the WRC-27 Advisory Committee's satellite working groups: fixed-satellite and regulatory matters, and mobile-satellite and space science services.",
+   "role": "FCC representative to IWG-3 and IWG-4, WRC-27 Advisory Committee",
+   "org": "fcc",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://public-inspection.federalregister.gov/2026-24014.pdf",
+    "https://public-inspection.federalregister.gov/2025-23558.pdf"
+   ],
+   "sector": "Federal government and public-sector partners"
+  },
+  {
+   "id": "kathyrn-medley",
+   "name": "Kathyrn Medley",
+   "short": "",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "FCC representative to the WRC-27 Advisory Committee's working group on fixed-satellite service and regulatory matters.",
+   "role": "FCC representative to IWG-3, WRC-27 Advisory Committee",
+   "org": "fcc",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://public-inspection.federalregister.gov/2026-24014.pdf"
+   ],
+   "sector": "Federal government and public-sector partners"
+  },
+  {
+   "id": "eric-grodsky",
+   "name": "Eric Grodsky",
+   "short": "",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "FCC representative to the WRC-27 Advisory Committee's working group on fixed-satellite service and regulatory matters.",
+   "role": "FCC representative to IWG-3, WRC-27 Advisory Committee",
+   "org": "fcc",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://public-inspection.federalregister.gov/2026-24014.pdf"
+   ],
+   "sector": "Federal government and public-sector partners"
   }
  ],
  "edges": [
@@ -56996,6 +57390,237 @@
    "type": "Testbed / Trial / Consortium project",
    "label": "Work together on the Maryland DefTech Center",
    "source": "https://governor.maryland.gov/news/press-releases/governor-moore-and-team-maryland-announce-federal-funding-maryland-deftech-center"
+  },
+  {
+   "from": "kim-kolb",
+   "to": "boeing",
+   "type": "Role",
+   "label": "Associate Technical Fellow",
+   "source": "https://fcc.gov/sites/default/files/IWG-1_009R1%20-%20Minutes%20of%20the%202nd%20Meeting.pdf"
+  },
+  {
+   "from": "kim-kolb",
+   "to": "fcc-wac27",
+   "type": "Standardisation / Working Group",
+   "label": "Chair, IWG-1 (maritime, aeronautical and radar)",
+   "source": "https://public-inspection.federalregister.gov/2026-24014.pdf"
+  },
+  {
+   "from": "nicholas-shrout",
+   "to": "asri",
+   "type": "Role",
+   "label": "Senior Manager, Spectrum Management & Development",
+   "source": "https://fcc.gov/sites/default/files/IWG-1_012%20-%20Minutes%20of%20the%203rd%20Meeting.pdf"
+  },
+  {
+   "from": "nicholas-shrout",
+   "to": "fcc-wac27",
+   "type": "Standardisation / Working Group",
+   "label": "Vice Chair, IWG-1 (maritime, aeronautical and radar)",
+   "source": "https://public-inspection.federalregister.gov/2026-24014.pdf"
+  },
+  {
+   "from": "daudeline-meme",
+   "to": "verizon",
+   "type": "Role",
+   "label": "Vice President of Regulatory Affairs",
+   "source": "https://fcc.gov/sites/default/files/IWG-1_012%20-%20Minutes%20of%20the%203rd%20Meeting.pdf"
+  },
+  {
+   "from": "daudeline-meme",
+   "to": "fcc-wac27",
+   "type": "Standardisation / Working Group",
+   "label": "Chair, IWG-2 (mobile and fixed services)",
+   "source": "https://public-inspection.federalregister.gov/2026-24014.pdf"
+  },
+  {
+   "from": "reza-arefi",
+   "to": "apple",
+   "type": "Role",
+   "label": "Emerging Spectrum Strategies & Engineering",
+   "source": "https://fcc.gov/sites/default/files/IWG-2_005_Meeting_1_Minutes%20%2807.17.24%29.pdf"
+  },
+  {
+   "from": "reza-arefi",
+   "to": "fcc-wac27",
+   "type": "Standardisation / Working Group",
+   "label": "Vice Chair, IWG-2 (mobile and fixed services)",
+   "source": "https://public-inspection.federalregister.gov/2026-24014.pdf"
+  },
+  {
+   "from": "alex-epshteyn",
+   "to": "amazon-leo",
+   "type": "Role",
+   "label": "International regulatory affairs and spectrum engineering",
+   "source": "https://fcc.gov/sites/default/files/IWG-1_005%20-%20Minutes%20of%20the%201st%20Meeting.pdf"
+  },
+  {
+   "from": "alex-epshteyn",
+   "to": "fcc-wac27",
+   "type": "Standardisation / Working Group",
+   "label": "Chair, IWG-3 (fixed-satellite and regulatory)",
+   "source": "https://public-inspection.federalregister.gov/2026-24014.pdf"
+  },
+  {
+   "from": "ryan-henry",
+   "to": "blue-origin",
+   "type": "Role",
+   "label": "Senior Regulatory Engineer",
+   "source": "https://pub-92a1d770e9be416e8558d475b4b5b847.r2.dev/6586011b-2cf6-49a5-857d-bdf1333f63b6.pdf"
+  },
+  {
+   "from": "ryan-henry",
+   "to": "fcc-wac27",
+   "type": "Standardisation / Working Group",
+   "label": "Vice Chair, IWG-3 (fixed-satellite and regulatory)",
+   "source": "https://public-inspection.federalregister.gov/2026-24014.pdf"
+  },
+  {
+   "from": "damon-ladson",
+   "to": "hwg",
+   "type": "Role",
+   "label": "Policy Advisor",
+   "source": "https://hwglaw.com/members/damon-c-ladson/"
+  },
+  {
+   "from": "damon-ladson",
+   "to": "fcc-wac27",
+   "type": "Standardisation / Working Group",
+   "label": "Chair, IWG-4 (mobile-satellite and space science)",
+   "source": "https://public-inspection.federalregister.gov/2026-24014.pdf"
+  },
+  {
+   "from": "ben-wagner",
+   "to": "ast",
+   "type": "Role",
+   "label": "Director, Regulatory Engineering",
+   "source": "https://www.fcc.report/IBFS/SAT-AMD-20260909-00365/ebb428a0cf138710960df56b1f851c45.pdf?raw=1"
+  },
+  {
+   "from": "ben-wagner",
+   "to": "fcc-wac27",
+   "type": "Standardisation / Working Group",
+   "label": "Vice Chair, IWG-4 (mobile-satellite and space science)",
+   "source": "https://public-inspection.federalregister.gov/2026-24014.pdf"
+  },
+  {
+   "from": "gregory-baker",
+   "to": "fcc",
+   "type": "Role",
+   "label": "Office of International Affairs",
+   "source": "https://public-inspection.federalregister.gov/2026-24014.pdf"
+  },
+  {
+   "from": "gregory-baker",
+   "to": "fcc-wac27",
+   "type": "Role",
+   "label": "Designated Federal Official",
+   "source": "https://public-inspection.federalregister.gov/2026-24014.pdf"
+  },
+  {
+   "from": "sarah-van-valzah",
+   "to": "fcc",
+   "type": "Role",
+   "label": "Assistant Chief, Office of International Affairs",
+   "source": "https://public-inspection.federalregister.gov/2026-24014.pdf"
+  },
+  {
+   "from": "sarah-van-valzah",
+   "to": "fcc-wac27",
+   "type": "Role",
+   "label": "Signed November 2026 meeting notice",
+   "source": "https://public-inspection.federalregister.gov/2026-24014.pdf"
+  },
+  {
+   "from": "louis-bell",
+   "to": "fcc",
+   "type": "Role",
+   "label": "FCC staff",
+   "source": "https://public-inspection.federalregister.gov/2026-24014.pdf"
+  },
+  {
+   "from": "louis-bell",
+   "to": "fcc-wac27",
+   "type": "Standardisation / Working Group",
+   "label": "FCC representative, IWG-1 and IWG-2",
+   "source": "https://public-inspection.federalregister.gov/2026-24014.pdf"
+  },
+  {
+   "from": "allen-yang",
+   "to": "fcc",
+   "type": "Role",
+   "label": "FCC staff",
+   "source": "https://public-inspection.federalregister.gov/2026-24014.pdf"
+  },
+  {
+   "from": "allen-yang",
+   "to": "fcc-wac27",
+   "type": "Standardisation / Working Group",
+   "label": "FCC representative, IWG-1",
+   "source": "https://public-inspection.federalregister.gov/2026-24014.pdf"
+  },
+  {
+   "from": "dante-ibarra",
+   "to": "fcc",
+   "type": "Role",
+   "label": "FCC staff",
+   "source": "https://public-inspection.federalregister.gov/2026-24014.pdf"
+  },
+  {
+   "from": "dante-ibarra",
+   "to": "fcc-wac27",
+   "type": "Standardisation / Working Group",
+   "label": "FCC representative, IWG-1 to IWG-4",
+   "source": "https://public-inspection.federalregister.gov/2026-24014.pdf"
+  },
+  {
+   "from": "clay-decell",
+   "to": "fcc",
+   "type": "Role",
+   "label": "FCC staff",
+   "source": "https://public-inspection.federalregister.gov/2026-24014.pdf"
+  },
+  {
+   "from": "clay-decell",
+   "to": "fcc-wac27",
+   "type": "Standardisation / Working Group",
+   "label": "FCC representative, IWG-3 and IWG-4",
+   "source": "https://public-inspection.federalregister.gov/2026-24014.pdf"
+  },
+  {
+   "from": "kathyrn-medley",
+   "to": "fcc",
+   "type": "Role",
+   "label": "FCC staff",
+   "source": "https://public-inspection.federalregister.gov/2026-24014.pdf"
+  },
+  {
+   "from": "kathyrn-medley",
+   "to": "fcc-wac27",
+   "type": "Standardisation / Working Group",
+   "label": "FCC representative, IWG-3",
+   "source": "https://public-inspection.federalregister.gov/2026-24014.pdf"
+  },
+  {
+   "from": "eric-grodsky",
+   "to": "fcc",
+   "type": "Role",
+   "label": "FCC staff",
+   "source": "https://public-inspection.federalregister.gov/2026-24014.pdf"
+  },
+  {
+   "from": "eric-grodsky",
+   "to": "fcc-wac27",
+   "type": "Standardisation / Working Group",
+   "label": "FCC representative, IWG-3",
+   "source": "https://public-inspection.federalregister.gov/2026-24014.pdf"
+  },
+  {
+   "from": "fcc-wac27",
+   "to": "fcc",
+   "type": "Membership",
+   "label": "FCC advisory committee",
+   "source": "https://public-inspection.federalregister.gov/2026-24014.pdf"
   }
  ]
 }
