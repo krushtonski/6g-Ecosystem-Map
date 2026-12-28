@@ -40192,6 +40192,24 @@
    ],
    "website": "https://airanaculus.com",
    "sector": "Network equipment, semiconductor, and technology companies"
+  },
+  {
+   "id": "stefano-galli",
+   "name": "Stefano Galli",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "DARPA Strategic Technology Office program manager since May 2024. Previously chief scientist and head of the wireless and optical department at Peraton Labs, working on positioning, integrated sensing and communications, 5G and spectrum sharing. IEEE Fellow.",
+   "role": "Program Manager, Strategic Technology Office, DARPA",
+   "org": "darpa",
+   "address": "675 North Randolph Street, Arlington, VA",
+   "lat": 38.8813,
+   "lng": -77.1162,
+   "precision": "Street address",
+   "sources": [
+    "https://www.darpa.mil/about/people/stefano-galli",
+    "https://theorg.com/org/darpa/org-chart/stefano-galli"
+   ],
+   "sector": "Federal government and public-sector partners"
   }
  ],
  "edges": [
@@ -60179,6 +60197,20 @@
    "type": "Funding",
    "label": "Commonwealth Commercialization Fund grant for a 5G system with Lockheed Martin",
    "source": "https://www.odu.edu/index%2ephp/node/849996"
+  },
+  {
+   "from": "stefano-galli",
+   "to": "darpa",
+   "type": "Role",
+   "label": "Program Manager, Strategic Technology Office, DARPA",
+   "source": "https://www.darpa.mil/about/people/stefano-galli"
+  },
+  {
+   "from": "stefano-galli",
+   "to": "peraton",
+   "type": "Partnership / project",
+   "label": "Former chief scientist, wireless and optical department, Peraton Labs (2021–2024)",
+   "source": "https://www.darpa.mil/about/people/stefano-galli"
   }
  ]
 }
