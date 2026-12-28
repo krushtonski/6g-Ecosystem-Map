@@ -21251,7 +21251,7 @@
    "lat": 38.8954,
    "lng": -77.0716,
    "precision": "Street address",
-   "description": "Arlington, Virginia privacy-first mobile carrier founded in 2022 by Palantir and Anduril alumni. It leases tower capacity like an MVNO but builds and runs its own mobile core and SIMs, protecting users against SIM swaps, malicious signaling and location tracking. It serves US national security personnel, enterprises and consumers, has trialed 4G/5G connectivity for the Navy with partner IT&E, and raised a $100 million Series C in March 2026 after launching generally in January.",
+   "description": "Arlington, Virginia privacy-first mobile carrier founded in 2022 by Palantir and Anduril alumni. It leases tower capacity like an MVNO but builds and runs its own mobile core and SIMs, protecting users against SIM swaps, malicious signaling and location tracking. It serves US national security personnel, enterprises and consumers, has trialled 4G/5G connectivity for the Navy with partner IT&E, and raised a $100 million Series C in March 2026 after launching generally in January.",
    "sources": [
     "https://www.businesswire.com/news/home/20260319350390/en/Cape-Raises-100M-Series-C-to-Power-Private-and-Secure-Mobile-Connectivity-for-Enterprises-Government-and-Consumers/",
     "https://www.cbinsights.com/company/cape-3",
@@ -34952,7 +34952,7 @@
    "category": "Person",
    "region": "Northern Virginia",
    "description": "Leads BAE Systems' space systems product line, including its radiation-hardened Endura processor and RH45 chip technology.",
-   "address": "Manassas, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -34972,7 +34972,7 @@
    "category": "Person",
    "region": "Northern Virginia",
    "description": "Director of economic development for the City of Manassas; makes the case for Northern Virginia as a base for the growing aerospace and space sector.",
-   "address": "Manassas, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -34991,7 +34991,7 @@
    "category": "Person",
    "region": "Northern Virginia",
    "description": "Lead Managing Director of the GO Virginia Region 7 Council since 2025, leading its strategy, grants and innovation initiatives across Northern Virginia. Previously ran entrepreneurship programs at George Mason University and supported startups through Virginia's ICAP program.",
-   "address": "Fairfax, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -35184,7 +35184,7 @@
    "category": "Person",
    "region": "Washington DC & Maryland",
    "description": "Defense industry veteran named president and CEO of Antenna Research Associates in 2026, succeeding Logen Thiran, who led the company from 2012.",
-   "address": "Laurel, MD",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -35204,7 +35204,7 @@
    "category": "Person",
    "region": "Washington DC & Maryland",
    "description": "Appointed Antenna Research Associates' chief growth officer in March 2026 to support its expanding defense work.",
-   "address": "Laurel, MD",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -35223,7 +35223,7 @@
    "category": "Person",
    "region": "Rest of US & global",
    "description": "Founded CesiumAstro in 2017 after more than two decades at Lockheed Martin, where he was a director of spacecraft design, and a spell as CTO of Firefly Aerospace.",
-   "address": "Bee Cave, TX",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -35243,7 +35243,7 @@
    "category": "Person",
    "region": "Rest of US & global",
    "description": "Inventor of the fractal antenna (1988) and founder and CEO of Fractal Antenna Systems; his work extends to fractal metamaterials and early invisibility-cloak experiments.",
-   "address": "Bedford, MA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -35407,7 +35407,7 @@
    "category": "Person",
    "region": "Washington DC & Maryland",
    "description": "Chief operating officer of Antenna Research Associates; previously an executive at Voyager Technologies and L3Harris.",
-   "address": "Laurel, MD",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -35426,7 +35426,7 @@
    "category": "Person",
    "region": "Northern Virginia",
    "description": "Co-founder and CEO of Cornet Technology, which agreed to merge with Antenna Research Associates in December 2026.",
-   "address": "Springfield, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -35445,7 +35445,7 @@
    "category": "Person",
    "region": "Washington DC & Maryland",
    "description": "Co-founder and CEO of Maxtena; antenna engineer and inventor with four patents, who previously worked on antenna design and interference problems at ARINC and Sciperio.",
-   "address": "20310 Seneca Meadows Pkwy, Ste A, Germantown, MD 20876",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -35466,7 +35466,7 @@
    "category": "Person",
    "region": "Rest of US & global",
    "description": "Co-founder and CEO of Aira Technologies, which applies agentic AI to RAN operations.",
-   "address": "Saratoga, CA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -35486,7 +35486,7 @@
    "category": "Person",
    "region": "Rest of US & global",
    "description": "Chief revenue officer of Aira Technologies; spoke for Aira on its June 2026 RAN automation collaboration with Nokia.",
-   "address": "Saratoga, CA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -35505,7 +35505,7 @@
    "category": "Person",
    "region": "Northern Virginia",
    "description": "Pentagon chief digital and AI officer since early 2026; previously national security transformation lead at AWS and chief data officer for the Under Secretary of Defense for Intelligence and Security.",
-   "address": "The Pentagon, Arlington, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Campus",
@@ -35553,7 +35553,7 @@
    "lat": 38.9586,
    "lng": -77.357,
    "precision": "City",
-   "description": "Defense technology company headquartered in Costa Mesa, California, with offices in Reston, Virginia and Washington, DC, and a planned Arsenal-2 shipyard in Maryland. Its Lattice software runs mesh networks across sensors, drones and weapons. In 2026 it launched the 5G Comms Sentry Tower with Nokia Federal Solutions, a deployable private 5G tower for austere sites, and it won a $100 million CDAO contract to scale its tactical edge data mesh. It also has a supply agreement with Arlington's DeepSig for AI-native wireless.",
+   "description": "Defense technology company headquartered in Costa Mesa, California, with offices in Reston, Virginia and Washington, DC, and a planned Arsenal-2 shipyard in Maryland. Its Lattice software runs mesh networks across sensors, drones and weapons. In 2026 it launched the 5G Comms Sentry Tower with Nokia Federal Solutions, a deployable private 5G tower for austere sites, and won a $100 million CDAO contract to scale its tactical edge data mesh. It also has a supply agreement with Arlington's DeepSig for AI-native wireless.",
    "sources": [
     "https://convergedigest.com/anduril-and-nokia-partner-on-deployable-private-5g-sentry-tower/",
     "https://defensescoop.com/?p=102215",
@@ -35682,14 +35682,15 @@
    "region": "Northern Virginia",
    "role": "CEO, BigBear.ai",
    "org": "bigbear-ai",
-   "address": "McLean, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
    "description": "CEO of BigBear.ai since January 2025, quoted on its Q3 2026 results. Former Acting US Secretary of Homeland Security and co-founder of Pangiam.",
    "sources": [
     "https://finviz.com/news/409370/bigbearai-announces-third-quarter-2026-results-and-raises-fy-2026-revenue-guidance",
-    "https://www.businesswire.com/news/home/20250115839472/en"
+    "https://www.businesswire.com/news/home/20250115839472/en",
+    "https://www.zawya.com/en/press-release/companies-news/bigbearai-expands-to-middle-east-with-uae-office-to-advance-ai-innovation-for-global-security-o7ed2vv4"
    ]
   },
   {
@@ -35700,7 +35701,7 @@
    "region": "Northern Virginia",
    "role": "Head of Defense, Scale AI",
    "org": "scale-ai",
-   "address": "2231 Crystal Drive, Arlington, VA 22202",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
@@ -35717,7 +35718,7 @@
    "region": "Northern Virginia",
    "role": "Head of Public Sector, Scale AI",
    "org": "scale-ai",
-   "address": "2231 Crystal Drive, Arlington, VA 22202",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
@@ -35734,7 +35735,7 @@
    "region": "Rest of US & global",
    "role": "President and CEO, Supermicro",
    "org": "supermicro",
-   "address": "San Jose, CA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -35820,7 +35821,7 @@
    "lat": 39.084,
    "lng": -77.1528,
    "precision": "City",
-   "description": "Montgomery County, Maryland workforce board. Runs enrollment for the free 5G Broadband Bootcamp delivered by Montgomery College for unemployed and underemployed residents, and is a partner in the 5G Readiness Program with the Wireless Infrastructure Association.",
+   "description": "Montgomery County, Maryland workforce board. Runs enrolment for the free 5G Broadband Bootcamp delivered by Montgomery College for unemployed and underemployed residents, and is a partner in the 5G Readiness Program with the Wireless Infrastructure Association.",
    "sources": [
     "https://www.montgomerycollege.edu/workforce-development-continuing-education/gite/gite-training-forms/5g-broadband-bootcamp.html",
     "https://wia.org/?p=21468"
@@ -35966,7 +35967,7 @@
    "region": "Northern Virginia",
    "role": "Vice President, Apprenticeship, WIA",
    "org": "wia",
-   "address": "2111 Wilson Blvd, Suite 210, Arlington, VA 22201",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
@@ -35983,7 +35984,7 @@
    "region": "Washington DC & Maryland",
    "role": "Director, DC Department of Employment Services",
    "org": "dc-does",
-   "address": "Washington, DC",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -36001,7 +36002,7 @@
    "region": "Washington DC & Maryland",
    "role": "Executive Director, DC Workforce Investment Council",
    "org": "dc-wic",
-   "address": "Washington, DC",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -36019,7 +36020,7 @@
    "region": "Rest of US & global",
    "role": "Commissioner, Virginia Works",
    "org": "virginia-works",
-   "address": "Richmond, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -36037,7 +36038,7 @@
    "region": "Washington DC & Maryland",
    "role": "President, University of the District of Columbia",
    "org": "udc",
-   "address": "Washington, DC",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -36055,7 +36056,7 @@
    "region": "Rest of US & global",
    "role": "Principal Investigator, Spectrum Sizzle workforce program (Baylor SMART Hub)",
    "org": "baylor-smart-hub",
-   "address": "Waco, TX",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -36072,7 +36073,7 @@
    "region": "Washington DC & Maryland",
    "role": "Executive Director, Pinkney Innovation Complex for Science and Technology, Montgomery College",
    "org": "montgomery-college",
-   "address": "Rockville, MD",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -36099,7 +36100,10 @@
     "https://www.pqic.org/about",
     "https://umdphysics.umd.edu/about-us/news/department-news/qwc.html",
     "https://www.gmu.edu/news/2026-02/george-mason-university-named-lead-academic-partner-connected-dmvs-spacenext",
-    "https://virginiabusiness.com/fairfax-hires-new-economic-development-ceo/"
+    "https://virginiabusiness.com/fairfax-hires-new-economic-development-ceo/",
+    "https://www.connecteddmv.org/news/five-years-after-reds",
+    "https://www.pqic.org/challenge",
+    "https://www.cbinsights.com/company/connected-dmv"
    ],
    "hub": [],
    "chal": [],
@@ -36267,7 +36271,7 @@
    "region": "Washington DC & Maryland",
    "role": "Founder and Vice Chair, Connected DMV",
    "org": "connected-dmv",
-   "address": "Washington, DC",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -36285,7 +36289,7 @@
    "region": "Northern Virginia",
    "role": "Founder and CEO, FedTech",
    "org": "fedtech",
-   "address": "Arlington, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -36302,11 +36306,11 @@
    "region": "Northern Virginia",
    "role": "Senior Vice President, ICF",
    "org": "icf",
-   "address": "Reston, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
-   "description": "ICF senior vice president quoted on its July 2026 Army Research Laboratory award for secure, resilient tactical networks.",
+   "description": "ICF senior vice president quoted on its July 2026 Army Research Laboratory award for secure, resilient tactical networks, the closest ICF work to 6G found.",
    "sources": [
     "https://www.barchart.com/story/news/3390451/icf-awarded-new-25-million-agreement-to-deliver-cyber-services-to-army-research-lab"
    ]
@@ -36319,7 +36323,7 @@
    "region": "Northern Virginia",
    "role": "Segment Leader, Defense and Security, Guidehouse",
    "org": "guidehouse",
-   "address": "McLean, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -36336,7 +36340,7 @@
    "region": "Northern Virginia",
    "role": "Principal and GPS 5G/Edge Lead, Deloitte Consulting",
    "org": "deloitte-gps",
-   "address": "1919 North Lynn Street, Suite 1500, Arlington, VA 22209",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "Street address",
@@ -36354,7 +36358,7 @@
    "region": "Northern Virginia",
    "role": "CEO, Accenture Federal Services",
    "org": "accenture-federal",
-   "address": "Arlington, VA",
+   "address": "",
    "lat": null,
    "lng": null,
    "precision": "City",
@@ -36362,6 +36366,278 @@
    "sources": [
     "https://washingtonexec.com/2025/12/top-public-sector-leaders-to-watch-in-2026-accenture-federal-services-ron-ash"
    ]
+  },
+  {
+   "id": "maryland-commerce",
+   "name": "Maryland Department of Commerce",
+   "short": "Maryland Commerce",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "description": "Maryland's state economic development agency. Runs business support and works with TEDCO on the Maryland DefTech Center. No public 6G activity found.",
+   "role": "",
+   "org": null,
+   "address": "World Trade Center, 401 East Pratt Street, Baltimore, MD 21202",
+   "lat": 39.286,
+   "lng": -76.6098,
+   "precision": "Street address",
+   "sources": [
+    "https://commerce.maryland.gov/commerce/contact-us",
+    "https://governor.maryland.gov/news/press-releases/governor-moore-and-team-maryland-announce-federal-funding-maryland-deftech-center"
+   ],
+   "website": "https://commerce.maryland.gov/"
+  },
+  {
+   "id": "analog-devices",
+   "name": "Analog Devices",
+   "short": "ADI",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "description": "Semiconductor company specializing in analog, mixed-signal and radio frequency chips. NYU WIRELESS industrial affiliate.",
+   "role": "",
+   "org": null,
+   "address": "One Analog Way, Wilmington, MA 01887",
+   "lat": 42.5465,
+   "lng": -71.1737,
+   "precision": "City",
+   "sources": [
+    "https://www.analog.com/en/who-we-are/corporate-information.html",
+    "https://wireless.engineering.nyu.edu/"
+   ],
+   "website": "https://www.analog.com/"
+  },
+  {
+   "id": "crown-castle",
+   "name": "Crown Castle",
+   "short": "",
+   "category": "Network operators",
+   "region": "Rest of US & global",
+   "description": "US cell tower company. Sold its fiber and small cell businesses in May 2026 to focus on towers. No current 6G program membership found.",
+   "role": "",
+   "org": null,
+   "address": "8020 Katy Freeway, Houston, TX 77024",
+   "lat": 29.7604,
+   "lng": -95.3698,
+   "precision": "City",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/0001051470/000105147026000052/cci-20260501.htm",
+    "https://www.datacenterdynamics.com/en/news/crown-castle-completes-85bn-sale-of-fiber-and-small-cells-assets/"
+   ],
+   "website": "https://www.crowncastle.com/"
+  },
+  {
+   "id": "motorola",
+   "name": "Motorola Mobility",
+   "short": "Motorola",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "description": "Phone maker owned by Lenovo. Motorola is named as a partner in Qualcomm's 6G coalition, announced in March 2026.",
+   "role": "",
+   "org": null,
+   "address": "Merchandise Mart, Chicago, IL",
+   "lat": 41.8885,
+   "lng": -87.6355,
+   "precision": "Street address",
+   "sources": [
+    "https://www.qualcomm.com/news/releases/2026/03/qualcomm-and-other-industry-leaders-commit-to-6g-trajectory-towa",
+    "https://gensler.com/projects/motorola-mobility"
+   ],
+   "website": "https://www.motorola.com/"
+  },
+  {
+   "id": "eda",
+   "name": "U.S. Economic Development Administration (EDA)",
+   "short": "EDA",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "description": "Bureau of the US Department of Commerce that funds regional economic development. Runs Build to Scale and the Tech Hubs program.",
+   "role": "",
+   "org": null,
+   "address": "1401 Constitution Avenue NW, Washington, DC 20230",
+   "lat": 38.894,
+   "lng": -77.0329,
+   "precision": "Street address",
+   "sources": [
+    "https://eda.gov/contact/",
+    "https://www.eda.gov/news/blog/2026/04/02/eda-update-operational-modernization",
+    "https://www.eda.gov/funding/programs/regional-technology-and-innovation-hubs"
+   ],
+   "website": "https://www.eda.gov/"
+  },
+  {
+   "id": "broadcom",
+   "name": "Broadcom",
+   "short": "",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "description": "Chip and infrastructure software company. Announced an integrated 5G and Wi-Fi 8 fixed wireless platform with Samsung in 2026. Charter member of the Dynamic Spectrum Alliance. No direct 6G commitment found.",
+   "role": "",
+   "org": null,
+   "address": "Palo Alto, CA",
+   "lat": 37.4419,
+   "lng": -122.143,
+   "precision": "City",
+   "sources": [
+    "https://www.broadcom.com/company/news/product-releases/64351",
+    "https://www.dynamicspectrumalliance.org/members/"
+   ],
+   "website": "https://www.broadcom.com/"
+  },
+  {
+   "id": "ni-emerson",
+   "name": "NI (part of Emerson)",
+   "short": "NI",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "description": "Test and measurement company, formerly National Instruments. Joined NYU WIRELESS in 2021 to work on 6G research, and has been a Next G Alliance member.",
+   "role": "",
+   "org": null,
+   "address": "Austin, TX",
+   "lat": 30.2672,
+   "lng": -97.7431,
+   "precision": "City",
+   "sources": [
+    "https://www.ni.com/en/about-ni/newsroom/news-releases/ni-joins-nyu-wireless-industrial-affiliates-program-to-advance-6.html",
+    "https://www.microwavejournal.com/blogs/9-pat-hindle-mwj-editor/post/35920-ni-announces-two-collaborations-forging-ahead-with-6g-research"
+   ],
+   "website": "https://www.ni.com/"
+  },
+  {
+   "id": "skyworks",
+   "name": "Skyworks",
+   "short": "",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "description": "Radio frequency chip company. Showed an early 6G FR3 power amplifier with MediaTek at MWC 2026. Completed its combination with Qorvo in October 2026. Princeton NextG corporate member.",
+   "role": "",
+   "org": null,
+   "address": "Irvine, CA",
+   "lat": 33.6846,
+   "lng": -117.8265,
+   "precision": "City",
+   "sources": [
+    "https://www.semiconductor-today.com/news_items/2026/mar/skyworks-mediatek-090326.shtml",
+    "https://www.semiconductor-today.com/news_items/2026/oct/skyworks-qorvo-061026.shtml",
+    "https://nextg.princeton.edu/corporate-program/current-members/"
+   ],
+   "website": "https://www.skyworksinc.com/"
+  },
+  {
+   "id": "ciena",
+   "name": "Ciena",
+   "short": "",
+   "category": "Equipment & tech vendors",
+   "region": "Washington DC & Maryland",
+   "description": "Optical networking systems and software company headquartered in Hanover, Maryland. Founding member of the Next G Alliance (2020). Parent of Blue Planet.",
+   "role": "",
+   "org": null,
+   "address": "7035 Ridge Road, Hanover, MD 21076",
+   "lat": 39.1922,
+   "lng": -76.7001,
+   "precision": "Street address",
+   "sources": [
+    "https://www.ciena.com/__data/assets/pdf_file/0022/28075/Ciena-Corporate-Fact-Sheet.pdf",
+    "https://ansi.org/standards-news/member-updates/2020/10/10-22-20-atis-launches-next-g-alliance-for-north-american-leadership-in-6g-technology"
+   ],
+   "website": "https://www.ciena.com/"
+  },
+  {
+   "id": "nova-eda",
+   "name": "Northern Virginia Economic Development Alliance (NOVA EDA)",
+   "short": "NOVA EDA",
+   "category": "Economic development & place",
+   "region": "Northern Virginia",
+   "description": "Alliance of ten Northern Virginia economic development bodies, formed in 2019 after the region's Amazon HQ2 bid. Members include Alexandria, Arlington, Fairfax County, Loudoun and Prince William. No public 6G activity found.",
+   "role": "",
+   "org": null,
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://www.arlingtoneconomicdevelopment.com/News-Resources/Blog/Ten-Northern-Virginia-Jurisdictions-Band-Together-to-Form-Northern-VA-Economic-Development-Alliance",
+    "https://www.bizjournals.com/washington/news/2026/03/19/nova-economic-development-alliance-hire.html"
+   ],
+   "website": "https://novaeda.org/"
+  },
+  {
+   "id": "meta",
+   "name": "Meta",
+   "short": "",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "description": "Technology company behind Facebook, Instagram and AI glasses. Founding member of the Verizon 6G Innovation Forum and a partner in Qualcomm's 6G coalition. Charter member of the Dynamic Spectrum Alliance.",
+   "role": "",
+   "org": null,
+   "address": "Menlo Park, CA",
+   "lat": 37.453,
+   "lng": -122.1817,
+   "precision": "City",
+   "sources": [
+    "https://www.verizon.com/about/news/verizon-leads-6g-momentum-expansion-isac-trials",
+    "https://www.qualcomm.com/news/releases/2026/03/qualcomm-and-other-industry-leaders-commit-to-6g-trajectory-towa",
+    "https://www.dynamicspectrumalliance.org/members/"
+   ],
+   "website": "https://www.meta.com/"
+  },
+  {
+   "id": "echostar",
+   "name": "EchoStar",
+   "short": "",
+   "category": "Network operators",
+   "region": "Rest of US & global",
+   "description": "Parent of Hughes, DISH and Boost Mobile. In May 2026 the FCC approved the sale of about 65 MHz of its spectrum to SpaceX for satellite-to-phone service, and about 50 MHz to AT&T.",
+   "role": "",
+   "org": null,
+   "address": "9601 S Meridian Blvd, Englewood, CO 80112",
+   "lat": 39.5559,
+   "lng": -104.869,
+   "precision": "Street address",
+   "sources": [
+    "https://docs.fcc.gov/public/attachments/DOC-421651A1.pdf",
+    "https://www.sec.gov/Archives/edgar/data/1415404/000141540426000013/sats-20260522x8k.htm"
+   ],
+   "website": "https://www.echostar.com/"
+  },
+  {
+   "id": "harry-coker",
+   "name": "Harry Coker Jr.",
+   "short": "",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Maryland Secretary of Commerce since February 2025, after serving as acting secretary. A retired CIA officer whose roles there included the Directorate of Digital Innovation and the Directorate of Science & Technology. Testified on Commerce's FY2027 budget in March 2026.",
+   "role": "Secretary, Maryland Department of Commerce",
+   "org": "md-commerce",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "",
+   "sources": [
+    "https://msa.maryland.gov/msa/mdmanual/12dbed/html/msa18615.html",
+    "https://governor.maryland.gov/leadership/cabinet/Pages/Department-of-Commerce.aspx",
+    "https://dbm.maryland.gov/budget/FY2027Testimony/T00.pdf"
+   ],
+   "website": ""
+  },
+  {
+   "id": "md-commerce",
+   "name": "Maryland Department of Commerce",
+   "short": "Maryland Commerce",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "description": "Maryland's lead economic development agency, based at the World Trade Center in Baltimore. Runs the Build Our Future Grant Program for innovation infrastructure, which awarded nearly $7 million across 11 grants in June 2026, and co-funds research professorships with Maryland universities. Its 2026 budget focuses on life sciences, aerospace and information technology.",
+   "role": "",
+   "org": null,
+   "address": "World Trade Center, 401 East Pratt St., Baltimore, MD 21202",
+   "lat": 39.2865,
+   "lng": -76.6097,
+   "precision": "Street address",
+   "sources": [
+    "https://commerce.maryland.gov/media/governor-moore-announces-nearly-7-million-in-build-our-future-grant-awards-to-support-innovation-infrastructure-development",
+    "https://2025mdmanual.msa.maryland.gov/msa/mdmanual/12dbed/html/dbed.html",
+    "https://dbm.maryland.gov/budget/FY2027Testimony/T00.pdf",
+    "https://commerce.maryland.gov/media/maryland-supports-research-professorships-at-three-higher-education-institutions1"
+   ],
+   "website": "https://commerce.maryland.gov"
   }
  ],
  "edges": [
@@ -55509,6 +55785,167 @@
    "type": "Testbed / Trial / Consortium project",
    "label": "Lead academic partner for Quantum World Congress 2026",
    "source": "https://umdphysics.umd.edu/about-us/news/department-news/qwc.html"
+  },
+  {
+   "from": "echostar",
+   "to": "hughes",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Parent company",
+   "source": "https://ir.echostar.com/news-releases/news-release-details/hughes-files-chapter-11-voluntary-reorganization-strengthen"
+  },
+  {
+   "from": "meta",
+   "to": "verizon-6g-forum",
+   "type": "Membership",
+   "label": "Founding member",
+   "source": "https://www.verizon.com/about/news/verizon-leads-6g-momentum-expansion-isac-trials"
+  },
+  {
+   "from": "pwc-ed",
+   "to": "nova-eda",
+   "type": "Membership",
+   "label": "Founding member",
+   "source": "https://www.arlingtoneconomicdevelopment.com/News-Resources/Blog/Ten-Northern-Virginia-Jurisdictions-Band-Together-to-Form-Northern-VA-Economic-Development-Alliance"
+  },
+  {
+   "from": "aed",
+   "to": "nova-eda",
+   "type": "Membership",
+   "label": "Founding member (Arlington County)",
+   "source": "https://www.arlingtoneconomicdevelopment.com/News-Resources/Blog/Ten-Northern-Virginia-Jurisdictions-Band-Together-to-Form-Northern-VA-Economic-Development-Alliance"
+  },
+  {
+   "from": "broadcom",
+   "to": "samsung",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Integrated 5G and Wi-Fi 8 fixed wireless platform (2026)",
+   "source": "https://www.broadcom.com/company/news/product-releases/64351"
+  },
+  {
+   "from": "aedp",
+   "to": "nova-eda",
+   "type": "Membership",
+   "label": "Founding member",
+   "source": "https://www.arlingtoneconomicdevelopment.com/News-Resources/Blog/Ten-Northern-Virginia-Jurisdictions-Band-Together-to-Form-Northern-VA-Economic-Development-Alliance"
+  },
+  {
+   "from": "analog-devices",
+   "to": "nyu",
+   "type": "Membership",
+   "label": "NYU WIRELESS industrial affiliate",
+   "source": "https://wireless.engineering.nyu.edu/"
+  },
+  {
+   "from": "meta",
+   "to": "dsa",
+   "type": "Membership",
+   "label": "Charter member",
+   "source": "https://www.dynamicspectrumalliance.org/members/"
+  },
+  {
+   "from": "meta",
+   "to": "qualcomm",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Partner in Qualcomm's 6G coalition (2026)",
+   "source": "https://www.qualcomm.com/news/releases/2026/03/qualcomm-and-other-industry-leaders-commit-to-6g-trajectory-towa"
+  },
+  {
+   "from": "fceda",
+   "to": "nova-eda",
+   "type": "Membership",
+   "label": "Founding member",
+   "source": "https://www.arlingtoneconomicdevelopment.com/News-Resources/Blog/Ten-Northern-Virginia-Jurisdictions-Band-Together-to-Form-Northern-VA-Economic-Development-Alliance"
+  },
+  {
+   "from": "echostar",
+   "to": "att",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Sale of about 50 MHz of spectrum, approved by the FCC in May 2026",
+   "source": "https://docs.fcc.gov/public/attachments/DOC-421651A1.pdf"
+  },
+  {
+   "from": "connected-dmv",
+   "to": "mwcog",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Developed the DMV Regional Equity and Growth Playbook together",
+   "source": "https://www.connecteddmv.org/news/five-years-after-reds"
+  },
+  {
+   "from": "echostar",
+   "to": "spacex",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Sale of about 65 MHz of spectrum, approved by the FCC in May 2026",
+   "source": "https://docs.fcc.gov/public/attachments/DOC-421651A1.pdf"
+  },
+  {
+   "from": "commerce",
+   "to": "eda",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "EDA is a bureau of the Department of Commerce",
+   "source": "https://www.everycrsreport.com/reports/IF13296.html"
+  },
+  {
+   "from": "ciena",
+   "to": "nga",
+   "type": "Membership",
+   "label": "Founding member",
+   "source": "https://ansi.org/standards-news/member-updates/2020/10/10-22-20-atis-launches-next-g-alliance-for-north-american-leadership-in-6g-technology"
+  },
+  {
+   "from": "skyworks",
+   "to": "princeton",
+   "type": "Membership",
+   "label": "NextG corporate member",
+   "source": "https://nextg.princeton.edu/corporate-program/current-members/"
+  },
+  {
+   "from": "skyworks",
+   "to": "mediatek",
+   "type": "Joint R&D / Co-publication",
+   "label": "Early 6G FR3 power amplifier demo at MWC 2026",
+   "source": "https://www.semiconductor-today.com/news_items/2026/mar/skyworks-mediatek-090326.shtml"
+  },
+  {
+   "from": "maryland-commerce",
+   "to": "tedco",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Work together on the Maryland DefTech Center",
+   "source": "https://governor.maryland.gov/news/press-releases/governor-moore-and-team-maryland-announce-federal-funding-maryland-deftech-center"
+  },
+  {
+   "from": "eda",
+   "to": "connected-dmv",
+   "type": "Funding",
+   "label": "$1.1M grant for a regional growth playbook (2021)",
+   "source": "https://www.connecteddmv.org/news/five-years-after-reds"
+  },
+  {
+   "from": "motorola",
+   "to": "qualcomm",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Partner in Qualcomm's 6G coalition (2026)",
+   "source": "https://www.qualcomm.com/news/releases/2026/03/qualcomm-and-other-industry-leaders-commit-to-6g-trajectory-towa"
+  },
+  {
+   "from": "broadcom",
+   "to": "dsa",
+   "type": "Membership",
+   "label": "Charter member",
+   "source": "https://www.dynamicspectrumalliance.org/members/"
+  },
+  {
+   "from": "loudoun-ed",
+   "to": "nova-eda",
+   "type": "Membership",
+   "label": "Founding member (Loudoun County)",
+   "source": "https://www.arlingtoneconomicdevelopment.com/News-Resources/Blog/Ten-Northern-Virginia-Jurisdictions-Band-Together-to-Form-Northern-VA-Economic-Development-Alliance"
+  },
+  {
+   "from": "harry-coker",
+   "to": "md-commerce",
+   "type": "Role",
+   "label": "Secretary, Maryland Department of Commerce",
+   "source": "https://msa.maryland.gov/msa/mdmanual/12dbed/html/msa18615.html"
   }
  ]
 }
