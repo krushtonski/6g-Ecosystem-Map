@@ -27454,7 +27454,7 @@
    "short": "",
    "category": "Person",
    "region": "Washington DC & Maryland",
-   "description": "US Senator for Virginia. Re-elected in November 2026 (race called by AP).",
+   "description": "US Senator for Virginia since 2009 and a former technology entrepreneur who co-founded the wireless firm Nextel. He wrote the 2020 language that created NTIA's Public Wireless Supply Chain Innovation Fund. Vice Chairman of the Senate Intelligence Committee; elected in December 2026 to chair it in the 120th Congress. Re-elected in November 2026 (race called by AP).",
    "role": "U.S. Senator for Virginia",
    "org": "us-senate",
    "address": "",
@@ -27462,7 +27462,10 @@
    "lng": null,
    "precision": "",
    "sources": [
-    "https://www.warner.senate.gov"
+    "https://www.warner.senate.gov",
+    "https://www.warner.senate.gov/newsroom/press-releases/warner-raises-concerns-about-trump-mobile-business-practices-and-advertising-claims",
+    "https://www.ntia.gov/page/what-they-re-saying-biden-harris-administration-awards-first-grants-wireless-innovation-fund",
+    "https://www.wdbj7.com/2026/12/17/mark-warner-elected-senate-intelligence-chairman/"
    ],
    "website": "https://www.warner.senate.gov",
    "sector": "Federal government and public-sector partners"
@@ -39793,6 +39796,204 @@
     "https://en.wikipedia.org/wiki/Nuria_Gonz%C3%A1lez_Prelcic"
    ],
    "sector": "Technical research, testing, and validation"
+  },
+  {
+   "id": "us-house",
+   "name": "U.S. House of Representatives",
+   "short": "U.S. House",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "description": "Lower chamber of the US Congress. Its members write and fund federal spectrum, broadband, AI and wireless research policy.",
+   "address": "U.S. Capitol, Washington, DC",
+   "lat": 38.8899,
+   "lng": -77.0091,
+   "precision": "Campus",
+   "sources": [
+    "https://www.house.gov"
+   ],
+   "website": "https://www.house.gov",
+   "sector": "Federal government and public-sector partners"
+  },
+  {
+   "id": "loudoun-bos",
+   "name": "Loudoun County Board of Supervisors",
+   "short": "Loudoun BOS",
+   "category": "Government & funders",
+   "region": "Northern Virginia",
+   "description": "Elected board governing Loudoun County, home to the world's largest cluster of data centers. In November 2026 it voted to pause legislative data center and substation applications for up to 12 months while it updates its data center standards.",
+   "address": "Leesburg, VA",
+   "lat": 39.1157,
+   "lng": -77.5636,
+   "precision": "City",
+   "sources": [
+    "https://www.loudoun.gov/m/newsflash/Home/Detail/10993",
+    "https://www.loudoun.gov/DocumentCenter/View/223074/Release---Loudoun-Board-Formally-Adopts-Data-Center-Pause"
+   ],
+   "website": "https://www.loudoun.gov",
+   "sector": "Regional economic development and commercialization"
+  },
+  {
+   "id": "montgomery-county-gov",
+   "name": "Montgomery County Government (MD)",
+   "short": "Montgomery County",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "description": "County government for Montgomery County, Maryland. Will Jawando became its eighth county executive in December 2026, succeeding Marc Elrich.",
+   "address": "Rockville, MD",
+   "lat": 39.084,
+   "lng": -77.1528,
+   "precision": "City",
+   "sources": [
+    "https://www.montgomerycountymd.gov/exec",
+    "https://wjla.com/news/local/story/will-jawando-inauguration-swearing-in-ceremony-montgomery-county-executive-public-safety-affordable-housing-school-funding-police-chief-historic-women-leadership-gaithersburg-maryland"
+   ],
+   "website": "https://www.montgomerycountymd.gov",
+   "sector": "Regional economic development and commercialization"
+  },
+  {
+   "id": "pg-county-gov",
+   "name": "Prince George's County Government (MD)",
+   "short": "Prince George's County",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "description": "County government for Prince George's County, Maryland. County Executive Aisha Braveboy began her first full four-year term in December 2026.",
+   "address": "Largo, MD",
+   "lat": 38.8976,
+   "lng": -76.8303,
+   "precision": "City",
+   "sources": [
+    "https://www.princegeorgescountymd.gov/767",
+    "https://marylandmatters.org/2026/12/08/new-county-executives-include-a-number-of-historic-firsts/"
+   ],
+   "website": "https://www.princegeorgescountymd.gov",
+   "sector": "Regional economic development and commercialization"
+  },
+  {
+   "id": "don-beyer",
+   "name": "Don Beyer",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Represents Virginia's 8th District and co-chairs the Congressional Artificial Intelligence Caucus. He is studying part-time for a master's in machine learning at George Mason University, and in November 2026 co-launched the House AI Safety and Innovation Caucus. Co-sponsored a bill on residents' electricity costs from AI data centers.",
+   "role": "U.S. Representative, Virginia's 8th District",
+   "org": "us-house",
+   "address": "U.S. Capitol, Washington, DC",
+   "lat": 38.8899,
+   "lng": -77.0091,
+   "precision": "Campus",
+   "sources": [
+    "https://www.alxnow.com/?p=67619",
+    "https://www.nextgov.com/artificial-intelligence/2026/11/house-members-launch-bipartisan-ai-safety-and-innovation-caucus/417374/",
+    "https://landsman.house.gov/posts/landsman-beyer-introduce-bill-to-protect-residents-from-rising-costs-caused-by-ai-data-centers"
+   ],
+   "sector": "Federal government and public-sector partners"
+  },
+  {
+   "id": "chris-van-hollen",
+   "name": "Chris Van Hollen",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "US Senator for Maryland. Sponsor of the Power for the People Act (S. 3682), which would make data centers cover the grid and energy costs of their demand rather than passing them to households.",
+   "role": "U.S. Senator for Maryland",
+   "org": "us-senate",
+   "address": "U.S. Capitol, Washington, DC",
+   "lat": 38.8899,
+   "lng": -77.0091,
+   "precision": "Campus",
+   "sources": [
+    "https://www.vanhollen.senate.gov/news/press-releases/van-hollen-leads-new-bill-to-ensure-americans-arent-footing-the-bill-for-big-data-centers",
+    "https://www.govinfo.gov/app/details/BILLS-119s3682is"
+   ],
+   "sector": "Federal government and public-sector partners"
+  },
+  {
+   "id": "sarah-elfreth",
+   "name": "Sarah Elfreth",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Represents Maryland's 3rd District. Publicly welcomed the nearly $10 million NTIA Wireless Innovation Fund award to Rampart, a company in her district.",
+   "role": "U.S. Representative, Maryland's 3rd District",
+   "org": "us-house",
+   "address": "U.S. Capitol, Washington, DC",
+   "lat": 38.8899,
+   "lng": -77.0091,
+   "precision": "Campus",
+   "sources": [
+    "https://www.ntia.gov/page/what-they-re-saying-biden-harris-administration-awards-117-million-wireless-innovation"
+   ],
+   "sector": "Federal government and public-sector partners"
+  },
+  {
+   "id": "jeff-mckay",
+   "name": "Jeff McKay",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Chairman of the Fairfax County Board of Supervisors since January 2020. Announced in December 2026 that he will not seek reelection in 2027.",
+   "role": "Chairman, Fairfax County Board of Supervisors",
+   "org": "fairfax-county",
+   "address": "12000 Government Center Pkwy, Fairfax, VA 22035",
+   "lat": 38.8536,
+   "lng": -77.3577,
+   "precision": "Street address",
+   "sources": [
+    "https://www.fairfaxcounty.gov/chairman/node/218",
+    "https://www.ffxnow.com/2026/12/08/breaking-jeff-mckay-wont-run-for-reelection-to-board-of-supervisors/"
+   ],
+   "sector": "Regional economic development and commercialization"
+  },
+  {
+   "id": "phyllis-randall",
+   "name": "Phyllis J. Randall",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Chair at-Large of the Loudoun County Board of Supervisors since 2015, and chair of the Northern Virginia Transportation Authority. Sits on the Metropolitan Washington Council of Governments board.",
+   "role": "Chair at-Large, Loudoun County Board of Supervisors",
+   "org": "loudoun-bos",
+   "address": "Leesburg, VA",
+   "lat": 39.1157,
+   "lng": -77.5636,
+   "precision": "City",
+   "sources": [
+    "https://www.loudoun.gov/chair",
+    "https://www.loudoun.gov/2223/Chair-Phyllis-J-Randall"
+   ],
+   "sector": "Regional economic development and commercialization"
+  },
+  {
+   "id": "will-jawando",
+   "name": "Will Jawando",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Montgomery County's eighth county executive, sworn in December 2026 after eight years as an at-large county council member. Named growing the economy among his first-100-days priorities.",
+   "role": "County Executive, Montgomery County, MD",
+   "org": "montgomery-county-gov",
+   "address": "Rockville, MD",
+   "lat": 39.084,
+   "lng": -77.1528,
+   "precision": "City",
+   "sources": [
+    "https://wjla.com/news/local/story/will-jawando-inauguration-swearing-in-ceremony-montgomery-county-executive-public-safety-affordable-housing-school-funding-police-chief-historic-women-leadership-gaithersburg-maryland",
+    "https://www.fox5dc.com/video/fmc-9jaqd2ago10n8tuq"
+   ],
+   "sector": "Regional economic development and commercialization"
+  },
+  {
+   "id": "aisha-braveboy",
+   "name": "Aisha N. Braveboy",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Prince George's County Executive since June 2025, re-elected in November 2026 to her first full four-year term. Sits on the Metropolitan Washington Council of Governments board and has promoted the county as a technology and innovation destination.",
+   "role": "County Executive, Prince George's County, MD",
+   "org": "pg-county-gov",
+   "address": "Largo, MD",
+   "lat": 38.8976,
+   "lng": -76.8303,
+   "precision": "City",
+   "sources": [
+    "https://msa.maryland.gov/msa/mdmanual/36loc/pg/html/msa14615.html",
+    "https://marylandmatters.org/2026/12/08/new-county-executives-include-a-number-of-historic-firsts/",
+    "https://www.princegeorgescountymd.gov/departments-offices/news-events/news/prince-georges-county-executive-aisha-braveboy-delivers-incredible-keynote-address-state-economy"
+   ],
+   "sector": "Regional economic development and commercialization"
   }
  ],
  "edges": [
@@ -59682,6 +59883,83 @@
    "type": "Membership",
    "label": "Listed in the Next G Alliance 6G lab survey",
    "source": "https://nextgalliance.org/6g_lab_surveys/rice-university-rice-wireless"
+  },
+  {
+   "from": "don-beyer",
+   "to": "us-house",
+   "type": "Role",
+   "label": "U.S. Representative, Virginia's 8th District",
+   "source": "https://www.alxnow.com/?p=67619"
+  },
+  {
+   "from": "chris-van-hollen",
+   "to": "us-senate",
+   "type": "Role",
+   "label": "U.S. Senator for Maryland",
+   "source": "https://www.vanhollen.senate.gov/news/press-releases/van-hollen-leads-new-bill-to-ensure-americans-arent-footing-the-bill-for-big-data-centers"
+  },
+  {
+   "from": "sarah-elfreth",
+   "to": "us-house",
+   "type": "Role",
+   "label": "U.S. Representative, Maryland's 3rd District",
+   "source": "https://www.ntia.gov/page/what-they-re-saying-biden-harris-administration-awards-117-million-wireless-innovation"
+  },
+  {
+   "from": "jeff-mckay",
+   "to": "fairfax-county",
+   "type": "Role",
+   "label": "Chairman, Fairfax County Board of Supervisors",
+   "source": "https://www.fairfaxcounty.gov/chairman/node/218"
+  },
+  {
+   "from": "phyllis-randall",
+   "to": "loudoun-bos",
+   "type": "Role",
+   "label": "Chair at-Large, Loudoun County Board of Supervisors",
+   "source": "https://www.loudoun.gov/chair"
+  },
+  {
+   "from": "will-jawando",
+   "to": "montgomery-county-gov",
+   "type": "Role",
+   "label": "County Executive, Montgomery County, MD",
+   "source": "https://wjla.com/news/local/story/will-jawando-inauguration-swearing-in-ceremony-montgomery-county-executive-public-safety-affordable-housing-school-funding-police-chief-historic-women-leadership-gaithersburg-maryland"
+  },
+  {
+   "from": "aisha-braveboy",
+   "to": "pg-county-gov",
+   "type": "Role",
+   "label": "County Executive, Prince George's County, MD",
+   "source": "https://msa.maryland.gov/msa/mdmanual/36loc/pg/html/msa14615.html"
+  },
+  {
+   "from": "mark-warner",
+   "to": "ntia-wif",
+   "type": "Funding",
+   "label": "Authored the 2020 language creating the fund",
+   "source": "https://www.ntia.gov/page/what-they-re-saying-biden-harris-administration-awards-first-grants-wireless-innovation-fund"
+  },
+  {
+   "from": "sarah-elfreth",
+   "to": "rampart",
+   "type": "Grant / Contract / Award",
+   "label": "Backed Rampart's ~$10M NTIA award in her district",
+   "source": "https://www.ntia.gov/page/what-they-re-saying-biden-harris-administration-awards-117-million-wireless-innovation"
+  },
+  {
+   "from": "don-beyer",
+   "to": "gmu",
+   "type": "Membership",
+   "label": "Part-time master's student in machine learning",
+   "source": "https://www.alxnow.com/?p=67619"
+  },
+  {
+   "from": "pg-county-gov",
+   "to": "pgcedc",
+   "type": "Partnership / project",
+   "label": "County Executive keynoted PGCEDC's State of the Economy",
+   "source": "https://www.princegeorgescountymd.gov/departments-offices/news-events/news/prince-georges-county-executive-aisha-braveboy-delivers-incredible-keynote-address-state-economy"
   }
  ]
 }
