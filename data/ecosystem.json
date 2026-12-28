@@ -40231,6 +40231,26 @@
     "https://www.cbinsights.com/investor/nextnav"
    ],
    "sector": "Network equipment, semiconductor, and technology companies"
+  },
+  {
+   "id": "accelevation",
+   "name": "Accelevation",
+   "short": "Accelevation",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "description": "Ohio-based data center infrastructure firm founded in 2018 that designs, manufactures and installs white space infrastructure, including containment, structural components and liquid cooling, plus electrical fit-out. Serves hyperscale, colocation and enterprise operators, with field teams in the Ashburn, Virginia data center market.",
+   "address": "Miamisburg, OH",
+   "lat": 39.6428,
+   "lng": -84.2866,
+   "precision": "City",
+   "sources": [
+    "https://www.cbinsights.com/company/accelevation",
+    "https://prnewswire.com/news-releases/accelevation-integrates-industry-leading-brands-becomes-north-americas-comprehensive-data-center-solution-provider-302358441.html",
+    "https://www.datacenterfrontier.com/colocation/article/33009290/accelevation-positions-newly-acquired-instor-to-drive-integrated-us-data-center-services-offering",
+    "https://career.io/job/construction-manager-data-center-white-ashburn-accelevation-llc-b14812647a48c78ac57fff943fde9022"
+   ],
+   "website": "https://www.accelevation.com",
+   "sector": "Cloud, AI, and data center infrastructure"
   }
  ],
  "edges": [
