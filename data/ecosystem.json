@@ -36368,25 +36368,6 @@
    ]
   },
   {
-   "id": "maryland-commerce",
-   "name": "Maryland Department of Commerce",
-   "short": "Maryland Commerce",
-   "category": "Government & funders",
-   "region": "Washington DC & Maryland",
-   "description": "Maryland's state economic development agency. Runs business support and works with TEDCO on the Maryland DefTech Center. No public 6G activity found.",
-   "role": "",
-   "org": null,
-   "address": "World Trade Center, 401 East Pratt Street, Baltimore, MD 21202",
-   "lat": 39.286,
-   "lng": -76.6098,
-   "precision": "Street address",
-   "sources": [
-    "https://commerce.maryland.gov/commerce/contact-us",
-    "https://governor.maryland.gov/news/press-releases/governor-moore-and-team-maryland-announce-federal-funding-maryland-deftech-center"
-   ],
-   "website": "https://commerce.maryland.gov/"
-  },
-  {
    "id": "analog-devices",
    "name": "Analog Devices",
    "short": "ADI",
@@ -55906,13 +55887,6 @@
    "source": "https://www.semiconductor-today.com/news_items/2026/mar/skyworks-mediatek-090326.shtml"
   },
   {
-   "from": "maryland-commerce",
-   "to": "tedco",
-   "type": "Testbed / Trial / Consortium project",
-   "label": "Work together on the Maryland DefTech Center",
-   "source": "https://governor.maryland.gov/news/press-releases/governor-moore-and-team-maryland-announce-federal-funding-maryland-deftech-center"
-  },
-  {
    "from": "eda",
    "to": "connected-dmv",
    "type": "Funding",
@@ -55946,6 +55920,20 @@
    "type": "Role",
    "label": "Secretary, Maryland Department of Commerce",
    "source": "https://msa.maryland.gov/msa/mdmanual/12dbed/html/msa18615.html"
+  },
+  {
+   "from": "skyworks",
+   "to": "qorvo",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Completed its combination with Qorvo in October 2026",
+   "source": "https://www.semiconductor-today.com/news_items/2026/oct/skyworks-qorvo-061026.shtml"
+  },
+  {
+   "from": "md-commerce",
+   "to": "tedco",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Work together on the Maryland DefTech Center",
+   "source": "https://governor.maryland.gov/news/press-releases/governor-moore-and-team-maryland-announce-federal-funding-maryland-deftech-center"
   }
  ]
 }
