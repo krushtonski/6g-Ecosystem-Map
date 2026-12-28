@@ -65,7 +65,7 @@ aside h3:first-child{margin-top:0}
 .score{font-weight:700;color:var(--accent)}
 .hit{stroke:transparent;stroke-width:9;fill:none;cursor:pointer}
 select,input[type="search"]{width:100%;font:13px var(--body);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:6px 8px}
-.roles{margin-top:4px}.pill.hubp{background:#e6effb;color:#1E3A8A}.pill.chalp{background:#fdeee0;color:#8a4a00}
+.roles{margin-top:4px}.pill.hubp{background:#e6effb;color:#1E3A8A}.pill.chalp{background:#fdeee0;color:#8a4a00}.pill.fundp{background:#e4f4ea;color:#1d6b3a}
 .modeseg{display:flex;border:1px solid var(--accent);border-radius:8px;overflow:hidden}
 .modeseg button{flex:1;font:600 13px var(--body);padding:8px 0;border:0;background:var(--bg);color:var(--accent);cursor:pointer}
 .modeseg button[aria-pressed="true"]{background:var(--accent);color:#fff}
@@ -206,6 +206,8 @@ footer a{color:var(--accent)}
     <ul id="qres" class="qres" role="listbox" hidden></ul>
     <h3>Category</h3>
     <details class="msel" id="catBox"><summary id="catSum">All categories</summary><div id="catList"></div></details>
+    <label class="chk" style="margin-top:8px"><input type="checkbox" id="govaF"> GO Virginia Funding Eligibility</label>
+    <p class="hint">Shows only Region 7 organizations whose type can apply for GO Virginia grants, and their people. GO Virginia decides each project's eligibility.</p>
     <h3 class="kph">Key people <button type="button" class="info" id="kpInfoBtn" aria-expanded="false" aria-controls="kpInfo" title="How are key people identified?">i</button></h3>
     <div id="kpInfo" class="kpinfo" hidden><b>How are key people identified?</b> People are ranked by verified leadership roles, funded awards, standards governance and cross-sector collaboration, all taken from the public sources behind each link.<br>+3 named PI or lead on a funding or award link · +3 chair, vice-chair or board role · +2 links to organisations in 2 or more sectors · +2 joint R&amp;D or testbed project · +1 event speaker · +2 leadership title matching one of four types: <i>Funding Gatekeeper</i> (program directors and grant leads at funders), <i>Standards Leader</i> (chairs and rapporteurs in 3GPP, ITU-R, O-RAN, Next G Alliance), <i>Testbed Lead</i> (PIs, lab and testbed directors), <i>Ecosystem Connector</i> (technology and 6G strategy leads, board members, regional connectors). Everyone with a verified role scores at least 1.</div>
     <div class="kpseg" id="kpSeg" role="group" aria-label="Key people threshold" aria-describedby="kpLabel"><button type="button" data-i="0" aria-pressed="false">Off</button><button type="button" data-i="1" aria-pressed="true">All</button><button type="button" data-i="2" aria-pressed="false">Key</button><button type="button" data-i="3" aria-pressed="false">Core</button></div>
@@ -376,7 +378,7 @@ function ring(n){ const p = n.lat!=null? n : (n.org && byId[n.org] && byId[n.org
   return DCREG.includes(n.region)?0:1; }
 
 let NODES=[], LINKS=[], byId={}, SHARED=[];
-const state = {cats:new Set(Object.keys(CATS)), types:new Set(), shared:false, minScore:Infinity, hub:"", chal:"", mode:"global", selTypes:new Set(), kp:1, netScope:"world", q:"", assoc:"", sel:null, view:"v-geo"};
+const state = {cats:new Set(Object.keys(CATS)), types:new Set(), shared:false, minScore:Infinity, hub:"", chal:"", gova:false, mode:"global", selTypes:new Set(), kp:1, netScope:"world", q:"", assoc:"", sel:null, view:"v-geo"};
 
 fetch("data/ecosystem.json",{cache:"no-cache"}).then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); })
  .then(boot).catch(e=>{ document.querySelector(".center").innerHTML=`<p class="err">The map data could not be loaded (${esc(e.message)}). If you opened this file directly, serve the folder over HTTP or view it on GitHub Pages.</p>`; });
@@ -428,6 +430,7 @@ function renderFilters(){
   document.querySelectorAll("#kpSeg button").forEach(b=>b.onclick=()=>{ state.kp=+b.dataset.i; applyKP(); });
   ib.onclick=()=>{ const p=document.getElementById("kpInfo"); p.hidden=!p.hidden; ib.setAttribute("aria-expanded",!p.hidden); };
   applyKP(true);
+  document.getElementById("govaF").onchange=e=>{ state.gova=e.target.checked; applyAll(); if(state.sel) renderDetail(); };
   document.getElementById("shared").onchange=e=>{ state.shared=e.target.checked; e.target.checked?state.types.add("Shared association"):state.types.delete("Shared association"); buildNet(); applyAll(); if(state.sel) renderDetail(); };
   const as=document.getElementById("assocSel");
   NODES.filter(n=>isGroup(n)||isProg(n)||isEvent(n)).sort((a,b)=>(isGroup(b)-isGroup(a))||nm(a).localeCompare(nm(b))).forEach(n=>{ const o=document.createElement("option"); o.value=n.id; o.textContent=(isProg(n)?"Program: ":isEvent(n)?"Event: ":"")+nm(n); as.appendChild(o); });
@@ -450,7 +453,7 @@ function renderFilters(){
 }
 const inCorr = n => { const o = n.category==="Person" ? byId[n.org] : n; return !!o && (["Alexandria","Northern Virginia"].includes(o.region) || (o.hub||[]).length>0 || (o.chal||[]).length>0); };
 const visible = n => (state.sel && SELV.has(n.id)) || baseVisible(n);
-const baseVisible = n => (state.mode!=="corridor" || inCorr(n)) && (n.category==="Person" ? (n.score||0)>=state.minScore && (!n.org||!byId[n.org]||state.cats.has(byId[n.org].category)) : state.cats.has(n.category) && (!state.hub||(n.hub||[]).includes(state.hub)) && (!state.chal||(n.chal||[]).includes(state.chal)));
+const baseVisible = n => (state.mode!=="corridor" || inCorr(n)) && (n.category==="Person" ? (n.score||0)>=state.minScore && (!n.org||!byId[n.org]||state.cats.has(byId[n.org].category)) && (!state.gova||(!!byId[n.org]&&(byId[n.org].funding||[]).includes("GO Virginia Funding Eligibility"))) : state.cats.has(n.category) && (!state.gova||(n.funding||[]).includes("GO Virginia Funding Eligibility")) && (!state.hub||(n.hub||[]).includes(state.hub)) && (!state.chal||(n.chal||[]).includes(state.chal)));
 function catSum(){ const el=document.getElementById("catSum"); if(el) el.textContent=(state.catLbl||"All categories")+(state.kp?" + people":""); }
 function applyKP(init){
   const i=state.kp||0, st=KP_STOPS[i], off=i===0;
@@ -758,7 +761,7 @@ function renderDetail(){
   const people = NODES.filter(p=>p.category==="Person" && p.org===n.id).sort((a,b)=>b.score-a.score||a.name.localeCompare(b.name));
   const srcs=[...new Set([...(n.sources||[]), ...rel.map(r=>r.l.src).filter(Boolean)])];
   el.innerHTML=`<h2>${esc(n.name)}</h2>
-   <div><span class="pill"><span class="sw ${CATS[n.category].sq?"sq":""}" style="background:${CATS[n.category].c}"></span>${esc(n.category==="Person"?"Person":n.category)}</span><span class="pill">${esc(REGIONS[ring(n)])}</span></div>${(n.hub||[]).length||(n.chal||[]).length?`<div class="roles">${(n.hub||[]).map(r=>`<span class="pill hubp" title="Innovation hub role">Hub: ${esc(r)}</span>`).join("")}${(n.chal||[]).map(r=>`<span class="pill chalp" title="Innovation challenge role">Challenge: ${esc(r)}</span>`).join("")}</div>`:""}
+   <div><span class="pill"><span class="sw ${CATS[n.category].sq?"sq":""}" style="background:${CATS[n.category].c}"></span>${esc(n.category==="Person"?"Person":n.category)}</span><span class="pill">${esc(REGIONS[ring(n)])}</span></div>${(n.hub||[]).length||(n.chal||[]).length||(n.funding||[]).length?`<div class="roles">${(n.hub||[]).map(r=>`<span class="pill hubp" title="Innovation hub role">Hub: ${esc(r)}</span>`).join("")}${(n.chal||[]).map(r=>`<span class="pill chalp" title="Innovation challenge role">Challenge: ${esc(r)}</span>`).join("")}${(n.funding||[]).map(r=>`<a class="pill fundp" href="https://www.dhcd.virginia.gov/sites/default/files/DocX/gova/board-docx/gova-program-manual-26.pdf" target="_blank" rel="noopener" title="Eligible applicant type, located in GO Virginia Region 7. GO Virginia decides each project's eligibility. Opens the GO Virginia Program Manual.">${esc(r)}</a>`).join("")}</div>`:""}
    ${n.role?`<p style="margin:8px 0 0;font-weight:600">${esc(n.role)}</p>`:""}
    ${n.category==="Person"&&!n.noscore?`<h3>Why they are key</h3><p style="margin:0;font-size:13px">Influence score <span class="score">${n.score}</span></p><div class="badges">${(n.tags||[]).map(t=>`<span class="badge tag">${esc(t)}</span>`).join("")}${(n.evidence||[]).filter(e=>!e.startsWith("Leadership role")).map(e=>`<span class="badge">${esc(e)}</span>`).join("")}</div>${n.score<state.minScore||state.minScore===Infinity?`<p class="hint">Hidden at the current Key people setting.</p>`:""}`:""}
    <h3>Connections (${rel.length})</h3>

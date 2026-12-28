@@ -70,7 +70,7 @@
    "short": "VT-ARC",
    "category": "Academic & research",
    "region": "Northern Virginia",
-   "description": "Virginia Tech's applied research affiliate in Arlington. Selected as the Technical Program Office for ATIS' Next G Alliance, which runs the North American 6G roadmap work.",
+   "description": "Virginia Tech's applied research affiliate in Arlington. Selected as the Technical Program Office for ATIS' Next G Alliance, which runs the North American 6G roadmap work. A nonprofit Virginia corporation affiliated with Virginia Tech.",
    "role": "",
    "org": null,
    "address": "Arlington, VA",
@@ -79,13 +79,17 @@
    "precision": "City",
    "sources": [
     "https://atis.org/press-releases/atis-next-g-alliance-names-vt-arc-as-technical-program-office-major-role-in-advancing-6g/",
-    "https://iac.vt.edu/research-areas/next-g-wireless.html"
+    "https://iac.vt.edu/research-areas/next-g-wireless.html",
+    "https://news.vt.edu/content/news_vt_edu/en/articles/2020/12/research-vt-applied-research-corp-names-ceo-john-forte.html"
    ],
    "hub": [
     "Policy and analysis"
    ],
    "chal": [
     "Judges and mentors"
+   ],
+   "funding": [
+    "GO Virginia Funding Eligibility"
    ]
   },
   {
@@ -139,6 +143,9 @@
    ],
    "chal": [
     "Judges and mentors"
+   ],
+   "funding": [
+    "GO Virginia Funding Eligibility"
    ]
   },
   {
@@ -226,7 +233,7 @@
    "short": "IDA",
    "category": "Government & funders",
    "region": "Alexandria",
-   "description": "Federally funded research centre at 4850 Mark Center Drive, Alexandria. Has published analysis for the DoD on the implications of 5G and next-generation mobile networks.",
+   "description": "Federally funded research centre at 4850 Mark Center Drive, Alexandria. Has published analysis for the DoD on the implications of 5G and next-generation mobile networks. A private, nonprofit corporation that operates three FFRDCs.",
    "role": "",
    "org": null,
    "address": "730 East Glebe Road, Alexandria, VA 22305",
@@ -235,13 +242,17 @@
    "precision": "Street address",
    "sources": [
     "https://ida.org/research-and-publications/publications/all/i/im/implications-and-considerations-of-5th-generation",
-    "https://ida.org/-/media/corporate/leadership/bios/chas-richard-bio"
+    "https://ida.org/-/media/corporate/leadership/bios/chas-richard-bio",
+    "https://ida.org/careers/recruiting"
    ],
    "hub": [
     "Policy and analysis"
    ],
    "chal": [
     "Judges and mentors"
+   ],
+   "funding": [
+    "GO Virginia Funding Eligibility"
    ]
   },
   {
@@ -375,6 +386,9 @@
    "chal": [
     "Sponsor or prize funder",
     "Promoter"
+   ],
+   "funding": [
+    "GO Virginia Funding Eligibility"
    ]
   },
   {
@@ -958,6 +972,9 @@
    ],
    "chal": [
     "Judges and mentors"
+   ],
+   "funding": [
+    "GO Virginia Funding Eligibility"
    ]
   },
   {
@@ -6018,6 +6035,9 @@
    ],
    "chal": [
     "Judges and mentors"
+   ],
+   "funding": [
+    "GO Virginia Funding Eligibility"
    ]
   },
   {
@@ -7361,17 +7381,21 @@
    "lng": -77.3631,
    "precision": "Street address",
    "website": "https://www.afcea.org/",
-   "description": "Membership association for defence, homeland security, intelligence and technology: about 30,000 individual members, 1,700 corporate members and 140 chapters. Runs the TechNet conference series (including TechNet Cyber and AFCEA West), SIGNAL magazine, committees (Cyber, Technology, Intelligence and others) and the AFCEA Educational Foundation. Its events regularly cover military 5G, spectrum operations and early DoW 6G/ISAC planning. European office in Brussels.",
+   "description": "Membership association for defence, homeland security, intelligence and technology: about 30,000 individual members, 1,700 corporate members and 140 chapters. Runs the TechNet conference series (including TechNet Cyber and AFCEA West), SIGNAL magazine, committees (Cyber, Technology, Intelligence and others) and the AFCEA Educational Foundation. Its events regularly cover military 5G, spectrum operations and early DoW 6G/ISAC planning. European office in Brussels. A nonprofit 501(c)(6) membership association.",
    "sources": [
     "https://www.afcea.org/",
     "https://www.afcea.org/about-afcea/afcea-senior-leadership",
-    "https://federatedwireless.ai/2026/03/03/afcea-west-2026-private-5g-moves-from-pilots-to-proven-deployments/"
+    "https://federatedwireless.ai/2026/03/03/afcea-west-2026-private-5g-moves-from-pilots-to-proven-deployments/",
+    "https://govevents.com/orgs/22986"
    ],
    "hub": [
     "Convener"
    ],
    "chal": [
     "Promoter"
+   ],
+   "funding": [
+    "GO Virginia Funding Eligibility"
    ]
   },
   {
@@ -16197,6 +16221,9 @@
    "chal": [
     "Sponsor or prize funder",
     "Judges and mentors"
+   ],
+   "funding": [
+    "GO Virginia Funding Eligibility"
    ]
   },
   {
@@ -21048,6 +21075,9 @@
    "chal": [
     "Sponsor or prize funder",
     "Promoter"
+   ],
+   "funding": [
+    "GO Virginia Funding Eligibility"
    ]
   },
   {
@@ -21074,6 +21104,9 @@
    "chal": [
     "Host or venue",
     "Promoter"
+   ],
+   "funding": [
+    "GO Virginia Funding Eligibility"
    ]
   },
   {
@@ -21098,6 +21131,9 @@
    ],
    "chal": [
     "Promoter"
+   ],
+   "funding": [
+    "GO Virginia Funding Eligibility"
    ]
   },
   {
@@ -21112,16 +21148,20 @@
    "lat": 38.9339,
    "lng": -77.1773,
    "precision": "City",
-   "description": "One of the largest regional technology trade associations in the US. Launched a new strategic plan in June 2026.",
+   "description": "One of the largest regional technology trade associations in the US. Launched a new strategic plan in June 2026. A nonprofit trade organization.",
    "sources": [
     "https://www.nvtc.org/?p=11847",
-    "https://virginiabusiness.com/government-contractors-technology-2026-jennifer-taylor/"
+    "https://virginiabusiness.com/government-contractors-technology-2026-jennifer-taylor/",
+    "https://www.nvtc.org/?p=3"
    ],
    "hub": [
     "Convener"
    ],
    "chal": [
     "Promoter"
+   ],
+   "funding": [
+    "GO Virginia Funding Eligibility"
    ]
   },
   {
@@ -21170,6 +21210,9 @@
    ],
    "chal": [
     "Promoter"
+   ],
+   "funding": [
+    "GO Virginia Funding Eligibility"
    ]
   },
   {
@@ -21191,6 +21234,9 @@
    ],
    "hub": [
     "Talent pipeline"
+   ],
+   "funding": [
+    "GO Virginia Funding Eligibility"
    ]
   },
   {
@@ -21477,6 +21523,9 @@
     "Problem owner",
     "Sponsor or prize funder",
     "Promoter"
+   ],
+   "funding": [
+    "GO Virginia Funding Eligibility"
    ]
   },
   {
@@ -21620,6 +21669,9 @@
     "Judges and mentors",
     "Host or venue",
     "Sponsor or prize funder"
+   ],
+   "funding": [
+    "GO Virginia Funding Eligibility"
    ]
   },
   {
@@ -27109,7 +27161,10 @@
    "hub": [
     "Funder or investor"
    ],
-   "website": "https://americasfrontier.org"
+   "website": "https://americasfrontier.org",
+   "funding": [
+    "GO Virginia Funding Eligibility"
+   ]
   },
   {
    "id": "sinewave-ventures",
@@ -29735,7 +29790,10 @@
    "name": "Northeastern University Arlington (Kostas Research Institute)",
    "category": "Academic & research",
    "description": "Northeastern's Rosslyn campus, focused on security, resilience and technology. It houses the Kostas Research Institute for Homeland Security, which manages the DoD-backed Open6G project for the Army Research Laboratory. Open6G's lab work is at Northeastern's Burlington, MA campus.",
-   "website": "https://arlington.northeastern.edu/"
+   "website": "https://arlington.northeastern.edu/",
+   "funding": [
+    "GO Virginia Funding Eligibility"
+   ]
   },
   {
    "short": "Marymount",
@@ -29754,7 +29812,10 @@
    "name": "Marymount University",
    "category": "Academic & research",
    "description": "Private university in Arlington. Member of the Commonwealth Cyber Initiative's Northern Virginia node and an NSA/DHS Center of Academic Excellence in Cyber Defense. Cyber and AI workforce pipeline rather than 6G research.",
-   "website": "https://marymount.edu/"
+   "website": "https://marymount.edu/",
+   "funding": [
+    "GO Virginia Funding Eligibility"
+   ]
   },
   {
    "short": "CTA",
@@ -30225,14 +30286,18 @@
    "name": "Metropolitan Washington Airports Authority (MWAA)",
    "category": "Enterprise & end users",
    "region": "Northern Virginia",
-   "description": "Operates Ronald Reagan Washington National Airport in Arlington and Washington Dulles International Airport. Reagan National sits in highly restricted airspace; in September 2026 a drone sighting near Runway 19 paused departures for about 20 minutes, and MWAA referred the investigation to federal authorities.",
+   "description": "Operates Ronald Reagan Washington National Airport in Arlington and Washington Dulles International Airport. Reagan National sits in highly restricted airspace; in September 2026 a drone sighting near Runway 19 paused departures for about 20 minutes, and MWAA referred the investigation to federal authorities. A public body created by Virginia and the District of Columbia.",
    "address": "Ronald Reagan Washington National Airport, Arlington, VA",
    "lat": 38.8512,
    "lng": -77.0402,
    "precision": "Campus",
    "sources": [
     "https://abc7news.com/story/reports-unauthorized-drone-briefly-pause-flights-operations-dc-airport-highly-restricted-airspace/19844137/",
-    "https://www.thetravel.com/reagan-national-airport-halts-all-flights-after-american-airlines-pilot-issues-banned-device-warning/"
+    "https://www.thetravel.com/reagan-national-airport-halts-all-flights-after-american-airlines-pilot-issues-banned-device-warning/",
+    "https://law.lis.virginia.gov/vacode/title5.1/section5.1-153/"
+   ],
+   "funding": [
+    "GO Virginia Funding Eligibility"
    ]
   },
   {
@@ -30294,6 +30359,9 @@
     "https://healthcaredesignmagazine.com/news/inova-marks-topping-out-of-two-new-campuses-in-alexandria-virginia/163837/",
     "https://www.beckershospitalreview.com/quality/hospital-physician-relationships/a-primary-care-expansion-built-on-more-than-hiring-inova-shares-the-time-and-the-playbook/",
     "https://www.inova.org/sites/default/files/about-inova/community/community_report_2025.pdf"
+   ],
+   "funding": [
+    "GO Virginia Funding Eligibility"
    ]
   },
   {
@@ -31682,7 +31750,10 @@
     "https://virginiabusiness.com/fairfax-hires-new-economic-development-ceo/",
     "https://fairfaxcountyeda.org/wp-content/uploads/FCEDA_DescriptionVP_BI.pdf"
    ],
-   "website": "https://fairfaxcountyeda.org/"
+   "website": "https://fairfaxcountyeda.org/",
+   "funding": [
+    "GO Virginia Funding Eligibility"
+   ]
   },
   {
    "id": "tedco",
@@ -32215,7 +32286,10 @@
    ],
    "website": "https://www.enterprisewireless.org",
    "hub": [],
-   "chal": []
+   "chal": [],
+   "funding": [
+    "GO Virginia Funding Eligibility"
+   ]
   },
   {
    "id": "mike-romano",
@@ -32473,7 +32547,10 @@
    ],
    "hub": [],
    "chal": [],
-   "website": "https://www.arlingtonva.us"
+   "website": "https://www.arlingtonva.us",
+   "funding": [
+    "GO Virginia Funding Eligibility"
+   ]
   },
   {
    "id": "fairfax-county",
@@ -32492,7 +32569,10 @@
    ],
    "hub": [],
    "chal": [],
-   "website": "https://www.fairfaxcounty.gov"
+   "website": "https://www.fairfaxcounty.gov",
+   "funding": [
+    "GO Virginia Funding Eligibility"
+   ]
   },
   {
    "id": "mwcog",
@@ -32531,7 +32611,10 @@
    ],
    "hub": [],
    "chal": [],
-   "website": "https://www.novaregion.org"
+   "website": "https://www.novaregion.org",
+   "funding": [
+    "GO Virginia Funding Eligibility"
+   ]
   },
   {
    "id": "loudoun-ed",
@@ -32550,7 +32633,10 @@
    ],
    "hub": [],
    "chal": [],
-   "website": "https://biz.loudoun.gov"
+   "website": "https://biz.loudoun.gov",
+   "funding": [
+    "GO Virginia Funding Eligibility"
+   ]
   },
   {
    "id": "pwc-ed",
@@ -32569,7 +32655,10 @@
    ],
    "hub": [],
    "chal": [],
-   "website": "https://www.pwcded.org"
+   "website": "https://www.pwcded.org",
+   "funding": [
+    "GO Virginia Funding Eligibility"
+   ]
   },
   {
    "id": "nova-chamber",
@@ -32589,7 +32678,10 @@
    ],
    "hub": [],
    "chal": [],
-   "website": "https://novachamber.org"
+   "website": "https://novachamber.org",
+   "funding": [
+    "GO Virginia Funding Eligibility"
+   ]
   },
   {
    "id": "arlington-chamber",
@@ -32609,7 +32701,10 @@
    ],
    "hub": [],
    "chal": [],
-   "website": "https://www.arlingtonchamber.org"
+   "website": "https://www.arlingtonchamber.org",
+   "funding": [
+    "GO Virginia Funding Eligibility"
+   ]
   },
   {
    "id": "alexandria-chamber",
@@ -32629,7 +32724,10 @@
    ],
    "hub": [],
    "chal": [],
-   "website": "https://thechamberalx.com"
+   "website": "https://thechamberalx.com",
+   "funding": [
+    "GO Virginia Funding Eligibility"
+   ]
   },
   {
    "id": "loudoun-chamber",
@@ -32647,7 +32745,10 @@
    ],
    "hub": [],
    "chal": [],
-   "website": "https://www.loudounchamber.org"
+   "website": "https://www.loudounchamber.org",
+   "funding": [
+    "GO Virginia Funding Eligibility"
+   ]
   },
   {
    "id": "gwp",
@@ -32724,7 +32825,10 @@
    ],
    "hub": [],
    "chal": [],
-   "website": "https://www.rand.org"
+   "website": "https://www.rand.org",
+   "funding": [
+    "GO Virginia Funding Eligibility"
+   ]
   },
   {
    "id": "vedp",
@@ -34814,7 +34918,10 @@
     "https://www.gmu.edu/news/2025-07/george-mason-part-northern-virginias-first-innovation-district-launched"
    ],
    "hub": [],
-   "chal": []
+   "chal": [],
+   "funding": [
+    "GO Virginia Funding Eligibility"
+   ]
   },
   {
    "id": "fcc-innovation-zones",
