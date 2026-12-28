@@ -34893,6 +34893,257 @@
    "chal": [],
    "role": "Lead Managing Director, GO Virginia Region 7",
    "org": "go-va-r7"
+  },
+  {
+   "id": "antenna-research-associates",
+   "name": "Antenna Research Associates (ARA)",
+   "short": "ARA",
+   "category": "Defence & integrators",
+   "region": "Washington DC & Maryland",
+   "description": "Maryland antenna and RF company founded in 1963, now headquartered in Laurel with roots in Beltsville. Designs, builds and tests antennas, AESA systems and RF subsystems covering roughly 10 Hz to 100 GHz for SATCOM, tactical RF, radar and electronic warfare. Backed by private equity firm OceanSound Partners since 2024. In 2026 it named Bill Gattle CEO, merged with amplifier maker Empower RF Systems, and in December announced a merger with Springfield, Virginia's Cornet Technology, whose encrypted communications gear is on most US Navy warships.",
+   "address": "Laurel, MD",
+   "lat": 39.0993,
+   "lng": -76.8483,
+   "precision": "City",
+   "sources": [
+    "https://www.citybiz.co/?p=907387",
+    "https://www.citybiz.co/?p=916138",
+    "https://www.govconwire.com/articles/antenna-research-associates-cornet-merge-rf-c5isr",
+    "https://www.army-technology.com/contractors/antennas/antenna-research-associates/",
+    "https://www.cbinsights.com/company/antenna-research-associates"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.ara-inc.com"
+  },
+  {
+   "id": "maxtena",
+   "name": "Maxtena",
+   "short": "Maxtena",
+   "category": "Equipment & tech vendors",
+   "region": "Washington DC & Maryland",
+   "description": "Maryland designer and manufacturer of standard and custom antennas, focused on GNSS positioning, Iridium and other satellite services, and LTE/5G, Wi-Fi and IoT, for drones, aerospace, defense, robotics and autonomous systems. Its Helicore technology underpins its high-precision GNSS antennas.",
+   "address": "20310 Seneca Meadows Pkwy, Ste A, Germantown, MD 20876",
+   "lat": 39.1897,
+   "lng": -77.2498,
+   "precision": "City",
+   "sources": [
+    "https://www.commercialuavnews.com/supplier-directory/maxtena-inc",
+    "https://www.mouser.com/en/new/maxtena",
+    "https://www.unmannedsystemstechnology.com/feature/product-spotlight-maxtena-m10hct-a-tnc-antenna/"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.maxtena.com"
+  },
+  {
+   "id": "andrew-amphenol",
+   "name": "ANDREW, an Amphenol company",
+   "short": "ANDREW (Amphenol)",
+   "category": "Equipment & tech vendors",
+   "region": "Northern Virginia",
+   "description": "Base station antenna, small cell and distributed antenna system (DAS) business formed when Amphenol bought CommScope's Outdoor Wireless Networks and DAS units for $2.1 billion in early 2025, reviving the ANDREW brand. Products include multiband and massive MIMO base station antennas, small cells and in-building DAS. Amphenol also owns antenna maker PCTEL. ANDREW lists Sterling, Virginia among its sites, which is why it is mapped here; parent Amphenol is based in Wallingford, Connecticut.",
+   "address": "Sterling, VA",
+   "lat": 39.0062,
+   "lng": -77.4286,
+   "precision": "City",
+   "sources": [
+    "https://www.businesswire.com/news/home/20250203084459/en/Amphenol-Corporation-Completes-Acquisition-of-OWN-and-DAS-Businesses-From-CommScope",
+    "https://andrew.com/globalassets/digizuite/1010787-andrew-at-a-glance-co-200126-en.pdf",
+    "https://rcrwireless.com/20250804/ai-infrastructure/amphenol-commscope",
+    "https://www.convergedigest.com/amphenol-to-acquire-commscopes-mobile-networks-businesses-for-2-1-billion/"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.andrew.com"
+  },
+  {
+   "id": "cesiumastro",
+   "name": "CesiumAstro",
+   "short": "CesiumAstro",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "description": "Texas maker of software-defined active phased array communication payloads and terminals for satellites, aircraft and ground systems, founded in 2017. In 2026 it raised a $730 million Series D at a valuation above $4.5 billion to build its own constellation, expanded its Bee Cave headquarters and manufacturing, acquired mmWave RF chip designer Jariet Technologies, and won a Missile Defense Agency contract for a large-aperture Skylark array. It also supplies phased arrays for Space Development Agency satellites through Rocket Lab.",
+   "address": "Bee Cave, TX",
+   "lat": 30.3085,
+   "lng": -97.9447,
+   "precision": "City",
+   "sources": [
+    "https://satnews.com/2026/11/08/cesiumastro-secures-730m-series-d-at-4-5b-valuation-to-deploy-synchronicity-constellation/",
+    "https://www.cesiumastro.com/press-release/expanding-texas-hq-with-500m-investment-to-scale-us-manufacturing",
+    "https://www.cesiumastro.com/press-release/cesiumastro-acquires-jariet-technologies",
+    "https://cesiumastro.com/press-release/gws-ifics-for-mda",
+    "https://app.welcometothejungle.com/companies/CesiumAstro"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.cesiumastro.com"
+  },
+  {
+   "id": "thinkom",
+   "name": "ThinKom Solutions",
+   "short": "ThinKom",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "description": "Hawthorne, California maker of phased-array satcom antennas based on its VICTS (Variable Inclination Continuous Transverse Stub) architecture, which works across satellites in any orbit and flies on over 2,500 aircraft. In 2026 Northrop Grumman chose its ThinAir antennas for the US Navy's E-130J TACAMO fleet, it demonstrated a multi-orbit containerized satcom system with Space Systems Command, and it won a $49 million Army contract for a counter-drone high-power microwave prototype.",
+   "address": "4881 West 145th Street, Hawthorne, CA 90250",
+   "lat": 33.9014,
+   "lng": -118.3656,
+   "precision": "Street address",
+   "sources": [
+    "https://satnews.com/2026/10/06/northrop-grumman-selects-thinkom-thinair-satcom-antennas-for-u-s-navy-e-130j-phoenix-ii-tacamo-fleet/",
+    "https://satnews.com/2026/11/04/thinkom-and-space-systems-command-demonstrate-gecko-multi-orbit-containerized-satcom-system/",
+    "https://satnews.com/2026/08/19/thinkom-awarded-49-million-u-s-army-ota-contract-for-mobile-c-uas-high-power-microwave-prototype/",
+    "https://runwaygirlnetwork.com/2026/04/thinkom-space-optimized-thinair-nexus/",
+    "https://www.cbinsights.com/investor/thinkom-solutions-1"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.thinkom.com"
+  },
+  {
+   "id": "qorvo",
+   "name": "Qorvo (including Anokiwave)",
+   "short": "Qorvo",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "description": "Greensboro, North Carolina RF semiconductor company that bought Anokiwave, a maker of silicon beamformer chips for active phased-array antennas, in 2024. Qorvo now offers complete mmWave active antenna solutions for 5G, satcom and defense, including beamformer and up/down converter ICs, and demonstrated Wi-Fi 7 over mmWave with beamforming at IMS 2026. It has agreed to combine with Skyworks Solutions; the deal was still pending in 2026.",
+   "address": "Greensboro, NC",
+   "lat": 36.0726,
+   "lng": -79.792,
+   "precision": "City",
+   "sources": [
+    "https://qorvo.com/feature/anokiwave",
+    "https://www.qorvo.com/about/news-events/blogs/leading-millimeter-wave-every-year-since-1999",
+    "https://www.everythingrf.com/videos/details/6165-ims2026-spotlight-qorvo-demonstrates-wi-fi-7-over-millimeter-wave-with-beamforming",
+    "https://ir.qorvo.com/static-files/0dae99f7-9004-4686-a5c1-50df465ec170",
+    "https://ir.qorvo.com/node/25486"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.qorvo.com"
+  },
+  {
+   "id": "fractal-antenna-systems",
+   "name": "Fractal Antenna Systems",
+   "short": "FRACTAL",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "description": "Bedford, Massachusetts company founded on Nathan Cohen's invention of fractal antennas, now working on fractal metamaterials, metasurfaces and compact wideband antennas, with more than 70 patents. Its products include in-building public safety antennas. In 2026 it disclosed a mesh-to-gateway system linking unlicensed (Part 15) networks to direct-to-device satellite connectivity.",
+   "address": "Bedford, MA",
+   "lat": 42.4906,
+   "lng": -71.2759,
+   "precision": "City",
+   "sources": [
+    "https://fractenna.com/",
+    "https://www.businesswire.com/news/home/20251118653750/en/",
+    "https://www.webull.com/news/15431033440453632",
+    "https://patents.justia.com/assignee/fractal-antenna-systems-inc"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://fractenna.com"
+  },
+  {
+   "id": "bae-sms",
+   "name": "BAE Systems Space & Mission Systems (formerly Ball Aerospace)",
+   "short": "BAE Space & Mission Systems",
+   "category": "Defence & integrators",
+   "region": "Rest of US & global",
+   "description": "BAE Systems' Colorado space and mission systems business, formed when BAE bought Ball Aerospace for about $5.5 billion in February 2024. It brings more than 50 years of phased-array design and manufacturing, offers S- and L-band multibeam phased-array ground antennas for satellites in every orbit, and in March 2026 launched Silver Link, a line of modular conformal antennas for airborne communications. As Ball, it built the Ku-band phased-array suite for the Navy's Network Tactical Common Data Link.",
+   "address": "Broomfield, CO",
+   "lat": 39.9205,
+   "lng": -105.0867,
+   "precision": "City",
+   "sources": [
+    "https://www.baesystems.com/en/article/bae-systems-completes-acquisition-of-ball--aerospace",
+    "https://www.builtin.com/articles/bae-systems-ball-aerospace-acquisition-20240216",
+    "https://www.baesystems.com/en/product/ground-antennas",
+    "https://www.baesystems.com/en/article/bae-systems-introduces-silver-link-conformal-antenna-aperture-solutions",
+    "https://www.shephardmedia.com/news/digital-battlespace/balls-antennas-us-navys-ntcdl-system"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.baesystems.com"
+  },
+  {
+   "id": "bill-gattle",
+   "name": "Bill Gattle",
+   "short": "Bill Gattle",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Defense industry veteran named president and CEO of Antenna Research Associates in 2026, succeeding Logen Thiran, who led the company from 2012.",
+   "address": "Laurel, MD",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.citybiz.co/?p=907387",
+    "https://www.citybiz.co/?p=906994"
+   ],
+   "hub": [],
+   "chal": [],
+   "role": "President and CEO, Antenna Research Associates",
+   "org": "antenna-research-associates"
+  },
+  {
+   "id": "jay-abendroth",
+   "name": "Jay Abendroth",
+   "short": "Jay Abendroth",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Appointed Antenna Research Associates' chief growth officer in March 2026 to support its expanding defense work.",
+   "address": "Laurel, MD",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.jedonline.com/2026/03/24/5948/"
+   ],
+   "hub": [],
+   "chal": [],
+   "role": "Chief Growth Officer, Antenna Research Associates",
+   "org": "antenna-research-associates"
+  },
+  {
+   "id": "shey-sabripour",
+   "name": "Shey Sabripour",
+   "short": "Shey Sabripour",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Founded CesiumAstro in 2017 after more than two decades at Lockheed Martin, where he was a director of spacecraft design, and a spell as CTO of Firefly Aerospace.",
+   "address": "Bee Cave, TX",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://cesiumastro.com/press-release/gws-ifics-for-mda",
+    "https://app.welcometothejungle.com/jobs/xa_F8lu-"
+   ],
+   "hub": [],
+   "chal": [],
+   "role": "Founder and CEO, CesiumAstro",
+   "org": "cesiumastro"
+  },
+  {
+   "id": "nathan-cohen",
+   "name": "Nathan Cohen",
+   "short": "Nathan Cohen",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Inventor of the fractal antenna (1988) and founder and CEO of Fractal Antenna Systems; his work extends to fractal metamaterials and early invisibility-cloak experiments.",
+   "address": "Bedford, MA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://fractenna.com/",
+    "https://3dprint.com/55299/fractal-antenna-systems/"
+   ],
+   "hub": [],
+   "chal": [],
+   "role": "Founder and CEO, Fractal Antenna Systems",
+   "org": "fractal-antenna-systems"
   }
  ],
  "edges": [
@@ -53578,6 +53829,48 @@
    "type": "Role",
    "label": "Lead Managing Director, GO Virginia Region 7",
    "source": "https://www.dhcd.virginia.gov/region-seven"
+  },
+  {
+   "from": "bill-gattle",
+   "to": "antenna-research-associates",
+   "type": "Role",
+   "label": "President and CEO, Antenna Research Associates",
+   "source": "https://www.citybiz.co/?p=907387"
+  },
+  {
+   "from": "jay-abendroth",
+   "to": "antenna-research-associates",
+   "type": "Role",
+   "label": "Chief Growth Officer, Antenna Research Associates",
+   "source": "https://www.jedonline.com/2026/03/24/5948/"
+  },
+  {
+   "from": "shey-sabripour",
+   "to": "cesiumastro",
+   "type": "Role",
+   "label": "Founder and CEO, CesiumAstro",
+   "source": "https://cesiumastro.com/press-release/gws-ifics-for-mda"
+  },
+  {
+   "from": "nathan-cohen",
+   "to": "fractal-antenna-systems",
+   "type": "Role",
+   "label": "Founder and CEO, Fractal Antenna Systems",
+   "source": "https://fractenna.com/"
+  },
+  {
+   "from": "northrop",
+   "to": "thinkom",
+   "type": "Grant / Contract / Award",
+   "label": "Selected ThinAir satcom antennas for the Navy's E-130J Phoenix II TACAMO fleet (Oct 2026)",
+   "source": "https://satnews.com/2026/10/06/northrop-grumman-selects-thinkom-thinair-satcom-antennas-for-u-s-navy-e-130j-phoenix-ii-tacamo-fleet/"
+  },
+  {
+   "from": "bae",
+   "to": "bae-sms",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Acquired as Ball Aerospace (Feb 2024), now Space & Mission Systems",
+   "source": "https://www.baesystems.com/en/article/bae-systems-completes-acquisition-of-ball--aerospace"
   }
  ]
 }
