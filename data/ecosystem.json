@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-28",
  "nodes": [
   {
    "id": "vt-iac",
@@ -1530,7 +1530,7 @@
    "short": "",
    "category": "Network operators",
    "region": "Rest of US & global",
-   "description": "South Korean mobile operator.",
+   "description": "South Korean mobile operator. Has published seven 6G white papers. The seventh, \"Recalibrating the Path to 6G\" (December 23, 2026), was written with Singtel and sets out four pillars: AI-native operations, integrated sensing and communication, terrestrial-satellite integration and security by design. Its technology MOU with Singtel now runs through 2029.",
    "role": "",
    "org": null,
    "address": "Seoul, South Korea",
@@ -1538,7 +1538,9 @@
    "lng": 126.978,
    "precision": "City",
    "sources": [
-    "https://b6gs.com/agenda"
+    "https://b6gs.com/agenda",
+    "https://news.sktelecom.com/234130",
+    "https://techblog.comsoc.org/2026/12/23/sk-telecom-and-singtel-publish-joint-6g-white-paper-extend-partnership-to-2029/"
    ]
   },
   {
@@ -1805,7 +1807,7 @@
    "short": "",
    "category": "Network operators",
    "region": "Rest of US & global",
-   "description": "Builds a space-based cellular broadband network that works directly with ordinary smartphones, from Midland, Texas, where it also builds its satellites. Partners with AT&T and Verizon. In October 2026 it made the industry's first handoff between a ground network and a direct-to-device satellite network with AT&T, using Ericsson and Nokia ground technology. In December 2026 AT&T announced the first native VoLTE call handed off between an AST BlueBird satellite and the terrestrial network, from Midland to Dallas.",
+   "description": "Builds a space-based cellular broadband network that works directly with ordinary smartphones, from Midland, Texas, where it also builds its satellites. Partners with AT&T and Verizon. In October 2026 it made the industry's first handoff between a ground network and a direct-to-device satellite network with AT&T, using Ericsson and Nokia ground technology. In December 2026 AT&T announced the first native VoLTE call handed off between an AST BlueBird satellite and the terrestrial network, from Midland to Dallas. On December 16, 2026 the two companies also handed off live voice and data between AT&T's FirstNet public safety network and BlueBird satellites; commercial public safety service is not yet available.",
    "role": "",
    "org": null,
    "address": "Midland, TX",
@@ -1816,7 +1818,8 @@
     "https://b6gs.com/agenda",
     "https://about.att.com/story/2026/att-ast-spacemobile-engineering-connected-world.html",
     "https://broadbandbreakfast.com/at-t-ast-complete-first-handoff-between-terrestrial-and-satellite-networks/",
-    "https://about.att.com/blogs/2026/ast-volte-call.html"
+    "https://about.att.com/blogs/2026/ast-volte-call.html",
+    "https://finviz.com/news/434386/ast-spacemobile-and-firstnet-built-with-att-advance-public-safety-service-readiness-with-seamless-voice-and-data-handoff-integration"
    ]
   },
   {
@@ -27529,11 +27532,12 @@
    "lat": 37.7749,
    "lng": -122.4194,
    "precision": "City",
-   "description": "Nasdaq-listed (SERV) autonomous robotics company spun out of Uber/Postmates in 2021. Runs the largest US sidewalk delivery robot fleet (2,000+ robots in 40+ cities, including Los Angeles and Alexandria, VA) and robots in 27 hospitals. Launched Physical AI Services in November 2026, offering connectivity and data infrastructure to other robotics companies.",
+   "description": "Nasdaq-listed (SERV) autonomous robotics company spun out of Uber/Postmates in 2021. Runs the largest US sidewalk delivery robot fleet (2,000+ robots in 40+ cities, including Los Angeles and Alexandria, VA) and robots in 27 hospitals. Launched Physical AI Services in November 2026, offering connectivity and data infrastructure to other robotics companies. On December 11, 2026 it signed a multi-year partnership with T-Mobile to connect its robots over 5G-Advanced, starting with 1,700, and to develop and test physical AI such as remote operations and AI virtual supervision.",
    "sources": [
     "https://investors.serverobotics.com/corporate-governance/management",
     "https://www.nasdaq.com/press-release/serve-robotics-builds-2000-autonomous-delivery-robots-creating-largest-sidewalk",
-    "https://finviz.com/news/417609/serve-robotics-launches-physical-ai-services-opening-technology-behind-its-robot-fleets-to-leading-physical-ai-companies"
+    "https://finviz.com/news/417609/serve-robotics-launches-physical-ai-services-opening-technology-behind-its-robot-fleets-to-leading-physical-ai-companies",
+    "https://www.globenewswire.com/news-release/2026/12/11/3419877/0/en/index.html"
    ],
    "website": "https://www.serverobotics.com"
   },
@@ -34644,6 +34648,67 @@
    "chal": [],
    "role": "Vice President, Business and Product, Amazon Leo",
    "org": "amazon-leo"
+  },
+  {
+   "short": "Singtel",
+   "address": "Singapore",
+   "lat": 1.2897,
+   "lng": 103.8501,
+   "precision": "City",
+   "hub": [],
+   "chal": [],
+   "role": "",
+   "org": null,
+   "website": "",
+   "id": "singtel",
+   "name": "Singtel",
+   "category": "Network operators",
+   "region": "Rest of US & global",
+   "description": "Singapore telecoms group. On December 23, 2026 it published a joint 6G white paper with SK Telecom, \"Recalibrating the Path to 6G,\" which puts uplink performance, indoor coverage, energy efficiency and resilience ahead of peak speed. The two operators also extended their 2024 technology MOU through 2029, covering autonomous networks, cybersecurity and service discovery. CTO Tay Yeow Lian.",
+   "sources": [
+    "https://news.sktelecom.com/234130",
+    "https://techblog.comsoc.org/2026/12/23/sk-telecom-and-singtel-publish-joint-6g-white-paper-extend-partnership-to-2029/"
+   ]
+  },
+  {
+   "short": "Chris Sambar",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "hub": [],
+   "chal": [],
+   "role": "Chief Enterprise Officer, T-Mobile",
+   "org": "tmobile",
+   "website": "",
+   "id": "chris-sambar",
+   "name": "Chris Sambar",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Chief Enterprise Officer at T-Mobile. Spoke for T-Mobile on its multi-year 5G-Advanced and physical AI partnership with Serve Robotics, announced December 11, 2026, which starts by connecting 1,700 delivery robots.",
+   "sources": [
+    "https://www.globenewswire.com/news-release/2026/12/11/3419877/0/en/index.html"
+   ]
+  },
+  {
+   "short": "Scott Agnew",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "hub": [],
+   "chal": [],
+   "role": "President, FirstNet, AT&T",
+   "org": "att",
+   "website": "",
+   "id": "scott-agnew",
+   "name": "Scott Agnew",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "President of FirstNet at AT&T. Spoke for AT&T on December 16, 2026, when AST SpaceMobile and AT&T handed off live voice calls and data between the FirstNet public safety network and AST's BlueBird satellites on unmodified phones.",
+   "sources": [
+    "https://finviz.com/news/434386/ast-spacemobile-and-firstnet-built-with-att-advance-public-safety-service-readiness-with-seamless-voice-and-data-handoff-integration"
+   ]
   }
  ],
  "edges": [
@@ -53161,6 +53226,41 @@
    "type": "Role",
    "label": "Chairman, Nokia Defense",
    "source": "https://www.nokia.com/about-us/what-we-do/group-leadership-team/federico-guillen-president-of-customer-operations-emea-apac"
+  },
+  {
+   "from": "tmobile",
+   "to": "serve-robotics",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Multi-year 5G-Advanced and physical AI partnership (Dec 2026)",
+   "source": "https://www.globenewswire.com/news-release/2026/12/11/3419877/0/en/index.html"
+  },
+  {
+   "from": "att",
+   "to": "ast",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "FirstNet satellite voice and data handoff (Dec 2026)",
+   "source": "https://finviz.com/news/434386/ast-spacemobile-and-firstnet-built-with-att-advance-public-safety-service-readiness-with-seamless-voice-and-data-handoff-integration"
+  },
+  {
+   "from": "skt",
+   "to": "singtel",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Joint 6G white paper; technology MOU extended to 2029 (Dec 2026)",
+   "source": "https://news.sktelecom.com/234130"
+  },
+  {
+   "from": "chris-sambar",
+   "to": "tmobile",
+   "type": "Role",
+   "label": "Chief Enterprise Officer, T-Mobile",
+   "source": "https://www.globenewswire.com/news-release/2026/12/11/3419877/0/en/index.html"
+  },
+  {
+   "from": "scott-agnew",
+   "to": "att",
+   "type": "Role",
+   "label": "President, FirstNet, AT&T",
+   "source": "https://finviz.com/news/434386/ast-spacemobile-and-firstnet-built-with-att-advance-public-safety-service-readiness-with-seamless-voice-and-data-handoff-integration"
   }
  ]
 }
