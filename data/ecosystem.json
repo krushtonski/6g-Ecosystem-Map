@@ -21205,10 +21205,12 @@
    "lat": 38.8954,
    "lng": -77.0716,
    "precision": "Street address",
-   "description": "Arlington-based privacy-first mobile carrier that runs its own mobile core and SIMs. Raised a $100M Series C in March 2026 and serves consumers, enterprises and government.",
+   "description": "Arlington, Virginia privacy-first mobile carrier founded in 2022 by Palantir and Anduril alumni. It leases tower capacity like an MVNO but builds and runs its own mobile core and SIMs, protecting users against SIM swaps, malicious signaling and location tracking. It serves US national security personnel, enterprises and consumers, has trialed 4G/5G connectivity for the Navy with partner IT&E, and raised a $100 million Series C in March 2026 after launching generally in January.",
    "sources": [
     "https://www.businesswire.com/news/home/20260319350390/en/Cape-Raises-100M-Series-C-to-Power-Private-and-Secure-Mobile-Connectivity-for-Enterprises-Government-and-Consumers/",
-    "https://www.cbinsights.com/company/cape-3"
+    "https://www.cbinsights.com/company/cape-3",
+    "https://www.businesswire.com/news/home/20251021659872/en",
+    "https://builtin.com/job/network-operations-specialist/6968760"
    ],
    "hub": [
     "Anchor employer"
@@ -21385,15 +21387,17 @@
    "short": "John Doyle",
    "category": "Person",
    "region": "Northern Virginia",
-   "role": "Founder and CEO",
+   "role": "Co-founder and CEO, Cape",
    "org": "cape",
    "address": "",
    "lat": null,
    "lng": null,
    "precision": null,
-   "description": "Founder and CEO of Cape.",
+   "description": "Co-founder and CEO of Cape. Former Green Beret who spent a decade leading Palantir's US national security business. Testified to Congress in October 2025 on threats to DoD personnel from adversarial access to public data.",
    "sources": [
-    "https://app.welcometothejungle.com/jobs/0F88DBiG"
+    "https://www.businesswire.com/news/home/20260616049113/en/",
+    "https://www.cape.co/blog/cape-senate-testimony-national-security",
+    "https://www.chinatalk.media/p/the-future-of-secure-telecom"
    ]
   },
   {
@@ -35406,6 +35410,231 @@
    "chal": [],
    "role": "Chief Digital and AI Officer, Department of War",
    "org": "cdao"
+  },
+  {
+   "id": "bigbear-ai",
+   "name": "BigBear.ai",
+   "short": "BigBear.ai",
+   "category": "Defence & integrators",
+   "region": "Northern Virginia",
+   "role": null,
+   "org": null,
+   "address": "McLean, VA",
+   "lat": 38.9339,
+   "lng": -77.1773,
+   "precision": "City",
+   "description": "McLean, Virginia defense and security AI company (NYSE: BBAI), formerly headquartered in Columbia, Maryland, where it still has a large site. Its ConductorOS platform runs and orchestrates AI at the tactical edge, and it recruits RF engineers with LTE and RF network skills for national security work. Its board added retired Lt. Gen. Sean Gainey, former head of the Pentagon's Joint Counter-Small Unmanned Aircraft Systems Office, in 2026.",
+   "sources": [
+    "https://www.businesswire.com/news/home/20260408756805/en",
+    "https://www.citybiz.co/?p=890028",
+    "https://clearancejobs.com/jobs/7999812/rf-engineer",
+    "https://finviz.com/news/409370/bigbearai-announces-third-quarter-2026-results-and-raises-fy-2026-revenue-guidance"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://bigbear.ai"
+  },
+  {
+   "id": "anduril",
+   "name": "Anduril Industries (Reston and DC offices)",
+   "short": "Anduril",
+   "category": "Defence & integrators",
+   "region": "Northern Virginia",
+   "role": null,
+   "org": null,
+   "address": "Reston, VA",
+   "lat": 38.9586,
+   "lng": -77.357,
+   "precision": "City",
+   "description": "Defense technology company headquartered in Costa Mesa, California, with offices in Reston, Virginia and Washington, DC, and a planned Arsenal-2 shipyard in Maryland. Its Lattice software runs mesh networks across sensors, drones and weapons. In 2026 it launched the 5G Comms Sentry Tower with Nokia Federal Solutions, a deployable private 5G tower for austere sites, and it won a $100 million CDAO contract to scale its tactical edge data mesh. It also has a supply agreement with Arlington's DeepSig for AI-native wireless.",
+   "sources": [
+    "https://convergedigest.com/anduril-and-nokia-partner-on-deployable-private-5g-sentry-tower/",
+    "https://defensescoop.com/?p=102215",
+    "https://businesswire.com/news/home/20230914312480/en/DeepSig-Announces-Strategic-Partnership-and-Master-Supply-Agreement-with-Anduril",
+    "https://job-boards.greenhouse.io/andurilindustries/jobs/5100372007",
+    "https://pac.org/job/associate-director-government-relations-7"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.anduril.com"
+  },
+  {
+   "id": "scale-ai",
+   "name": "Scale AI (Crystal City office)",
+   "short": "Scale AI",
+   "category": "Equipment & tech vendors",
+   "region": "Northern Virginia",
+   "role": null,
+   "org": null,
+   "address": "2231 Crystal Drive, Arlington, VA 22202",
+   "lat": 38.8545,
+   "lng": -77.0497,
+   "precision": "Street address",
+   "description": "San Francisco AI data and model company whose government business works from a 22,000 square foot office at 2231 Crystal Drive in Arlington's Crystal City, opened in December 2025. In May 2026 the Pentagon's CDAO raised its enterprise agreement from $100 million to $500 million, and in March 2026 it teamed with BAE Systems on agentic AI for the tactical edge.",
+   "sources": [
+    "https://virginiabusiness.com/scale-ai-to-open-crystal-city-office-in-december",
+    "https://scale.com/blog/Scale-ai-pentagon-cdao-500-million-agreement",
+    "https://thenextweb.com/news/scale-ai-500m-pentagon-defense-contract-cdao",
+    "https://scale.com/blog/scale-bae-modernize-tactical-edge"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://scale.com"
+  },
+  {
+   "id": "supermicro",
+   "name": "Supermicro",
+   "short": "Supermicro",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "role": null,
+   "org": null,
+   "address": "San Jose, CA",
+   "lat": 37.3382,
+   "lng": -121.8863,
+   "precision": "City",
+   "description": "San Jose server maker that builds the hardware for AI-RAN. In October 2026 it began working with Nokia to deploy NVIDIA Aerial RAN Computer systems from cell sites to central network hubs, so operators can run radio and AI workloads on shared infrastructure as a foundation for AI-native 6G. At MWC 2026 it showed AI-RAN and sovereign AI work with Nokia, SK Telecom and Telenor.",
+   "sources": [
+    "https://www.supermicro.com/en/pressreleases/supermicro-brings-nvidia-aerial-ran-computer-solutions-network-edge-nokia-enable-low",
+    "https://ir.supermicro.com/news/news-details/2026/Supermicro-Expands-Support-for-AI-RAN-and-Sovereign-AI-Solutions-to-Deliver-High-Performance-Efficient-and-Scalable-AI-Infrastructure/default.aspx"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.supermicro.com"
+  },
+  {
+   "id": "openai",
+   "name": "OpenAI",
+   "short": "OpenAI",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "role": null,
+   "org": null,
+   "address": "San Francisco, CA",
+   "lat": 37.7749,
+   "lng": -122.4194,
+   "precision": "City",
+   "description": "San Francisco AI company behind ChatGPT. In December 2025 it began a multi-year collaboration with Deutsche Telekom to co-develop AI products for DT's 261 million mobile customers and to use AI more deeply in network operations as DT moves toward autonomous, self-optimizing networks, with first pilots in 2026.",
+   "sources": [
+    "https://openai.com/index/deutsche-telekom-collaboration",
+    "https://www.telekom.com/en/media/media-information/archive/openai-and-telekom-collaborate-1100164",
+    "https://www.rcrwireless.com/20251211/ai/openai-deutsche-telekom"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://openai.com"
+  },
+  {
+   "id": "anthropic",
+   "name": "Anthropic",
+   "short": "Anthropic",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "role": null,
+   "org": null,
+   "address": "San Francisco, CA",
+   "lat": 37.7749,
+   "lng": -122.4194,
+   "precision": "City",
+   "description": "San Francisco AI company behind the Claude models. SK Telecom is a commercial partner and strategic investor, investing $100 million in 2023 to co-develop a telco-customized large language model for the Global Telco AI Alliance (SKT, Deutsche Telekom, e& and Singtel). In June 2026 SKT and Anthropic began working together on the security of SKT's telecom and AI infrastructure.",
+   "sources": [
+    "https://www.anthropic.com/news/skt-partnership-announcement",
+    "https://rcrwireless.com/20230815/ai-ml/sk-telecom-invests-100-million-anthropic-boost-ai-innovation",
+    "https://en.edaily.co.kr/news/eda202606045215/"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.anthropic.com"
+  },
+  {
+   "id": "palantir",
+   "name": "Palantir Technologies",
+   "short": "Palantir",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "role": null,
+   "org": null,
+   "address": "Denver, CO",
+   "lat": 39.7392,
+   "lng": -104.9903,
+   "precision": "City",
+   "description": "Denver-based data and AI software company. In October 2025 it signed a multi-year partnership with Lumen Technologies, reported at over $200 million, pairing its Foundry and AI Platform with Lumen's edge computing and fiber network to offer enterprise AI services, building on Lumen's internal use of Palantir to modernize its operations.",
+   "sources": [
+    "https://techcrunch.com/2025/10/23/palantir-enters-200m-partnership-with-telco-lumen-for-enterprise-ai-services",
+    "https://www.businesswire.com/news/home/20250904575294/en"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.palantir.com"
+  },
+  {
+   "id": "kevin-mcaleenan",
+   "name": "Kevin McAleenan",
+   "short": "Kevin McAleenan",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "CEO, BigBear.ai",
+   "org": "bigbear-ai",
+   "address": "McLean, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "CEO of BigBear.ai since January 2025, quoted on its Q3 2026 results. Former Acting US Secretary of Homeland Security and co-founder of Pangiam.",
+   "sources": [
+    "https://finviz.com/news/409370/bigbearai-announces-third-quarter-2026-results-and-raises-fy-2026-revenue-guidance",
+    "https://www.businesswire.com/news/home/20250115839472/en"
+   ]
+  },
+  {
+   "id": "kathryn-harris-scale",
+   "name": "Kathryn Harris",
+   "short": "Kathryn Harris",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Head of Defense, Scale AI",
+   "org": "scale-ai",
+   "address": "2231 Crystal Drive, Arlington, VA 22202",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "description": "Head of Defense at Scale AI and the named contact for defense components starting projects under its $500 million CDAO agreement (May 2026).",
+   "sources": [
+    "https://scale.com/blog/Scale-ai-pentagon-cdao-500-million-agreement"
+   ]
+  },
+  {
+   "id": "dan-tadross",
+   "name": "Dan Tadross",
+   "short": "Dan Tadross",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "role": "Head of Public Sector, Scale AI",
+   "org": "scale-ai",
+   "address": "2231 Crystal Drive, Arlington, VA 22202",
+   "lat": null,
+   "lng": null,
+   "precision": "Street address",
+   "description": "Leads Scale AI's public sector business. Spoke on the expansion of its Pentagon agreement to $500 million in May 2026.",
+   "sources": [
+    "https://news.bloomberglaw.com/us-law-week/meta-backed-scale-ai-wins-500-million-defense-department-deal"
+   ]
+  },
+  {
+   "id": "charles-liang",
+   "name": "Charles Liang",
+   "short": "Charles Liang",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "role": "President and CEO, Supermicro",
+   "org": "supermicro",
+   "address": "San Jose, CA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "description": "President and CEO of Supermicro. Quoted on its October 2026 AI-RAN work with Nokia and NVIDIA, framed as preparing operators for AI-native 6G.",
+   "sources": [
+    "https://ir.supermicro.com/news/news-details/2026/Supermicro-Brings-NVIDIA-Aerial-RAN-Computer-Solutions-to-the-Network-Edge-with-Nokia-to-Enable-Low-latency-AI-Services/default.aspx"
+   ]
   }
  ],
  "edges": [
@@ -49917,8 +50146,8 @@
    "from": "john-doyle-cape",
    "to": "cape",
    "type": "Role",
-   "label": "Founder and CEO",
-   "source": "https://app.welcometothejungle.com/jobs/0F88DBiG"
+   "label": "Co-founder and CEO",
+   "source": "https://www.businesswire.com/news/home/20260616049113/en/"
   },
   {
    "from": "john-serafini",
@@ -54273,6 +54502,118 @@
    "type": "Funding",
    "label": "Partial funding from the Department of Homeland Security",
    "source": "https://www.cse.ohio-state.edu/news/2021/08/osu-leads-20m-ai-edge-institute-revolutionize-ai-and-networking-technologies"
+  },
+  {
+   "from": "kevin-mcaleenan",
+   "to": "bigbear-ai",
+   "type": "Role",
+   "label": "CEO",
+   "source": "https://finviz.com/news/409370/bigbearai-announces-third-quarter-2026-results-and-raises-fy-2026-revenue-guidance"
+  },
+  {
+   "from": "kathryn-harris-scale",
+   "to": "scale-ai",
+   "type": "Role",
+   "label": "Head of Defense",
+   "source": "https://scale.com/blog/Scale-ai-pentagon-cdao-500-million-agreement"
+  },
+  {
+   "from": "dan-tadross",
+   "to": "scale-ai",
+   "type": "Role",
+   "label": "Head of Public Sector",
+   "source": "https://news.bloomberglaw.com/us-law-week/meta-backed-scale-ai-wins-500-million-defense-department-deal"
+  },
+  {
+   "from": "charles-liang",
+   "to": "supermicro",
+   "type": "Role",
+   "label": "President and CEO",
+   "source": "https://ir.supermicro.com/news/news-details/2026/Supermicro-Brings-NVIDIA-Aerial-RAN-Computer-Solutions-to-the-Network-Edge-with-Nokia-to-Enable-Low-latency-AI-Services/default.aspx"
+  },
+  {
+   "from": "cape",
+   "to": "us-navy",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "4G/5G connectivity trials for the Navy with partner IT&E",
+   "source": "https://www.businesswire.com/news/home/20251021659872/en"
+  },
+  {
+   "from": "anduril",
+   "to": "nokia",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "5G Comms Sentry Tower built with Nokia Federal Solutions private 5G (2026)",
+   "source": "https://convergedigest.com/anduril-and-nokia-partner-on-deployable-private-5g-sentry-tower/"
+  },
+  {
+   "from": "cdao",
+   "to": "anduril",
+   "type": "Grant / Contract / Award",
+   "label": "$100M contract to scale tactical edge data mesh",
+   "source": "https://defensescoop.com/?p=102215"
+  },
+  {
+   "from": "deepsig",
+   "to": "anduril",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Strategic partnership and master supply agreement for AI-native wireless",
+   "source": "https://businesswire.com/news/home/20230914312480/en/DeepSig-Announces-Strategic-Partnership-and-Master-Supply-Agreement-with-Anduril"
+  },
+  {
+   "from": "cdao",
+   "to": "scale-ai",
+   "type": "Grant / Contract / Award",
+   "label": "Enterprise agreement raised to $500M (May 2026)",
+   "source": "https://scale.com/blog/Scale-ai-pentagon-cdao-500-million-agreement"
+  },
+  {
+   "from": "bae",
+   "to": "scale-ai",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Agentic AI for the tactical edge (March 2026)",
+   "source": "https://scale.com/blog/scale-bae-modernize-tactical-edge"
+  },
+  {
+   "from": "supermicro",
+   "to": "nokia",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "AI-RAN on NVIDIA Aerial RAN Computer, cell site to hub (Oct 2026)",
+   "source": "https://www.supermicro.com/en/pressreleases/supermicro-brings-nvidia-aerial-ran-computer-solutions-network-edge-nokia-enable-low"
+  },
+  {
+   "from": "supermicro",
+   "to": "nvidia",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Builds NVIDIA Aerial RAN Computer (ARC) servers for AI-RAN",
+   "source": "https://ir.supermicro.com/news/news-details/2026/Supermicro-Brings-NVIDIA-Aerial-RAN-Computer-Solutions-to-the-Network-Edge-with-Nokia-to-Enable-Low-latency-AI-Services/default.aspx"
+  },
+  {
+   "from": "supermicro",
+   "to": "skt",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "AI servers for SKT's Haein GPU cluster; AI-RAN demos at MWC 2026",
+   "source": "https://www.supermicro.com/en/pressreleases/supermicro-expands-support-ai-ran-and-sovereign-ai-solutions-deliver-high-performance"
+  },
+  {
+   "from": "openai",
+   "to": "deutsche-telekom",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Multi-year AI collaboration incl. AI in network operations (Dec 2025)",
+   "source": "https://openai.com/index/deutsche-telekom-collaboration"
+  },
+  {
+   "from": "skt",
+   "to": "anthropic",
+   "type": "Funding",
+   "label": "$100M strategic investment; telco LLM partnership",
+   "source": "https://www.anthropic.com/news/skt-partnership-announcement"
+  },
+  {
+   "from": "palantir",
+   "to": "lumen",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Multi-year enterprise AI partnership on Lumen's edge and fiber (reported $200M+)",
+   "source": "https://techcrunch.com/2025/10/23/palantir-enters-200m-partnership-with-telco-lumen-for-enterprise-ai-services"
   }
  ]
 }
