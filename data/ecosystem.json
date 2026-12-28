@@ -35144,6 +35144,268 @@
    "chal": [],
    "role": "Founder and CEO, Fractal Antenna Systems",
    "org": "fractal-antenna-systems"
+  },
+  {
+   "id": "cornet-technology",
+   "name": "Cornet Technology",
+   "short": "Cornet",
+   "category": "Defence & integrators",
+   "region": "Northern Virginia",
+   "description": "Springfield, Virginia maker of encrypted communications and secure networking products for data, video and voice, founded in 1989. Its gear is installed on nearly 90 percent of commissioned US Navy warships and is also used by the Army, Air Force, Special Forces, Coast Guard and first responders. Designs and manufactures in-house in Springfield. In December 2026 it agreed to merge with Antenna Research Associates, combining antennas, amplifiers and networking in one company.",
+   "address": "Springfield, VA",
+   "lat": 38.7893,
+   "lng": -77.1872,
+   "precision": "City",
+   "sources": [
+    "https://www.govconwire.com/articles/antenna-research-associates-cornet-merge-rf-c5isr",
+    "https://crunchbase.com/organization/cornet-technology-inc",
+    "https://soldiersystems.net/2026/12/21/antenna-research-associates-announces-merger-with-cornet-technology-to-extend-its-integrated-rf-platform-from-antenna-to-network/"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "aira-technologies",
+   "name": "Aira Technologies",
+   "short": "Aira",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "description": "Saratoga, California AI-native RAN software company founded in 2019. Its Naavik platform uses agentic AI to turn operator intent into automated RAN actions (rApps and xApps). In 2026 it demonstrated intent-driven rApps with AT&T and Ericsson at MWC, integrated Naavik One with Nokia's MantaRay SMO, teamed with Axiata, and took investment from Snowflake Ventures. Member of the AI-RAN Alliance and the NSF SpectrumX center.",
+   "address": "Saratoga, CA",
+   "lat": 37.2638,
+   "lng": -122.023,
+   "precision": "City",
+   "sources": [
+    "https://pubt.io/view/853112714C92DC7B55834A5553B51256503EAA8C",
+    "https://www.streetinsider.com/Press+Releases/Aira+Technologies+Collaborates+With+Nokia+to+Supercharge+RAN+Automation/26683041.html",
+    "https://www.telecomtv.com/content/ai/aira-technologies-expands-partnership-with-snowflake-to-enable-radio-access-network-ran-automation-55129/amp/",
+    "https://www.prweb.com/releases/aira-technologies-joins-ai-ran-alliance-to-drive-the-future-of-ai-native-wireless-networks-302404211.html",
+    "https://www.spectrumx.org/organization/aira-technologies/"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.aira-technology.com"
+  },
+  {
+   "id": "expedition-technology",
+   "name": "Expedition Technology (EXP)",
+   "short": "Expedition Technology",
+   "category": "Defence & integrators",
+   "region": "Northern Virginia",
+   "description": "Herndon, Virginia company that applies machine learning to radio-frequency signals for defense and intelligence: signal detection and identification, modulation recognition, spectrum awareness and RF patterns of life. It built on DARPA's RF Machine Learning Systems (RFMLS) program, the first DARPA program focused on machine learning for RF, and has won follow-on work with NIWC Pacific, the Army and ONR.",
+   "address": "13865 Sunrise Valley Drive, Suite 350, Herndon, VA 20171",
+   "lat": 38.9525,
+   "lng": -77.4057,
+   "precision": "City",
+   "sources": [
+    "https://inknowvation.com/node/198794",
+    "https://www.citybiz.co/?p=178048",
+    "https://intelligencecommunitynews.com/expedition-technology-receives-niwc-contract/",
+    "https://www.shephardmedia.com/news/defence-notes/us-army-and-navy-recruit-for-improve-communications-and-signal-processing/",
+    "https://app.mergerlinks.com/companies/expedition-technology"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.exptechinc.com"
+  },
+  {
+   "id": "tmobile-ai-ran-center",
+   "name": "T-Mobile AI-RAN Innovation Center (Bellevue)",
+   "short": "T-Mobile AI-RAN Innovation Center",
+   "category": "Programs & testbeds",
+   "region": "Rest of US & global",
+   "description": "AI-RAN center in Bellevue, Washington, founded in 2024 by T-Mobile with NVIDIA, Ericsson and Nokia, all founding members of the AI-RAN Alliance, to bring AI and the radio access network together on shared accelerated computing. Ericsson ran its Cloud RAN software on NVIDIA infrastructure there over the air, and in October 2026 T-Mobile and Nokia made what they call the world's first AI-RAN call at a commercial cell site in Bellevue. T-Mobile is also piloting physical AI applications on AI-RAN-ready cell sites with NVIDIA partners.",
+   "address": "Bellevue, WA",
+   "lat": 47.6101,
+   "lng": -122.2015,
+   "precision": "City",
+   "sources": [
+    "https://www.t-mobile.com/news/business/t-mobile-launches-ai-ran-innovation-center-with-nvidia",
+    "https://www.nasdaq.com/press-release/t-mobile-announces-technology-partnership-nvidia-ericsson-and-nokia-advance-future",
+    "https://www.t-mobile.com/news/network/t-mobile-and-ericsson-advance-portable-ai-ran-software-on-nvidia-ai-infrastructure",
+    "https://www.fierce-network.com/wireless/t-mobile-hosts-first-ai-ran-call-network-bellevue",
+    "https://nvidianews.nvidia.com/news/nvidia-t-mobile-and-partners-integrate-physical-ai-applications-on-ai-ran-ready-infrastructure"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "cdao",
+   "name": "Chief Digital and Artificial Intelligence Office (CDAO)",
+   "short": "CDAO",
+   "category": "Government & funders",
+   "region": "Northern Virginia",
+   "description": "The Department of War's office for accelerating adoption of data, analytics and AI, led since early 2026 by Cameron Stanley, formerly of AWS and Project Maven. It now sits under the Under Secretary for Research and Engineering, alongside the FutureG Office, and runs the Maven Smart System, the War Data Platform, GenAI.mil and the department's AI pace-setting projects.",
+   "address": "The Pentagon, Arlington, VA",
+   "lat": 38.8719,
+   "lng": -77.0563,
+   "precision": "Campus",
+   "sources": [
+    "https://fedscoop.com/bio/cameron-stanley/",
+    "https://www.ai.mil/Initiatives/About/Organization-V2/",
+    "https://executivegov.com/articles/cameron-stanley-cdao-pentagon-start",
+    "https://defensescoop.com/?p=130389"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://www.ai.mil"
+  },
+  {
+   "id": "athena-ai-institute",
+   "name": "Athena: NSF AI Institute for Edge Computing Leveraging Next Generation Networks",
+   "short": "Athena (NSF AI Institute)",
+   "category": "Academic & research",
+   "region": "Rest of US & global",
+   "description": "Duke-led NSF AI Institute, funded with a five-year $20 million grant with partial support from DHS, that develops AI-powered edge computing built on next-generation mobile networks. Partners include MIT, Yale, Princeton, Wisconsin, Michigan and North Carolina A&T, plus industry and government. It still runs summer research programs for students, including in 2026.",
+   "address": "Durham, NC",
+   "lat": 36.0014,
+   "lng": -78.9382,
+   "precision": "City",
+   "sources": [
+    "https://athena.duke.edu/",
+    "https://pratt.duke.edu/about/news/diversifying-edge-computing-ecosystem",
+    "https://athena.duke.edu/education-outreach"
+   ],
+   "hub": [],
+   "chal": [],
+   "website": "https://athena.duke.edu"
+  },
+  {
+   "id": "ai-edge-institute",
+   "name": "AI-EDGE: NSF AI Institute for Future Edge Networks and Distributed Intelligence",
+   "short": "AI-EDGE (NSF AI Institute)",
+   "category": "Academic & research",
+   "region": "Rest of US & global",
+   "description": "Ohio State-led NSF AI Institute, funded with $20 million and partly by DHS, that designs future wireless edge networks that are self-healing and self-optimizing, while using those networks to make distributed AI more efficient, private and secure.",
+   "address": "Columbus, OH",
+   "lat": 40.0067,
+   "lng": -83.0305,
+   "precision": "City",
+   "sources": [
+    "https://www.cse.ohio-state.edu/news/2021/08/osu-leads-20m-ai-edge-institute-revolutionize-ai-and-networking-technologies",
+    "https://www.nsf.gov/news/nsf-partnerships-expand-national-ai-research",
+    "https://nsf-gov-resources.nsf.gov/2023-08/AI_Research_Institutes_Map_2023_0.pdf"
+   ],
+   "hub": [],
+   "chal": []
+  },
+  {
+   "id": "frank-morgan",
+   "name": "Frank Morgan",
+   "short": "Frank Morgan",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Chief operating officer of Antenna Research Associates; previously an executive at Voyager Technologies and L3Harris.",
+   "address": "Laurel, MD",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.govconwire.com/articles/antenna-research-associates-cornet-merge-rf-c5isr"
+   ],
+   "hub": [],
+   "chal": [],
+   "role": "Chief Operating Officer, Antenna Research Associates",
+   "org": "antenna-research-associates"
+  },
+  {
+   "id": "natarajan-krishnan",
+   "name": "Natarajan Krishnan",
+   "short": "Natarajan Krishnan",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Co-founder and CEO of Cornet Technology, which agreed to merge with Antenna Research Associates in December 2026.",
+   "address": "Springfield, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.govconwire.com/articles/antenna-research-associates-cornet-merge-rf-c5isr"
+   ],
+   "hub": [],
+   "chal": [],
+   "role": "Co-founder and CEO, Cornet Technology",
+   "org": "cornet-technology"
+  },
+  {
+   "id": "stani-licul",
+   "name": "Stani Licul",
+   "short": "Stani Licul",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Co-founder and CEO of Maxtena; antenna engineer and inventor with four patents, who previously worked on antenna design and interference problems at ARINC and Sciperio.",
+   "address": "20310 Seneca Meadows Pkwy, Ste A, Germantown, MD 20876",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.owler.com/company/maxtena",
+    "https://craft.co/maxtena",
+    "https://maxtena.azurewebsites.net/Company/LeadershipTeam"
+   ],
+   "hub": [],
+   "chal": [],
+   "role": "Co-founder and CEO, Maxtena",
+   "org": "maxtena"
+  },
+  {
+   "id": "anand-chandrasekher",
+   "name": "Anand Chandrasekher",
+   "short": "Anand Chandrasekher",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Co-founder and CEO of Aira Technologies, which applies agentic AI to RAN operations.",
+   "address": "Saratoga, CA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://pubt.io/view/853112714C92DC7B55834A5553B51256503EAA8C",
+    "https://www.prweb.com/releases/aira-technologies-joins-ai-ran-alliance-to-drive-the-future-of-ai-native-wireless-networks-302404211.html"
+   ],
+   "hub": [],
+   "chal": [],
+   "role": "Co-founder and CEO, Aira Technologies",
+   "org": "aira-technologies"
+  },
+  {
+   "id": "malick-noor",
+   "name": "Malick Noor",
+   "short": "Malick Noor",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Chief revenue officer of Aira Technologies; spoke for Aira on its June 2026 RAN automation collaboration with Nokia.",
+   "address": "Saratoga, CA",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.streetinsider.com/Press+Releases/Aira+Technologies+Collaborates+With+Nokia+to+Supercharge+RAN+Automation/26683041.html"
+   ],
+   "hub": [],
+   "chal": [],
+   "role": "Chief Revenue Officer, Aira Technologies",
+   "org": "aira-technologies"
+  },
+  {
+   "id": "cameron-stanley",
+   "name": "Cameron Stanley",
+   "short": "Cameron Stanley",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Pentagon chief digital and AI officer since early 2026; previously national security transformation lead at AWS and chief data officer for the Under Secretary of Defense for Intelligence and Security.",
+   "address": "The Pentagon, Arlington, VA",
+   "lat": null,
+   "lng": null,
+   "precision": "Campus",
+   "sources": [
+    "https://fedscoop.com/bio/cameron-stanley/",
+    "https://www.meritalk.com/?p=204540"
+   ],
+   "hub": [],
+   "chal": [],
+   "role": "Chief Digital and AI Officer, Department of War",
+   "org": "cdao"
   }
  ],
  "edges": [
@@ -53871,6 +54133,146 @@
    "type": "Testbed / Trial / Consortium project",
    "label": "Acquired as Ball Aerospace (Feb 2024), now Space & Mission Systems",
    "source": "https://www.baesystems.com/en/article/bae-systems-completes-acquisition-of-ball--aerospace"
+  },
+  {
+   "from": "frank-morgan",
+   "to": "antenna-research-associates",
+   "type": "Role",
+   "label": "Chief Operating Officer, Antenna Research Associates",
+   "source": "https://www.govconwire.com/articles/antenna-research-associates-cornet-merge-rf-c5isr"
+  },
+  {
+   "from": "natarajan-krishnan",
+   "to": "cornet-technology",
+   "type": "Role",
+   "label": "Co-founder and CEO, Cornet Technology",
+   "source": "https://www.govconwire.com/articles/antenna-research-associates-cornet-merge-rf-c5isr"
+  },
+  {
+   "from": "stani-licul",
+   "to": "maxtena",
+   "type": "Role",
+   "label": "Co-founder and CEO, Maxtena",
+   "source": "https://www.owler.com/company/maxtena"
+  },
+  {
+   "from": "anand-chandrasekher",
+   "to": "aira-technologies",
+   "type": "Role",
+   "label": "Co-founder and CEO, Aira Technologies",
+   "source": "https://pubt.io/view/853112714C92DC7B55834A5553B51256503EAA8C"
+  },
+  {
+   "from": "malick-noor",
+   "to": "aira-technologies",
+   "type": "Role",
+   "label": "Chief Revenue Officer, Aira Technologies",
+   "source": "https://www.streetinsider.com/Press+Releases/Aira+Technologies+Collaborates+With+Nokia+to+Supercharge+RAN+Automation/26683041.html"
+  },
+  {
+   "from": "cameron-stanley",
+   "to": "cdao",
+   "type": "Role",
+   "label": "Chief Digital and AI Officer, Department of War",
+   "source": "https://fedscoop.com/bio/cameron-stanley/"
+  },
+  {
+   "from": "antenna-research-associates",
+   "to": "cornet-technology",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Merger announced December 2026: antennas and RF plus secure networking",
+   "source": "https://www.govconwire.com/articles/antenna-research-associates-cornet-merge-rf-c5isr"
+  },
+  {
+   "from": "aira-technologies",
+   "to": "ai-ran-alliance",
+   "type": "Membership",
+   "label": "Member (joined March 2025)",
+   "source": "https://www.prweb.com/releases/aira-technologies-joins-ai-ran-alliance-to-drive-the-future-of-ai-native-wireless-networks-302404211.html"
+  },
+  {
+   "from": "aira-technologies",
+   "to": "nokia",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Naavik One integrated with Nokia MantaRay SMO for agentic RAN automation (June 2026)",
+   "source": "https://www.streetinsider.com/Press+Releases/Aira+Technologies+Collaborates+With+Nokia+to+Supercharge+RAN+Automation/26683041.html"
+  },
+  {
+   "from": "att",
+   "to": "aira-technologies",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Joint MWC 2026 demo, with Ericsson, of operator intent becoming deployable rApps",
+   "source": "https://pubt.io/view/853112714C92DC7B55834A5553B51256503EAA8C"
+  },
+  {
+   "from": "darpa",
+   "to": "expedition-technology",
+   "type": "Grant / Contract / Award",
+   "label": "Performer on DARPA's RF Machine Learning Systems program",
+   "source": "https://www.citybiz.co/?p=178048"
+  },
+  {
+   "from": "onr",
+   "to": "expedition-technology",
+   "type": "Grant / Contract / Award",
+   "label": "SBIR awards for AI/ML in RF modulation recognition and spectrum patterns of life",
+   "source": "https://www.shephardmedia.com/news/defence-notes/us-army-and-navy-recruit-for-improve-communications-and-signal-processing/"
+  },
+  {
+   "from": "tmobile",
+   "to": "tmobile-ai-ran-center",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Hosts the center in Bellevue; first AI-RAN call at a commercial site (Oct 2026)",
+   "source": "https://www.fierce-network.com/wireless/t-mobile-hosts-first-ai-ran-call-network-bellevue"
+  },
+  {
+   "from": "nvidia",
+   "to": "tmobile-ai-ran-center",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Founding partner; supplies AI Aerial and AI-RAN computing",
+   "source": "https://www.t-mobile.com/news/business/t-mobile-launches-ai-ran-innovation-center-with-nvidia"
+  },
+  {
+   "from": "ericsson",
+   "to": "tmobile-ai-ran-center",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Founding partner; ran Cloud RAN on NVIDIA infrastructure over the air in Bellevue",
+   "source": "https://www.t-mobile.com/news/network/t-mobile-and-ericsson-advance-portable-ai-ran-software-on-nvidia-ai-infrastructure"
+  },
+  {
+   "from": "nokia",
+   "to": "tmobile-ai-ran-center",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Founding partner; first Nokia AI-RAN call on T-Mobile's network (Oct 2026)",
+   "source": "https://www.fierce-network.com/wireless/t-mobile-hosts-first-ai-ran-call-network-bellevue"
+  },
+  {
+   "from": "nsf",
+   "to": "athena-ai-institute",
+   "type": "Funding",
+   "label": "NSF AI Institute grant ($20M over five years)",
+   "source": "https://pratt.duke.edu/about/news/diversifying-edge-computing-ecosystem"
+  },
+  {
+   "from": "duke",
+   "to": "athena-ai-institute",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Leads the Athena institute",
+   "source": "https://athena.duke.edu/"
+  },
+  {
+   "from": "nsf",
+   "to": "ai-edge-institute",
+   "type": "Funding",
+   "label": "NSF AI Institute grant ($20M)",
+   "source": "https://www.cse.ohio-state.edu/news/2021/08/osu-leads-20m-ai-edge-institute-revolutionize-ai-and-networking-technologies"
+  },
+  {
+   "from": "dhs-st",
+   "to": "ai-edge-institute",
+   "type": "Funding",
+   "label": "Partial funding from the Department of Homeland Security",
+   "source": "https://www.cse.ohio-state.edu/news/2021/08/osu-leads-20m-ai-edge-institute-revolutionize-ai-and-networking-technologies"
   }
  ]
 }
