@@ -41779,6 +41779,72 @@
    ],
    "region": "Washington DC & Maryland",
    "category": "Person"
+  },
+  {
+   "id": "google-reston",
+   "name": "Google Reston Wireless Lab",
+   "short": "Google Reston",
+   "category": "Equipment & tech vendors",
+   "region": "Northern Virginia",
+   "address": "Reston, VA",
+   "lat": 38.9586,
+   "lng": -77.357,
+   "precision": "City",
+   "description": "Google's industry wireless research lab in Reston, Virginia, listed in the Next G Alliance's North American 6G research lab survey. Research areas include shared spectrum incumbent sensing systems.",
+   "sources": [
+    "https://nextgalliance.org/6g_lab_surveys/google-google-reston-wireless-lab/"
+   ],
+   "sector": "Cloud, AI, and data center infrastructure"
+  },
+  {
+   "id": "amazon-leo-gov",
+   "name": "Amazon Leo for Government (Arlington)",
+   "short": "Amazon Leo Gov",
+   "category": "Network operators",
+   "region": "Northern Virginia",
+   "address": "Arlington, VA",
+   "lat": 38.8816,
+   "lng": -77.091,
+   "precision": "City",
+   "description": "Amazon Leo's government arm, based in Arlington, Virginia. It provides secure, low-latency satellite broadband from Amazon Leo (formerly Project Kuiper) to US and allied government customers such as NASA, DoD and national security agencies.",
+   "sources": [
+    "https://www.clearancejobs.com/jobs/8970681/technical-program-manager-kuiper-government-solutions",
+    "https://aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates"
+   ],
+   "sector": "Telecommunications operators and network providers"
+  },
+  {
+   "id": "spacex-dc",
+   "name": "SpaceX Washington DC office (Starshield)",
+   "short": "SpaceX DC",
+   "category": "Network operators",
+   "region": "Washington DC & Maryland",
+   "address": "Washington, DC",
+   "lat": 38.9072,
+   "lng": -77.0369,
+   "precision": "City",
+   "description": "SpaceX's Washington DC office, base for its government sales and Starshield teams. Starshield uses Starlink technology for government users, covering earth observation, secure communications and hosted payloads.",
+   "sources": [
+    "https://www.spacex.com/starshield",
+    "https://job-boards.greenhouse.io/spacex/jobs/8449944002"
+   ],
+   "sector": "Telecommunications operators and network providers"
+  },
+  {
+   "id": "us-ignite",
+   "name": "US Ignite",
+   "short": "US Ignite",
+   "category": "Programs & testbeds",
+   "region": "Washington DC & Maryland",
+   "address": "Washington, DC",
+   "lat": 38.9072,
+   "lng": -77.0369,
+   "precision": "City",
+   "description": "Nonprofit that runs the NSF Platforms for Advanced Wireless Research (PAWR) project office and works with communities, military bases, startups and researchers on technology innovation. NSF awarded it $3.9M for the SURGE regional growth program.",
+   "sources": [
+    "https://www.us-ignite.org/about-what-is-us-ignite/2026-annual-impact-report"
+   ],
+   "sector": "Technical research, testing, and validation"
   }
  ],
  "edges": [
@@ -62298,6 +62364,27 @@
    "type": "Role",
    "label": "Vice President, Governmental and External Affairs, and Region President, Pepco",
    "source": "https://www.washingtoninformer.com/?p=1235953"
+  },
+  {
+   "from": "google-reston",
+   "to": "google",
+   "type": "Partnership / project",
+   "label": "Google research lab",
+   "source": "https://nextgalliance.org/6g_lab_surveys/google-google-reston-wireless-lab/"
+  },
+  {
+   "from": "amazon-leo-gov",
+   "to": "amazon-leo",
+   "type": "Partnership / project",
+   "label": "Government arm of Amazon Leo",
+   "source": "https://www.clearancejobs.com/jobs/8970681/technical-program-manager-kuiper-government-solutions"
+  },
+  {
+   "from": "spacex-dc",
+   "to": "spacex",
+   "type": "Partnership / project",
+   "label": "SpaceX government office",
+   "source": "https://job-boards.greenhouse.io/spacex/jobs/8449944002"
   }
  ]
 }
