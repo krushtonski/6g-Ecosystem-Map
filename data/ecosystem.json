@@ -41664,6 +41664,81 @@
    "sources": [
     "https://www.aboutamazon.com/md/news/aws/aws-summit-dc-2026-ai-cloud-public-sector"
    ]
+  },
+  {
+   "id": "krissi-fauser",
+   "name": "Krissi Fauser",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Vice President, Legislative Affairs at Northrop Grumman, listed on the company's leadership page.",
+   "role": "Vice President, Legislative Affairs, Northrop Grumman",
+   "org": "northrop",
+   "sources": [
+    "https://www.northropgrumman.com/who-we-are/company-leadership"
+   ]
+  },
+  {
+   "id": "valencia-mcclure",
+   "name": "Valencia McClure",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Leads regulatory, legislative and strategic initiatives for Exelon's Maryland and DC utilities, including Pepco, BGE and Delmarva Power Maryland. Promoted in July 2025; previously Pepco region president.",
+   "role": "Senior Vice President, Governmental, Regulatory and External Affairs (Maryland and DC), Exelon",
+   "org": "pepco",
+   "sources": [
+    "https://www.businesswire.com/news/home/20250710537776/en",
+    "https://ngasummit.nationalgrid.com/node/471"
+   ]
+  },
+  {
+   "id": "art-cameron-rtx",
+   "name": "Art Cameron",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Leads Global Government Relations for RTX, covering international, federal, state and local government relations. Previously VP of Federal Government Operations at Boeing in Washington DC and staff director for the Senate CJS Appropriations Subcommittee.",
+   "role": "Executive Vice President, Global Government Relations, RTX",
+   "org": "rtx",
+   "sources": [
+    "https://www.rtx.com/en/who-we-are/our-leadership/art-cameron",
+    "https://www.rtx.com/en/who-we-are/corporate-governance/public-activities"
+   ]
+  },
+  {
+   "id": "robert-fisher-verizon",
+   "name": "Robert Fisher",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Leads Verizon's federal government relations in Washington DC, managing advocacy with Congress and the Administration. With Verizon since 2005; previously on the staff of the Senate Commerce Committee.",
+   "role": "Senior Vice President, Federal Government Relations, Verizon",
+   "org": "verizon",
+   "sources": [
+    "https://www.majoritywhip.gov/uploadedfiles/verizon.pdf",
+    "https://fedsoc.org/bio/robert-fisher"
+   ]
+  },
+  {
+   "id": "ted-sniffin",
+   "name": "Ted Sniffin",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Helps shape and execute Virginia's business development strategy at VEDP, attracting new investment and expanding existing businesses across priority sectors.",
+   "role": "Executive Vice President, Virginia Economic Development Partnership (VEDP)",
+   "org": "vedp",
+   "sources": [
+    "https://www.vedp.org/profile/ted-sniffin"
+   ]
+  },
+  {
+   "id": "kevin-miller-vedp",
+   "name": "Kevin Miller",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Vice President of Strategic Projects and Lead Generation at the Virginia Economic Development Partnership.",
+   "role": "Vice President, Strategic Projects and Lead Generation, VEDP",
+   "org": "vedp",
+   "sources": [
+    "https://www.vedp.org/experts-directory"
+   ]
   }
  ],
  "edges": [
@@ -62120,6 +62195,48 @@
    "type": "Role",
    "label": "U.S. Secretary of Energy",
    "source": "https://www.aboutamazon.com/md/news/aws/aws-summit-dc-2026-ai-cloud-public-sector"
+  },
+  {
+   "from": "krissi-fauser",
+   "to": "northrop",
+   "type": "Role",
+   "label": "Vice President, Legislative Affairs, Northrop Grumman",
+   "source": "https://www.northropgrumman.com/who-we-are/company-leadership"
+  },
+  {
+   "from": "valencia-mcclure",
+   "to": "pepco",
+   "type": "Role",
+   "label": "Senior Vice President, Governmental, Regulatory and External Affairs (Maryland and DC), Exelon",
+   "source": "https://www.businesswire.com/news/home/20250710537776/en"
+  },
+  {
+   "from": "art-cameron-rtx",
+   "to": "rtx",
+   "type": "Role",
+   "label": "Executive Vice President, Global Government Relations, RTX",
+   "source": "https://www.rtx.com/en/who-we-are/our-leadership/art-cameron"
+  },
+  {
+   "from": "robert-fisher-verizon",
+   "to": "verizon",
+   "type": "Role",
+   "label": "Senior Vice President, Federal Government Relations, Verizon",
+   "source": "https://www.majoritywhip.gov/uploadedfiles/verizon.pdf"
+  },
+  {
+   "from": "ted-sniffin",
+   "to": "vedp",
+   "type": "Role",
+   "label": "Executive Vice President, Virginia Economic Development Partnership (VEDP)",
+   "source": "https://www.vedp.org/profile/ted-sniffin"
+  },
+  {
+   "from": "kevin-miller-vedp",
+   "to": "vedp",
+   "type": "Role",
+   "label": "Vice President, Strategic Projects and Lead Generation, VEDP",
+   "source": "https://www.vedp.org/experts-directory"
   }
  ]
 }
