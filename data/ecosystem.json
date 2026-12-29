@@ -27874,8 +27874,8 @@
    "short": "",
    "category": "Person",
    "region": "Washington DC & Maryland",
-   "description": "Vice President of Government Affairs at SpaceX, based in Washington, DC. Coordinates federal legislative and executive agency affairs, leads global government affairs for Starlink, and manages state and local government relations. With SpaceX since 2011.",
-   "role": "VP, Government Affairs, SpaceX",
+   "description": "Leads SpaceX's federal legislative and executive agency affairs from its Washington DC Global Business and Government Affairs office, covering defense policy, national security space launch, civil space, export issues, and satellite and telecommunications policy. Also leads global government affairs for Starlink.",
+   "role": "Vice President, Government Affairs, SpaceX",
    "org": "spacex",
    "address": "",
    "lat": null,
@@ -56643,7 +56643,7 @@
    "from": "mat-dunn",
    "to": "spacex",
    "type": "Role",
-   "label": "VP, Government Affairs",
+   "label": "Vice President, Government Affairs, SpaceX",
    "source": "https://commercialspace.org/people/mat-dunn/"
   },
   {
@@ -62385,6 +62385,13 @@
    "type": "Partnership / project",
    "label": "SpaceX government office",
    "source": "https://job-boards.greenhouse.io/spacex/jobs/8449944002"
+  },
+  {
+   "from": "mat-dunn",
+   "to": "spacex-dc",
+   "type": "Partnership / project",
+   "label": "Works from SpaceX's Washington DC government affairs office",
+   "source": "https://commercialspace.org/people/mat-dunn/"
   }
  ]
 }
