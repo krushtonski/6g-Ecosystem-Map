@@ -40616,14 +40616,15 @@
    "short": "Cox",
    "category": "Network operators",
    "region": "Rest of US & global",
-   "description": "Cable and fiber broadband operator formerly owned by Cox Enterprises. Charter Communications completed its acquisition of Cox in August 2026; the FCC said the combined company would take the Cox name and use the Spectrum brand for consumers.",
+   "description": "Cable and fiber broadband operator, now part of Charter Communications. The transaction completed on August 20, 2026; Spectrum branding is replacing Cox in former Cox markets, and the combined parent company takes the Cox name.",
    "address": "Atlanta, GA",
    "lat": 33.749,
    "lng": -84.388,
    "precision": "City",
    "sources": [
     "https://www.coxenterprises.com/what-we-do/broadband",
-    "https://docs.fcc.gov/public/attachments/DOC-419093A1.txt"
+    "https://docs.fcc.gov/public/attachments/DOC-419093A1.txt",
+    "https://corporate.charter.com/charter-cox-transaction"
    ],
    "sector": "Telecommunications operators and network providers",
    "website": "https://www.cox.com"
@@ -40725,7 +40726,7 @@
    "short": "L3Harris",
    "category": "Defence & integrators",
    "region": "Northern Virginia",
-   "description": "Defense technology company headquartered in Melbourne, Florida, with Virginia facilities in Herndon and Chantilly, including high-assurance encryption systems work in Herndon. Broke ground in December 2026 on a $1.2B propulsion expansion in Orange County, Virginia.",
+   "description": "Defense technology company headquartered in Melbourne, Florida, with Virginia facilities in Herndon and Chantilly. On December 18, 2026 it broke ground on the Virginia Advanced Propulsion Facilities in Orange County, a more than $1 billion solid rocket motor expansion expected to create more than 350 jobs.",
    "address": "Herndon, VA",
    "lat": 38.9696,
    "lng": -77.3861,
@@ -41741,6 +41742,43 @@
     "https://www.washingtontechnology.com/companies/2026/08/amazon-web-services-dave-levy-departs-google/415365/",
     "https://www.geekwire.com/2026/tech-moves-aws-government-tech-vp-departs-funko-coinme-and-dat-freight-add-to-c-suite/"
    ]
+  },
+  {
+   "id": "jessica-sarra",
+   "name": "Jessica Sarra",
+   "org": "aedp",
+   "role": "Vice President of Operations, Alexandria Economic Development Partnership",
+   "description": "Runs operations at AEDP, Alexandria's public-private economic development partnership.",
+   "sources": [
+    "https://alexandriava.gov/sites/default/files/2025-11/2025-11-20ALXForwardStrategicFramework_FINALDRAFT_V6REDUCED_0.pdf"
+   ],
+   "region": "Alexandria",
+   "category": "Person"
+  },
+  {
+   "id": "kate-ange",
+   "name": "Kate Ange",
+   "org": "aed",
+   "role": "Deputy Director, Arlington Economic Development",
+   "description": "Deputy Director of Arlington Economic Development since September 2023. Served as Acting Director from November 2025 until Anna Nissinen took over as Director in June 2026.",
+   "sources": [
+    "https://www.arlingtoneconomicdevelopment.com/About-AED/AED-Staff",
+    "https://www.arlingtonva.us/About-Arlington/Newsroom/Articles/2026/Anna-Nissinen-Appointed-to-Head-Arlington-Economic-Development"
+   ],
+   "region": "Northern Virginia",
+   "category": "Person"
+  },
+  {
+   "id": "amber-perry",
+   "name": "Amber Perry",
+   "org": "pepco",
+   "role": "Vice President, Governmental and External Affairs, and Region President, Pepco",
+   "description": "Leads state and external affairs for Pepco across its Washington DC and Maryland service areas, working with elected officials and civic, community and business leaders. Appointed in September 2025.",
+   "sources": [
+    "https://www.washingtoninformer.com/?p=1235953"
+   ],
+   "region": "Washington DC & Maryland",
+   "category": "Person"
   }
  ],
  "edges": [
@@ -62239,6 +62277,27 @@
    "type": "Role",
    "label": "Acting Vice President, Worldwide Public Sector, AWS (also VP, Global Government, National Security and Defense)",
    "source": "https://www.washingtontechnology.com/companies/2026/08/amazon-web-services-dave-levy-departs-google/415365/"
+  },
+  {
+   "from": "jessica-sarra",
+   "to": "aedp",
+   "type": "Role",
+   "label": "Vice President of Operations, Alexandria Economic Development Partnership",
+   "source": "https://alexandriava.gov/sites/default/files/2025-11/2025-11-20ALXForwardStrategicFramework_FINALDRAFT_V6REDUCED_0.pdf"
+  },
+  {
+   "from": "kate-ange",
+   "to": "aed",
+   "type": "Role",
+   "label": "Deputy Director, Arlington Economic Development",
+   "source": "https://www.arlingtoneconomicdevelopment.com/About-AED/AED-Staff"
+  },
+  {
+   "from": "amber-perry",
+   "to": "pepco",
+   "type": "Role",
+   "label": "Vice President, Governmental and External Affairs, and Region President, Pepco",
+   "source": "https://www.washingtoninformer.com/?p=1235953"
   }
  ]
 }
