@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "nodes": [
   {
    "id": "vt-iac",
@@ -38383,7 +38383,8 @@
     "https://www.cisa.gov/safecom/ncswic-dc",
     "https://firstnet.gov/public-safety/firstnet-for/district-columbia"
    ],
-   "sector": "Federal government and public-sector partners"
+   "sector": "Federal government and public-sector partners",
+   "website": "https://hsema.dc.gov/"
   },
   {
    "id": "dc-ouc",
@@ -38399,7 +38400,8 @@
    "sources": [
     "https://dccouncil.gov/wp-content/uploads/2026/05/OUC-FY27-Budget-Testimony.pdf"
    ],
-   "sector": "Federal government and public-sector partners"
+   "sector": "Federal government and public-sector partners",
+   "website": "https://ouc.dc.gov/"
   },
   {
    "id": "fairfax-dpsc",
@@ -38420,7 +38422,8 @@
    "sector": "Federal government and public-sector partners",
    "funding": [
     "GO Virginia Funding Eligibility"
-   ]
+   ],
+   "website": "https://www.fairfaxcounty.gov/911/"
   },
   {
    "id": "port-of-baltimore",
@@ -38437,7 +38440,8 @@
     "https://mpa.maryland.gov/Documents/port-commission/May52026OpenSessionMinutes.pdf",
     "https://governor.maryland.gov/news/press/pages/governor-moore-announces-banner-year-for-handling-cargo-at-the-helen-delich-bentley-port-of-baltimore.aspx"
    ],
-   "sector": "Federal government and public-sector partners"
+   "sector": "Federal government and public-sector partners",
+   "website": "https://mpa.maryland.gov/"
   },
   {
    "id": "pepco",
@@ -38455,7 +38459,8 @@
     "https://commercialobserver.com/2025/04/exelon-pepco-holdings-dc-hq",
     "https://tecknexus.com/nokia-exelon-private-5g-grid-modernization/"
    ],
-   "sector": "Telecommunications operators and network providers"
+   "sector": "Telecommunications operators and network providers",
+   "website": "https://www.pepco.com/"
   },
   {
    "id": "dawn-zimmer",
@@ -38465,9 +38470,9 @@
    "description": "Named in December 2026 as WMATA's Executive Vice President and Chief Digital Officer, leading Metro's digital modernization and AI programs. Previously Chief Information Officer at the U.S. Department of Energy from November 2025.",
    "role": "Executive Vice President and Chief Digital Officer, WMATA (announced December 2026)",
    "org": "wmata",
-   "address": "Washington, DC",
-   "lat": 38.8951,
-   "lng": -77.0219,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "City",
    "sources": [
     "https://federalnewsnetwork.com/cio-news/2026/12/zimmer-to-become-fourth-energy-cio-to-leave-in-2-years/",
@@ -38483,9 +38488,9 @@
    "description": "Technology chief at the Metropolitan Washington Airports Authority since 2013, now chief information and digital officer. His team built Queue Hub, an in-house AI and computer-vision platform that optimizes operations at Dulles and Reagan National.",
    "role": "Chief Information and Digital Officer, MWAA",
    "org": "mwaa",
-   "address": "Ronald Reagan Washington National Airport, Arlington, VA",
-   "lat": 38.8512,
-   "lng": -77.0402,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "Campus",
    "sources": [
     "https://getcoai.com/news/dc-airports-cut-wait-times-20-with-homegrown-ai-system/",
@@ -38501,9 +38506,9 @@
    "description": "Leads the Maryland Port Administration's Office of Navigation, Innovation & Stewardship, and briefed the Maryland Port Commission on port projects in 2026.",
    "role": "Director, Office of Navigation, Innovation & Stewardship, Maryland Port Administration",
    "org": "port-of-baltimore",
-   "address": "Baltimore, MD",
-   "lat": 39.2655,
-   "lng": -76.5784,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "City",
    "sources": [
     "https://mpa.maryland.gov/Documents/port-commission/May52026OpenSessionMinutes.pdf",
@@ -38519,9 +38524,9 @@
    "description": "Named Dominion Energy's Chief AI and Digital Officer in July 2026, after serving as vice president and chief technology officer from April 2025. Earlier held leadership roles at Northrop Grumman and Leidos.",
    "role": "Chief AI and Digital Officer, Dominion Energy",
    "org": "dominion-energy",
-   "address": "120 Tredegar Street, Richmond, VA 23219",
-   "lat": 37.5352,
-   "lng": -77.4456,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "Street address",
    "sources": [
     "https://aimmediahouse.com/leadership-moves/dominion-energy-appoints-john-russell-as-chief-ai-and-digital-officer",
@@ -38536,9 +38541,9 @@
    "description": "Senior Manager for Digital Grid at Exelon, quoted on the Nokia private wireless network being rolled out across Exelon's utilities, including Pepco and BGE.",
    "role": "Senior Manager, Digital Grid, Exelon",
    "org": "pepco",
-   "address": "701 Ninth Street NW, Washington, DC 20068",
-   "lat": 38.8992,
-   "lng": -77.0236,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "Street address",
    "sources": [
     "https://tecknexus.com/nokia-exelon-private-5g-grid-modernization/"
@@ -38553,9 +38558,9 @@
    "description": "Director of DC HSEMA, formerly its deputy director and chief of operations and intelligence. Worked on the 2021 Presidential Inauguration and sits on the National Capital Region Homeland Security Executive Committee.",
    "role": "Director, DC Homeland Security and Emergency Management Agency",
    "org": "dc-hsema",
-   "address": "2720 Martin Luther King Jr Avenue SE, Washington, DC 20032",
-   "lat": 38.8456,
-   "lng": -76.9947,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "Street address",
    "sources": [
     "https://hsema.dc.gov/node/1687256",
@@ -38571,9 +38576,9 @@
    "description": "The District of Columbia's Statewide Interoperability Coordinator, coordinating voice, data and video interoperability projects. Chairs the District's Interoperable Communications Committee and its Cellular Industry/WiFi Provider Working Group.",
    "role": "Statewide Interoperability Coordinator (SWIC), DC HSEMA",
    "org": "dc-hsema",
-   "address": "2720 Martin Luther King Jr Avenue SE, Washington, DC 20032",
-   "lat": 38.8456,
-   "lng": -76.9947,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "Street address",
    "sources": [
     "https://www.cisa.gov/safecom/ncswic-dc",
@@ -38589,9 +38594,9 @@
    "description": "Director of DC's Office of Unified Communications, which runs 911, 311 and public safety radio. Selected to lead Alexandria's emergency communications department from January 4, 2027.",
    "role": "Director, DC Office of Unified Communications (leaving January 2027)",
    "org": "dc-ouc",
-   "address": "2720 Martin Luther King Jr Avenue SE, Washington, DC 20032",
-   "lat": 38.8452,
-   "lng": -76.9951,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "Street address",
    "sources": [
     "https://dccouncil.gov/wp-content/uploads/2026/05/OUC-FY27-Budget-Testimony.pdf",
@@ -38607,9 +38612,9 @@
    "description": "Director of Fairfax County 9-1-1 since 2023, leading its use of AI in dispatch to modernize emergency communications.",
    "role": "Director, Fairfax County Department of Public Safety Communications",
    "org": "fairfax-dpsc",
-   "address": "4890 Alliance Drive, Fairfax, VA 22030",
-   "lat": 38.8597,
-   "lng": -77.3566,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "Street address",
    "sources": [
     "https://www.fairfaxcounty.gov/news/node/676",
@@ -38625,9 +38630,9 @@
    "description": "Leads COG's homeland security and public safety work, coordinating police chiefs, fire chiefs and emergency managers across the region. In 2026 he briefed the COG Board on America250 event security and regional drone sensor deployment.",
    "role": "Managing Director, Homeland Security and Public Safety, Metropolitan Washington Council of Governments",
    "org": "mwcog",
-   "address": "777 N Capitol St NE, Suite 300, Washington, DC 20002",
-   "lat": 38.9007,
-   "lng": -77.009,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "Street address",
    "sources": [
     "https://www.mwcog.org/newsroom/2026/04/14/planning-events-and-safety-highlighted-during-america250-briefing-to-cog-board-/",
@@ -38644,9 +38649,9 @@
    "description": "Executive Director and CEO of the FirstNet Authority, previously its Chief Counsel. The Authority oversees the nationwide public safety broadband network built with AT&T, including deployable assets used at events such as presidential inaugurations.",
    "role": "Executive Director and CEO, FirstNet Authority",
    "org": "firstnet",
-   "address": "Reston, VA",
-   "lat": 38.9586,
-   "lng": -77.357,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "City",
    "sources": [
     "https://www.ntia.gov/press-release/2025/mike-cannon-named-firstnet-authority-executive-director-and-ceo",
@@ -39251,9 +39256,9 @@
    "description": "CEO of Forterra, which builds modular autonomy for military vehicles. He announced the company's 2025 counter-UAS partnership with CHAOS Industries.",
    "role": "CEO, Forterra",
    "org": "forterra",
-   "address": "Clarksburg, MD",
-   "lat": 39.2387,
-   "lng": -77.2794,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "City",
    "sources": [
     "https://markets.financialcontent.com/pennwell.cabling/article/bizwire-2025-10-15-chaos-industries-and-forterra-announce-partnership-to-deliver-integrated-autonomous-counteruas-capabilities"
@@ -39268,9 +39273,9 @@
    "description": "Senior vice president and CIO of MedStar Health, leading information systems and clinical engineering across the 10-hospital system. Former board chair of CHIME and HIMSS, and named one of Becker's 2026 Great Leaders in Healthcare.",
    "role": "Senior Vice President and CIO, MedStar Health",
    "org": "medstar",
-   "address": "Columbia, MD",
-   "lat": 39.2037,
-   "lng": -76.861,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "City",
    "sources": [
     "https://www.beckershospitalreview.com/executives/scott-maclean/",
@@ -39286,9 +39291,9 @@
    "description": "Senior vice president and CIO at Johns Hopkins Medicine, responsible for enterprise IT systems and infrastructure across Johns Hopkins University and Medicine since 2023. Previously spent 17 years at Emory University.",
    "role": "Senior Vice President and CIO, Johns Hopkins Medicine",
    "org": "jhm",
-   "address": "Baltimore, MD",
-   "lat": 39.297,
-   "lng": -76.5929,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "City",
    "sources": [
     "https://www.hopkinsmedicine.org/about/leadership/johns-hopkins-medicine",
@@ -39303,9 +39308,9 @@
    "description": "CEO of DarkSaber Labs, which builds the manpackable Yankee One AI electronic warfare system. He has discussed testing and procurement with the Pentagon, focused on SOCOM and JSOC units.",
    "role": "CEO, DarkSaber Labs",
    "org": "darksaber",
-   "address": "Alexandria, VA",
-   "lat": 38.806,
-   "lng": -77.048,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "City",
    "sources": [
     "https://www.janes.com/defence-intelligence-insights/defence-news/c4isr/darksaber-labs-develops-ew-system-for-dismounted-troops"
@@ -39320,9 +39325,9 @@
    "description": "CTO of Appleby Strategy Group, who announced and represents the Quantum Connect data center at Quantum Park in Ashburn, designed for AI inference and high-density deployments between retail colocation and full-building leases.",
    "role": "CTO, Appleby Strategy Group (Quantum Connect)",
    "org": "quantum-connect",
-   "address": "22001 Loudoun County Parkway, Ashburn, VA 20147",
-   "lat": 39.014,
-   "lng": -77.462,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "Street address",
    "sources": [
     "https://direct.datacenterdynamics.com/en/news/20mw-data-center-planned-at-areps-quantum-park-in-ashburn-virginia",
@@ -39338,9 +39343,9 @@
    "description": "Global chair of Latham & Watkins' Communications Law practice in Washington, representing wireless carriers, satellite carriers and cable operators before the FCC and courts.",
    "role": "Global Chair, Communications Law Practice, Latham & Watkins",
    "org": "latham-dc",
-   "address": "555 Eleventh Street NW, Suite 1000, Washington, DC 20004",
-   "lat": 38.896,
-   "lng": -77.027,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "Street address",
    "sources": [
     "https://legal500.com/firms/50571-latham-watkins-llp/50803-washington-dc-usa/lawyers/614462-matthew-a-brill",
@@ -39356,9 +39361,9 @@
    "description": "Co-chair of Wiley's Telecom, Media & Technology practice and chair of its space and satellite group.",
    "role": "Co-chair, Telecom, Media & Technology Practice, Wiley",
    "org": "wiley-rein",
-   "address": "2050 M Street NW, Washington, DC 20036",
-   "lat": 38.9057,
-   "lng": -77.0457,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "Street address",
    "sources": [
     "https://www.wiley.law/pressrelease-Wiley-Promotes-Jennifer-Hindin-to-Co-Chair-Telecom-Media-and-Technology-Practice",
@@ -39374,9 +39379,9 @@
    "description": "Co-leads Wilkinson Barker Knauer's telecoms regulatory team, advising on spectrum management, transactions and strategic advocacy before regulators.",
    "role": "Co-lead, Telecoms Regulatory Practice, Wilkinson Barker Knauer",
    "org": "wbk",
-   "address": "1800 M Street NW, Suite 800N, Washington, DC 20036",
-   "lat": 38.9056,
-   "lng": -77.042,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "Street address",
    "sources": [
     "https://www.legal500.fr/rankings/ranking/c-united-states/media-technology-and-telecoms/telecoms-and-broadcast-regulatory/52293-wilkinson-barker-knauer-llp",
@@ -39392,9 +39397,9 @@
    "description": "Washington-based Hogan Lovells partner who leads its telecoms practice, advising network operators, equipment makers, trade associations and investors on communications and spectrum policy.",
    "role": "Partner, Communications and Spectrum Policy, Hogan Lovells",
    "org": "hogan-lovells-dc",
-   "address": "Washington, DC",
-   "lat": 38.899,
-   "lng": -77.031,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "City",
    "sources": [
     "https://www.legal500.com/rankings/ranking/c-united-states/media-technology-and-telecoms/telecoms-and-broadcast-transactions/2116-hogan-lovells-us-llp",
@@ -39519,9 +39524,9 @@
    "description": "Writes for CSIS's Strategic Technologies Program, including a November 2026 report on the risks of Chinese memory chips co-authored with program director Matt Pearl.",
    "role": "Strategic Technologies Program, CSIS",
    "org": "csis",
-   "address": "1616 Rhode Island Avenue NW, Washington, DC",
-   "lat": 38.9097,
-   "lng": -77.0396,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "Street address",
    "sources": [
     "https://www.csis.org/topics/technology",
@@ -39537,9 +39542,9 @@
    "description": "Legal fellow at the Cato Institute and former senior research fellow at the Mercatus Center, where he researched telecommunications, wireless and transportation technology policy. He served on the FCC's Broadband Deployment Advisory Committee from 2017 to 2021.",
    "role": "Legal Fellow, Robert A. Levy Center for Constitutional Studies, Cato Institute",
    "org": "cato",
-   "address": "Washington, DC",
-   "lat": 38.9047,
-   "lng": -77.0261,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "City",
    "sources": [
     "https://fedsoc.org/bio/brent-skorup/commentary?page=3",
@@ -39645,9 +39650,9 @@
    "description": "Former FCC commissioner and the only economist to have served on the Commission. Senior fellow at Hudson Institute, where he founded the Center for the Economics of the Internet, and president of the consulting firm Furchtgott-Roth Economic Enterprises.",
    "role": "Senior Fellow and Director, Center for the Economics of the Internet, Hudson Institute",
    "org": "hudson",
-   "address": "Washington, DC",
-   "lat": 38.8985,
-   "lng": -77.0295,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "City",
    "sources": [
     "https://www.hudson.org/experts/629-harold-furchtgott-roth?page=2",
@@ -39663,9 +39668,9 @@
    "description": "Washington-based Brattle principal and economist who advises on and evaluates spectrum auction designs and regularly advises bidders in spectrum license auctions. Previously a principal analyst at the Congressional Budget Office working on spectrum management reform.",
    "role": "Principal, The Brattle Group",
    "org": "brattle",
-   "address": "Washington, DC",
-   "lat": 38.904,
-   "lng": -77.042,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "City",
    "sources": [
     "https://www.brattle.com/wp-content/uploads/2025/08/Bazelon-CV-July-2025.pdf",
@@ -39682,9 +39687,9 @@
    "description": "President and CEO of CTIA, leading the wireless industry's advocacy. A former FCC commissioner and senior NBC executive.",
    "role": "President and CEO, CTIA",
    "org": "ctia",
-   "address": "1400 16th St NW, Washington, DC",
-   "lat": 38.9087,
-   "lng": -77.0365,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "Street address",
    "sources": [
     "https://economicclub.org/officers-board-directors/meredith-baker-0"
@@ -39699,9 +39704,9 @@
    "description": "Director of Virginia Tech's Center for Geospatial Information Technology, which builds and maintains Virginia's Commonwealth Connection broadband map.",
    "role": "Director, Center for Geospatial Information Technology, Virginia Tech",
    "org": "vt-cgit",
-   "address": "Blacksburg, VA",
-   "lat": 37.2296,
-   "lng": -80.4239,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "City",
    "sources": [
     "https://news.vt.edu/articles/2023/08/cnre-cgit-broadband-map.html",
@@ -39717,9 +39722,9 @@
    "description": "University of Maryland ECE PhD student advised by Prof. Sennur Ulukus, researching semantic communications, agentic AI and 6G networks, including distributed mixture-of-agents for edge inference with LLMs. Former MediaTek USA research intern on deep learning coordination for Wi-Fi 8.",
    "role": "PhD student and Graduate Research Assistant, ECE, University of Maryland",
    "org": "university-of-maryland-college-park-42a2",
-   "address": "College Park, MD 20742",
-   "lat": 38.9869,
-   "lng": -76.9426,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "Campus",
    "sources": [
     "https://www.alphaxiv.org/@purbesh-mitra"
@@ -39752,9 +39757,9 @@
    "description": "President and CEO of ATIS since 1999, and previously its vice president and general counsel. She has served on the U.S. delegation to 3GPP and on the ANSI Board of Directors.",
    "role": "President and CEO, ATIS",
    "org": "atis",
-   "address": "1200 G St NW, Washington, DC",
-   "lat": 38.8983,
-   "lng": -77.0286,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "Street address",
    "sources": [
     "https://atis.org/?p=1265",
@@ -39771,9 +39776,9 @@
    "description": "ATIS Vice President of Technology and Solutions and managing director of the Next G Alliance, succeeding Mike Nawrocki. Previously spent eight years as Verizon's Vice President of Public Policy.",
    "role": "Vice President of Technology and Solutions, ATIS; Managing Director, Next G Alliance",
    "org": "atis",
-   "address": "1200 G St NW, Washington, DC",
-   "lat": 38.8983,
-   "lng": -77.0286,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "Street address",
    "sources": [
     "https://atis.org/?p=1959496",
@@ -39789,9 +39794,9 @@
    "description": "UC San Diego ECE professor and IEEE Fellow who pioneered sensor-aided wireless communications and joint communication and radar, the roots of integrated sensing and communications (ISAC). Her work covers localization, non-terrestrial links and AI/ML for next-generation cellular systems.",
    "role": "Professor, Electrical and Computer Engineering, UC San Diego",
    "org": "ucsd",
-   "address": "San Diego, CA",
-   "lat": 32.8801,
-   "lng": -117.234,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "Campus",
    "sources": [
     "https://jacobsschool.ucsd.edu/people/profile/nuria-gonzalez-prelcic",
@@ -39879,9 +39884,9 @@
    "description": "Represents Virginia's 8th District and co-chairs the Congressional Artificial Intelligence Caucus. He is studying part-time for a master's in machine learning at George Mason University, and in November 2026 co-launched the House AI Safety and Innovation Caucus. Co-sponsored a bill on residents' electricity costs from AI data centers.",
    "role": "U.S. Representative, Virginia's 8th District",
    "org": "us-house",
-   "address": "U.S. Capitol, Washington, DC",
-   "lat": 38.8899,
-   "lng": -77.0091,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "Campus",
    "sources": [
     "https://www.alxnow.com/?p=67619",
@@ -39898,9 +39903,9 @@
    "description": "US Senator for Maryland. Sponsor of the Power for the People Act (S. 3682), which would make data centers cover the grid and energy costs of their demand rather than passing them to households.",
    "role": "U.S. Senator for Maryland",
    "org": "us-senate",
-   "address": "U.S. Capitol, Washington, DC",
-   "lat": 38.8899,
-   "lng": -77.0091,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "Campus",
    "sources": [
     "https://www.vanhollen.senate.gov/news/press-releases/van-hollen-leads-new-bill-to-ensure-americans-arent-footing-the-bill-for-big-data-centers",
@@ -39916,9 +39921,9 @@
    "description": "Represents Maryland's 3rd District. Publicly welcomed the nearly $10 million NTIA Wireless Innovation Fund award to Rampart, a company in her district.",
    "role": "U.S. Representative, Maryland's 3rd District",
    "org": "us-house",
-   "address": "U.S. Capitol, Washington, DC",
-   "lat": 38.8899,
-   "lng": -77.0091,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "Campus",
    "sources": [
     "https://www.ntia.gov/page/what-they-re-saying-biden-harris-administration-awards-117-million-wireless-innovation"
@@ -39933,9 +39938,9 @@
    "description": "Chairman of the Fairfax County Board of Supervisors since January 2020. Announced in December 2026 that he will not seek reelection in 2027.",
    "role": "Chairman, Fairfax County Board of Supervisors",
    "org": "fairfax-county",
-   "address": "12000 Government Center Pkwy, Fairfax, VA 22035",
-   "lat": 38.8536,
-   "lng": -77.3577,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "Street address",
    "sources": [
     "https://www.fairfaxcounty.gov/chairman/node/218",
@@ -39951,9 +39956,9 @@
    "description": "Chair at-Large of the Loudoun County Board of Supervisors since 2015, and chair of the Northern Virginia Transportation Authority. Sits on the Metropolitan Washington Council of Governments board.",
    "role": "Chair at-Large, Loudoun County Board of Supervisors",
    "org": "loudoun-bos",
-   "address": "Leesburg, VA",
-   "lat": 39.1157,
-   "lng": -77.5636,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "City",
    "sources": [
     "https://www.loudoun.gov/chair",
@@ -39969,9 +39974,9 @@
    "description": "Montgomery County's eighth county executive, sworn in December 2026 after eight years as an at-large county council member. Named growing the economy among his first-100-days priorities.",
    "role": "County Executive, Montgomery County, MD",
    "org": "montgomery-county-gov",
-   "address": "Rockville, MD",
-   "lat": 39.084,
-   "lng": -77.1528,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "City",
    "sources": [
     "https://wjla.com/news/local/story/will-jawando-inauguration-swearing-in-ceremony-montgomery-county-executive-public-safety-affordable-housing-school-funding-police-chief-historic-women-leadership-gaithersburg-maryland",
@@ -39987,9 +39992,9 @@
    "description": "Prince George's County Executive since June 2025, re-elected in November 2026 to her first full four-year term. Sits on the Metropolitan Washington Council of Governments board and has promoted the county as a technology and innovation destination.",
    "role": "County Executive, Prince George's County, MD",
    "org": "pg-county-gov",
-   "address": "Largo, MD",
-   "lat": 38.8976,
-   "lng": -76.8303,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "City",
    "sources": [
     "https://msa.maryland.gov/msa/mdmanual/36loc/pg/html/msa14615.html",
@@ -40012,7 +40017,8 @@
    "sources": [
     "https://library.arlingtonva.us/locations/Central%20Library",
     "https://library.arlingtonva.us/services/meeting-rooms/",
-    "https://library.arlingtonva.us/about-us/policies/meeting-room-policy-and-guidelines/"
+    "https://library.arlingtonva.us/about-us/policies/meeting-room-policy-and-guidelines/",
+    "https://library.arlingtonva.us/locations/Central"
    ],
    "website": "https://library.arlingtonva.us"
   },
@@ -40181,7 +40187,7 @@
    "short": "AiRANACULUS",
    "category": "Equipment & tech vendors",
    "region": "Rest of US & global",
-   "description": "Massachusetts company founded in 2019 that builds spectrum-aware RF and networking technology, from space to smart cities. Its work covers cross-layer optimization of 5G/6G and non-terrestrial networks, interference detection and geolocation, xApp/rApp development, and dynamic spectrum sharing between radar and commercial cellular.",
+   "description": "Massachusetts company founded in 2019 that builds spectrum-aware RF and networking technology, from space to smart cities. Its work covers cross-layer optimisation of 5G/6G and non-terrestrial networks, interference detection and geolocation, xApp/rApp development, and dynamic spectrum sharing between radar and commercial cellular.",
    "address": "Burlington, MA",
    "lat": 42.5047,
    "lng": -71.1956,
@@ -40202,9 +40208,9 @@
    "description": "DARPA Strategic Technology Office program manager since May 2024. Previously chief scientist and head of the wireless and optical department at Peraton Labs, working on positioning, integrated sensing and communications, 5G and spectrum sharing. IEEE Fellow.",
    "role": "Program Manager, Strategic Technology Office, DARPA",
    "org": "darpa",
-   "address": "675 North Randolph Street, Arlington, VA",
-   "lat": 38.8813,
-   "lng": -77.1162,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "Street address",
    "sources": [
     "https://www.darpa.mil/about/people/stefano-galli",
@@ -40220,9 +40226,9 @@
    "description": "Board Chair and CEO of NextNav since November 2023, leading its terrestrial 3D positioning, navigation and timing (PNT) work as a backup and complement to GPS. Previously led technology at VMware and CableLabs and helped architect DISH's wireless network. Has advised NTIA and the FCC on spectrum policy and joined CTIA's board in January 2026.",
    "role": "Board Chair and CEO, NextNav",
    "org": "nextnav",
-   "address": "11911 Freedom Drive, Suite 200, Reston, VA 20190",
-   "lat": 38.9587,
-   "lng": -77.3592,
+   "address": "",
+   "lat": null,
+   "lng": null,
    "precision": "Street address",
    "sources": [
     "https://ir.nextnav.com/governance/executive-management/default.aspx",
@@ -60284,6 +60290,55 @@
    "type": "Membership",
    "label": "Board of Directors (since January 2026)",
    "source": "https://www.cbinsights.com/investor/nextnav"
+  },
+  {
+   "from": "stefano-galli",
+   "to": "peraton",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Former chief scientist, wireless and optical department, Peraton Labs (2021–2024)",
+   "source": "https://www.darpa.mil/about/people/stefano-galli"
+  },
+  {
+   "from": "dcpl-ai-upskilling",
+   "to": "mlk-library",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Run by DC Public Library",
+   "source": "https://www.dclibrary.org/news/future-proof-your-career-dc-public-library-launches-ai-upskilling-cohort"
+  },
+  {
+   "from": "pg-county-gov",
+   "to": "pgcedc",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "County Executive keynoted PGCEDC's State of the Economy",
+   "source": "https://www.princegeorgescountymd.gov/departments-offices/news-events/news/prince-georges-county-executive-aisha-braveboy-delivers-incredible-keynote-address-state-economy"
+  },
+  {
+   "from": "futureg-rapid",
+   "to": "nsc",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Awards made through the National Spectrum Consortium",
+   "source": "https://militaryembedded.com/comms/spectrum-management/integrated-sensing-and-communications-awards-for-future-6g-tech-announced"
+  },
+  {
+   "from": "nokia-federal",
+   "to": "futureg-rapid",
+   "type": "Grant / Contract / Award",
+   "label": "RAPID ISAC award (November 2026)",
+   "source": "https://www.telecomtv.com/content/5g/nokia-federal-solutions-awarded-department-of-war-rapid-contract-56684/amp/"
+  },
+  {
+   "from": "pepco",
+   "to": "nokia",
+   "type": "Grant / Contract / Award",
+   "label": "Nokia private 5G network across Exelon utilities incl. Pepco",
+   "source": "https://tecknexus.com/nokia-exelon-private-5g-grid-modernization/"
+  },
+  {
+   "from": "dc-hsema",
+   "to": "firstnet",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "District opted in to FirstNet (plan sized for many federal users, quick access to deployables)",
+   "source": "https://firstnet.gov/public-safety/firstnet-for/district-columbia"
   }
  ]
 }
