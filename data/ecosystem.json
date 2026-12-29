@@ -41575,6 +41575,45 @@
     "https://www.govconwire.com/articles/david-broadbent-ses-space-defense-president-ceo",
     "https://www.ses.com/news/press-release/ses-space-defense-and-starlab-enter-agreement-to-enable-communications-for"
    ]
+  },
+  {
+   "id": "matt-kull-inova",
+   "name": "Matt Kull",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Leads technology and digital strategy at Inova, the Falls Church-based health system, including its use of AI to expand capacity and speed up patient care. Joined in 2023 from Cleveland Clinic, where he was CIO.",
+   "role": "Executive Vice President and Chief Information and Digital Officer, Inova Health System",
+   "org": "inova",
+   "sources": [
+    "https://www.chiefhealthcareexecutive.com/view/inova-takes-patient-focused-approach-to-ai",
+    "https://www.inova.org/about-us/leadership"
+   ]
+  },
+  {
+   "id": "irma-becerra",
+   "name": "Irma Becerra",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Seventh president of Marymount University in Arlington since July 2018, leading Virginia's first four-year Hispanic-Serving Institution. Chaired the Consortium of Universities of the Washington Metropolitan Area for 2025-2026.",
+   "role": "President, Marymount University",
+   "org": "marymount",
+   "sources": [
+    "https://marymount.edu/?p=103",
+    "https://consortium.org/dr-irma-becerra-president-of-marymount-university-named-23rd-board-chair-of-the-consortium-of-universities-of-the-washington-metropolitan-area-for-2025-2026/"
+   ]
+  },
+  {
+   "id": "jamie-jones-miller",
+   "name": "Jamie Jones Miller",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Leads Northeastern University's Arlington campus and serves as interim director of the Kostas Research Institute, Northeastern's applied research institute for national security science and technology.",
+   "role": "CEO and Regional Dean, Northeastern University in Arlington; Interim Director, Kostas Research Institute",
+   "org": "northeastern-arlington",
+   "sources": [
+    "https://arlington.northeastern.edu/people/jamie-jones-miller-arlington-dean-ceo/",
+    "https://roux.northeastern.edu/people/jamie-miller/"
+   ]
   }
  ],
  "edges": [
@@ -61982,6 +62021,27 @@
    "type": "Role",
    "label": "President and CEO, SES Space & Defense",
    "source": "https://www.govconwire.com/articles/david-broadbent-ses-space-defense-president-ceo"
+  },
+  {
+   "from": "matt-kull-inova",
+   "to": "inova",
+   "type": "Role",
+   "label": "Executive Vice President and Chief Information and Digital Officer, Inova Health System",
+   "source": "https://www.chiefhealthcareexecutive.com/view/inova-takes-patient-focused-approach-to-ai"
+  },
+  {
+   "from": "irma-becerra",
+   "to": "marymount",
+   "type": "Role",
+   "label": "President, Marymount University",
+   "source": "https://marymount.edu/?p=103"
+  },
+  {
+   "from": "jamie-jones-miller",
+   "to": "northeastern-arlington",
+   "type": "Role",
+   "label": "CEO and Regional Dean, Northeastern University in Arlington; Interim Director, Kostas Research Institute",
+   "source": "https://arlington.northeastern.edu/people/jamie-jones-miller-arlington-dean-ceo/"
   }
  ]
 }
