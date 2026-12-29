@@ -31924,15 +31924,18 @@
    "short": "Nexus234",
    "category": "Economic development & place",
    "region": "Northern Virginia",
-   "description": "A 6,000-acre innovation district led by George Mason University, the City of Manassas and Prince William County, unveiled in 2026 to drive research, workforce development and economic growth.",
+   "description": "Northern Virginia's first innovation district: 6,000 acres around George Mason's Science and Technology Campus, led by Mason with Prince William County and the City of Manassas. Formalized by a $2.6M GO Virginia grant in June 2025, matched by $1.3M from founding partners including ATCC, Micron and Dominion Energy. Named in April 2026.",
    "address": "Manassas, VA",
    "lat": 38.7509,
    "lng": -77.4753,
    "precision": "City",
    "sources": [
-    "https://www.gmu.edu/news?page=119"
+    "https://www.gmu.edu/news?page=119",
+    "https://content.gmu.edu/news/2026-04/nexus234-innovation-district-debuts-manassas-and-george-mason-heart-it",
+    "https://virginiabusiness.com/nexus234-innovation-district-launches-manassas/"
    ],
-   "sector": "Regional economic development and commercialization"
+   "sector": "Regional economic development and commercialization",
+   "website": "https://scitechcampus.gmu.edu"
   },
   {
    "id": "brian-mark",
@@ -40275,6 +40278,1264 @@
     "https://www.t-mobile.com/business/solutions/iot/device-certification/katalyst-kat-k300nb"
    ],
    "sector": "Network equipment, semiconductor, and technology companies"
+  },
+  {
+   "id": "va-dhcd",
+   "name": "Virginia Department of Housing and Community Development (DHCD)",
+   "short": "Virginia DHCD",
+   "category": "Government & funders",
+   "region": "Rest of US & global",
+   "description": "State agency that staffs the Virginia Growth and Opportunity (GO Virginia) Board and administers GO Virginia programming and funding with the nine regional councils. Also houses the Virginia Office of Broadband. Led by Director Tamarah Holmes, previously head of the Office of Broadband.",
+   "address": "600 East Main Street, Suite 300, Richmond, VA 23219",
+   "lat": 37.539,
+   "lng": -77.434,
+   "precision": "City",
+   "sources": [
+    "https://dpb.virginia.gov/stratplan/archive/AGY165_2018-2020EPR.pdf",
+    "https://arc.gov/?p=21046",
+    "https://dhcd.zh-cn.virginia.gov/sites/default/files/Docx/org-chart/dhcd-organizational-chart.pdf"
+   ],
+   "sector": "Regional economic development and commercialization",
+   "website": "https://www.dhcd.virginia.gov"
+  },
+  {
+   "id": "va-commerce-trade",
+   "name": "Office of the Virginia Secretary of Commerce and Trade",
+   "short": "VA Commerce & Trade",
+   "category": "Government & funders",
+   "region": "Rest of US & global",
+   "description": "Cabinet office overseeing Virginia's commerce, trade and economic development agencies, including VEDP and Virginia Energy. Carrie H. Chenery has been Secretary since January 2026 under Governor Abigail Spanberger.",
+   "address": "Richmond, VA",
+   "lat": 37.5407,
+   "lng": -77.436,
+   "precision": "City",
+   "sources": [
+    "https://virginiamercury.com/2026/01/12/spanberger-taps-carrie-chenery-as-virginias-next-commerce-and-trade-secretary/",
+    "https://www.governor.virginia.gov/newsroom/news-releases/2026/july-releases/name-1121438-en.html"
+   ],
+   "sector": "Federal government and public-sector partners",
+   "website": "https://commerce.virginia.gov"
+  },
+  {
+   "id": "pwc-bocs",
+   "name": "Prince William Board of County Supervisors",
+   "short": "Prince William BOCS",
+   "category": "Government & funders",
+   "region": "Northern Virginia",
+   "description": "Eight-member policy-making body for Prince William County, with seven district supervisors and a chair elected at-large. Chair Deshundra Jefferson took office in January 2024. The county is a partner in the Nexus234 Innovation District with George Mason and the City of Manassas.",
+   "address": "1 County Complex Court, Woodbridge, VA 22192",
+   "lat": 38.6582,
+   "lng": -77.2497,
+   "precision": "City",
+   "sources": [
+    "https://pwcva.gov/department/board-county-supervisors/about-us",
+    "https://pwcaws.pwcva.gov/department/board-county-supervisors/chair-large-deshundra-jefferson",
+    "https://content.gmu.edu/news/2026-04/nexus234-innovation-district-debuts-manassas-and-george-mason-heart-it"
+   ],
+   "sector": "Federal government and public-sector partners",
+   "website": "https://www.pwcva.gov/department/board-county-supervisors"
+  },
+  {
+   "id": "pw-chamber",
+   "name": "Prince William Chamber of Commerce",
+   "short": "Prince William Chamber",
+   "category": "Associations & alliances",
+   "region": "Northern Virginia",
+   "description": "Business association for the Prince William region. Kristi Black, a former congressional aide to Gov. Abigail Spanberger, became President and CEO in July 2026; Steve Danziger of BAE Systems chairs the board, which includes AWS, Lockheed Martin and Prince William County Public Schools.",
+   "address": "Manassas, VA",
+   "lat": 38.7509,
+   "lng": -77.4753,
+   "precision": "City",
+   "sources": [
+    "https://pwchamber.org/board-of-directors/",
+    "https://www.potomaclocal.com/tag/prince-william-chamber-of-commerce/",
+    "https://virginiabusiness.com/prince-william-chamber-names-interim-ceo"
+   ],
+   "sector": "Regional economic development and commercialization",
+   "website": "https://pwchamber.org"
+  },
+  {
+   "id": "fairfax-city",
+   "name": "City of Fairfax",
+   "short": "Fairfax City",
+   "category": "Government & funders",
+   "region": "Northern Virginia",
+   "description": "Independent city in Northern Virginia next to George Mason University's Fairfax campus. Fairfax City Economic Development supports business attraction and incentives; Colleen Kardasz became Director of Economic Development in March 2026.",
+   "address": "Fairfax, VA",
+   "lat": 38.8462,
+   "lng": -77.3064,
+   "precision": "City",
+   "sources": [
+    "https://www.fairfaxva.gov/News-articles/General-News/Q1-JanFebMar/Fairfax-City-Names-Colleen-Kardasz-Director-of-Economic-Development"
+   ],
+   "sector": "Regional economic development and commercialization",
+   "website": "https://www.fairfaxva.gov"
+  },
+  {
+   "id": "falls-church",
+   "name": "City of Falls Church",
+   "short": "Falls Church",
+   "category": "Government & funders",
+   "region": "Northern Virginia",
+   "description": "Independent city of about 15,000 residents, separate from Arlington and Fairfax counties, branded \"The Little City.\" In its FY2026 budget the city eliminated its community planning and economic development director post; division chiefs now report differently.",
+   "address": "Falls Church, VA",
+   "lat": 38.8823,
+   "lng": -77.1711,
+   "precision": "City",
+   "sources": [
+    "https://census.gov/quickfacts/fact/table/fallschurchcitycountyvirginia/TAW120222",
+    "https://visitfallschurch.com/about/",
+    "https://www.arlnow.com/?p=367592"
+   ],
+   "sector": "Regional economic development and commercialization",
+   "website": "https://www.fallschurchva.gov"
+  },
+  {
+   "id": "manassas-park",
+   "name": "City of Manassas Park",
+   "short": "Manassas Park",
+   "category": "Government & funders",
+   "region": "Northern Virginia",
+   "description": "Independent city of about 17,000 people in western Prince William County, a town since 1957 and a city since 1975. City Manager Carl Cole was hired in late 2024; the Metropolitan Washington Council of Governments briefed the council on regional economic strategy in May 2026.",
+   "address": "100 Park Central Plaza, Manassas Park, VA 20111",
+   "lat": 38.784,
+   "lng": -77.4697,
+   "precision": "City",
+   "sources": [
+    "https://law.lis.virginia.gov/charters/manassas-park/",
+    "https://potomaclocal.com/?p=225624",
+    "https://cpo.soar.com/articles/7964579/Virginia/Regional-planning-director-briefs-Manassas-Park-on-transportation-jobs-and-mutual-aid"
+   ],
+   "sector": "Regional economic development and commercialization",
+   "website": "https://www.manassasparkva.gov"
+  },
+  {
+   "id": "dulles-chamber",
+   "name": "Dulles Regional Chamber of Commerce",
+   "short": "Dulles Chamber",
+   "category": "Associations & alliances",
+   "region": "Northern Virginia",
+   "description": "Business chamber for the Dulles and Route 28 corridor, serving western Fairfax and eastern Loudoun counties, including Sterling, Chantilly, Centreville and South Riding.",
+   "address": "Dulles, VA",
+   "lat": 38.9625,
+   "lng": -77.4458,
+   "precision": "City",
+   "sources": [
+    "https://business.loudounchamber.org/list/member/dulles-regional-chamber-1371",
+    "https://mapquest.com/us/virginia/dulles-regional-chamber-of-commerce-366362147"
+   ],
+   "sector": "Regional economic development and commercialization",
+   "website": "http://www.dulleschamber.org"
+  },
+  {
+   "id": "fort-belvoir",
+   "name": "Fort Belvoir",
+   "short": "Fort Belvoir",
+   "category": "Government & funders",
+   "region": "Northern Virginia",
+   "description": "Army installation in Fairfax County under the Military District of Washington. Garrison Commander Col. Sam Allen took command in August 2026.",
+   "address": "Fort Belvoir, VA",
+   "lat": 38.7119,
+   "lng": -77.1459,
+   "precision": "City",
+   "sources": [
+    "https://home.army.mil/belvoir/index.php/about/leadership",
+    "https://home.army.mil/belvoir/about/Garrison/public-affairs/digital-belvoir-eagle/col-samuel-r-allen-takes-command-usag-fort-belvoir"
+   ],
+   "sector": "Cybersecurity, defense, and national security",
+   "website": "https://home.army.mil/belvoir/"
+  },
+  {
+   "id": "mcb-quantico",
+   "name": "Marine Corps Base Quantico",
+   "short": "MCB Quantico",
+   "category": "Government & funders",
+   "region": "Northern Virginia",
+   "description": "\"Crossroads of the Marine Corps\" in Prince William County, home to Marine Corps Installations-National Capital Region and the Marine Corps Warfighting Laboratory. Col. Jenny A. Colegate has commanded the base since July 2024.",
+   "address": "Quantico, VA",
+   "lat": 38.5221,
+   "lng": -77.2928,
+   "precision": "City",
+   "sources": [
+    "https://www.quantico.marines.mil/Home/Leaders/Biography/Article/3824874/colonel-jenny-a-colegate/",
+    "https://www.dvidshub.net/tags/news/mcwl-marine-corps"
+   ],
+   "sector": "Cybersecurity, defense, and national security",
+   "website": "https://www.quantico.marines.mil"
+  },
+  {
+   "id": "dc-mayor",
+   "name": "Executive Office of the Mayor of the District of Columbia",
+   "short": "DC Mayor's Office",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "description": "Executive branch of the DC government. Janeese Lewis George won the November 2026 mayoral election and succeeds three-term Mayor Muriel Bowser, who did not seek re-election.",
+   "address": "Washington, DC",
+   "lat": 38.8947,
+   "lng": -77.0313,
+   "precision": "City",
+   "sources": [
+    "https://www.nbcwashington.com/elections/janeese-lewis-george-elected-mayor-of-washington-dc/4177074/",
+    "https://thegrio.com/2026/11/04/janeese-lewis-george-wins-dc-mayor-race/"
+   ],
+   "sector": "Federal government and public-sector partners",
+   "website": "https://mayor.dc.gov"
+  },
+  {
+   "id": "wdcep",
+   "name": "Washington DC Economic Partnership (WDCEP)",
+   "short": "WDCEP",
+   "category": "Economic development & place",
+   "region": "Washington DC & Maryland",
+   "description": "Public-private partnership that attracts, retains and expands businesses in DC, working with the Deputy Mayor for Planning and Economic Development. Led by President and CEO Derek Ford since November 2023; in 2025 it helped facilitate 671 jobs, with a pipeline of 273 projects.",
+   "address": "Washington, DC",
+   "lat": 38.9072,
+   "lng": -77.0369,
+   "precision": "City",
+   "sources": [
+    "https://wdcep.com/news/derek-ford-named-wdcep-ceo/",
+    "https://wdcep.com/featured/2026-wdcep-annual-meeting-recap/"
+   ],
+   "sector": "Regional economic development and commercialization",
+   "website": "https://wdcep.com"
+  },
+  {
+   "id": "nasa-goddard",
+   "name": "NASA Goddard Space Flight Center",
+   "short": "NASA Goddard",
+   "category": "Academic & research",
+   "region": "Washington DC & Maryland",
+   "description": "NASA field center in Greenbelt, Maryland, whose sites include Wallops Flight Facility in Virginia. Jamie Dunn, previously project manager for the Nancy Grace Roman Space Telescope, has been center director since June 2026.",
+   "address": "Greenbelt, MD",
+   "lat": 38.9916,
+   "lng": -76.8526,
+   "precision": "City",
+   "sources": [
+    "https://www.nasa.gov/people/jamie-dunn/",
+    "https://www.nasa.gov/people/dr-makenzie-lystrup-center-director-goddard-space-flight-center/"
+   ],
+   "sector": "Technical research, testing, and validation",
+   "website": "https://www.nasa.gov/goddard/"
+  },
+  {
+   "id": "fort-meade",
+   "name": "Fort George G. Meade",
+   "short": "Fort Meade",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "description": "Army installation in Anne Arundel County, Maryland, that hosts the National Security Agency, U.S. Cyber Command and DISA. Col. Joshua Patton assumed garrison command in October 2026.",
+   "address": "Fort Meade, MD",
+   "lat": 39.1086,
+   "lng": -76.7432,
+   "precision": "City",
+   "sources": [
+    "https://militarycompatibility.maryland.gov/Pages/Military-Installations-in-Maryland/fort-meade-home.aspx",
+    "https://www.army.mil/article/296195/patton_assumes_command_of_fort_meade_garrison"
+   ],
+   "sector": "Cybersecurity, defense, and national security",
+   "website": "https://home.army.mil/meade/"
+  },
+  {
+   "id": "umbc",
+   "name": "UMBC (University of Maryland, Baltimore County)",
+   "short": "UMBC",
+   "category": "Academic & research",
+   "region": "Washington DC & Maryland",
+   "description": "Public research university in the University System of Maryland with about 13,900 students. Its bwtech@UMBC research park hosts more than 130 companies. President Valerie Sheares Ashby has led UMBC since August 2022.",
+   "address": "1000 Hilltop Circle, Baltimore, MD 21250",
+   "lat": 39.2557,
+   "lng": -76.711,
+   "precision": "Campus",
+   "sources": [
+    "https://umbc.edu/leadership/president/",
+    "https://dbm.maryland.gov/budget/FY2026CapitalBudgetTestimony/University%20of%20Maryland%20Baltimore%20County.pdf",
+    "https://www.usmd.edu/institutions/profile/?Inst=UMBC"
+   ],
+   "sector": "Workforce and talent development",
+   "website": "https://umbc.edu"
+  },
+  {
+   "id": "bowie-state",
+   "name": "Bowie State University",
+   "short": "Bowie State",
+   "category": "Academic & research",
+   "region": "Washington DC & Maryland",
+   "description": "Maryland's first HBCU, founded in 1865, in Prince George's County and part of the University System of Maryland. Earned the Carnegie \"Research Colleges and Universities\" designation in 2025 and runs the Bowie Business Innovation Center accelerator. Led by President Aminta Breaux.",
+   "address": "Bowie, MD",
+   "lat": 39.0179,
+   "lng": -76.759,
+   "precision": "City",
+   "sources": [
+    "https://bowiestate.edu/about/at-a-glance/points-of-pride.php",
+    "https://en.wikipedia.org/wiki/Bowie_State_University"
+   ],
+   "sector": "Workforce and talent development",
+   "website": "https://bowiestate.edu"
+  },
+  {
+   "id": "pgcc",
+   "name": "Prince George's Community College",
+   "short": "PGCC",
+   "category": "Academic & research",
+   "region": "Washington DC & Maryland",
+   "description": "Public community college founded in 1958, serving more than 40,000 credit and noncredit students a year, with an Internet of Things technician certificate among its career programs. Dr. Falecia D. Williams has been president since 2020.",
+   "address": "301 Largo Rd, Largo, MD 20774",
+   "lat": 38.8892,
+   "lng": -76.8263,
+   "precision": "Campus",
+   "sources": [
+    "https://mhec.maryland.gov/institutions_training/Pages/collegeinfodetails.aspx?SIC=113600",
+    "https://evolllution.com/author/falecia-williams"
+   ],
+   "sector": "Workforce and talent development",
+   "website": "https://www.pgcc.edu"
+  },
+  {
+   "id": "ccbc",
+   "name": "Community College of Baltimore County (CCBC)",
+   "short": "CCBC",
+   "category": "Academic & research",
+   "region": "Washington DC & Maryland",
+   "description": "Public community college with three main campuses (Catonsville, Dundalk and Essex) and extension centers, educating about 65,000 students a year in fields including technology and engineering. President Sandra Kurtinitis, who has led CCBC since 2005, will step down on July 31, 2027.",
+   "address": "800 South Rolling Road, Catonsville, MD 21228",
+   "lat": 39.2557,
+   "lng": -76.7339,
+   "precision": "Campus",
+   "sources": [
+    "https://stg-mhec.maryland.gov/institutions_training/Pages/collegeinfodetails.aspx?SIC=111250",
+    "https://www.ccbcmd.edu/About/News/2026/06/Kurtinitis-Retirement.html"
+   ],
+   "sector": "Workforce and talent development",
+   "website": "https://www.ccbcmd.edu"
+  },
+  {
+   "id": "cox",
+   "name": "Cox Communications (combined with Charter)",
+   "short": "Cox",
+   "category": "Network operators",
+   "region": "Rest of US & global",
+   "description": "Cable and fiber broadband operator formerly owned by Cox Enterprises. Charter Communications completed its acquisition of Cox in August 2026; the FCC said the combined company would take the Cox name and use the Spectrum brand for consumers.",
+   "address": "Atlanta, GA",
+   "lat": 33.749,
+   "lng": -84.388,
+   "precision": "City",
+   "sources": [
+    "https://www.coxenterprises.com/what-we-do/broadband",
+    "https://docs.fcc.gov/public/attachments/DOC-419093A1.txt"
+   ],
+   "sector": "Telecommunications operators and network providers",
+   "website": "https://www.cox.com"
+  },
+  {
+   "id": "gogo",
+   "name": "Gogo",
+   "short": "Gogo",
+   "category": "Network operators",
+   "region": "Rest of US & global",
+   "description": "In-flight connectivity provider for business aviation and military/government aircraft, headquartered in Broomfield, Colorado. Its December 2024 acquisition of Satcom Direct made it a multi-orbit, multi-band provider; it runs a 5G air-to-ground network and the Galileo LEO service. CEO Chris Moore.",
+   "address": "Broomfield, CO",
+   "lat": 39.9205,
+   "lng": -105.0867,
+   "precision": "City",
+   "sources": [
+    "https://ir.gogoair.com/node/18011",
+    "https://www.morningstar.com/news/globe-newswire/9872137/gogo-announces-third-quarter-results"
+   ],
+   "sector": "Telecommunications operators and network providers",
+   "website": "https://www.gogoair.com"
+  },
+  {
+   "id": "globalfoundries",
+   "name": "GlobalFoundries",
+   "short": "GF",
+   "category": "Equipment & tech vendors",
+   "region": "Rest of US & global",
+   "description": "Semiconductor manufacturer headquartered in Malta, New York, that received a CHIPS for America award for a new 300mm fab and capacity expansion there. Tim Breen has been CEO since April 2025.",
+   "address": "Malta, NY",
+   "lat": 42.9787,
+   "lng": -73.7907,
+   "precision": "City",
+   "sources": [
+    "https://www.nist.gov/node/1855141",
+    "https://www.manufacturingdive.com/news/globalfoundries-ceo-tim-breen-coo-niels-anderskouv-chair-thomas-caulfield/739405/"
+   ],
+   "sector": "Network equipment, semiconductor, and technology companies",
+   "website": "https://gf.com"
+  },
+  {
+   "id": "aerospace-corp",
+   "name": "The Aerospace Corporation",
+   "short": "Aerospace",
+   "category": "Academic & research",
+   "region": "Northern Virginia",
+   "description": "Nonprofit that operates the federally funded research and development center dedicated to the space enterprise, with about 4,600 employees and headquarters in Chantilly, Virginia. Tanya Pemberton became President and CEO in October 2025.",
+   "address": "14745 Lee Road, Chantilly, VA 20151",
+   "lat": 38.8943,
+   "lng": -77.4311,
+   "precision": "Street address",
+   "sources": [
+    "https://aerospace.org/sites/default/files/2024-10/Aerospace%20Corporate%20Overview%20Oct2024.pdf",
+    "https://aviationweek.com/aviation-week-space-technology/new-positions-promotions-honors-elections-sept-29-2025"
+   ],
+   "sector": "Technical research, testing, and validation",
+   "website": "https://aerospace.org"
+  },
+  {
+   "id": "oracle-gdi",
+   "name": "Oracle Government, Defense & Intelligence",
+   "short": "Oracle GDI",
+   "category": "Equipment & tech vendors",
+   "region": "Northern Virginia",
+   "description": "Oracle's public sector business, based at its Reston, Virginia office, selling Oracle Cloud Infrastructure, databases and applications to federal civilian, defense and intelligence agencies. Oracle is headquartered in Austin, Texas.",
+   "address": "1900 Oracle Way, Reston, VA",
+   "lat": 38.9586,
+   "lng": -77.357,
+   "precision": "City",
+   "sources": [
+    "https://www.govevents.com/profile/18125/oracle",
+    "https://jobs.anitab.org/companies/oracle-2-2edaf908-7a2f-4ec2-a440-aed90715dc36/jobs/62257634-federal-industry-executive-intelligence",
+    "https://fortune.com/company/oracle/fortune500/"
+   ],
+   "sector": "Cloud, AI, and data center infrastructure",
+   "website": "https://www.oracle.com/government/"
+  },
+  {
+   "id": "mantech",
+   "name": "MANTECH",
+   "short": "MANTECH",
+   "category": "Defence & integrators",
+   "region": "Northern Virginia",
+   "description": "Herndon-headquartered government contractor in cyber, data and AI, and digital mission solutions, owned by Carlyle, with about 9,800 employees. CEO and President Matt Tait.",
+   "address": "2251 Corporate Park Drive, Herndon, VA 20171",
+   "lat": 38.9607,
+   "lng": -77.4105,
+   "precision": "Street address",
+   "sources": [
+    "https://www.washingtontechnology.com/rankings/company/99/top-100/2026/",
+    "https://virginiabusiness.com/government-contractors-technology-2026-matt-tait/"
+   ],
+   "sector": "Cybersecurity, defense, and national security",
+   "website": "https://www.mantech.com"
+  },
+  {
+   "id": "l3harris",
+   "name": "L3Harris Technologies (Northern Virginia)",
+   "short": "L3Harris",
+   "category": "Defence & integrators",
+   "region": "Northern Virginia",
+   "description": "Defense technology company headquartered in Melbourne, Florida, with Virginia facilities in Herndon and Chantilly, including high-assurance encryption systems work in Herndon. Broke ground in December 2026 on a $1.2B propulsion expansion in Orange County, Virginia.",
+   "address": "Herndon, VA",
+   "lat": 38.9696,
+   "lng": -77.3861,
+   "precision": "City",
+   "sources": [
+    "https://www.l3harris.com/sites/default/files/2026-09/L3Harris-Virginia-State-Fact-Sheet.pdf",
+    "https://jobs.l3harris.com/job/Herndon-L3Harris%2C-Herndon%2C-VA-Hiring-Event-%28McLean%2C-VA%29-VA-20171/1352066000",
+    "https://www.l3harris.com/newsroom/press-release/2026/12/l3harris-breaks-ground-1-billion-virginia-expansion"
+   ],
+   "sector": "Cybersecurity, defense, and national security",
+   "website": "https://www.l3harris.com"
+  },
+  {
+   "id": "aberdeen-pg",
+   "name": "Aberdeen Proving Ground",
+   "short": "APG",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "description": "Army installation in Harford County, Maryland, home to CECOM, DEVCOM headquarters, ATEC and PEO IEW&S. Brig. Gen. Robert Born has commanded DEVCOM there since June 2025.",
+   "address": "Aberdeen Proving Ground, MD",
+   "lat": 39.4668,
+   "lng": -76.1306,
+   "precision": "City",
+   "sources": [
+    "https://home.army.mil/apg/index.php/about/leadership",
+    "https://www.army.mil/article/286705/devcom_welcomes_new_commanding_general_on_path_through_army_transformation"
+   ],
+   "sector": "Technical research, testing, and validation",
+   "website": "https://home.army.mil/apg/"
+  },
+  {
+   "id": "nawcad",
+   "name": "Naval Air Warfare Center Aircraft Division (NAWCAD)",
+   "short": "NAWCAD",
+   "category": "Academic & research",
+   "region": "Washington DC & Maryland",
+   "description": "Naval aviation's research, development, test and evaluation center, based at Naval Air Station Patuxent River, Maryland, with sites in St. Inigoes, Lakehurst and Orlando. Rear Adm. Todd Evans has commanded NAWCAD since June 2025.",
+   "address": "Patuxent River, MD",
+   "lat": 38.2861,
+   "lng": -76.4119,
+   "precision": "City",
+   "sources": [
+    "https://www.navair.navy.mil/news/New-NAWCAD-commander-vows-sharpen-naval-aviations-edge/Wed-06112025-1507",
+    "https://www.navair.navy.mil/orgterm/NAWCAD"
+   ],
+   "sector": "Technical research, testing, and validation",
+   "website": "https://www.navair.navy.mil/nawcad/"
+  },
+  {
+   "id": "iarpa",
+   "name": "Intelligence Advanced Research Projects Activity (IARPA)",
+   "short": "IARPA",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "description": "Research arm of the Office of the Director of National Intelligence, funding high-risk, high-payoff research for the intelligence community. Director Russell Miller (since December 2025) is leading its transition within ODNI 2.0; Dr. Jack Cooper became Deputy Director in August 2026.",
+   "address": "Bethesda, MD",
+   "lat": 38.9847,
+   "lng": -77.0947,
+   "precision": "City",
+   "sources": [
+    "https://www.iarpa.gov/who-we-are/leadership",
+    "https://www.potomacofficersclub.com/speakers/russell-miller/",
+    "https://federalgovernmentjobs.us/jobs/IARPA-Deputy-Director-869806800.html"
+   ],
+   "sector": "Cybersecurity, defense, and national security",
+   "website": "https://www.iarpa.gov"
+  },
+  {
+   "id": "catholic-u",
+   "name": "The Catholic University of America",
+   "short": "Catholic University",
+   "category": "Academic & research",
+   "region": "Washington DC & Maryland",
+   "description": "Private research university in Washington, DC, founded in 1887 by the U.S. Catholic bishops. Joined the Universities Space Research Association. Led by President Peter Kilpatrick, formerly provost of Illinois Institute of Technology.",
+   "address": "Washington, DC",
+   "lat": 38.9365,
+   "lng": -76.999,
+   "precision": "City",
+   "sources": [
+    "https://catholic.smartcatalogiq.com/en/2026-2027/graduate-announcements/campus-overview/university-leadership",
+    "https://www.catholic.edu/all-stories/dr-peter-kilpatrick-installed-sixteenth-university-president"
+   ],
+   "sector": "Technical research, testing, and validation",
+   "website": "https://www.catholic.edu"
+  },
+  {
+   "id": "american-u",
+   "name": "American University",
+   "short": "AU",
+   "category": "Academic & research",
+   "region": "Washington DC & Maryland",
+   "description": "Private university in Washington, DC, with about 13,000 students. David Marchick, previously dean of the Kogod School of Business, has been interim president since July 2026 while a national search runs.",
+   "address": "4400 Massachusetts Avenue NW, Washington, DC 20016",
+   "lat": 38.9373,
+   "lng": -77.0888,
+   "precision": "Campus",
+   "sources": [
+    "https://www.newswise.com/articles/american-university-president-jonathan-alger-to-become-inaugural-aceaacu-america-250-fellow-kogod-school-of-business-dean-david-marchick-named-interim-au-president",
+    "https://american.edu/president/council.cfm"
+   ],
+   "sector": "Workforce and talent development",
+   "website": "https://www.american.edu"
+  },
+  {
+   "id": "nsin",
+   "name": "National Security Innovation Network (NSIN)",
+   "short": "NSIN",
+   "category": "Programs & testbeds",
+   "region": "Washington DC & Maryland",
+   "description": "Department of Defense program office headquartered in Washington, DC, that builds networks of universities, startups and innovators to solve national security problems, through university programs, accelerators such as NSIN Vector and Hacking for Defense partnerships.",
+   "address": "Washington, DC",
+   "lat": 38.9072,
+   "lng": -77.0369,
+   "precision": "City",
+   "sources": [
+    "https://source.wustl.edu/?p=392921",
+    "https://nsin.mil/assets/downloads/NSIN%20Vector%202024%20Lookbook.pdf",
+    "https://www.commonmission.us/post/national-security-partnership-has-florida-poly-students-solving-pressing-military-problems"
+   ],
+   "sector": "Cybersecurity, defense, and national security",
+   "website": "https://www.nsin.mil"
+  },
+  {
+   "id": "army-xtech",
+   "name": "Army FUZE xTech Program",
+   "short": "Army xTech",
+   "category": "Programs & testbeds",
+   "region": "Northern Virginia",
+   "description": "The Army's prize competition program, part of Army FUZE, connecting startups and small businesses with Army needs. Ran xTech|Search 10 ($1M) in 2026 and xTech|Apex Intercept, its largest prize pool to date. Directed by Matt Willis.",
+   "address": "The Pentagon, Arlington, VA",
+   "lat": 38.8719,
+   "lng": -77.0563,
+   "precision": "City",
+   "sources": [
+    "https://www.army.mil/article/295227/army_launches_xtechsearch_10_continuing_flagship_competition_to_discover_the_armys_next_generation_of_innovation",
+    "https://www.army.mil/article/293762/xtechapex_intercept_offers_largest_prize_pool_in_xtech_history_to_accelerate_low_cost_interceptor_technologies"
+   ],
+   "sector": "Cybersecurity, defense, and national security",
+   "website": "https://www.xtech.army.mil"
+  },
+  {
+   "id": "don-rco",
+   "name": "Department of the Navy Rapid Capabilities Office (DONRCO)",
+   "short": "DONRCO",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "description": "Navy office set up in August 2025 to field urgent capabilities fast. It absorbed NavalX, the Disruptive Capabilities Office and the Maritime Accelerated Response Capability Cell. Led by Vice Adm. Seiko Okano; in August 2026 it launched the National Security Plug and Play Consortium.",
+   "address": "Washington, DC",
+   "lat": 38.9072,
+   "lng": -77.0369,
+   "precision": "City",
+   "sources": [
+    "https://breakingdefense.com/2025/08/secnav-orders-new-naval-rapid-capabilities-office-shuts-down-offices/",
+    "https://www.navy.mil/Press-Office/Press-Releases/display-pressreleases/Article/4568863/donrco-establishes-national-security-plug-and-play-consortium-for-rapid-acquisi/"
+   ],
+   "sector": "Cybersecurity, defense, and national security",
+   "website": "https://www.navy.mil"
+  },
+  {
+   "id": "mach37",
+   "name": "MACH37 Cyber Accelerator",
+   "short": "MACH37",
+   "category": "Programs & testbeds",
+   "region": "Northern Virginia",
+   "description": "Cybersecurity startup accelerator founded in Northern Virginia with state backing through the Center for Innovative Technology; its graduates have raised more than $200M. Now led by CEO and Executive Director Jason Chen through VentureScope, it runs cohorts in the U.S. and is expanding in Europe.",
+   "sources": [
+    "https://mach37.com/",
+    "https://mach37.com/pages/team",
+    "https://www.eweek.com/security/cyber-security-startup-accelerator-gains-home-funding-in-virginia/"
+   ],
+   "sector": "Regional economic development and commercialization",
+   "website": "https://mach37.com"
+  },
+  {
+   "id": "halcyon",
+   "name": "Halcyon",
+   "short": "Halcyon",
+   "category": "Programs & testbeds",
+   "region": "Washington DC & Maryland",
+   "description": "Washington, DC nonprofit accelerator for early-stage, impact-driven startups from around the world. It moved from its Georgetown home to downtown DC in 2026 and runs hybrid programs. President and CEO Daniel Barker succeeded co-founder Kate Goodall in January 2024.",
+   "address": "Washington, DC",
+   "lat": 38.903,
+   "lng": -77.0365,
+   "precision": "City",
+   "sources": [
+    "https://technical.ly/entrepreneurship/halcyon-moves-downtown-dc-wework-relocation/",
+    "https://www.halcyonhouse.org/?p=5982"
+   ],
+   "sector": "Regional economic development and commercialization",
+   "website": "https://halcyonhouse.org"
+  },
+  {
+   "id": "dcode",
+   "name": "Dcode",
+   "short": "Dcode",
+   "category": "Consultancy",
+   "region": "Washington DC & Maryland",
+   "description": "Washington, DC company founded in 2015 by CEO Meagan Metzger that helps commercial tech companies enter the federal market, through its accelerator, and trains government leaders to adopt emerging technology. Metzger received a 2026 Industry Eagle Award.",
+   "address": "Washington, DC",
+   "lat": 38.9072,
+   "lng": -77.0369,
+   "precision": "City",
+   "sources": [
+    "https://www.govexec.com/technology/2026/05/2026-industry-eagle-award-meagan-metzger/413274/",
+    "https://fedscoop.com/dcode-training-tech-government/"
+   ],
+   "sector": "Regional economic development and commercialization",
+   "website": "https://dcode.co"
+  },
+  {
+   "id": "common-mission",
+   "name": "Common Mission Project",
+   "short": "CMP",
+   "category": "Programs & testbeds",
+   "region": "Rest of US & global",
+   "description": "Nonprofit formed after the 2016 Hacking for Defense course at Stanford. It runs Hacking for Defense, Hacking for Diplomacy and related university courses where student teams work on real government problems. Executive Director Maria Tranquilli.",
+   "sources": [
+    "https://commonmission.us/about",
+    "https://www.commonmission.us/mission"
+   ],
+   "sector": "Workforce and talent development",
+   "website": "https://www.commonmission.us"
+  },
+  {
+   "id": "nist-pscr",
+   "name": "NIST Public Safety Communications Research Division (PSCR)",
+   "short": "NIST PSCR",
+   "category": "Programs & testbeds",
+   "region": "Rest of US & global",
+   "description": "Division of NIST's Communications Technology Laboratory and the primary federal lab for public safety communications research. Its Open Innovation program has run many prize challenges, including the $2.2M Tech to Protect Challenge and uncrewed aircraft challenges with FirstNet Authority.",
+   "address": "Boulder, CO",
+   "lat": 40.015,
+   "lng": -105.2705,
+   "precision": "City",
+   "sources": [
+    "https://www.nist.gov/node/1849211",
+    "https://www.nist.gov/node/1647086",
+    "https://www.firstnet.gov/newsroom/blog/nist-firstnet-authority-explore-incident-command-dashboards-latest-prize-challenge"
+   ],
+   "sector": "Technical research, testing, and validation",
+   "website": "https://www.nist.gov/ctl/pscr"
+  },
+  {
+   "id": "auvsi",
+   "name": "Association for Uncrewed Vehicle Systems International (AUVSI)",
+   "short": "AUVSI",
+   "category": "Associations & alliances",
+   "region": "Northern Virginia",
+   "description": "Arlington-headquartered nonprofit association for uncrewed systems, autonomy and robotics, which runs the XPONENTIAL conference. Brett Feddersen, formerly of counter-drone firm D-Fend Solutions, became President and CEO on December 1, 2026.",
+   "address": "Arlington, VA",
+   "lat": 38.8816,
+   "lng": -77.091,
+   "precision": "City",
+   "sources": [
+    "https://www.citybiz.co/?p=931196",
+    "https://dronelife.com/2026/08/18/auvsi-leadership-transition-heather-lee-michael-robbins/"
+   ],
+   "sector": "Standards and industry associations",
+   "website": "https://www.auvsi.org"
+  },
+  {
+   "id": "potomac-officers-club",
+   "name": "Potomac Officers Club (Executive Mosaic)",
+   "short": "POC",
+   "category": "Events",
+   "region": "Northern Virginia",
+   "description": "Membership organization and event series for government contracting executives, run by Executive Mosaic (founded 2002 by Jim Garrettson). Hosts summits on defense, space, Army and federal civilian topics, including a 2022 5G Forum.",
+   "address": "8230 Old Courthouse Rd, Suite 460, Vienna, VA",
+   "lat": 38.9187,
+   "lng": -77.229,
+   "precision": "City",
+   "sources": [
+    "https://www.executivegov.com/articles/why-you-should-join-potomac-officers-club",
+    "https://www.govevents.com/orgs/1141/executive-mosaic-llc",
+    "https://executivegov.com/about/"
+   ],
+   "sector": "Cybersecurity, defense, and national security",
+   "website": "https://www.potomacofficersclub.com"
+  },
+  {
+   "id": "md-tech-council",
+   "name": "Maryland Tech Council",
+   "short": "MTC",
+   "category": "Associations & alliances",
+   "region": "Washington DC & Maryland",
+   "description": "Maryland's largest technology and life sciences trade association, with more than 600 member organizations, based in Rockville. Runs the BioHub Maryland workforce training center. Led by CEO Kelly Schulz, a former Maryland Commerce and Labor Secretary.",
+   "address": "Rockville, MD",
+   "lat": 39.084,
+   "lng": -77.1528,
+   "precision": "City",
+   "sources": [
+    "https://www.businesswire.com/news/home/20260316015688/en",
+    "https://businesswire.com/news/home/20221024005208/en/Maryland-Tech-Council-Names-Former-State-Commerce-and-Labor-Secretary-Kelly-Schulz-New-CEO"
+   ],
+   "sector": "Standards and industry associations",
+   "website": "https://mdtechcouncil.com"
+  },
+  {
+   "id": "dc-chamber",
+   "name": "DC Chamber of Commerce",
+   "short": "DC Chamber",
+   "category": "Associations & alliances",
+   "region": "Washington DC & Maryland",
+   "description": "The District's main business chamber. President and CEO Chinyere Hubbard, formerly of Events DC, took over in early 2025 and reported a record 176 new members at the December 2025 annual meeting.",
+   "address": "1133 21st St NW, Washington, DC 20036",
+   "lat": 38.905,
+   "lng": -77.0466,
+   "precision": "City",
+   "sources": [
+    "https://www.washingtoninformer.com/dc-chamber-growth-impact-business/",
+    "https://www.dcpolicycenter.org/?p=12413"
+   ],
+   "sector": "Regional economic development and commercialization",
+   "website": "https://dcchamber.org"
+  },
+  {
+   "id": "tamarah-holmes",
+   "name": "Tamarah Holmes",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Director of Virginia DHCD, which administers GO Virginia. Previously led DHCD's Office of Broadband.",
+   "role": "Director, Virginia Department of Housing and Community Development",
+   "org": "va-dhcd",
+   "sources": [
+    "https://arc.gov/?p=21046"
+   ]
+  },
+  {
+   "id": "sara-dunnigan",
+   "name": "Sara Dunnigan",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Leads the DHCD division that contains GO Virginia and the Office of Broadband.",
+   "role": "Deputy Director, Economic Development and Community Vitality, Virginia DHCD",
+   "org": "va-dhcd",
+   "sources": [
+    "https://dhcd.zh-cn.virginia.gov/sites/default/files/Docx/org-chart/dhcd-organizational-chart.pdf"
+   ]
+  },
+  {
+   "id": "carrie-chenery",
+   "name": "Carrie Chenery",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Virginia Secretary of Commerce and Trade since January 2026. Former executive director of the Shenandoah Valley Partnership and a Virginia Tech graduate.",
+   "role": "Virginia Secretary of Commerce and Trade",
+   "org": "va-commerce-trade",
+   "sources": [
+    "https://virginiamercury.com/2026/01/12/spanberger-taps-carrie-chenery-as-virginias-next-commerce-and-trade-secretary/",
+    "https://virginiabusiness.com/spanberger-commerce-and-trade-secretary"
+   ]
+  },
+  {
+   "id": "deshundra-jefferson",
+   "name": "Deshundra Jefferson",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Chair of the Prince William Board of County Supervisors since January 2024, the first person of color in the role.",
+   "role": "Chair At-Large, Prince William Board of County Supervisors",
+   "org": "pwc-bocs",
+   "sources": [
+    "https://pwcaws.pwcva.gov/department/board-county-supervisors/chair-large-deshundra-jefferson"
+   ]
+  },
+  {
+   "id": "kristi-black",
+   "name": "Kristi Black",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "President and CEO of the Prince William Chamber since July 2026, after serving as interim CEO and director of government affairs. Former congressional aide to Gov. Abigail Spanberger.",
+   "role": "President and CEO, Prince William Chamber of Commerce",
+   "org": "pw-chamber",
+   "sources": [
+    "https://pwchamber.org/speakers/kristi-black/",
+    "https://www.potomaclocal.com/tag/prince-william-chamber-of-commerce/"
+   ]
+  },
+  {
+   "id": "colleen-kardasz",
+   "name": "Colleen Kardasz",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Named Fairfax City's Director of Economic Development in March 2026; previously at Loudoun County Economic Development.",
+   "role": "Director of Economic Development, City of Fairfax",
+   "org": "fairfax-city",
+   "sources": [
+    "https://www.fairfaxva.gov/News-articles/General-News/Q1-JanFebMar/Fairfax-City-Names-Colleen-Kardasz-Director-of-Economic-Development",
+    "https://storage.googleapis.com/dulles-1/30/831-innovate-program.pdf"
+   ]
+  },
+  {
+   "id": "wyatt-shields",
+   "name": "Wyatt Shields",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "City Manager of Falls Church; proposed the FY2026 restructuring of the city's economic development oversight.",
+   "role": "City Manager, City of Falls Church",
+   "org": "falls-church",
+   "sources": [
+    "https://www.arlnow.com/?p=367592"
+   ]
+  },
+  {
+   "id": "carl-cole",
+   "name": "Carl Cole",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "City Manager of Manassas Park, hired in late 2024.",
+   "role": "City Manager, City of Manassas Park",
+   "org": "manassas-park",
+   "sources": [
+    "https://potomaclocal.com/?p=225624"
+   ]
+  },
+  {
+   "id": "amy-adams-gmu",
+   "name": "Amy Adams",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Executive director of the SciTech Innovation District (Nexus234) and of George Mason's Institute for Biohealth Innovation.",
+   "role": "Executive Director, SciTech Innovation District (Nexus234), George Mason University",
+   "org": "nexus234",
+   "sources": [
+    "https://content.gmu.edu/news/2026-04/nexus234-innovation-district-debuts-manassas-and-george-mason-heart-it",
+    "https://biobuzz.io/news/why-northern-virginias-newest-innovation-district-nexus234-is-receiving-global-recognition/"
+   ]
+  },
+  {
+   "id": "sam-allen",
+   "name": "Col. Sam Allen",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Took command of U.S. Army Garrison Fort Belvoir in August 2026, succeeding Col. David Stewart.",
+   "role": "Garrison Commander, U.S. Army Garrison Fort Belvoir",
+   "org": "fort-belvoir",
+   "sources": [
+    "https://home.army.mil/belvoir/about/Garrison/public-affairs/digital-belvoir-eagle/col-samuel-r-allen-takes-command-usag-fort-belvoir"
+   ]
+  },
+  {
+   "id": "jenny-colegate",
+   "name": "Col. Jenny Colegate",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Commanding officer of Marine Corps Installations-National Capital Region and Marine Corps Base Quantico since July 2024.",
+   "role": "Commanding Officer, Marine Corps Base Quantico",
+   "org": "mcb-quantico",
+   "sources": [
+    "https://www.quantico.marines.mil/Home/Leaders/Biography/Article/3824874/colonel-jenny-a-colegate/"
+   ]
+  },
+  {
+   "id": "amber-walker",
+   "name": "Amber Walker",
+   "category": "Person",
+   "region": "Alexandria",
+   "description": "Named inaugural executive director of the Virginia Tech Institute for Advanced Computing in November 2026, joining in January 2027. Previously chief growth officer at Parry Labs and a DARPA Tactical Technology Office program manager (2017-2021).",
+   "role": "Executive Director, Virginia Tech Institute for Advanced Computing (from January 2027)",
+   "org": "vt-iac",
+   "sources": [
+    "https://news.vt.edu/articles/2026/11/Amber-Walker-named-executive-director-Institute-for-Advanced-Computing.html"
+   ]
+  },
+  {
+   "id": "janeese-lewis-george",
+   "name": "Janeese Lewis George",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Ward 4 councilmember elected DC mayor in November 2026, succeeding Muriel Bowser.",
+   "role": "Mayor-elect of the District of Columbia",
+   "org": "dc-mayor",
+   "sources": [
+    "https://www.nbcwashington.com/elections/janeese-lewis-george-elected-mayor-of-washington-dc/4177074/"
+   ]
+  },
+  {
+   "id": "derek-ford",
+   "name": "Derek Ford",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "President and CEO of WDCEP since November 2023; previously its SVP of Neighborhood Development and chair of the DC Housing Finance Agency.",
+   "role": "President and CEO, Washington DC Economic Partnership",
+   "org": "wdcep",
+   "sources": [
+    "https://wdcep.com/news/derek-ford-named-wdcep-ceo/",
+    "https://wdcep.com/team/"
+   ]
+  },
+  {
+   "id": "jamie-dunn",
+   "name": "Jamie Dunn",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "15th director of NASA Goddard since June 2026; previously associate director and project manager for the Nancy Grace Roman Space Telescope.",
+   "role": "Center Director, NASA Goddard Space Flight Center",
+   "org": "nasa-goddard",
+   "sources": [
+    "https://www.nasa.gov/people/jamie-dunn/"
+   ]
+  },
+  {
+   "id": "joshua-patton",
+   "name": "Col. Joshua Patton",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Assumed command of U.S. Army Garrison Fort Meade on October 15, 2026.",
+   "role": "Garrison Commander, U.S. Army Garrison Fort George G. Meade",
+   "org": "fort-meade",
+   "sources": [
+    "https://www.army.mil/article/296195/patton_assumes_command_of_fort_meade_garrison"
+   ]
+  },
+  {
+   "id": "valerie-sheares-ashby",
+   "name": "Valerie Sheares Ashby",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "UMBC's sixth president since August 2022 and a chemist by training.",
+   "role": "President, UMBC",
+   "org": "umbc",
+   "sources": [
+    "https://umbc.edu/leadership/president/"
+   ]
+  },
+  {
+   "id": "aminta-breaux",
+   "name": "Aminta Breaux",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "President of Bowie State University and its first female president.",
+   "role": "President, Bowie State University",
+   "org": "bowie-state",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bowie_State_University",
+    "https://wtop.com/education/2024/02/honoring-bowie-state-university-the-oldest-hbcu-in-maryland"
+   ]
+  },
+  {
+   "id": "falecia-williams",
+   "name": "Falecia D. Williams",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Ninth president of Prince George's Community College since 2020, after more than two decades at Valencia College.",
+   "role": "President, Prince George's Community College",
+   "org": "pgcc",
+   "sources": [
+    "https://evolllution.com/author/falecia-williams",
+    "https://highered.aspeninstitute.org/profile/falecia-williams-co-chair"
+   ]
+  },
+  {
+   "id": "sandra-kurtinitis",
+   "name": "Sandra Kurtinitis",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "President of CCBC since 2005; will step down on July 31, 2027.",
+   "role": "President, Community College of Baltimore County",
+   "org": "ccbc",
+   "sources": [
+    "https://www.ccbcmd.edu/About/News/2026/06/Kurtinitis-Retirement.html"
+   ]
+  },
+  {
+   "id": "chris-moore-gogo",
+   "name": "Chris Moore",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "CEO of Gogo since December 2024, previously president of Satcom Direct.",
+   "role": "CEO, Gogo",
+   "org": "gogo",
+   "sources": [
+    "https://flightglobal.com/systems-and-interiors/gogo-completes-acquisition-of-satcom-direct/160993.article",
+    "https://www.morningstar.com/news/globe-newswire/9872137/gogo-announces-third-quarter-results"
+   ]
+  },
+  {
+   "id": "tim-breen",
+   "name": "Tim Breen",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "CEO of GlobalFoundries since April 2025; previously COO, with the company since 2018.",
+   "role": "CEO, GlobalFoundries",
+   "org": "globalfoundries",
+   "sources": [
+    "https://www.manufacturingdive.com/news/globalfoundries-ceo-tim-breen-coo-niels-anderskouv-chair-thomas-caulfield/739405/",
+    "https://www.nasdaq.com/press-release/globalfoundries-acquire-synopsys-processor-ip-solutions-business-expanding"
+   ]
+  },
+  {
+   "id": "tanya-pemberton",
+   "name": "Tanya Pemberton",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "President and CEO of The Aerospace Corporation since October 2025; previously its executive vice president leading modeling, simulation, AI and data technologies.",
+   "role": "President and CEO, The Aerospace Corporation",
+   "org": "aerospace-corp",
+   "sources": [
+    "https://labusinessjournal.com/la500-2026/manufacturing-2026/la500-2026-tanya-pemberton/",
+    "https://aviationweek.com/aviation-week-space-technology/new-positions-promotions-honors-elections-sept-29-2025"
+   ]
+  },
+  {
+   "id": "matt-tait",
+   "name": "Matt Tait",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "CEO and President of MANTECH since 2022; four-time Wash100 Award winner.",
+   "role": "CEO and President, MANTECH",
+   "org": "mantech",
+   "sources": [
+    "https://virginiabusiness.com/government-contractors-technology-2026-matt-tait/"
+   ]
+  },
+  {
+   "id": "robert-born",
+   "name": "Brig. Gen. Robert Born",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Has commanded DEVCOM, headquartered at Aberdeen Proving Ground, since June 2025.",
+   "role": "Commanding General, U.S. Army Combat Capabilities Development Command (DEVCOM)",
+   "org": "aberdeen-pg",
+   "sources": [
+    "https://www.army.mil/article/286705/devcom_welcomes_new_commanding_general_on_path_through_army_transformation",
+    "https://www.army.mil/article/294159"
+   ]
+  },
+  {
+   "id": "todd-evans",
+   "name": "Rear Adm. Todd Evans",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Commander of NAWCAD and NAVAIR chief engineer since June 2025.",
+   "role": "Commander, Naval Air Warfare Center Aircraft Division",
+   "org": "nawcad",
+   "sources": [
+    "https://www.navair.navy.mil/news/New-NAWCAD-commander-vows-sharpen-naval-aviations-edge/Wed-06112025-1507",
+    "https://www.navair.navy.mil/orgterm/NAWCAD"
+   ]
+  },
+  {
+   "id": "russell-miller",
+   "name": "Russell Miller",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Director of IARPA since December 2025, leading its transition within ODNI 2.0 and its push to be the intelligence community's front door for emerging technology.",
+   "role": "Director, IARPA",
+   "org": "iarpa",
+   "sources": [
+    "https://www.iarpa.gov/who-we-are/leadership",
+    "https://www.iarpa.gov/newsroom/article/iarpa-releases-five-new-innovation-programs-to-enhance-national-security-capabilities"
+   ]
+  },
+  {
+   "id": "jack-cooper",
+   "name": "Jack Cooper",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Deputy Director of IARPA since August 2026; previously Office Director for Analysis and an IARPA program manager.",
+   "role": "Deputy Director, IARPA",
+   "org": "iarpa",
+   "sources": [
+    "https://www.iarpa.gov/who-we-are/leadership"
+   ]
+  },
+  {
+   "id": "peter-kilpatrick",
+   "name": "Peter Kilpatrick",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Sixteenth president of The Catholic University of America; formerly provost of Illinois Institute of Technology.",
+   "role": "President, The Catholic University of America",
+   "org": "catholic-u",
+   "sources": [
+    "https://catholic.smartcatalogiq.com/en/2026-2027/graduate-announcements/campus-overview/university-leadership"
+   ]
+  },
+  {
+   "id": "david-marchick",
+   "name": "David Marchick",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Interim president of American University since July 2026; previously dean of the Kogod School of Business.",
+   "role": "Interim President, American University",
+   "org": "american-u",
+   "sources": [
+    "https://www.american.edu/president/marchick-biography.cfm"
+   ]
+  },
+  {
+   "id": "matt-willis",
+   "name": "Matt Willis",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Director of Army FUZE, which runs the Army's xTech prize competitions.",
+   "role": "Director, Army FUZE",
+   "org": "army-xtech",
+   "sources": [
+    "https://www.army.mil/article/295227/army_launches_xtechsearch_10_continuing_flagship_competition_to_discover_the_armys_next_generation_of_innovation"
+   ]
+  },
+  {
+   "id": "seiko-okano",
+   "name": "Vice Adm. Seiko Okano",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "First director of the Navy's Rapid Capabilities Office; formerly commander of Naval Information Warfare Systems Command.",
+   "role": "Director, Department of the Navy Rapid Capabilities Office",
+   "org": "don-rco",
+   "sources": [
+    "https://www.navy.mil/Press-Office/Press-Releases/display-pressreleases/Article/4568863/donrco-establishes-national-security-plug-and-play-consortium-for-rapid-acquisi/",
+    "https://defensescoop.com/2025/12/15/navy-rapid-capabilities-office-nrco-okano-phelan-vision/"
+   ]
+  },
+  {
+   "id": "jim-juster",
+   "name": "Jim Juster",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Deputy Director of the Navy's Rapid Capabilities Office.",
+   "role": "Deputy Director, Department of the Navy Rapid Capabilities Office",
+   "org": "don-rco",
+   "sources": [
+    "https://www.navy.mil/Press-Office/Press-Releases/display-pressreleases/Article/4568863/donrco-establishes-national-security-plug-and-play-consortium-for-rapid-acquisi/"
+   ]
+  },
+  {
+   "id": "jason-chen-mach37",
+   "name": "Jason Chen",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "CEO and Executive Director of MACH37 and founder and CEO of VentureScope; former Techstars entrepreneur-in-residence.",
+   "role": "CEO and Executive Director, MACH37",
+   "org": "mach37",
+   "sources": [
+    "https://mach37.com/pages/team"
+   ]
+  },
+  {
+   "id": "daniel-barker",
+   "name": "Daniel Barker",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "President and CEO of Halcyon since January 2024; previously its managing director.",
+   "role": "President and CEO, Halcyon",
+   "org": "halcyon",
+   "sources": [
+    "https://www.halcyonhouse.org/?p=5982",
+    "https://www.citybiz.co/?p=469211"
+   ]
+  },
+  {
+   "id": "meagan-metzger",
+   "name": "Meagan Metzger",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Founded Dcode in 2015; 2026 Industry Eagle Award recipient for work on how government adopts technology.",
+   "role": "Founder and CEO, Dcode",
+   "org": "dcode",
+   "sources": [
+    "https://www.govexec.com/technology/2026/05/2026-industry-eagle-award-meagan-metzger/413274/"
+   ]
+  },
+  {
+   "id": "maria-tranquilli",
+   "name": "Maria Tranquilli",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Executive Director of the Common Mission Project, home of Hacking for Defense.",
+   "role": "Executive Director, Common Mission Project",
+   "org": "common-mission",
+   "sources": [
+    "https://commonmission.us/about",
+    "https://commonmission.us/team-members"
+   ]
+  },
+  {
+   "id": "brett-feddersen",
+   "name": "Brett Feddersen",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "President and CEO of AUVSI since December 1, 2026; previously VP of strategy and government affairs at D-Fend Solutions and an AUVSI board member.",
+   "role": "President and CEO, AUVSI",
+   "org": "auvsi",
+   "sources": [
+    "https://www.citybiz.co/?p=931196",
+    "https://insideunmannedsystems.com/auvsi-names-brett-feddersen-president-and-ceo/"
+   ]
+  },
+  {
+   "id": "kelly-schulz",
+   "name": "Kelly Schulz",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "CEO of the Maryland Tech Council since 2022; former Maryland Secretary of Commerce and of Labor.",
+   "role": "CEO, Maryland Tech Council",
+   "org": "md-tech-council",
+   "sources": [
+    "https://www.businesswire.com/news/home/20260316015688/en"
+   ]
+  },
+  {
+   "id": "chinyere-hubbard",
+   "name": "Chinyere Hubbard",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "President and CEO of the DC Chamber of Commerce since early 2025; previously SVP of communications at Events DC.",
+   "role": "President and CEO, DC Chamber of Commerce",
+   "org": "dc-chamber",
+   "sources": [
+    "https://www.dcpolicycenter.org/?p=12413",
+    "https://www.washingtoninformer.com/dc-chamber-growth-impact-business/"
+   ]
   }
  ],
  "edges": [
@@ -60339,6 +61600,328 @@
    "type": "Testbed / Trial / Consortium project",
    "label": "District opted in to FirstNet (plan sized for many federal users, quick access to deployables)",
    "source": "https://firstnet.gov/public-safety/firstnet-for/district-columbia"
+  },
+  {
+   "from": "tamarah-holmes",
+   "to": "va-dhcd",
+   "type": "Role",
+   "label": "Director, Virginia Department of Housing and Community Development",
+   "source": "https://arc.gov/?p=21046"
+  },
+  {
+   "from": "sara-dunnigan",
+   "to": "va-dhcd",
+   "type": "Role",
+   "label": "Deputy Director, Economic Development and Community Vitality, Virginia DHCD",
+   "source": "https://dhcd.zh-cn.virginia.gov/sites/default/files/Docx/org-chart/dhcd-organizational-chart.pdf"
+  },
+  {
+   "from": "carrie-chenery",
+   "to": "va-commerce-trade",
+   "type": "Role",
+   "label": "Virginia Secretary of Commerce and Trade",
+   "source": "https://virginiamercury.com/2026/01/12/spanberger-taps-carrie-chenery-as-virginias-next-commerce-and-trade-secretary/"
+  },
+  {
+   "from": "deshundra-jefferson",
+   "to": "pwc-bocs",
+   "type": "Role",
+   "label": "Chair At-Large, Prince William Board of County Supervisors",
+   "source": "https://pwcaws.pwcva.gov/department/board-county-supervisors/chair-large-deshundra-jefferson"
+  },
+  {
+   "from": "kristi-black",
+   "to": "pw-chamber",
+   "type": "Role",
+   "label": "President and CEO, Prince William Chamber of Commerce",
+   "source": "https://pwchamber.org/speakers/kristi-black/"
+  },
+  {
+   "from": "colleen-kardasz",
+   "to": "fairfax-city",
+   "type": "Role",
+   "label": "Director of Economic Development, City of Fairfax",
+   "source": "https://www.fairfaxva.gov/News-articles/General-News/Q1-JanFebMar/Fairfax-City-Names-Colleen-Kardasz-Director-of-Economic-Development"
+  },
+  {
+   "from": "wyatt-shields",
+   "to": "falls-church",
+   "type": "Role",
+   "label": "City Manager, City of Falls Church",
+   "source": "https://www.arlnow.com/?p=367592"
+  },
+  {
+   "from": "carl-cole",
+   "to": "manassas-park",
+   "type": "Role",
+   "label": "City Manager, City of Manassas Park",
+   "source": "https://potomaclocal.com/?p=225624"
+  },
+  {
+   "from": "amy-adams-gmu",
+   "to": "nexus234",
+   "type": "Role",
+   "label": "Executive Director, SciTech Innovation District (Nexus234), George Mason University",
+   "source": "https://content.gmu.edu/news/2026-04/nexus234-innovation-district-debuts-manassas-and-george-mason-heart-it"
+  },
+  {
+   "from": "sam-allen",
+   "to": "fort-belvoir",
+   "type": "Role",
+   "label": "Garrison Commander, U.S. Army Garrison Fort Belvoir",
+   "source": "https://home.army.mil/belvoir/about/Garrison/public-affairs/digital-belvoir-eagle/col-samuel-r-allen-takes-command-usag-fort-belvoir"
+  },
+  {
+   "from": "jenny-colegate",
+   "to": "mcb-quantico",
+   "type": "Role",
+   "label": "Commanding Officer, Marine Corps Base Quantico",
+   "source": "https://www.quantico.marines.mil/Home/Leaders/Biography/Article/3824874/colonel-jenny-a-colegate/"
+  },
+  {
+   "from": "amber-walker",
+   "to": "vt-iac",
+   "type": "Role",
+   "label": "Executive Director, Virginia Tech Institute for Advanced Computing (from January 2027)",
+   "source": "https://news.vt.edu/articles/2026/11/Amber-Walker-named-executive-director-Institute-for-Advanced-Computing.html"
+  },
+  {
+   "from": "janeese-lewis-george",
+   "to": "dc-mayor",
+   "type": "Role",
+   "label": "Mayor-elect of the District of Columbia",
+   "source": "https://www.nbcwashington.com/elections/janeese-lewis-george-elected-mayor-of-washington-dc/4177074/"
+  },
+  {
+   "from": "derek-ford",
+   "to": "wdcep",
+   "type": "Role",
+   "label": "President and CEO, Washington DC Economic Partnership",
+   "source": "https://wdcep.com/news/derek-ford-named-wdcep-ceo/"
+  },
+  {
+   "from": "jamie-dunn",
+   "to": "nasa-goddard",
+   "type": "Role",
+   "label": "Center Director, NASA Goddard Space Flight Center",
+   "source": "https://www.nasa.gov/people/jamie-dunn/"
+  },
+  {
+   "from": "joshua-patton",
+   "to": "fort-meade",
+   "type": "Role",
+   "label": "Garrison Commander, U.S. Army Garrison Fort George G. Meade",
+   "source": "https://www.army.mil/article/296195/patton_assumes_command_of_fort_meade_garrison"
+  },
+  {
+   "from": "valerie-sheares-ashby",
+   "to": "umbc",
+   "type": "Role",
+   "label": "President, UMBC",
+   "source": "https://umbc.edu/leadership/president/"
+  },
+  {
+   "from": "aminta-breaux",
+   "to": "bowie-state",
+   "type": "Role",
+   "label": "President, Bowie State University",
+   "source": "https://en.wikipedia.org/wiki/Bowie_State_University"
+  },
+  {
+   "from": "falecia-williams",
+   "to": "pgcc",
+   "type": "Role",
+   "label": "President, Prince George's Community College",
+   "source": "https://evolllution.com/author/falecia-williams"
+  },
+  {
+   "from": "sandra-kurtinitis",
+   "to": "ccbc",
+   "type": "Role",
+   "label": "President, Community College of Baltimore County",
+   "source": "https://www.ccbcmd.edu/About/News/2026/06/Kurtinitis-Retirement.html"
+  },
+  {
+   "from": "chris-moore-gogo",
+   "to": "gogo",
+   "type": "Role",
+   "label": "CEO, Gogo",
+   "source": "https://flightglobal.com/systems-and-interiors/gogo-completes-acquisition-of-satcom-direct/160993.article"
+  },
+  {
+   "from": "tim-breen",
+   "to": "globalfoundries",
+   "type": "Role",
+   "label": "CEO, GlobalFoundries",
+   "source": "https://www.manufacturingdive.com/news/globalfoundries-ceo-tim-breen-coo-niels-anderskouv-chair-thomas-caulfield/739405/"
+  },
+  {
+   "from": "tanya-pemberton",
+   "to": "aerospace-corp",
+   "type": "Role",
+   "label": "President and CEO, The Aerospace Corporation",
+   "source": "https://labusinessjournal.com/la500-2026/manufacturing-2026/la500-2026-tanya-pemberton/"
+  },
+  {
+   "from": "matt-tait",
+   "to": "mantech",
+   "type": "Role",
+   "label": "CEO and President, MANTECH",
+   "source": "https://virginiabusiness.com/government-contractors-technology-2026-matt-tait/"
+  },
+  {
+   "from": "robert-born",
+   "to": "aberdeen-pg",
+   "type": "Role",
+   "label": "Commanding General, U.S. Army Combat Capabilities Development Command (DEVCOM)",
+   "source": "https://www.army.mil/article/286705/devcom_welcomes_new_commanding_general_on_path_through_army_transformation"
+  },
+  {
+   "from": "todd-evans",
+   "to": "nawcad",
+   "type": "Role",
+   "label": "Commander, Naval Air Warfare Center Aircraft Division",
+   "source": "https://www.navair.navy.mil/news/New-NAWCAD-commander-vows-sharpen-naval-aviations-edge/Wed-06112025-1507"
+  },
+  {
+   "from": "russell-miller",
+   "to": "iarpa",
+   "type": "Role",
+   "label": "Director, IARPA",
+   "source": "https://www.iarpa.gov/who-we-are/leadership"
+  },
+  {
+   "from": "jack-cooper",
+   "to": "iarpa",
+   "type": "Role",
+   "label": "Deputy Director, IARPA",
+   "source": "https://www.iarpa.gov/who-we-are/leadership"
+  },
+  {
+   "from": "peter-kilpatrick",
+   "to": "catholic-u",
+   "type": "Role",
+   "label": "President, The Catholic University of America",
+   "source": "https://catholic.smartcatalogiq.com/en/2026-2027/graduate-announcements/campus-overview/university-leadership"
+  },
+  {
+   "from": "david-marchick",
+   "to": "american-u",
+   "type": "Role",
+   "label": "Interim President, American University",
+   "source": "https://www.american.edu/president/marchick-biography.cfm"
+  },
+  {
+   "from": "matt-willis",
+   "to": "army-xtech",
+   "type": "Role",
+   "label": "Director, Army FUZE",
+   "source": "https://www.army.mil/article/295227/army_launches_xtechsearch_10_continuing_flagship_competition_to_discover_the_armys_next_generation_of_innovation"
+  },
+  {
+   "from": "seiko-okano",
+   "to": "don-rco",
+   "type": "Role",
+   "label": "Director, Department of the Navy Rapid Capabilities Office",
+   "source": "https://www.navy.mil/Press-Office/Press-Releases/display-pressreleases/Article/4568863/donrco-establishes-national-security-plug-and-play-consortium-for-rapid-acquisi/"
+  },
+  {
+   "from": "jim-juster",
+   "to": "don-rco",
+   "type": "Role",
+   "label": "Deputy Director, Department of the Navy Rapid Capabilities Office",
+   "source": "https://www.navy.mil/Press-Office/Press-Releases/display-pressreleases/Article/4568863/donrco-establishes-national-security-plug-and-play-consortium-for-rapid-acquisi/"
+  },
+  {
+   "from": "jason-chen-mach37",
+   "to": "mach37",
+   "type": "Role",
+   "label": "CEO and Executive Director, MACH37",
+   "source": "https://mach37.com/pages/team"
+  },
+  {
+   "from": "daniel-barker",
+   "to": "halcyon",
+   "type": "Role",
+   "label": "President and CEO, Halcyon",
+   "source": "https://www.halcyonhouse.org/?p=5982"
+  },
+  {
+   "from": "meagan-metzger",
+   "to": "dcode",
+   "type": "Role",
+   "label": "Founder and CEO, Dcode",
+   "source": "https://www.govexec.com/technology/2026/05/2026-industry-eagle-award-meagan-metzger/413274/"
+  },
+  {
+   "from": "maria-tranquilli",
+   "to": "common-mission",
+   "type": "Role",
+   "label": "Executive Director, Common Mission Project",
+   "source": "https://commonmission.us/about"
+  },
+  {
+   "from": "brett-feddersen",
+   "to": "auvsi",
+   "type": "Role",
+   "label": "President and CEO, AUVSI",
+   "source": "https://www.citybiz.co/?p=931196"
+  },
+  {
+   "from": "kelly-schulz",
+   "to": "md-tech-council",
+   "type": "Role",
+   "label": "CEO, Maryland Tech Council",
+   "source": "https://www.businesswire.com/news/home/20260316015688/en"
+  },
+  {
+   "from": "chinyere-hubbard",
+   "to": "dc-chamber",
+   "type": "Role",
+   "label": "President and CEO, DC Chamber of Commerce",
+   "source": "https://www.dcpolicycenter.org/?p=12413"
+  },
+  {
+   "from": "go-va-r7",
+   "to": "nexus234",
+   "type": "Funding",
+   "label": "$2.6M GO Virginia grant (June 2025) to create the Nexus234 Innovation District",
+   "source": "https://content.gmu.edu/news/2026-04/nexus234-innovation-district-debuts-manassas-and-george-mason-heart-it"
+  },
+  {
+   "from": "gmu",
+   "to": "nexus234",
+   "type": "Partnership / project",
+   "label": "George Mason leads Nexus234 around its SciTech Campus",
+   "source": "https://content.gmu.edu/news/2026-04/nexus234-innovation-district-debuts-manassas-and-george-mason-heart-it"
+  },
+  {
+   "from": "pwc-bocs",
+   "to": "nexus234",
+   "type": "Partnership / project",
+   "label": "Prince William County is a Nexus234 partner",
+   "source": "https://content.gmu.edu/news/2026-04/nexus234-innovation-district-debuts-manassas-and-george-mason-heart-it"
+  },
+  {
+   "from": "nist-pscr",
+   "to": "nist",
+   "type": "Partnership / project",
+   "label": "PSCR is a division of NIST's Communications Technology Laboratory",
+   "source": "https://www.nist.gov/node/1849211"
+  },
+  {
+   "from": "nist-pscr",
+   "to": "firstnet",
+   "type": "Partnership / project",
+   "label": "Joint public safety prize challenges",
+   "source": "https://www.firstnet.gov/newsroom/blog/nist-firstnet-authority-explore-incident-command-dashboards-latest-prize-challenge"
+  },
+  {
+   "from": "common-mission",
+   "to": "nsin",
+   "type": "Partnership / project",
+   "label": "Hacking for Defense delivered with NSIN",
+   "source": "https://www.commonmission.us/post/national-security-partnership-has-florida-poly-students-solving-pressing-military-problems"
   }
  ]
 }
