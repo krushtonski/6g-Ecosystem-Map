@@ -41536,6 +41536,19 @@
     "https://www.dcpolicycenter.org/?p=12413",
     "https://www.washingtoninformer.com/dc-chamber-growth-impact-business/"
    ]
+  },
+  {
+   "id": "wes-anderson-att",
+   "name": "Wes Anderson",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "President of AT&T Public Sector and a corporate officer, based in Chantilly, Virginia. Commented on AT&T's $2B FirstNet agreement with the Commerce Department. Five-time Wash100 Award winner.",
+   "role": "President of Public Sector and Corporate Officer, AT&T",
+   "org": "att",
+   "sources": [
+    "https://virginiabusiness.com/telecommunications-2026-wes-anderson/",
+    "https://www.executivegov.com/articles/commerce-att-firstnet-2b-deal-public-safety-5g"
+   ]
   }
  ],
  "edges": [
@@ -61922,6 +61935,13 @@
    "type": "Partnership / project",
    "label": "Hacking for Defense delivered with NSIN",
    "source": "https://www.commonmission.us/post/national-security-partnership-has-florida-poly-students-solving-pressing-military-problems"
+  },
+  {
+   "from": "wes-anderson-att",
+   "to": "att",
+   "type": "Role",
+   "label": "President of Public Sector and Corporate Officer, AT&T",
+   "source": "https://virginiabusiness.com/telecommunications-2026-wes-anderson/"
   }
  ]
 }
