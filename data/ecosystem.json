@@ -41614,6 +41614,56 @@
     "https://arlington.northeastern.edu/people/jamie-jones-miller-arlington-dean-ceo/",
     "https://roux.northeastern.edu/people/jamie-miller/"
    ]
+  },
+  {
+   "id": "pedro-allende",
+   "name": "Pedro Allende",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Confirmed by the Senate in January 2026 as DHS Under Secretary for Science and Technology, leading the S&T Directorate. Previously DHS Deputy Assistant Secretary for Infrastructure, Risk, and Resilience Policy.",
+   "role": "Under Secretary for Science and Technology, Department of Homeland Security",
+   "org": "dhs-st",
+   "sources": [
+    "https://www.executivegov.com/articles/pedro-allende-dhs-under-secretary-appointment",
+    "https://dallasexpress.com/national/pedro-m-allende-confirmed-as-dhs-under-secretary-for-science-and-technology/"
+   ]
+  },
+  {
+   "id": "delbert-parks",
+   "name": "Delbert Parks",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Site executive at Micron's Manassas memory chip fab, overseeing more than 1,400 employees. The site began 1-alpha DRAM production in 2026 after a $2B expansion.",
+   "role": "Vice President, Frontend Manufacturing Operations, and Site Executive, Micron Technology Virginia",
+   "org": "micron-manassas",
+   "sources": [
+    "https://virginiabusiness.com/government-contractors-technology-2026-delbert-parks/"
+   ]
+  },
+  {
+   "id": "kim-lynch-oracle",
+   "name": "Kim Lynch",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Leads Oracle's government, defense and intelligence business from Reston, focused on federal cloud adoption and AI, including classified cloud work for the Department of War. Joined Oracle in 2023 after 24 years at Booz Allen Hamilton.",
+   "role": "Executive Vice President, Government, Defense & Intelligence, Oracle",
+   "org": "oracle-gdi",
+   "sources": [
+    "https://virginiabusiness.com/government-contractors-technology-2026-kim-lynch/",
+    "https://www.oracle.com/news/announcement/the-department-of-war-announces-agreement-with-oracle-to-deploy-ai-capabilities-on-classified-cloud-networks-2026-05-01/"
+   ]
+  },
+  {
+   "id": "chris-wright-doe",
+   "name": "Chris Wright",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "U.S. Secretary of Energy. Spoke at the AWS Summit Washington DC 2026 keynote on AI and classified cloud for the public sector.",
+   "role": "U.S. Secretary of Energy",
+   "org": "doe",
+   "sources": [
+    "https://www.aboutamazon.com/md/news/aws/aws-summit-dc-2026-ai-cloud-public-sector"
+   ]
   }
  ],
  "edges": [
@@ -62042,6 +62092,34 @@
    "type": "Role",
    "label": "CEO and Regional Dean, Northeastern University in Arlington; Interim Director, Kostas Research Institute",
    "source": "https://arlington.northeastern.edu/people/jamie-jones-miller-arlington-dean-ceo/"
+  },
+  {
+   "from": "pedro-allende",
+   "to": "dhs-st",
+   "type": "Role",
+   "label": "Under Secretary for Science and Technology, Department of Homeland Security",
+   "source": "https://www.executivegov.com/articles/pedro-allende-dhs-under-secretary-appointment"
+  },
+  {
+   "from": "delbert-parks",
+   "to": "micron-manassas",
+   "type": "Role",
+   "label": "Vice President, Frontend Manufacturing Operations, and Site Executive, Micron Technology Virginia",
+   "source": "https://virginiabusiness.com/government-contractors-technology-2026-delbert-parks/"
+  },
+  {
+   "from": "kim-lynch-oracle",
+   "to": "oracle-gdi",
+   "type": "Role",
+   "label": "Executive Vice President, Government, Defense & Intelligence, Oracle",
+   "source": "https://virginiabusiness.com/government-contractors-technology-2026-kim-lynch/"
+  },
+  {
+   "from": "chris-wright-doe",
+   "to": "doe",
+   "type": "Role",
+   "label": "U.S. Secretary of Energy",
+   "source": "https://www.aboutamazon.com/md/news/aws/aws-summit-dc-2026-ai-cloud-public-sector"
   }
  ]
 }
