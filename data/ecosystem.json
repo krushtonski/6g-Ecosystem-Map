@@ -3994,7 +3994,8 @@
    "sources": [
     "https://www.businesswire.com/news/home/20260113370388/en/nathan-simington-joins-ericsson-federal-as-new-director-of-policy-strategy",
     "https://www.executivebiz.com/?p=470535",
-    "https://www.fierce-network.com/wireless/former-fcc-commissioner-simington-calls-us-ambitions-greenland-family-disagreements"
+    "https://www.fierce-network.com/wireless/former-fcc-commissioner-simington-calls-us-ambitions-greenland-family-disagreements",
+    "https://ericssonfederal.com/meet-our-team/nathan-simington/"
    ],
    "id": "nathan-simington",
    "name": "Nathan Simington",
@@ -32081,7 +32082,7 @@
    "short": "Edward Oughton",
    "category": "Person",
    "region": "Northern Virginia",
-   "role": "Assistant Professor, Geography and Geoinformation Science, College of Science, George Mason University",
+   "role": "Associate Professor, Geography and Geoinformation Science, College of Science, George Mason University",
    "org": "gmu",
    "description": "Assistant Professor in George Mason's College of Science and Wireless Cyber Center affiliate. Known for spatial decision-support models of broadband infrastructure and techno-economic work on 6G, including a review of 6G versus Wi-Fi 7 and 8. Has led projects for NSF, the IMF, the World Bank, Cisco and Meta. PhD, Cambridge; honorary position at Oxford.",
    "address": "",
@@ -32091,7 +32092,8 @@
    "sources": [
     "https://nextgalliance.org/empowering-north-america-with-6g/edward-oughton/",
     "https://par.nsf.gov/servlets/purl/10547528",
-    "https://cec.gmu.edu/wireless-cyber-center"
+    "https://cec.gmu.edu/wireless-cyber-center",
+    "https://science.gmu.edu/directory/edward-oughton"
    ],
    "sector": "Technical research, testing, and validation"
   },
@@ -41551,19 +41553,6 @@
    ]
   },
   {
-   "id": "dave-levy-aws",
-   "name": "Dave Levy",
-   "category": "Person",
-   "region": "Northern Virginia",
-   "description": "Has led AWS's worldwide public sector business since 2023, covering government, education, aerospace and satellites, nonprofits, healthcare and life sciences. Based in Arlington County. Gave the keynote at AWS Summit Washington DC 2026.",
-   "role": "Vice President, Worldwide Public Sector and Healthcare and Life Sciences, Amazon Web Services",
-   "org": "amazon",
-   "sources": [
-    "https://virginiabusiness.com/government-contractors-technology-2026-david-levy/",
-    "https://www.aboutamazon.com/md/news/aws/aws-summit-dc-2026-ai-cloud-public-sector"
-   ]
-  },
-  {
    "id": "david-broadbent-ses",
    "name": "David Broadbent",
    "category": "Person",
@@ -41738,6 +41727,19 @@
    "org": "vedp",
    "sources": [
     "https://www.vedp.org/experts-directory"
+   ]
+  },
+  {
+   "id": "david-appel-aws",
+   "name": "David Appel",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Took over AWS's Worldwide Public Sector business in an acting capacity after Dave Levy left in July 2026. Previously led AWS's national security and defense portfolio, including the Secret-West Region launch.",
+   "role": "Acting Vice President, Worldwide Public Sector, AWS (also VP, Global Government, National Security and Defense)",
+   "org": "amazon",
+   "sources": [
+    "https://www.washingtontechnology.com/companies/2026/08/amazon-web-services-dave-levy-departs-google/415365/",
+    "https://www.geekwire.com/2026/tech-moves-aws-government-tech-vp-departs-funko-coinme-and-dat-freight-add-to-c-suite/"
    ]
   }
  ],
@@ -58973,7 +58975,7 @@
    "from": "edward-oughton",
    "to": "gmu",
    "type": "Role",
-   "label": "Assistant Professor, Geography and Geoinformation Science, College of Science, George Mason University",
+   "label": "Associate Professor, Geography and Geoinformation Science, College of Science, George Mason University",
    "source": "https://nextgalliance.org/empowering-north-america-with-6g/edward-oughton/"
   },
   {
@@ -62134,13 +62136,6 @@
    "source": "https://virginiabusiness.com/telecommunications-2026-wes-anderson/"
   },
   {
-   "from": "dave-levy-aws",
-   "to": "amazon",
-   "type": "Role",
-   "label": "Vice President, Worldwide Public Sector and Healthcare and Life Sciences, Amazon Web Services",
-   "source": "https://virginiabusiness.com/government-contractors-technology-2026-david-levy/"
-  },
-  {
    "from": "david-broadbent-ses",
    "to": "ses-space-defense",
    "type": "Role",
@@ -62237,6 +62232,13 @@
    "type": "Role",
    "label": "Vice President, Strategic Projects and Lead Generation, VEDP",
    "source": "https://www.vedp.org/experts-directory"
+  },
+  {
+   "from": "david-appel-aws",
+   "to": "amazon",
+   "type": "Role",
+   "label": "Acting Vice President, Worldwide Public Sector, AWS (also VP, Global Government, National Security and Defense)",
+   "source": "https://www.washingtontechnology.com/companies/2026/08/amazon-web-services-dave-levy-departs-google/415365/"
   }
  ]
 }
