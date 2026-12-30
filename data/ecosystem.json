@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "nodes": [
   {
    "id": "vt-iac",
@@ -1086,7 +1086,7 @@
    "description": "Consortium of 350+ companies, universities and non-profits that runs the Pentagon's Spectrum Forward OTA contracting vehicle for next-generation wireless and 6G prototypes, in partnership with the DoW FutureG Office. Led by CEO Joe Kochan, Chair Salvador D'Itri and Chief Program Officer Mari Silbey. In Nov 2026 it announced 11 RAPID ISAC awards worth over $50M; it also backs the OCUDU open-source RAN project.",
    "role": "",
    "org": null,
-   "address": "Washington, DC",
+   "address": "Washington, DC (administrative address historically Summerville, SC)",
    "lat": 38.9072,
    "lng": -77.0369,
    "precision": "City",
@@ -31925,7 +31925,7 @@
    "short": "Nexus234",
    "category": "Economic development & place",
    "region": "Northern Virginia",
-   "description": "Northern Virginia's first innovation district: 6,000 acres around George Mason's Science and Technology Campus, led by Mason with Prince William County and the City of Manassas. Formalized by a $2.6M GO Virginia grant in June 2025, matched by $1.3M from founding partners including ATCC, Micron and Dominion Energy. Named in April 2026.",
+   "description": "A 6,000-acre innovation district led by George Mason University, the City of Manassas and Prince William County, unveiled in 2026 to drive research, workforce development and economic growth.",
    "address": "Manassas, VA",
    "lat": 38.7509,
    "lng": -77.4753,
@@ -40616,7 +40616,7 @@
    "short": "Cox",
    "category": "Network operators",
    "region": "Rest of US & global",
-   "description": "Cable and fiber broadband operator, now part of Charter Communications. The transaction completed on August 20, 2026; Spectrum branding is replacing Cox in former Cox markets, and the combined parent company takes the Cox name.",
+   "description": "Cable and fibre broadband operator, now part of Charter Communications. The transaction completed on 20 August 2026; Spectrum branding is replacing Cox in former Cox markets, and the combined parent company takes the Cox name. Treat Charter/Spectrum as the operating brand and Cox as the legacy and corporate identity.",
    "address": "Atlanta, GA",
    "lat": 33.749,
    "lng": -84.388,
@@ -40624,7 +40624,8 @@
    "sources": [
     "https://www.coxenterprises.com/what-we-do/broadband",
     "https://docs.fcc.gov/public/attachments/DOC-419093A1.txt",
-    "https://corporate.charter.com/charter-cox-transaction"
+    "https://corporate.charter.com/charter-cox-transaction",
+    "https://www.lightreading.com/cable-technology/charter-cox-deal-is-a-wrap-with-spectrum-brand-to-take-over-within-a-year"
    ],
    "sector": "Telecommunications operators and network providers",
    "website": "https://www.cox.com"
@@ -40726,7 +40727,7 @@
    "short": "L3Harris",
    "category": "Defence & integrators",
    "region": "Northern Virginia",
-   "description": "Defense technology company headquartered in Melbourne, Florida, with Virginia facilities in Herndon and Chantilly. On December 18, 2026 it broke ground on the Virginia Advanced Propulsion Facilities in Orange County, a more than $1 billion solid rocket motor expansion expected to create more than 350 jobs.",
+   "description": "Defense technology company headquartered in Melbourne, Florida, with Virginia facilities in Herndon and Chantilly, including high-assurance encryption systems work in Herndon. On 18 December 2026 it broke ground on the Virginia Advanced Propulsion Facilities in Orange County, a more than $1 billion solid rocket motor expansion expected to create more than 350 jobs.",
    "address": "Herndon, VA",
    "lat": 38.9696,
    "lng": -77.3861,
@@ -41052,7 +41053,10 @@
    "org": "va-dhcd",
    "sources": [
     "https://arc.gov/?p=21046"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "sara-dunnigan",
@@ -41064,7 +41068,10 @@
    "org": "va-dhcd",
    "sources": [
     "https://dhcd.zh-cn.virginia.gov/sites/default/files/Docx/org-chart/dhcd-organizational-chart.pdf"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "carrie-chenery",
@@ -41077,7 +41084,10 @@
    "sources": [
     "https://virginiamercury.com/2026/01/12/spanberger-taps-carrie-chenery-as-virginias-next-commerce-and-trade-secretary/",
     "https://virginiabusiness.com/spanberger-commerce-and-trade-secretary"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "deshundra-jefferson",
@@ -41089,7 +41099,10 @@
    "org": "pwc-bocs",
    "sources": [
     "https://pwcaws.pwcva.gov/department/board-county-supervisors/chair-large-deshundra-jefferson"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "kristi-black",
@@ -41102,7 +41115,10 @@
    "sources": [
     "https://pwchamber.org/speakers/kristi-black/",
     "https://www.potomaclocal.com/tag/prince-william-chamber-of-commerce/"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "colleen-kardasz",
@@ -41115,7 +41131,10 @@
    "sources": [
     "https://www.fairfaxva.gov/News-articles/General-News/Q1-JanFebMar/Fairfax-City-Names-Colleen-Kardasz-Director-of-Economic-Development",
     "https://storage.googleapis.com/dulles-1/30/831-innovate-program.pdf"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "wyatt-shields",
@@ -41127,7 +41146,10 @@
    "org": "falls-church",
    "sources": [
     "https://www.arlnow.com/?p=367592"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "carl-cole",
@@ -41139,7 +41161,10 @@
    "org": "manassas-park",
    "sources": [
     "https://potomaclocal.com/?p=225624"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "amy-adams-gmu",
@@ -41152,7 +41177,10 @@
    "sources": [
     "https://content.gmu.edu/news/2026-04/nexus234-innovation-district-debuts-manassas-and-george-mason-heart-it",
     "https://biobuzz.io/news/why-northern-virginias-newest-innovation-district-nexus234-is-receiving-global-recognition/"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "sam-allen",
@@ -41164,7 +41192,10 @@
    "org": "fort-belvoir",
    "sources": [
     "https://home.army.mil/belvoir/about/Garrison/public-affairs/digital-belvoir-eagle/col-samuel-r-allen-takes-command-usag-fort-belvoir"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "jenny-colegate",
@@ -41176,7 +41207,10 @@
    "org": "mcb-quantico",
    "sources": [
     "https://www.quantico.marines.mil/Home/Leaders/Biography/Article/3824874/colonel-jenny-a-colegate/"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "amber-walker",
@@ -41188,7 +41222,10 @@
    "org": "vt-iac",
    "sources": [
     "https://news.vt.edu/articles/2026/11/Amber-Walker-named-executive-director-Institute-for-Advanced-Computing.html"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "janeese-lewis-george",
@@ -41200,7 +41237,10 @@
    "org": "dc-mayor",
    "sources": [
     "https://www.nbcwashington.com/elections/janeese-lewis-george-elected-mayor-of-washington-dc/4177074/"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "derek-ford",
@@ -41213,7 +41253,10 @@
    "sources": [
     "https://wdcep.com/news/derek-ford-named-wdcep-ceo/",
     "https://wdcep.com/team/"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "jamie-dunn",
@@ -41225,7 +41268,10 @@
    "org": "nasa-goddard",
    "sources": [
     "https://www.nasa.gov/people/jamie-dunn/"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "joshua-patton",
@@ -41237,7 +41283,10 @@
    "org": "fort-meade",
    "sources": [
     "https://www.army.mil/article/296195/patton_assumes_command_of_fort_meade_garrison"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "valerie-sheares-ashby",
@@ -41249,7 +41298,10 @@
    "org": "umbc",
    "sources": [
     "https://umbc.edu/leadership/president/"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "aminta-breaux",
@@ -41262,7 +41314,10 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Bowie_State_University",
     "https://wtop.com/education/2024/02/honoring-bowie-state-university-the-oldest-hbcu-in-maryland"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "falecia-williams",
@@ -41275,7 +41330,10 @@
    "sources": [
     "https://evolllution.com/author/falecia-williams",
     "https://highered.aspeninstitute.org/profile/falecia-williams-co-chair"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "sandra-kurtinitis",
@@ -41287,7 +41345,10 @@
    "org": "ccbc",
    "sources": [
     "https://www.ccbcmd.edu/About/News/2026/06/Kurtinitis-Retirement.html"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "chris-moore-gogo",
@@ -41300,7 +41361,10 @@
    "sources": [
     "https://flightglobal.com/systems-and-interiors/gogo-completes-acquisition-of-satcom-direct/160993.article",
     "https://www.morningstar.com/news/globe-newswire/9872137/gogo-announces-third-quarter-results"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "tim-breen",
@@ -41313,7 +41377,10 @@
    "sources": [
     "https://www.manufacturingdive.com/news/globalfoundries-ceo-tim-breen-coo-niels-anderskouv-chair-thomas-caulfield/739405/",
     "https://www.nasdaq.com/press-release/globalfoundries-acquire-synopsys-processor-ip-solutions-business-expanding"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "tanya-pemberton",
@@ -41326,7 +41393,10 @@
    "sources": [
     "https://labusinessjournal.com/la500-2026/manufacturing-2026/la500-2026-tanya-pemberton/",
     "https://aviationweek.com/aviation-week-space-technology/new-positions-promotions-honors-elections-sept-29-2025"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "matt-tait",
@@ -41338,7 +41408,10 @@
    "org": "mantech",
    "sources": [
     "https://virginiabusiness.com/government-contractors-technology-2026-matt-tait/"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "robert-born",
@@ -41351,7 +41424,10 @@
    "sources": [
     "https://www.army.mil/article/286705/devcom_welcomes_new_commanding_general_on_path_through_army_transformation",
     "https://www.army.mil/article/294159"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "todd-evans",
@@ -41364,7 +41440,10 @@
    "sources": [
     "https://www.navair.navy.mil/news/New-NAWCAD-commander-vows-sharpen-naval-aviations-edge/Wed-06112025-1507",
     "https://www.navair.navy.mil/orgterm/NAWCAD"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "russell-miller",
@@ -41377,7 +41456,10 @@
    "sources": [
     "https://www.iarpa.gov/who-we-are/leadership",
     "https://www.iarpa.gov/newsroom/article/iarpa-releases-five-new-innovation-programs-to-enhance-national-security-capabilities"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "jack-cooper",
@@ -41389,7 +41471,10 @@
    "org": "iarpa",
    "sources": [
     "https://www.iarpa.gov/who-we-are/leadership"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "peter-kilpatrick",
@@ -41401,7 +41486,10 @@
    "org": "catholic-u",
    "sources": [
     "https://catholic.smartcatalogiq.com/en/2026-2027/graduate-announcements/campus-overview/university-leadership"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "david-marchick",
@@ -41413,7 +41501,10 @@
    "org": "american-u",
    "sources": [
     "https://www.american.edu/president/marchick-biography.cfm"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "matt-willis",
@@ -41425,7 +41516,10 @@
    "org": "army-xtech",
    "sources": [
     "https://www.army.mil/article/295227/army_launches_xtechsearch_10_continuing_flagship_competition_to_discover_the_armys_next_generation_of_innovation"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "seiko-okano",
@@ -41438,7 +41532,10 @@
    "sources": [
     "https://www.navy.mil/Press-Office/Press-Releases/display-pressreleases/Article/4568863/donrco-establishes-national-security-plug-and-play-consortium-for-rapid-acquisi/",
     "https://defensescoop.com/2025/12/15/navy-rapid-capabilities-office-nrco-okano-phelan-vision/"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "jim-juster",
@@ -41450,7 +41547,10 @@
    "org": "don-rco",
    "sources": [
     "https://www.navy.mil/Press-Office/Press-Releases/display-pressreleases/Article/4568863/donrco-establishes-national-security-plug-and-play-consortium-for-rapid-acquisi/"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "jason-chen-mach37",
@@ -41462,7 +41562,10 @@
    "org": "mach37",
    "sources": [
     "https://mach37.com/pages/team"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "daniel-barker",
@@ -41475,7 +41578,10 @@
    "sources": [
     "https://www.halcyonhouse.org/?p=5982",
     "https://www.citybiz.co/?p=469211"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "meagan-metzger",
@@ -41487,7 +41593,10 @@
    "org": "dcode",
    "sources": [
     "https://www.govexec.com/technology/2026/05/2026-industry-eagle-award-meagan-metzger/413274/"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "maria-tranquilli",
@@ -41500,7 +41609,10 @@
    "sources": [
     "https://commonmission.us/about",
     "https://commonmission.us/team-members"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "brett-feddersen",
@@ -41513,7 +41625,10 @@
    "sources": [
     "https://www.citybiz.co/?p=931196",
     "https://insideunmannedsystems.com/auvsi-names-brett-feddersen-president-and-ceo/"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "kelly-schulz",
@@ -41525,7 +41640,10 @@
    "org": "md-tech-council",
    "sources": [
     "https://www.businesswire.com/news/home/20260316015688/en"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "chinyere-hubbard",
@@ -41538,7 +41656,10 @@
    "sources": [
     "https://www.dcpolicycenter.org/?p=12413",
     "https://www.washingtoninformer.com/dc-chamber-growth-impact-business/"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "wes-anderson-att",
@@ -41551,7 +41672,10 @@
    "sources": [
     "https://virginiabusiness.com/telecommunications-2026-wes-anderson/",
     "https://www.executivegov.com/articles/commerce-att-firstnet-2b-deal-public-safety-5g"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "david-broadbent-ses",
@@ -41564,7 +41688,10 @@
    "sources": [
     "https://www.govconwire.com/articles/david-broadbent-ses-space-defense-president-ceo",
     "https://www.ses.com/news/press-release/ses-space-defense-and-starlab-enter-agreement-to-enable-communications-for"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "matt-kull-inova",
@@ -41577,7 +41704,10 @@
    "sources": [
     "https://www.chiefhealthcareexecutive.com/view/inova-takes-patient-focused-approach-to-ai",
     "https://www.inova.org/about-us/leadership"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "irma-becerra",
@@ -41590,7 +41720,10 @@
    "sources": [
     "https://marymount.edu/?p=103",
     "https://consortium.org/dr-irma-becerra-president-of-marymount-university-named-23rd-board-chair-of-the-consortium-of-universities-of-the-washington-metropolitan-area-for-2025-2026/"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "jamie-jones-miller",
@@ -41603,7 +41736,10 @@
    "sources": [
     "https://arlington.northeastern.edu/people/jamie-jones-miller-arlington-dean-ceo/",
     "https://roux.northeastern.edu/people/jamie-miller/"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "pedro-allende",
@@ -41616,7 +41752,10 @@
    "sources": [
     "https://www.executivegov.com/articles/pedro-allende-dhs-under-secretary-appointment",
     "https://dallasexpress.com/national/pedro-m-allende-confirmed-as-dhs-under-secretary-for-science-and-technology/"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "delbert-parks",
@@ -41628,7 +41767,10 @@
    "org": "micron-manassas",
    "sources": [
     "https://virginiabusiness.com/government-contractors-technology-2026-delbert-parks/"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "kim-lynch-oracle",
@@ -41641,7 +41783,10 @@
    "sources": [
     "https://virginiabusiness.com/government-contractors-technology-2026-kim-lynch/",
     "https://www.oracle.com/news/announcement/the-department-of-war-announces-agreement-with-oracle-to-deploy-ai-capabilities-on-classified-cloud-networks-2026-05-01/"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "chris-wright-doe",
@@ -41653,7 +41798,10 @@
    "org": "doe",
    "sources": [
     "https://www.aboutamazon.com/md/news/aws/aws-summit-dc-2026-ai-cloud-public-sector"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "krissi-fauser",
@@ -41664,8 +41812,12 @@
    "role": "Vice President, Legislative Affairs, Northrop Grumman",
    "org": "northrop",
    "sources": [
-    "https://www.northropgrumman.com/who-we-are/company-leadership"
-   ]
+    "https://www.northropgrumman.com/who-we-are/company-leadership",
+    "https://www.northropgrumman.com/who-we-are/leadership/krissi-fauser"
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "valencia-mcclure",
@@ -41678,7 +41830,10 @@
    "sources": [
     "https://www.businesswire.com/news/home/20250710537776/en",
     "https://ngasummit.nationalgrid.com/node/471"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "art-cameron-rtx",
@@ -41691,7 +41846,10 @@
    "sources": [
     "https://www.rtx.com/en/who-we-are/our-leadership/art-cameron",
     "https://www.rtx.com/en/who-we-are/corporate-governance/public-activities"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "robert-fisher-verizon",
@@ -41704,7 +41862,10 @@
    "sources": [
     "https://www.majoritywhip.gov/uploadedfiles/verizon.pdf",
     "https://fedsoc.org/bio/robert-fisher"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "ted-sniffin",
@@ -41716,7 +41877,10 @@
    "org": "vedp",
    "sources": [
     "https://www.vedp.org/profile/ted-sniffin"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "kevin-miller-vedp",
@@ -41728,7 +41892,10 @@
    "org": "vedp",
    "sources": [
     "https://www.vedp.org/experts-directory"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "david-appel-aws",
@@ -41741,7 +41908,10 @@
    "sources": [
     "https://www.washingtontechnology.com/companies/2026/08/amazon-web-services-dave-levy-departs-google/415365/",
     "https://www.geekwire.com/2026/tech-moves-aws-government-tech-vp-departs-funko-coinme-and-dat-freight-add-to-c-suite/"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "jessica-sarra",
@@ -41753,7 +41923,10 @@
     "https://alexandriava.gov/sites/default/files/2025-11/2025-11-20ALXForwardStrategicFramework_FINALDRAFT_V6REDUCED_0.pdf"
    ],
    "region": "Alexandria",
-   "category": "Person"
+   "category": "Person",
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "kate-ange",
@@ -41766,19 +41939,25 @@
     "https://www.arlingtonva.us/About-Arlington/Newsroom/Articles/2026/Anna-Nissinen-Appointed-to-Head-Arlington-Economic-Development"
    ],
    "region": "Northern Virginia",
-   "category": "Person"
+   "category": "Person",
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "amber-perry",
    "name": "Amber Perry",
    "org": "pepco",
    "role": "Vice President, Governmental and External Affairs, and Region President, Pepco",
-   "description": "Leads state and external affairs for Pepco across its Washington DC and Maryland service areas, working with elected officials and civic, community and business leaders. Appointed in September 2025.",
+   "description": "Leads state and external affairs for Pepco across its Washington DC and Maryland service areas, working with elected officials and civic, community and business leaders. Appointed in September 2025; reports through Valencia McClure.",
    "sources": [
     "https://www.washingtoninformer.com/?p=1235953"
    ],
    "region": "Washington DC & Maryland",
-   "category": "Person"
+   "category": "Person",
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "google-reston",
@@ -41809,7 +41988,8 @@
    "description": "Amazon Leo's government arm, based in Arlington, Virginia. It provides secure, low-latency satellite broadband from Amazon Leo (formerly Project Kuiper) to US and allied government customers such as NASA, DoD and national security agencies.",
    "sources": [
     "https://www.clearancejobs.com/jobs/8970681/technical-program-manager-kuiper-government-solutions",
-    "https://aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates"
+    "https://aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates",
+    "https://docs.fcc.gov/public/attachments/DA-26-553A1.pdf"
    ],
    "sector": "Telecommunications operators and network providers"
   },
@@ -41840,7 +42020,7 @@
    "lat": 38.9072,
    "lng": -77.0369,
    "precision": "City",
-   "description": "Nonprofit that runs the NSF Platforms for Advanced Wireless Research (PAWR) project office and works with communities, military bases, startups and researchers on technology innovation. NSF awarded it $3.9M for the SURGE regional growth program.",
+   "description": "Nonprofit that runs the NSF Platforms for Advanced Wireless Research (PAWR) project office and works with communities, military bases, startups and researchers on technology innovation. NSF awarded it $3.9M for the SURGE regional growth programme.",
    "sources": [
     "https://www.us-ignite.org/about-what-is-us-ignite/2026-annual-impact-report"
    ],
@@ -41851,12 +42031,15 @@
    "name": "Elizabeth Moon",
    "org": "google",
    "role": "Managing Director, Customer Engineering, Google Public Sector",
-   "description": "Leads customer engineering at Google Public Sector, Google's government-focused business, working with federal agencies on AI, security and cloud modernization.",
+   "description": "Leads customer engineering at Google Public Sector, Google's government-focused business, working with federal agencies on AI, security and cloud modernisation.",
    "sources": [
     "https://cloud.google.com/blog/topics/public-sector/where-mission-meets-moonshot-join-us-at-the-google-public-sector-summit-2026"
    ],
    "category": "Person",
-   "region": "Rest of US & global"
+   "region": "Rest of US & global",
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "karan-bhatia",
@@ -41869,7 +42052,10 @@
     "https://blog.google/authors/karan-bhatia/"
    ],
    "category": "Person",
-   "region": "Rest of US & global"
+   "region": "Rest of US & global",
+   "lat": null,
+   "lng": null,
+   "address": ""
   },
   {
    "id": "will-adams-tmobile",
@@ -41881,7 +42067,10 @@
    "description": "Leads the T-Mobile team that sets its positions on major public policy issues, working with business units on new products and services. Previously legal adviser to FCC Commissioner Brendan Carr on wireless, satellite and international issues.",
    "sources": [
     "https://bead.wia.org/speakers/will-adams/"
-   ]
+   ],
+   "lat": null,
+   "lng": null,
+   "address": ""
   }
  ],
  "edges": [
@@ -62450,6 +62639,62 @@
    "type": "Role",
    "label": "Vice President, Strategic Policy and Planning, T-Mobile",
    "source": "https://bead.wia.org/speakers/will-adams/"
+  },
+  {
+   "from": "google-reston",
+   "to": "google",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Google research lab",
+   "source": "https://nextgalliance.org/6g_lab_surveys/google-google-reston-wireless-lab/"
+  },
+  {
+   "from": "amazon-leo-gov",
+   "to": "amazon-leo",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Government arm of Amazon Leo",
+   "source": "https://www.clearancejobs.com/jobs/8970681/technical-program-manager-kuiper-government-solutions"
+  },
+  {
+   "from": "spacex-dc",
+   "to": "spacex",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "SpaceX government office",
+   "source": "https://job-boards.greenhouse.io/spacex/jobs/8449944002"
+  },
+  {
+   "from": "gmu",
+   "to": "nexus234",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "George Mason leads Nexus234 around its SciTech Campus",
+   "source": "https://content.gmu.edu/news/2026-04/nexus234-innovation-district-debuts-manassas-and-george-mason-heart-it"
+  },
+  {
+   "from": "common-mission",
+   "to": "nsin",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Hacking for Defense delivered with NSIN",
+   "source": "https://www.commonmission.us/post/national-security-partnership-has-florida-poly-students-solving-pressing-military-problems"
+  },
+  {
+   "from": "nist-pscr",
+   "to": "firstnet",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Joint public safety prize challenges",
+   "source": "https://www.firstnet.gov/newsroom/blog/nist-firstnet-authority-explore-incident-command-dashboards-latest-prize-challenge"
+  },
+  {
+   "from": "nist-pscr",
+   "to": "nist",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "PSCR is a division of NIST's Communications Technology Laboratory",
+   "source": "https://www.nist.gov/node/1849211"
+  },
+  {
+   "from": "pwc-bocs",
+   "to": "nexus234",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Prince William County is a Nexus234 partner",
+   "source": "https://content.gmu.edu/news/2026-04/nexus234-innovation-district-debuts-manassas-and-george-mason-heart-it"
   }
  ]
 }
