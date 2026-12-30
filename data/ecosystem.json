@@ -43087,6 +43087,44 @@
     "https://www.rohde-schwarz.com/es/_229356-1619688.html"
    ],
    "website": ""
+  },
+  {
+   "id": "shield-capital",
+   "name": "Shield Capital",
+   "short": "SHIELD",
+   "category": "Government & funders",
+   "region": "Rest of US & global",
+   "description": "San Francisco venture capital firm backing early-stage companies in AI, autonomy, cybersecurity and space for commercial and national security customers. Closed a $186 million first fund in 2023. Its team includes former Defense Innovation Unit leaders.",
+   "role": "",
+   "org": null,
+   "address": "San Francisco, CA",
+   "lat": 37.7749,
+   "lng": -122.4194,
+   "precision": "City",
+   "sources": [
+    "https://shieldcap.com/",
+    "https://www.businesswire.com/news/home/20231016198500/en/Shield-Capital-Closes-186-Million-Inaugural-Venture-Capital-Fund",
+    "https://www.defensenews.com/industry/2022/03/15/new-venture-capital-fund-focused-on-high-need-dual-use-technology/"
+   ],
+   "website": "https://shieldcap.com"
+  },
+  {
+   "id": "philip-bilden",
+   "name": "Philip Bilden",
+   "short": "Philip Bilden",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "description": "Managing partner of Shield Capital and a co-founder of private equity firm HarbourVest Partners.",
+   "role": "Managing Partner, Shield Capital",
+   "org": "shield-capital",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.businesswire.com/news/home/20220315005403/en"
+   ],
+   "website": ""
   }
  ],
  "edges": [
@@ -64019,6 +64057,13 @@
    "type": "Role",
    "label": "President and CEO, Rohde & Schwarz USA",
    "source": "https://www.rohde-schwarz.com/es/_229356-1619688.html"
+  },
+  {
+   "from": "philip-bilden",
+   "to": "shield-capital",
+   "type": "Role",
+   "label": "Managing Partner, Shield Capital",
+   "source": "https://www.businesswire.com/news/home/20220315005403/en"
   }
  ]
 }
