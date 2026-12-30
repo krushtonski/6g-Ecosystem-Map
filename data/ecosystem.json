@@ -41845,6 +41845,31 @@
     "https://www.us-ignite.org/about-what-is-us-ignite/2026-annual-impact-report"
    ],
    "sector": "Technical research, testing, and validation"
+  },
+  {
+   "id": "elizabeth-moon",
+   "name": "Elizabeth Moon",
+   "org": "google",
+   "role": "Managing Director, Customer Engineering, Google Public Sector",
+   "description": "Leads customer engineering at Google Public Sector, Google's government-focused business, working with federal agencies on AI, security and cloud modernization.",
+   "sources": [
+    "https://cloud.google.com/blog/topics/public-sector/where-mission-meets-moonshot-join-us-at-the-google-public-sector-summit-2026"
+   ],
+   "category": "Person",
+   "region": "Rest of US & global"
+  },
+  {
+   "id": "karan-bhatia",
+   "name": "Karan Bhatia",
+   "org": "google",
+   "role": "Vice President; Global Head, Government Affairs and Public Policy, Google",
+   "description": "Leads Google's global government affairs and public policy function, a team of about 450 people in more than 50 countries. Former Deputy US Trade Representative.",
+   "sources": [
+    "https://www.weforum.org/people/karan-bhatia/",
+    "https://blog.google/authors/karan-bhatia/"
+   ],
+   "category": "Person",
+   "region": "Rest of US & global"
   }
  ],
  "edges": [
@@ -62392,6 +62417,20 @@
    "type": "Partnership / project",
    "label": "Works from SpaceX's Washington DC government affairs office",
    "source": "https://commercialspace.org/people/mat-dunn/"
+  },
+  {
+   "from": "elizabeth-moon",
+   "to": "google",
+   "type": "Role",
+   "label": "Managing Director, Customer Engineering, Google Public Sector",
+   "source": "https://cloud.google.com/blog/topics/public-sector/where-mission-meets-moonshot-join-us-at-the-google-public-sector-summit-2026"
+  },
+  {
+   "from": "karan-bhatia",
+   "to": "google",
+   "type": "Role",
+   "label": "Vice President; Global Head, Government Affairs and Public Policy, Google",
+   "source": "https://www.weforum.org/people/karan-bhatia/"
   }
  ]
 }
