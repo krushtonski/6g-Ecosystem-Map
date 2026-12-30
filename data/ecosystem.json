@@ -41870,6 +41870,18 @@
    ],
    "category": "Person",
    "region": "Rest of US & global"
+  },
+  {
+   "id": "will-adams-tmobile",
+   "name": "Will Adams",
+   "category": "Person",
+   "region": "Rest of US & global",
+   "org": "tmobile",
+   "role": "Vice President, Strategic Policy and Planning, T-Mobile",
+   "description": "Leads the T-Mobile team that sets its positions on major public policy issues, working with business units on new products and services. Previously legal adviser to FCC Commissioner Brendan Carr on wireless, satellite and international issues.",
+   "sources": [
+    "https://bead.wia.org/speakers/will-adams/"
+   ]
   }
  ],
  "edges": [
@@ -62431,6 +62443,13 @@
    "type": "Role",
    "label": "Vice President; Global Head, Government Affairs and Public Policy, Google",
    "source": "https://www.weforum.org/people/karan-bhatia/"
+  },
+  {
+   "from": "will-adams-tmobile",
+   "to": "tmobile",
+   "type": "Role",
+   "label": "Vice President, Strategic Policy and Planning, T-Mobile",
+   "source": "https://bead.wia.org/speakers/will-adams/"
   }
  ]
 }
