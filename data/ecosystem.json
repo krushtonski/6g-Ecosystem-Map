@@ -34,7 +34,7 @@
    "name": "Wireless@Virginia Tech",
    "short": "",
    "category": "Academic & research",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "description": "Virginia Tech's wireless research centre (30+ faculty), led from Blacksburg. Its director, Lingjia Liu, is core faculty in Alexandria.",
    "role": "",
    "org": null,
@@ -53,7 +53,7 @@
    "name": "VT National Security Institute",
    "short": "",
    "category": "Academic & research",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "description": "Virginia Tech institute working with the Alexandria institute on NextG, including the DoD Mobile dMIMO project.",
    "role": "",
    "org": null,
@@ -364,7 +364,7 @@
    "name": "Commonwealth of Virginia",
    "short": "",
    "category": "Government & funders",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "description": "Funds the Commonwealth Cyber Initiative and invested in Virginia Tech's Alexandria campus, part of the Amazon HQ2 talent package.",
    "role": "",
    "org": null,
@@ -1104,7 +1104,7 @@
    "name": "WISPER (NSF Industry-University Center)",
    "short": "WISPER",
    "category": "Associations & alliances",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "description": "NSF IUCRC for secure, resilient Next G networks, led by Virginia Tech with George Mason and the University of Arizona. Industry members fund and steer projects.",
    "role": "",
    "org": null,
@@ -1463,7 +1463,7 @@
    "name": "Daniel Jakubisin",
    "short": "",
    "category": "Person",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "description": "Research associate professor at the Virginia Tech National Security Institute, working on resilient next-generation wireless for commercial and DoD use. On the $9M FutureG Mobile dMIMO project team.",
    "role": "Research associate professor, VT NSI",
    "org": "vt-nsi",
@@ -5007,7 +5007,7 @@
   },
   {
    "short": "UVA",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "role": "",
    "org": null,
    "address": "Charlottesville, VA",
@@ -5026,7 +5026,7 @@
   },
   {
    "short": "ODU",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "role": "",
    "org": null,
    "address": "Norfolk, VA",
@@ -5045,7 +5045,7 @@
   },
   {
    "short": "",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "role": "Willis G. Worcester Professor of ECE; Founding Director, Wireless@Virginia Tech",
    "org": "wireless-vt",
    "address": "",
@@ -5064,7 +5064,7 @@
   },
   {
    "short": "",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "role": "Professor, ECE, Virginia Tech; IEEE Fellow",
    "org": "wireless-vt",
    "address": "",
@@ -5082,7 +5082,7 @@
   },
   {
    "short": "",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "role": "Professor, ECE; former Director, Wireless@Virginia Tech",
    "org": "wireless-vt",
    "address": "",
@@ -5119,7 +5119,7 @@
   },
   {
    "short": "",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "role": "Professor, ECE; Wireless@Virginia Tech affiliated faculty",
    "org": "wireless-vt",
    "address": "",
@@ -5156,7 +5156,7 @@
   },
   {
    "short": "",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "role": "Associate Professor, ECE, University of Virginia; Deputy Director, NSF SpectrumX",
    "org": "uva",
    "address": "",
@@ -5175,7 +5175,7 @@
   },
   {
    "short": "",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "role": "Professor, ECE; Executive Director, CSICS, Old Dominion University",
    "org": "odu",
    "address": "",
@@ -5196,7 +5196,7 @@
   },
   {
    "short": "",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "role": "Research Assistant Professor, CSICS, Old Dominion University",
    "org": "odu",
    "address": "",
@@ -6156,7 +6156,7 @@
    "name": "Virginia Diodes (VDI)",
    "short": "VDI",
    "category": "Equipment & tech vendors",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "role": "",
    "org": null,
    "address": "979 Second Street SE, Suite 309, Charlottesville, VA 22902",
@@ -6175,7 +6175,7 @@
    "name": "Thomas W. Crowe",
    "short": "",
    "category": "Person",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "role": "CEO and Founder, Virginia Diodes (VDI)",
    "org": "vdi",
    "address": "",
@@ -6193,7 +6193,7 @@
    "name": "Gerhard Schoenthal",
    "short": "",
    "category": "Person",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "role": "Chief Operating Officer, Virginia Diodes (VDI)",
    "org": "vdi",
    "address": "",
@@ -6212,7 +6212,7 @@
    "name": "Nishith D. Tripathi",
    "short": "",
    "category": "Person",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "role": "Research Associate Professor, ECE, Virginia Tech",
    "org": "wireless-vt",
    "address": "",
@@ -13687,7 +13687,7 @@
    "name": "Center for Strategic and International Studies (CSIS)",
    "short": "CSIS",
    "category": "Associations & alliances",
-   "region": "Rest of US & global",
+   "region": "Washington DC & Maryland",
    "role": null,
    "org": null,
    "address": "1616 Rhode Island Avenue NW, Washington, DC",
@@ -13705,7 +13705,7 @@
    "name": "Steve Lang",
    "short": "Steve Lang",
    "category": "Person",
-   "region": "Rest of US & global",
+   "region": "Washington DC & Maryland",
    "role": "Non-resident Senior Associate, CSIS; Senior Advisor, Crest Hill Advisors; former US Coordinator for International Communications and Information Policy (Ambassador), State Department",
    "org": "csis",
    "address": "",
@@ -19608,7 +19608,7 @@
    "name": "Elveo Mobile (Lynk Global and Omnispace)",
    "short": "Elveo Mobile",
    "category": "Network operators",
-   "region": "Rest of US & global",
+   "region": "Washington DC & Maryland",
    "role": null,
    "org": null,
    "address": "Washington, DC metro area, USA",
@@ -19684,7 +19684,7 @@
    "name": "Ramu Potarazu",
    "short": "Ramu Potarazu",
    "category": "Person",
-   "region": "Rest of US & global",
+   "region": "Washington DC & Maryland",
    "role": "CEO, Elveo Mobile",
    "org": "elveo-mobile",
    "address": "",
@@ -28800,7 +28800,7 @@
    "name": "Virginia Commonwealth University (College of Engineering)",
    "short": "VCU",
    "category": "Academic & research",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "description": "Hosts CCI-funded testbeds, including one for securing NextG applications. Part of the CCI Securing NextG network.",
    "role": "",
    "org": null,
@@ -31094,7 +31094,7 @@
    "id": "dominion-energy",
    "name": "Dominion Energy Virginia",
    "category": "Enterprise & end users",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "description": "Electric utility serving about 2.8 million customers in Virginia and northeastern North Carolina, including the Northern Virginia data center market. Under its DOE-funded ACDC grid project it is installing dynamic line rating sensors on congested Northern Virginia transmission lines and frequency sensors at substations. Works with PingThings to apply AI to full-resolution grid sensor data.",
    "address": "120 Tredegar Street, Richmond, VA 23219",
    "lat": 37.5352,
@@ -31240,7 +31240,7 @@
    "name": "Shenandoah Telecommunications (Shentel) / Glo Fiber",
    "short": "Shentel",
    "category": "Network operators",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "description": "Regional broadband provider headquartered in Edinburg, Virginia, with a 19,000-mile regional fiber network. Its Glo Fiber brand offers fiber to the home in Virginia, West Virginia, Maryland, Pennsylvania, Delaware and Ohio, passing more than 400,000 homes and businesses. Glo Fiber reached 100,000 customers in mid-2026 and launched 8 Gig service in January 2026.",
    "address": "Edinburg, VA",
    "lat": 38.8209,
@@ -31261,7 +31261,7 @@
    "name": "Luna Innovations",
    "short": "Luna",
    "category": "Equipment & tech vendors",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "description": "Roanoke-based maker of fiber-optic test, measurement and sensing systems. Its products sense strain, temperature, vibration and thickness along optical fiber, and test optical components and fiber networks for telecoms, aerospace and defense customers. Agreed in June 2026 to be sold to private equity group TJC for just under $50 million.",
    "address": "Roanoke, VA",
    "lat": 37.271,
@@ -31346,7 +31346,7 @@
    "name": "Firefly Fiber Broadband (Central Virginia Electric Cooperative)",
    "short": "Firefly / CVEC",
    "category": "Network operators",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "description": "Member-owned fiber provider, a wholly owned subsidiary of Central Virginia Electric Cooperative. Built more than 4,500 miles of fiber to reach every CVEC member across 14 counties, then expanded to unserved areas through the RISE regional partnership with Dominion Energy, Rappahannock Electric Cooperative and nine counties. Also leases fiber built by Rappahannock Electric Cooperative.",
    "address": "Palmyra, VA",
    "lat": 37.8613,
@@ -31367,7 +31367,7 @@
    "name": "Citizens Telephone Cooperative",
    "short": "Citizens",
    "category": "Network operators",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "description": "Member-owned telecoms cooperative based in Floyd, Virginia, serving the rural New River Valley. Built the New River Valley Regional Open Access Network with a federal NTIA grant and has expanded fiber with state VATI funding in Floyd and Wythe counties. Sold its cable properties to RiverStreet in 2025.",
    "address": "Floyd, VA",
    "lat": 36.9112,
@@ -31388,7 +31388,7 @@
    "name": "Eastern Shore of Virginia Broadband Authority (ESVBA)",
    "short": "ESVBA",
    "category": "Network operators",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "description": "Public broadband authority created by Accomack and Northampton counties to run fiber across Virginia's Eastern Shore, including a 100 Gbps backbone and fiber to the home. Won an $8.8 million federal BEAD award in 2025 to reach about 4,100 more homes, but in October 2026 said construction was still waiting on environmental review.",
    "address": "Eastern Shore of Virginia (Accomack and Northampton counties)",
    "lat": 37.53,
@@ -31409,7 +31409,7 @@
    "name": "Virginia Office of Broadband (DHCD)",
    "short": "VA Office of Broadband",
    "category": "Government & funders",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "description": "State broadband office within the Virginia Department of Housing and Community Development. Runs the Virginia Telecommunication Initiative (VATI) grants and the state's federal BEAD program, funding public-private fiber builds in unserved areas. Virginia aims to be the first state of its size to reach universal broadband coverage.",
    "address": "600 E Main St, Suite 300, Richmond, VA 23219",
    "lat": 37.5394,
@@ -32194,7 +32194,7 @@
    "name": "Naval Surface Warfare Center Dahlgren Division (NSWCDD)",
    "short": "NSWC Dahlgren",
    "category": "Government & funders",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "description": "Navy warfare center in Dahlgren, Virginia. Its Electromagnetic and Sensor Systems Department includes an Electronic Warfare and Spectrum Operations Division, which sought industry engineering support in 2026. Hosted a Cyber Resiliency and Measurement Innovation Challenge won by a George Mason team, and is named by George Mason as a research partner.",
    "address": "6149 Welsh Rd, Dahlgren, VA 22448",
    "lat": 38.3326,
@@ -33731,7 +33731,7 @@
    "name": "Virginia Economic Development Partnership (VEDP)",
    "short": "VEDP",
    "category": "Government & funders",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "description": "Virginia's state economic development agency, based in Richmond and led by President and CEO Jason El Koubi. Handles major business attraction and incentive packages; El Koubi publicly welcomed Anna Nissinen's 2026 appointment to lead Arlington Economic Development.",
    "address": "Richmond, VA",
    "lat": 37.5407,
@@ -34102,7 +34102,7 @@
    "name": "Jason El Koubi",
    "short": "Jason El Koubi",
    "category": "Person",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "role": "President & CEO",
    "org": "vedp",
    "address": "",
@@ -34994,7 +34994,7 @@
    "name": "Laura Freeman",
    "short": "Laura Freeman",
    "category": "Person",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "role": "Deputy Director, VT National Security Institute",
    "org": "vt-nsi",
    "address": "",
@@ -35427,7 +35427,7 @@
    "name": "Data Center Coalition (DCC)",
    "short": "DCC",
    "category": "Associations & alliances",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "description": "The data center industry's main trade association, headquartered in Virginia. Its board includes leaders from Amazon, Microsoft, Meta, Google and data center operators. In December 2026 it made six community and power standards a condition of membership.",
    "address": "Virginia",
    "lat": 37.5,
@@ -35511,7 +35511,7 @@
    "name": "Josh Levi",
    "short": "Josh Levi",
    "category": "Person",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "description": "President and CEO of the Data Center Coalition and the industry's main voice on power costs and ratepayer protection.",
    "address": "",
    "lat": null,
@@ -35532,7 +35532,7 @@
    "name": "Dan Diorio",
    "short": "Dan Diorio",
    "category": "Person",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "description": "Leads the Data Center Coalition's state and government affairs, including its new community standards for members.",
    "address": "",
    "lat": null,
@@ -36936,7 +36936,7 @@
    "name": "Virginia Works (Department of Workforce Development and Advancement)",
    "short": "Virginia Works",
    "category": "Government & funders",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "role": null,
    "org": null,
    "address": "Richmond, VA",
@@ -37059,7 +37059,7 @@
    "name": "Nicole Overley",
    "short": "Nicole Overley",
    "category": "Person",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "role": "Commissioner, Virginia Works",
    "org": "virginia-works",
    "address": "",
@@ -38525,7 +38525,7 @@
    "id": "john-russell-dominion",
    "name": "John Russell",
    "category": "Person",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "description": "Named Dominion Energy's Chief AI and Digital Officer in July 2026, after serving as vice president and chief technology officer from April 2025. Earlier held leadership roles at Northrop Grumman and Leidos.",
    "role": "Chief AI and Digital Officer, Dominion Energy",
    "org": "dominion-energy",
@@ -39525,7 +39525,7 @@
    "id": "clete-johnson",
    "name": "Clete Johnson",
    "category": "Person",
-   "region": "Rest of US & global",
+   "region": "Washington DC & Maryland",
    "description": "Writes for CSIS's Strategic Technologies Program, including a November 2026 report on the risks of Chinese memory chips co-authored with program director Matt Pearl.",
    "role": "Strategic Technologies Program, CSIS",
    "org": "csis",
@@ -39616,7 +39616,7 @@
    "name": "Center for Geospatial Information Technology (CGIT), Virginia Tech",
    "short": "VT CGIT",
    "category": "Academic & research",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "description": "Virginia Tech center that built Commonwealth Connection, Virginia's broadband availability map, with the Department of Housing and Community Development. Its map data helped Virginia secure an extra $250 million in BEAD funding through the FCC map challenge, and version 2.0 is in development.",
    "address": "Blacksburg, VA",
    "lat": 37.2296,
@@ -39705,7 +39705,7 @@
    "id": "brandon-herndon",
    "name": "Brandon Herndon",
    "category": "Person",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "description": "Director of Virginia Tech's Center for Geospatial Information Technology, which builds and maintains Virginia's Commonwealth Connection broadband map.",
    "role": "Director, Center for Geospatial Information Technology, Virginia Tech",
    "org": "vt-cgit",
@@ -40268,7 +40268,7 @@
    "name": "Katalyst (Bolt Brands LLC)",
    "short": "Katalyst",
    "category": "Equipment & tech vendors",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "description": "Carrier-agnostic connectivity brand for North American small businesses, launched at CES 2025 as a joint venture between Richmond, Virginia-based Connected Solutions Group (CSG) and China-based manufacturer GL.iNet. Starts with 5G and LTE fixed wireless routers certified on Tier-1 carrier networks, with plans for a US factory.",
    "address": "Richmond, VA",
    "lat": 37.5407,
@@ -40286,7 +40286,7 @@
    "name": "Virginia Department of Housing and Community Development (DHCD)",
    "short": "Virginia DHCD",
    "category": "Government & funders",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "description": "State agency that staffs the Virginia Growth and Opportunity (GO Virginia) Board and administers GO Virginia programming and funding with the nine regional councils. Also houses the Virginia Office of Broadband. Led by Director Tamarah Holmes, previously head of the Office of Broadband.",
    "address": "600 East Main Street, Suite 300, Richmond, VA 23219",
    "lat": 37.539,
@@ -40305,7 +40305,7 @@
    "name": "Office of the Virginia Secretary of Commerce and Trade",
    "short": "VA Commerce & Trade",
    "category": "Government & funders",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "description": "Cabinet office overseeing Virginia's commerce, trade and economic development agencies, including VEDP and Virginia Energy. Carrie H. Chenery has been Secretary since January 2026 under Governor Abigail Spanberger.",
    "address": "Richmond, VA",
    "lat": 37.5407,
@@ -41047,7 +41047,7 @@
    "id": "tamarah-holmes",
    "name": "Tamarah Holmes",
    "category": "Person",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "description": "Director of Virginia DHCD, which administers GO Virginia. Previously led DHCD's Office of Broadband.",
    "role": "Director, Virginia Department of Housing and Community Development",
    "org": "va-dhcd",
@@ -41062,7 +41062,7 @@
    "id": "sara-dunnigan",
    "name": "Sara Dunnigan",
    "category": "Person",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "description": "Leads the DHCD division that contains GO Virginia and the Office of Broadband.",
    "role": "Deputy Director, Economic Development and Community Vitality, Virginia DHCD",
    "org": "va-dhcd",
@@ -41077,7 +41077,7 @@
    "id": "carrie-chenery",
    "name": "Carrie Chenery",
    "category": "Person",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "description": "Virginia Secretary of Commerce and Trade since January 2026. Former executive director of the Shenandoah Valley Partnership and a Virginia Tech graduate.",
    "role": "Virginia Secretary of Commerce and Trade",
    "org": "va-commerce-trade",
@@ -41871,7 +41871,7 @@
    "id": "ted-sniffin",
    "name": "Ted Sniffin",
    "category": "Person",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "description": "Helps shape and execute Virginia's business development strategy at VEDP, attracting new investment and expanding existing businesses across priority sectors.",
    "role": "Executive Vice President, Virginia Economic Development Partnership (VEDP)",
    "org": "vedp",
@@ -41886,7 +41886,7 @@
    "id": "kevin-miller-vedp",
    "name": "Kevin Miller",
    "category": "Person",
-   "region": "Rest of US & global",
+   "region": "Rest of Virginia",
    "description": "Vice President of Strategic Projects and Lead Generation at the Virginia Economic Development Partnership.",
    "role": "Vice President, Strategic Projects and Lead Generation, VEDP",
    "org": "vedp",
@@ -41902,12 +41902,13 @@
    "name": "David Appel",
    "category": "Person",
    "region": "Northern Virginia",
-   "description": "Took over AWS's Worldwide Public Sector business in an acting capacity after Dave Levy left in July 2026. Previously led AWS's national security and defense portfolio, including the Secret-West Region launch.",
-   "role": "Acting Vice President, Worldwide Public Sector, AWS (also VP, Global Government, National Security and Defense)",
+   "description": "Took over the top public sector sales role at AWS in August 2026, as vice president of worldwide public sector and of global government, national security and defense. Previously led AWS's national security and defense portfolio, including the Secret-West Region launch.",
+   "role": "Vice President, Worldwide Public Sector, and Vice President, Global Government, National Security and Defense, AWS",
    "org": "amazon",
    "sources": [
     "https://www.washingtontechnology.com/companies/2026/08/amazon-web-services-dave-levy-departs-google/415365/",
-    "https://www.geekwire.com/2026/tech-moves-aws-government-tech-vp-departs-funko-coinme-and-dat-freight-add-to-c-suite/"
+    "https://www.geekwire.com/2026/tech-moves-aws-government-tech-vp-departs-funko-coinme-and-dat-freight-add-to-c-suite/",
+    "https://www.nextgov.com/people/2026/12/aws-government-sales-chief-talks-partnerships-open-weight-models-and-meeting-ai-moment/417631/"
    ],
    "lat": null,
    "lng": null,
@@ -42071,6 +42072,1021 @@
    "lat": null,
    "lng": null,
    "address": ""
+  },
+  {
+   "id": "nga-geoint",
+   "name": "National Geospatial-Intelligence Agency (NGA)",
+   "short": "NGA",
+   "category": "Government & funders",
+   "region": "Northern Virginia",
+   "description": "Combat support agency and Intelligence Community member that collects, analyses and distributes geospatial intelligence. Headquartered at NGA Campus East in Springfield, Virginia. Its director calls it a \"data agency\" and is scaling AI across GEOINT production.",
+   "role": "",
+   "org": null,
+   "address": "Springfield, VA",
+   "lat": 38.7516,
+   "lng": -77.1955,
+   "precision": "Campus",
+   "sources": [
+    "https://www.nga.mil/news/Bredenkamp_assumes_NGA_leadership.html",
+    "https://breakingdefense.com/2026/05/ai-blueprint-coming-soon-to-nga-to-help-operationalize-geoint/"
+   ],
+   "website": "https://www.nga.mil"
+  },
+  {
+   "id": "nro",
+   "name": "National Reconnaissance Office (NRO)",
+   "short": "NRO",
+   "category": "Government & funders",
+   "region": "Northern Virginia",
+   "description": "Department of War agency and Intelligence Community element that designs, launches and operates the nation's space-based reconnaissance satellites. Headquartered in Chantilly, Virginia, with nearly 3,000 staff.",
+   "role": "",
+   "org": null,
+   "address": "Chantilly, VA",
+   "lat": 38.8835,
+   "lng": -77.4505,
+   "precision": "City",
+   "sources": [
+    "https://www.nro.gov/news-media-featured-stories/news-media-press-releases/Archived-Press-Releases/Press-Release-Article/Article/4575014/dr-roger-mason-sworn-in-as-nros-20th-director/",
+    "https://armedservices.house.gov/UploadedFiles/FY27_HASC_hearing_NRO_SFR_03-12-26.pdf"
+   ],
+   "website": "https://www.nro.gov"
+  },
+  {
+   "id": "dia",
+   "name": "Defense Intelligence Agency (DIA)",
+   "short": "DIA",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "description": "Provides intelligence on foreign militaries to the Department of War, with a workforce of about 16,500. Headquartered at Joint Base Anacostia-Bolling in Washington, DC.",
+   "role": "",
+   "org": null,
+   "address": "Joint Base Anacostia-Bolling, Washington, DC",
+   "lat": 38.843,
+   "lng": -77.011,
+   "precision": "Campus",
+   "sources": [
+    "https://www.dia.mil/News-Features/Articles/Article-View/Article/4411953/lt-gen-james-adams-assumes-directorship-of-the-defense-intelligence-agency",
+    "https://www.meritalk.com/articles/james-adams-takes-helm-of-dia/"
+   ],
+   "website": "https://www.dia.mil"
+  },
+  {
+   "id": "odni",
+   "name": "Office of the Director of National Intelligence (ODNI)",
+   "short": "ODNI",
+   "category": "Government & funders",
+   "region": "Washington DC & Maryland",
+   "description": "Leads the US Intelligence Community and runs the National Intelligence Program budget. The Director of National Intelligence is the President's principal intelligence adviser.",
+   "role": "",
+   "org": null,
+   "address": "Washington, DC",
+   "lat": 38.9,
+   "lng": -77.04,
+   "precision": "City",
+   "sources": [
+    "https://www.odni.gov/leadership/",
+    "https://www.odni.gov/14064/pr-12-26/"
+   ],
+   "website": "https://www.dni.gov"
+  },
+  {
+   "id": "ussf",
+   "name": "US Space Force",
+   "short": "USSF",
+   "category": "Government & funders",
+   "region": "Northern Virginia",
+   "description": "Sixth US military branch, led from the Pentagon, with more than 15,000 uniformed and civilian members. Buys and operates military space systems, including satellite communications.",
+   "role": "",
+   "org": null,
+   "address": "The Pentagon, Arlington, VA",
+   "lat": 38.8719,
+   "lng": -77.0563,
+   "precision": "Campus",
+   "sources": [
+    "https://www.spaceforce.com/news-events/article/schiess-confirmed-as-new-chief-of-space-operations",
+    "https://www.stripes.com/branches/space_force/2026-09-04/douglas-schiess-space-force-cso-22753119.html"
+   ],
+   "website": "https://www.spaceforce.mil"
+  },
+  {
+   "id": "bge",
+   "name": "Baltimore Gas and Electric (BGE)",
+   "short": "BGE",
+   "category": "Enterprise & end users",
+   "region": "Washington DC & Maryland",
+   "description": "Exelon utility and Maryland's largest electric and gas company, serving more than 1.3 million electric and 700,000 gas customers in central Maryland. Runs a Workforce Collaborative that has trained 500 people for utility careers.",
+   "role": "",
+   "org": null,
+   "address": "Baltimore, MD",
+   "lat": 39.2904,
+   "lng": -76.6122,
+   "precision": "City",
+   "sources": [
+    "https://www.businesswire.com/news/home/20250417929278/en/Exelon-Announces-Senior-Leadership-Appointments",
+    "https://thedailyrecord.com/2026/11/16/tamla-olivier-3/"
+   ],
+   "website": "https://www.bge.com"
+  },
+  {
+   "id": "vdot",
+   "name": "Virginia Department of Transportation (VDOT)",
+   "short": "VDOT",
+   "category": "Enterprise & end users",
+   "region": "Rest of Virginia",
+   "description": "State agency that builds and maintains Virginia's roads and bridges and delivers major transportation projects statewide. A new commissioner starts in February 2027.",
+   "role": "",
+   "org": null,
+   "address": "1221 East Broad Street, Richmond, VA 23219",
+   "lat": 37.539,
+   "lng": -77.431,
+   "precision": "Street address",
+   "sources": [
+    "https://virginiamercury.com/2026/12/09/spanberger-taps-amanda-baxter-to-lead-virginia-transportation-agency/",
+    "https://ctb.virginia.gov/media/ctb/agendas-and-meeting-minutes/2026/03/minutes-ctb-workshop-2026-03.pdf"
+   ],
+   "website": "https://www.vdot.virginia.gov"
+  },
+  {
+   "id": "mdot",
+   "name": "Maryland Department of Transportation (MDOT)",
+   "short": "MDOT",
+   "category": "Enterprise & end users",
+   "region": "Washington DC & Maryland",
+   "description": "Maryland's transportation department, covering highways, transit, motor vehicles, the Port of Baltimore and BWI Airport. Published the state's first Zero Emissions Vehicle Infrastructure Plan.",
+   "role": "",
+   "org": null,
+   "address": "7201 Corporate Center Drive, Hanover, MD 21076",
+   "lat": 39.182,
+   "lng": -76.693,
+   "precision": "Street address",
+   "sources": [
+    "https://mdot.maryland.gov/tso/pages/Index.aspx?PageId=64",
+    "https://dbm.maryland.gov/budget/FY2026Testimony/J00A01.pdf"
+   ],
+   "website": "https://mdot.maryland.gov"
+  },
+  {
+   "id": "ddot",
+   "name": "District Department of Transportation (DDOT)",
+   "short": "DDOT",
+   "category": "Enterprise & end users",
+   "region": "Washington DC & Maryland",
+   "description": "DC's transportation agency, responsible for streets, traffic signals, public space, Capital Bikeshare and transit projects. The incoming mayor has named a new director, subject to DC Council confirmation.",
+   "role": "",
+   "org": null,
+   "address": "250 M Street SE, Washington, DC 20003",
+   "lat": 38.8768,
+   "lng": -77.0034,
+   "precision": "Street address",
+   "sources": [
+    "https://ddot.dc.gov/sites/default/files/dc/sites/ddot/publication/attachments/DDOT%20Functional%20Statement%20as%20of%20April%202026.pdf",
+    "https://wjla.com/news/local/janeese-lewis-george-names-kim-lucas-as-next-ddot-director"
+   ],
+   "website": "https://ddot.dc.gov"
+  },
+  {
+   "id": "vre",
+   "name": "Virginia Railway Express (VRE)",
+   "short": "VRE",
+   "category": "Enterprise & end users",
+   "region": "Alexandria",
+   "description": "Commuter rail service linking Northern and Central Virginia to Washington, DC, run by the Northern Virginia and Potomac Rappahannock transportation commissions. Its System Plan 2050 moves it from peak-hour commuting towards all-day regional rail.",
+   "role": "",
+   "org": null,
+   "address": "Alexandria, VA",
+   "lat": 38.8048,
+   "lng": -77.0469,
+   "precision": "City",
+   "sources": [
+    "https://www.vre.org/assets/1/18/FINAL_Press_Release_-_VRE_CEO.pdf",
+    "https://www.vre.org/assets/1/18/PR_VRE_Announces_COO_March2026.pdf"
+   ],
+   "website": "https://www.vre.org"
+  },
+  {
+   "id": "amtrak",
+   "name": "Amtrak",
+   "short": "Amtrak",
+   "category": "Enterprise & end users",
+   "region": "Washington DC & Maryland",
+   "description": "US national passenger railroad, headquartered in Washington, DC, serving more than 500 destinations in 46 states. Its board is searching for a permanent CEO.",
+   "role": "",
+   "org": null,
+   "address": "Washington, DC",
+   "lat": 38.8977,
+   "lng": -77.006,
+   "precision": "City",
+   "sources": [
+    "https://media.amtrak.com/2026/05/an-update-from-our-board-chair-tony-coscia/",
+    "https://www.amtrak.com/about-amtrak/executive-leadership/william-herrmann.html"
+   ],
+   "website": "https://www.amtrak.com"
+  },
+  {
+   "id": "microsoft-federal",
+   "name": "Microsoft Federal (Arlington)",
+   "short": "Microsoft Federal",
+   "category": "Equipment & tech vendors",
+   "region": "Northern Virginia",
+   "description": "Microsoft's US federal government business, based in Arlington County, Virginia, with many federal cloud and AI roles in Reston. Part of the team on the Pentagon's Joint Warfighting Cloud Capability contract.",
+   "role": "",
+   "org": null,
+   "address": "Rosslyn, Arlington, VA",
+   "lat": 38.8964,
+   "lng": -77.0716,
+   "precision": "City",
+   "sources": [
+    "https://virginiabusiness.com/government-contractors-technology-2026-carmen-krueger/",
+    "https://virginiabusiness.com/article/microsoft-federal-sees-leadership-change/"
+   ],
+   "website": "https://www.microsoft.com"
+  },
+  {
+   "id": "tmobile-dc",
+   "name": "T-Mobile Washington DC office",
+   "short": "T-Mobile DC",
+   "category": "Network operators",
+   "region": "Washington DC & Maryland",
+   "description": "T-Mobile's Washington, DC office, home to its government affairs team and federal sales roles. T-Mobile also hires federal staff in Herndon, Virginia.",
+   "role": "",
+   "org": null,
+   "address": "601 Pennsylvania Avenue NW, Washington, DC 20004",
+   "lat": 38.8935,
+   "lng": -77.021,
+   "precision": "Street address",
+   "sources": [
+    "https://lda.senate.gov/filings/public/filing/2ecef964-0b53-4683-ad08-b7009877b1f7/print/",
+    "https://pac.org/job/analyst-government-affairs-2"
+   ],
+   "website": "https://www.t-mobile.com/business/government"
+  },
+  {
+   "id": "qualcomm-dc",
+   "name": "Qualcomm Washington DC office",
+   "short": "Qualcomm DC",
+   "category": "Equipment & tech vendors",
+   "region": "Washington DC & Maryland",
+   "description": "Qualcomm's Washington, DC office, which runs its US government affairs and public policy work.",
+   "role": "",
+   "org": null,
+   "address": "1730 Pennsylvania Avenue NW, Suite 850, Washington, DC 20006",
+   "lat": 38.899,
+   "lng": -77.04,
+   "precision": "Street address",
+   "sources": [
+    "https://www.qualcomm.com/company/corporate-responsibility/acting-responsibly/public-policy"
+   ],
+   "website": "https://www.qualcomm.com"
+  },
+  {
+   "id": "intel-dc",
+   "name": "Intel Washington DC office",
+   "short": "Intel DC",
+   "category": "Equipment & tech vendors",
+   "region": "Washington DC & Maryland",
+   "description": "Intel's Washington, DC government affairs office. Its senior vice president of government affairs is based there and works with Intel Government Technologies on US government business.",
+   "role": "",
+   "org": null,
+   "address": "Washington, DC",
+   "lat": 38.901,
+   "lng": -77.033,
+   "precision": "City",
+   "sources": [
+    "https://news.bgov.com/tech-and-telecom-law/intel-enlists-trump-official-to-oversee-government-affairs",
+    "https://itif.org/person/allen-thompson/"
+   ],
+   "website": "https://www.intel.com"
+  },
+  {
+   "id": "nvidia-dc",
+   "name": "NVIDIA Public Sector (Washington DC)",
+   "short": "NVIDIA Public Sector",
+   "category": "Equipment & tech vendors",
+   "region": "Washington DC & Maryland",
+   "description": "NVIDIA's federal and public sector business, with solution architect and business development roles based in Washington, DC. Leads the NVIDIA AI Factory for Government reference design.",
+   "role": "",
+   "org": null,
+   "address": "Washington, DC",
+   "lat": 38.903,
+   "lng": -77.039,
+   "precision": "City",
+   "sources": [
+    "https://www.govconwire.com/articles/christopher-george-nvidia-public-sector-vp",
+    "https://blogs.nvidia.com/blog/us-technology-leaders-ai-factory-design-government"
+   ],
+   "website": "https://www.nvidia.com"
+  },
+  {
+   "id": "cisco-herndon",
+   "name": "Cisco Federal (Herndon)",
+   "short": "Cisco Federal",
+   "category": "Equipment & tech vendors",
+   "region": "Northern Virginia",
+   "description": "Cisco's US federal and public sector hub in Herndon, Virginia, covering defense, intelligence and civilian agency sales and engineering.",
+   "role": "",
+   "org": null,
+   "address": "Herndon, VA",
+   "lat": 38.9696,
+   "lng": -77.3861,
+   "precision": "City",
+   "sources": [
+    "https://jobs.cisco.com/jobs/ProjectDetail/Federal-Defense-Regional-Manager/1444206",
+    "https://jobs.cisco.com/jobs/ProjectDetail/Regional-Leader-for-FED-Program-Management-Office/1440408"
+   ],
+   "website": "https://www.cisco.com"
+  },
+  {
+   "id": "ibm-federal",
+   "name": "IBM U.S. Federal Market",
+   "short": "IBM Federal",
+   "category": "Equipment & tech vendors",
+   "region": "Washington DC & Maryland",
+   "description": "IBM's US federal business, run from Washington, DC. Works with agencies on AI, hybrid cloud and post-quantum cryptography, including the Missile Defense Agency SHIELD contract.",
+   "role": "",
+   "org": null,
+   "address": "Washington, DC",
+   "lat": 38.899,
+   "lng": -77.03,
+   "precision": "City",
+   "sources": [
+    "https://newsroom.ibm.com/2026-02-05-ibm-to-support-missile-defense-agency-shield-contract",
+    "https://newsroom.ibm.com/2026-04-01-IBM-Expands-FedRAMP-Portfolio-with-Authorization-of-11-Software-Solutions,-Including-watsonx"
+   ],
+   "website": "https://www.ibm.com/industries/federal"
+  },
+  {
+   "id": "aws-wwps",
+   "name": "AWS Worldwide Public Sector (Arlington)",
+   "short": "AWS Public Sector",
+   "category": "Equipment & tech vendors",
+   "region": "Northern Virginia",
+   "description": "AWS's government, education, space and nonprofit business, with leadership and national security teams based in Arlington, Virginia.",
+   "role": "",
+   "org": null,
+   "address": "Arlington, VA",
+   "lat": 38.8816,
+   "lng": -77.091,
+   "precision": "City",
+   "sources": [
+    "https://virginiabusiness.com/government-contractors-technology-2026-david-levy/",
+    "https://www.nextgov.com/people/2026/12/aws-government-sales-chief-talks-partnerships-open-weight-models-and-meeting-ai-moment/417631/"
+   ],
+   "website": "https://aws.amazon.com/government-education/"
+  },
+  {
+   "id": "bae-inc",
+   "name": "BAE Systems, Inc. (Falls Church)",
+   "short": "BAE Systems Inc.",
+   "category": "Defence & integrators",
+   "region": "Northern Virginia",
+   "description": "US arm of BAE Systems plc, headquartered in Falls Church, Virginia, with nearly 41,500 employees and $18.5 billion in 2025 sales. Owns Space & Mission Systems (formerly Ball Aerospace).",
+   "role": "",
+   "org": null,
+   "address": "Falls Church, VA",
+   "lat": 38.8823,
+   "lng": -77.1711,
+   "precision": "City",
+   "sources": [
+    "https://virginiabusiness.com/government-contractors-technology-2026-tom-arseneault/",
+    "https://www.baesystems.com/en-us/who-we-are/leadership/inc-leadership"
+   ],
+   "website": "https://www.baesystems.com/en-us"
+  },
+  {
+   "id": "peraton-hq",
+   "name": "Peraton (Reston headquarters)",
+   "short": "Peraton",
+   "category": "Defence & integrators",
+   "region": "Northern Virginia",
+   "description": "National security technology company headquartered in Reston, Virginia, and parent of Peraton Labs. Won the FAA's Brand New Air Traffic Control System contract.",
+   "role": "",
+   "org": null,
+   "address": "1875 Explorer Street, Reston, VA 20190",
+   "lat": 38.9586,
+   "lng": -77.357,
+   "precision": "Street address",
+   "sources": [
+    "https://www.businesswire.com/news/home/20260212097652/en/Peraton-Appoints-Bob-Genter-as-President-and-COO",
+    "https://virginiabusiness.com/government-contractors-technology-2026-steve-schorer/",
+    "https://www.businesswire.com/news/home/20250318392622/en"
+   ],
+   "website": "https://www.peraton.com"
+  },
+  {
+   "id": "palantir-dc",
+   "name": "Palantir Washington DC office (Georgetown)",
+   "short": "Palantir DC",
+   "category": "Equipment & tech vendors",
+   "region": "Washington DC & Maryland",
+   "description": "Palantir's Georgetown office in Washington, DC, which it renewed and expanded as its federal government business grew.",
+   "role": "",
+   "org": null,
+   "address": "1025 Thomas Jefferson Street NW, Washington, DC",
+   "lat": 38.9037,
+   "lng": -77.059,
+   "precision": "Street address",
+   "sources": [
+    "https://www.costar.com/article/2145524298/palantir-to-expand-office-in-high-end-dc-neighborhood",
+    "https://www.wash100.com/?p=218126"
+   ],
+   "website": "https://www.palantir.com"
+  },
+  {
+   "id": "rohde-schwarz-usa",
+   "name": "Rohde & Schwarz USA (Columbia)",
+   "short": "R&S USA",
+   "category": "Equipment & tech vendors",
+   "region": "Washington DC & Maryland",
+   "description": "US arm of Rohde & Schwarz, based in Columbia, Maryland, with an Advanced Technology Lab. Won a $4.9 billion FAA contract to modernise air traffic control voice systems, to be built at a new plant in Frederick, Maryland.",
+   "role": "",
+   "org": null,
+   "address": "Columbia, MD",
+   "lat": 39.2037,
+   "lng": -76.861,
+   "precision": "City",
+   "sources": [
+    "https://www.rohde-schwarz.com/it/_229356-1619688.html",
+    "https://www.rohde-schwarz.com/au/_251563-1628290.html"
+   ],
+   "website": "https://www.rohde-schwarz.com/us"
+  },
+  {
+   "id": "viavi-germantown",
+   "name": "VIAVI Germantown R&D site",
+   "short": "VIAVI Germantown",
+   "category": "Equipment & tech vendors",
+   "region": "Washington DC & Maryland",
+   "description": "VIAVI research and development site in Germantown, Maryland, home to its positioning, navigation and timing business. VIAVI also has a sales office in Ashburn, Virginia.",
+   "role": "",
+   "org": null,
+   "address": "20250 Century Boulevard, Germantown, MD 20874",
+   "lat": 39.182,
+   "lng": -77.27,
+   "precision": "Street address",
+   "sources": [
+    "https://www.viavisolutions.com/en-us/corporate/about-us/our-locations",
+    "https://builtin.com/job/senior-test-engineer/4380466"
+   ],
+   "website": "https://www.viavisolutions.com"
+  },
+  {
+   "id": "viasat-germantown",
+   "name": "Viasat Germantown office",
+   "short": "Viasat Germantown",
+   "category": "Network operators",
+   "region": "Washington DC & Maryland",
+   "description": "Viasat office in Germantown, Maryland, working across all Viasat business segments. Hosts a ViaSat-3 satellite access node (ground station).",
+   "role": "",
+   "org": null,
+   "address": "Germantown, MD",
+   "lat": 39.173,
+   "lng": -77.265,
+   "precision": "City",
+   "sources": [
+    "https://www.viasat.com/news/latest-news/corporate/2022/viasats-germantown-office-celebrates-its-grand-opening/"
+   ],
+   "website": "https://www.viasat.com"
+  },
+  {
+   "id": "esri-dc",
+   "name": "Esri DC Regional Office (Vienna)",
+   "short": "Esri DC",
+   "category": "Equipment & tech vendors",
+   "region": "Northern Virginia",
+   "description": "Esri's DC regional office in Vienna, Virginia, serving federal civilian, defense, intelligence and public safety customers with geospatial software.",
+   "role": "",
+   "org": null,
+   "address": "Vienna, VA",
+   "lat": 38.9012,
+   "lng": -77.2653,
+   "precision": "City",
+   "sources": [
+    "https://www.esri.com/careers/associate-consultant-federal-civilian-5249809007",
+    "https://esri.com/careers/4598007007"
+   ],
+   "website": "https://www.esri.com"
+  },
+  {
+   "id": "michele-bredenkamp",
+   "name": "Michele Bredenkamp",
+   "short": "Michele Bredenkamp",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "US Army lieutenant general and ninth NGA director since 5 November 2025. Previously the DNI's adviser for military affairs. Pushing NGA to work as a \"data agency\" using AI.",
+   "role": "Director, National Geospatial-Intelligence Agency",
+   "org": "nga-geoint",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.nga.mil/about/Lieutenant_General_Michele_Bredenkamp_Director.html"
+   ],
+   "website": ""
+  },
+  {
+   "id": "roger-mason",
+   "name": "Roger Mason",
+   "short": "Roger Mason",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Sworn in as the 20th NRO director on 17 August 2026. Previously president of a space and intelligence business and the first Assistant DNI for Systems and Resource Analyses.",
+   "role": "Director, National Reconnaissance Office",
+   "org": "nro",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.nro.gov/About-NRO/Leadership/leadership-mason/"
+   ],
+   "website": ""
+  },
+  {
+   "id": "james-adams-dia",
+   "name": "James Adams",
+   "short": "James Adams",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "US Marine Corps lieutenant general and 25th DIA director since 20 February 2026. Previously Marine Corps deputy commandant for programs and resources.",
+   "role": "Director, Defense Intelligence Agency",
+   "org": "dia",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.dia.mil/News-Features/Articles/Article-View/Article/4411953/lt-gen-james-adams-assumes-directorship-of-the-defense-intelligence-agency"
+   ],
+   "website": ""
+  },
+  {
+   "id": "jay-clayton",
+   "name": "Jay Clayton",
+   "short": "Jay Clayton",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Sworn in as the ninth Director of National Intelligence on 3 August 2026. Previously US attorney for the Southern District of New York and SEC chairman.",
+   "role": "Director of National Intelligence",
+   "org": "odni",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.odni.gov/14064/pr-12-26/"
+   ],
+   "website": ""
+  },
+  {
+   "id": "aaron-lukas",
+   "name": "Aaron Lukas",
+   "short": "Aaron Lukas",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Principal Deputy DNI and a former CIA chief of station and ODNI chief of staff.",
+   "role": "Principal Deputy Director of National Intelligence",
+   "org": "odni",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.odni.gov/index.php/who-we-are/leadership"
+   ],
+   "website": ""
+  },
+  {
+   "id": "douglas-schiess",
+   "name": "Douglas Schiess",
+   "short": "Douglas Schiess",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Sworn in as the third Chief of Space Operations on 3 September 2026, after serving as deputy chief for operations. Member of the Joint Chiefs of Staff.",
+   "role": "Chief of Space Operations, US Space Force",
+   "org": "ussf",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.stripes.com/branches/space_force/2026-09-04/douglas-schiess-space-force-cso-22753119.html"
+   ],
+   "website": ""
+  },
+  {
+   "id": "tamla-olivier",
+   "name": "Tamla Olivier",
+   "short": "Tamla Olivier",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Leads BGE, Maryland's largest utility. Previously chief operating officer of Exelon's Pepco Holdings and BGE's chief customer officer.",
+   "role": "President and CEO, BGE",
+   "org": "bge",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://thedailyrecord.com/2026/11/16/tamla-olivier-3/"
+   ],
+   "website": ""
+  },
+  {
+   "id": "john-frain",
+   "name": "John Frain",
+   "short": "John Frain",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Represented BGE at a January 2026 Maryland General Assembly briefing on the state's energy landscape.",
+   "role": "Vice President, Regulatory Policy and Strategy, BGE",
+   "org": "bge",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://mgaleg.maryland.gov/meeting_material/2026/ent%20-%20134135684347296445%20-%201.22.26_MDs%20Energy%20Landscape%20Part%203_Briefing_Agenda%20and%20Presentations.pdf"
+   ],
+   "website": ""
+  },
+  {
+   "id": "robert-blue",
+   "name": "Robert Blue",
+   "short": "Robert Blue",
+   "category": "Person",
+   "region": "Rest of Virginia",
+   "description": "Leads Dominion Energy. Says data centers now make up 27% of Dominion Energy Virginia's demand, and the company connects about a gigawatt of data center capacity a year.",
+   "role": "Chair, President and CEO, Dominion Energy",
+   "org": "dominion-energy",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.spglobal.com/en/research-insights/special-reports/look-forward/data-center-frontiers/interview-with-robert-m-blue"
+   ],
+   "website": ""
+  },
+  {
+   "id": "stephen-brich",
+   "name": "Stephen Brich",
+   "short": "Stephen Brich",
+   "category": "Person",
+   "region": "Rest of Virginia",
+   "description": "VDOT commissioner since 2018. Steps down in February 2027.",
+   "role": "Commissioner, VDOT (until February 2027)",
+   "org": "vdot",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://virginiabusiness.com/vdot-commissioner-brich-depart-2027-successor-baxter/"
+   ],
+   "website": ""
+  },
+  {
+   "id": "amanda-baxter",
+   "name": "Amanda Baxter",
+   "short": "Amanda Baxter",
+   "category": "Person",
+   "region": "Rest of Virginia",
+   "description": "Appointed VDOT commissioner by Governor Spanberger, starting 8 February 2027. Currently chief commercial officer at toll road operator Atlas Arteria.",
+   "role": "Incoming Commissioner, VDOT (from 8 February 2027)",
+   "org": "vdot",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.constructionequipmentguide.com/vdot-appoints-amanda-baxter-as-commissioner/72933"
+   ],
+   "website": ""
+  },
+  {
+   "id": "katie-thomson",
+   "name": "Katie Thomson",
+   "short": "Katie Thomson",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Maryland Secretary of Transportation since March 2026 (acting from January). Chairs the Maryland Port Commission and Maryland Transportation Authority and sits on the Maryland Cybersecurity Coordinating Council.",
+   "role": "Secretary of Transportation, Maryland",
+   "org": "mdot",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.msa.maryland.gov/msa/mdmanual/24dot/html/msa18658.html"
+   ],
+   "website": ""
+  },
+  {
+   "id": "oluseyi-olugbenle",
+   "name": "Oluseyi Olugbenle",
+   "short": "Oluseyi Olugbenle",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Appointed MDOT deputy secretary from mid-October 2026.",
+   "role": "Deputy Secretary, Maryland Department of Transportation",
+   "org": "mdot",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://mdot.maryland.gov/tso/pages/Index.aspx?PageId=64"
+   ],
+   "website": ""
+  },
+  {
+   "id": "sharon-kershbaum",
+   "name": "Sharon Kershbaum",
+   "short": "Sharon Kershbaum",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "DDOT director, confirmed in 2024.",
+   "role": "Director, District Department of Transportation",
+   "org": "ddot",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://ddot.dc.gov/sites/default/files/dc/sites/ddot/release_content/attachments/FY27%20DDOT%20Budget%20Oversight%20Hearing%20Testimony%20FINAL.pdf"
+   ],
+   "website": ""
+  },
+  {
+   "id": "kim-lucas",
+   "name": "Kim Lucas",
+   "short": "Kim Lucas",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Named next DDOT director by Mayor-elect Janeese Lewis George, subject to DC Council confirmation. Led Pittsburgh's Department of Mobility and Infrastructure from 2021 to 2025 after nearly seven years at DDOT.",
+   "role": "Director-designate, DDOT (pending DC Council confirmation)",
+   "org": "ddot",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://wjla.com/news/local/janeese-lewis-george-names-kim-lucas-as-next-ddot-director"
+   ],
+   "website": ""
+  },
+  {
+   "id": "katie-choe",
+   "name": "Katie Choe",
+   "short": "Katie Choe",
+   "category": "Person",
+   "region": "Alexandria",
+   "description": "VRE CEO since 20 January 2026. Previously chief of staff at the Massachusetts Bay Transportation Authority.",
+   "role": "Chief Executive Officer, Virginia Railway Express",
+   "org": "vre",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.vre.org/assets/1/18/FINAL_Press_Release_-_VRE_CEO.pdf"
+   ],
+   "website": ""
+  },
+  {
+   "id": "chris-henry-vre",
+   "name": "Chris Henry",
+   "short": "Chris Henry",
+   "category": "Person",
+   "region": "Alexandria",
+   "description": "VRE chief operations officer since 14 March 2026, charged with readiness for more service under System Plan 2050.",
+   "role": "Chief Operations Officer, Virginia Railway Express",
+   "org": "vre",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.vre.org/assets/1/18/PR_VRE_Announces_COO_March2026.pdf"
+   ],
+   "website": ""
+  },
+  {
+   "id": "byl-herrmann",
+   "name": "Byl Herrmann",
+   "short": "Byl Herrmann",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Interim president of Amtrak since 1 August 2026 while the board searches for a permanent CEO. Also leads Amtrak's law and human resources departments.",
+   "role": "Interim President, Amtrak",
+   "org": "amtrak",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.amtrak.com/about-amtrak/executive-leadership/william-herrmann.html"
+   ],
+   "website": ""
+  },
+  {
+   "id": "tony-coscia",
+   "name": "Tony Coscia",
+   "short": "Tony Coscia",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Chairs Amtrak's board, which is running the search for a permanent CEO.",
+   "role": "Chair, Amtrak Board of Directors",
+   "org": "amtrak",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://media.amtrak.com/2026/05/an-update-from-our-board-chair-tony-coscia/"
+   ],
+   "website": ""
+  },
+  {
+   "id": "carmen-krueger",
+   "name": "Carmen Krueger",
+   "short": "Carmen Krueger",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Leads Microsoft's federal business from Arlington County, Virginia, since September 2025. Previously spent nearly two decades at SAP North America.",
+   "role": "Senior Vice President for Federal, Microsoft",
+   "org": "microsoft-federal",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://virginiabusiness.com/government-contractors-technology-2026-carmen-krueger/"
+   ],
+   "website": ""
+  },
+  {
+   "id": "christopher-george-nvidia",
+   "name": "Christopher George",
+   "short": "Christopher George",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Leads NVIDIA's public sector business. Previously president of Intel Government Technologies.",
+   "role": "Vice President, Public Sector, NVIDIA",
+   "org": "nvidia-dc",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.govconwire.com/articles/christopher-george-nvidia-public-sector-vp"
+   ],
+   "website": ""
+  },
+  {
+   "id": "robin-colwell",
+   "name": "Robin Colwell",
+   "short": "Robin Colwell",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Leads Intel's global government affairs from Washington, DC. Previously deputy director of the National Economic Council.",
+   "role": "Senior Vice President, Government Affairs, Intel",
+   "org": "intel-dc",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://news.bgov.com/tech-and-telecom-law/intel-enlists-trump-official-to-oversee-government-affairs"
+   ],
+   "website": ""
+  },
+  {
+   "id": "susan-wedge",
+   "name": "Susan Wedge",
+   "short": "Susan Wedge",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Leads IBM's US federal market, including its work on the Missile Defense Agency SHIELD contract.",
+   "role": "Managing Partner, U.S. Federal Market, IBM",
+   "org": "ibm-federal",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://newsroom.ibm.com/2026-02-05-ibm-to-support-missile-defense-agency-shield-contract"
+   ],
+   "website": ""
+  },
+  {
+   "id": "vanessa-hunt",
+   "name": "Vanessa Hunt",
+   "short": "Vanessa Hunt",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Leads IBM's federal technology business, including FedRAMP authorisations for watsonx products.",
+   "role": "General Manager, Technology, U.S. Federal Market, IBM",
+   "org": "ibm-federal",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://newsroom.ibm.com/2026-04-01-IBM-Expands-FedRAMP-Portfolio-with-Authorization-of-11-Software-Solutions,-Including-watsonx"
+   ],
+   "website": ""
+  },
+  {
+   "id": "tom-arseneault",
+   "name": "Tom Arseneault",
+   "short": "Tom Arseneault",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Leads BAE Systems' US business from Falls Church, Virginia. CEO since 2020.",
+   "role": "President and CEO, BAE Systems, Inc.",
+   "org": "bae-inc",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://virginiabusiness.com/government-contractors-technology-2026-tom-arseneault/"
+   ],
+   "website": ""
+  },
+  {
+   "id": "steve-schorer",
+   "name": "Steve Schorer",
+   "short": "Steve Schorer",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Has led Reston-based Peraton since 2024. Previously CEO of Alion Science and Technology.",
+   "role": "Chairman, President and CEO, Peraton",
+   "org": "peraton-hq",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://virginiabusiness.com/government-contractors-technology-2026-steve-schorer/"
+   ],
+   "website": ""
+  },
+  {
+   "id": "bob-genter",
+   "name": "Bob Genter",
+   "short": "Bob Genter",
+   "category": "Person",
+   "region": "Northern Virginia",
+   "description": "Peraton president and COO since 17 February 2026. Previously an SAIC executive.",
+   "role": "President and Chief Operating Officer, Peraton",
+   "org": "peraton-hq",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://virginiabusiness.com/peraton-taps-new-president-and-coo"
+   ],
+   "website": ""
+  },
+  {
+   "id": "aki-jain",
+   "name": "Aki Jain",
+   "short": "Aki Jain",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Palantir's US government CTO, who has spent 20 years building its work with the Department of War. Received a 2026 Wash100 Award at Palantir's Georgetown office.",
+   "role": "Chief Technology Officer, U.S. Government, Palantir",
+   "org": "palantir-dc",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.wash100.com/?p=218126"
+   ],
+   "website": ""
+  },
+  {
+   "id": "frank-dunn",
+   "name": "Frank Dunn",
+   "short": "Frank Dunn",
+   "category": "Person",
+   "region": "Washington DC & Maryland",
+   "description": "Leads Rohde & Schwarz USA, which won a $4.9 billion FAA voice communication contract in April 2026.",
+   "role": "President and CEO, Rohde & Schwarz USA",
+   "org": "rohde-schwarz-usa",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "precision": "City",
+   "sources": [
+    "https://www.rohde-schwarz.com/es/_229356-1619688.html"
+   ],
+   "website": ""
   }
  ],
  "edges": [
@@ -62567,7 +63583,7 @@
    "from": "david-appel-aws",
    "to": "amazon",
    "type": "Role",
-   "label": "Acting Vice President, Worldwide Public Sector, AWS (also VP, Global Government, National Security and Defense)",
+   "label": "Vice President, Worldwide Public Sector, and Vice President, Global Government, National Security and Defense, AWS",
    "source": "https://www.washingtontechnology.com/companies/2026/08/amazon-web-services-dave-levy-departs-google/415365/"
   },
   {
@@ -62695,6 +63711,314 @@
    "type": "Testbed / Trial / Consortium project",
    "label": "Prince William County is a Nexus234 partner",
    "source": "https://content.gmu.edu/news/2026-04/nexus234-innovation-district-debuts-manassas-and-george-mason-heart-it"
+  },
+  {
+   "from": "microsoft-federal",
+   "to": "microsoft",
+   "type": "Partnership / project",
+   "label": "Microsoft federal business",
+   "source": "https://virginiabusiness.com/government-contractors-technology-2026-carmen-krueger/"
+  },
+  {
+   "from": "tmobile-dc",
+   "to": "tmobile",
+   "type": "Partnership / project",
+   "label": "T-Mobile DC office",
+   "source": "https://lda.senate.gov/filings/public/filing/2ecef964-0b53-4683-ad08-b7009877b1f7/print/"
+  },
+  {
+   "from": "qualcomm-dc",
+   "to": "qualcomm",
+   "type": "Partnership / project",
+   "label": "Qualcomm DC office",
+   "source": "https://www.qualcomm.com/company/corporate-responsibility/acting-responsibly/public-policy"
+  },
+  {
+   "from": "intel-dc",
+   "to": "intel",
+   "type": "Partnership / project",
+   "label": "Intel DC office",
+   "source": "https://news.bgov.com/tech-and-telecom-law/intel-enlists-trump-official-to-oversee-government-affairs"
+  },
+  {
+   "from": "nvidia-dc",
+   "to": "nvidia",
+   "type": "Partnership / project",
+   "label": "NVIDIA public sector business",
+   "source": "https://www.govconwire.com/articles/christopher-george-nvidia-public-sector-vp"
+  },
+  {
+   "from": "cisco-herndon",
+   "to": "cisco",
+   "type": "Partnership / project",
+   "label": "Cisco federal hub",
+   "source": "https://jobs.cisco.com/jobs/ProjectDetail/Federal-Defense-Regional-Manager/1444206"
+  },
+  {
+   "from": "ibm-federal",
+   "to": "ibm",
+   "type": "Partnership / project",
+   "label": "IBM federal business",
+   "source": "https://newsroom.ibm.com/2026-02-05-ibm-to-support-missile-defense-agency-shield-contract"
+  },
+  {
+   "from": "aws-wwps",
+   "to": "aws",
+   "type": "Partnership / project",
+   "label": "AWS public sector business",
+   "source": "https://virginiabusiness.com/government-contractors-technology-2026-david-levy/"
+  },
+  {
+   "from": "bae-inc",
+   "to": "bae",
+   "type": "Partnership / project",
+   "label": "US subsidiary",
+   "source": "https://virginiabusiness.com/government-contractors-technology-2026-tom-arseneault/"
+  },
+  {
+   "from": "peraton-hq",
+   "to": "peraton",
+   "type": "Partnership / project",
+   "label": "Parent company",
+   "source": "https://www.businesswire.com/news/home/20260212097652/en/Peraton-Appoints-Bob-Genter-as-President-and-COO"
+  },
+  {
+   "from": "palantir-dc",
+   "to": "palantir",
+   "type": "Partnership / project",
+   "label": "Palantir DC office",
+   "source": "https://www.costar.com/article/2145524298/palantir-to-expand-office-in-high-end-dc-neighborhood"
+  },
+  {
+   "from": "rohde-schwarz-usa",
+   "to": "rohde-schwarz",
+   "type": "Partnership / project",
+   "label": "US subsidiary",
+   "source": "https://www.rohde-schwarz.com/it/_229356-1619688.html"
+  },
+  {
+   "from": "viavi-germantown",
+   "to": "viavi",
+   "type": "Partnership / project",
+   "label": "R&D site",
+   "source": "https://www.viavisolutions.com/en-us/corporate/about-us/our-locations"
+  },
+  {
+   "from": "viasat-germantown",
+   "to": "viasat",
+   "type": "Partnership / project",
+   "label": "Viasat Maryland office",
+   "source": "https://www.viasat.com/news/latest-news/corporate/2022/viasats-germantown-office-celebrates-its-grand-opening/"
+  },
+  {
+   "from": "esri-dc",
+   "to": "esri",
+   "type": "Partnership / project",
+   "label": "Esri DC regional office",
+   "source": "https://www.esri.com/careers/associate-consultant-federal-civilian-5249809007"
+  },
+  {
+   "from": "michele-bredenkamp",
+   "to": "nga-geoint",
+   "type": "Role",
+   "label": "Director, National Geospatial-Intelligence Agency",
+   "source": "https://www.nga.mil/about/Lieutenant_General_Michele_Bredenkamp_Director.html"
+  },
+  {
+   "from": "roger-mason",
+   "to": "nro",
+   "type": "Role",
+   "label": "Director, National Reconnaissance Office",
+   "source": "https://www.nro.gov/About-NRO/Leadership/leadership-mason/"
+  },
+  {
+   "from": "james-adams-dia",
+   "to": "dia",
+   "type": "Role",
+   "label": "Director, Defense Intelligence Agency",
+   "source": "https://www.dia.mil/News-Features/Articles/Article-View/Article/4411953/lt-gen-james-adams-assumes-directorship-of-the-defense-intelligence-agency"
+  },
+  {
+   "from": "jay-clayton",
+   "to": "odni",
+   "type": "Role",
+   "label": "Director of National Intelligence",
+   "source": "https://www.odni.gov/14064/pr-12-26/"
+  },
+  {
+   "from": "aaron-lukas",
+   "to": "odni",
+   "type": "Role",
+   "label": "Principal Deputy Director of National Intelligence",
+   "source": "https://www.odni.gov/index.php/who-we-are/leadership"
+  },
+  {
+   "from": "douglas-schiess",
+   "to": "ussf",
+   "type": "Role",
+   "label": "Chief of Space Operations, US Space Force",
+   "source": "https://www.stripes.com/branches/space_force/2026-09-04/douglas-schiess-space-force-cso-22753119.html"
+  },
+  {
+   "from": "tamla-olivier",
+   "to": "bge",
+   "type": "Role",
+   "label": "President and CEO, BGE",
+   "source": "https://thedailyrecord.com/2026/11/16/tamla-olivier-3/"
+  },
+  {
+   "from": "john-frain",
+   "to": "bge",
+   "type": "Role",
+   "label": "Vice President, Regulatory Policy and Strategy, BGE",
+   "source": "https://mgaleg.maryland.gov/meeting_material/2026/ent%20-%20134135684347296445%20-%201.22.26_MDs%20Energy%20Landscape%20Part%203_Briefing_Agenda%20and%20Presentations.pdf"
+  },
+  {
+   "from": "robert-blue",
+   "to": "dominion-energy",
+   "type": "Role",
+   "label": "Chair, President and CEO, Dominion Energy",
+   "source": "https://www.spglobal.com/en/research-insights/special-reports/look-forward/data-center-frontiers/interview-with-robert-m-blue"
+  },
+  {
+   "from": "stephen-brich",
+   "to": "vdot",
+   "type": "Role",
+   "label": "Commissioner, VDOT (until February 2027)",
+   "source": "https://virginiabusiness.com/vdot-commissioner-brich-depart-2027-successor-baxter/"
+  },
+  {
+   "from": "amanda-baxter",
+   "to": "vdot",
+   "type": "Role",
+   "label": "Incoming Commissioner, VDOT (from 8 February 2027)",
+   "source": "https://www.constructionequipmentguide.com/vdot-appoints-amanda-baxter-as-commissioner/72933"
+  },
+  {
+   "from": "katie-thomson",
+   "to": "mdot",
+   "type": "Role",
+   "label": "Secretary of Transportation, Maryland",
+   "source": "https://www.msa.maryland.gov/msa/mdmanual/24dot/html/msa18658.html"
+  },
+  {
+   "from": "oluseyi-olugbenle",
+   "to": "mdot",
+   "type": "Role",
+   "label": "Deputy Secretary, Maryland Department of Transportation",
+   "source": "https://mdot.maryland.gov/tso/pages/Index.aspx?PageId=64"
+  },
+  {
+   "from": "sharon-kershbaum",
+   "to": "ddot",
+   "type": "Role",
+   "label": "Director, District Department of Transportation",
+   "source": "https://ddot.dc.gov/sites/default/files/dc/sites/ddot/release_content/attachments/FY27%20DDOT%20Budget%20Oversight%20Hearing%20Testimony%20FINAL.pdf"
+  },
+  {
+   "from": "kim-lucas",
+   "to": "ddot",
+   "type": "Role",
+   "label": "Director-designate, DDOT (pending DC Council confirmation)",
+   "source": "https://wjla.com/news/local/janeese-lewis-george-names-kim-lucas-as-next-ddot-director"
+  },
+  {
+   "from": "katie-choe",
+   "to": "vre",
+   "type": "Role",
+   "label": "Chief Executive Officer, Virginia Railway Express",
+   "source": "https://www.vre.org/assets/1/18/FINAL_Press_Release_-_VRE_CEO.pdf"
+  },
+  {
+   "from": "chris-henry-vre",
+   "to": "vre",
+   "type": "Role",
+   "label": "Chief Operations Officer, Virginia Railway Express",
+   "source": "https://www.vre.org/assets/1/18/PR_VRE_Announces_COO_March2026.pdf"
+  },
+  {
+   "from": "byl-herrmann",
+   "to": "amtrak",
+   "type": "Role",
+   "label": "Interim President, Amtrak",
+   "source": "https://www.amtrak.com/about-amtrak/executive-leadership/william-herrmann.html"
+  },
+  {
+   "from": "tony-coscia",
+   "to": "amtrak",
+   "type": "Role",
+   "label": "Chair, Amtrak Board of Directors",
+   "source": "https://media.amtrak.com/2026/05/an-update-from-our-board-chair-tony-coscia/"
+  },
+  {
+   "from": "carmen-krueger",
+   "to": "microsoft-federal",
+   "type": "Role",
+   "label": "Senior Vice President for Federal, Microsoft",
+   "source": "https://virginiabusiness.com/government-contractors-technology-2026-carmen-krueger/"
+  },
+  {
+   "from": "christopher-george-nvidia",
+   "to": "nvidia-dc",
+   "type": "Role",
+   "label": "Vice President, Public Sector, NVIDIA",
+   "source": "https://www.govconwire.com/articles/christopher-george-nvidia-public-sector-vp"
+  },
+  {
+   "from": "robin-colwell",
+   "to": "intel-dc",
+   "type": "Role",
+   "label": "Senior Vice President, Government Affairs, Intel",
+   "source": "https://news.bgov.com/tech-and-telecom-law/intel-enlists-trump-official-to-oversee-government-affairs"
+  },
+  {
+   "from": "susan-wedge",
+   "to": "ibm-federal",
+   "type": "Role",
+   "label": "Managing Partner, U.S. Federal Market, IBM",
+   "source": "https://newsroom.ibm.com/2026-02-05-ibm-to-support-missile-defense-agency-shield-contract"
+  },
+  {
+   "from": "vanessa-hunt",
+   "to": "ibm-federal",
+   "type": "Role",
+   "label": "General Manager, Technology, U.S. Federal Market, IBM",
+   "source": "https://newsroom.ibm.com/2026-04-01-IBM-Expands-FedRAMP-Portfolio-with-Authorization-of-11-Software-Solutions,-Including-watsonx"
+  },
+  {
+   "from": "tom-arseneault",
+   "to": "bae-inc",
+   "type": "Role",
+   "label": "President and CEO, BAE Systems, Inc.",
+   "source": "https://virginiabusiness.com/government-contractors-technology-2026-tom-arseneault/"
+  },
+  {
+   "from": "steve-schorer",
+   "to": "peraton-hq",
+   "type": "Role",
+   "label": "Chairman, President and CEO, Peraton",
+   "source": "https://virginiabusiness.com/government-contractors-technology-2026-steve-schorer/"
+  },
+  {
+   "from": "bob-genter",
+   "to": "peraton-hq",
+   "type": "Role",
+   "label": "President and Chief Operating Officer, Peraton",
+   "source": "https://virginiabusiness.com/peraton-taps-new-president-and-coo"
+  },
+  {
+   "from": "aki-jain",
+   "to": "palantir-dc",
+   "type": "Role",
+   "label": "Chief Technology Officer, U.S. Government, Palantir",
+   "source": "https://www.wash100.com/?p=218126"
+  },
+  {
+   "from": "frank-dunn",
+   "to": "rohde-schwarz-usa",
+   "type": "Role",
+   "label": "President and CEO, Rohde & Schwarz USA",
+   "source": "https://www.rohde-schwarz.com/es/_229356-1619688.html"
   }
  ]
 }

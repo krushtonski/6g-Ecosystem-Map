@@ -230,7 +230,7 @@ footer a{color:var(--accent)}
       <div id="geo" aria-label="Map of organisations by office location"></div>
       <div class="geobar" role="group" aria-label="Map extent">
         <button data-ext="nova" aria-pressed="false" title="GO Virginia Region 7: Arlington, Fairfax, Loudoun and Prince William counties, and the cities of Alexandria, Fairfax, Falls Church, Manassas and Manassas Park">Alexandria-Arlington corridor</button>
-        <button data-ext="dmv" aria-pressed="false" title="Delaware, Washington DC, Maryland and Virginia">DMV</button>
+        <button data-ext="dmv" aria-pressed="false" title="Washington DC, Maryland and Virginia">DMV</button>
         <button data-ext="us" aria-pressed="false">United States</button>
         <button id="ctaBtn" aria-pressed="false" title="Show the governments that signed the Call to Action for 6G Leadership and Security">"Call to Action" Signatories</button>
         <button data-ext="world" aria-pressed="true">World</button>
@@ -242,7 +242,7 @@ footer a{color:var(--accent)}
       <svg id="svg" role="img" aria-label="Network diagram with rings for the Alexandria-Arlington corridor, the rest of the US and international"></svg>
       <div class="geobar netbar" role="group" aria-label="Network scope">
         <button data-scope="corridor" aria-pressed="false">Alexandria-Arlington corridor</button>
-        <button data-scope="dmv" aria-pressed="false" title="Delaware, Washington DC, Maryland and Virginia">DMV</button>
+        <button data-scope="dmv" aria-pressed="false" title="Washington DC, Maryland and Virginia">DMV</button>
         <button data-scope="us" aria-pressed="false">United States</button>
         <button data-scope="cta" aria-pressed="false">"Call to Action" Signatories</button>
         <button data-scope="world" aria-pressed="true">World</button>
@@ -354,9 +354,9 @@ const isGroup = n => n.category==="Associations & alliances";
 const isProg = n => n.category==="Programs & testbeds";
 const isEvent = n => n.category==="Events";
 const DCREG = ["Alexandria","Northern Virginia"];
-// DMV = Delaware, Washington DC, Maryland and Virginia. Matched on the office address; entries with no address fall back to their region.
-const DMV_RE=/(,\s*(VA|MD|DE|DC)\b|\bVirginia\b|\bMaryland\b|\bDelaware\b|Washington,?\s*D\.?C|\bD\.C\.)/;
-const inDMV = o => o.address ? DMV_RE.test(o.address) : ["Alexandria","Northern Virginia","Washington DC & Maryland"].includes(o.region);
+// DMV = Washington DC, Maryland and Virginia. Matched on the office address; entries with no address fall back to their region.
+const DMV_RE=/(,\s*(VA|MD|DC)\b|\bVirginia\b|\bMaryland\b|Washington,?\s*D\.?C|\bD\.C\.)/;
+const inDMV = o => o.address ? DMV_RE.test(o.address) : ["Alexandria","Northern Virginia","Rest of Virginia","Washington DC & Maryland"].includes(o.region);
 let CTAGJ=null; async function loadCTA(){ if(!CTAGJ) CTAGJ=await fetch("data/call-to-action-6g.geojson?v=3").then(r=>r.json()); return CTAGJ; }
 let CTAIDS=null;
 function scopeOf(n){ const o = n.category==="Person" && n.org && byId[n.org] ? byId[n.org] : n;
@@ -364,7 +364,7 @@ function scopeOf(n){ const o = n.category==="Person" && n.org && byId[n.org] ? b
   if(state.netScope==="world") return true;
   if(state.netScope==="corridor") return r===0;
   if(state.netScope==="dmv") return inDMV(o);
-  if(state.netScope==="us") return loc? r<=1 : ["Alexandria","Northern Virginia","Washington DC & Maryland"].includes(o.region);
+  if(state.netScope==="us") return loc? r<=1 : ["Alexandria","Northern Virginia","Rest of Virginia","Washington DC & Maryland"].includes(o.region);
   if(state.netScope==="cta") return CTAIDS? CTAIDS.has(o.id) : true;
   return true; }
 async function setScope(sc){
