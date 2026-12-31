@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "nodes": [
   {
    "id": "vt-iac",
@@ -28800,7 +28800,7 @@
    "name": "Virginia Commonwealth University (College of Engineering)",
    "short": "VCU",
    "category": "Academic & research",
-   "region": "Rest of Virginia",
+   "region": "Rest of US & global",
    "description": "Hosts CCI-funded testbeds, including one for securing NextG applications. Part of the CCI Securing NextG network.",
    "role": "",
    "org": null,
@@ -41902,8 +41902,8 @@
    "name": "David Appel",
    "category": "Person",
    "region": "Northern Virginia",
-   "description": "Took over the top public sector sales role at AWS in August 2026, as vice president of worldwide public sector and of global government, national security and defense. Previously led AWS's national security and defense portfolio, including the Secret-West Region launch.",
-   "role": "Vice President, Worldwide Public Sector, and Vice President, Global Government, National Security and Defense, AWS",
+   "description": "Took over AWS's Worldwide Public Sector business in an acting capacity after Dave Levy left in July 2026. Previously led AWS's national security and defense portfolio, including the Secret-West Region launch.",
+   "role": "Acting Vice President, Worldwide Public Sector, AWS (also VP, Global Government, National Security and Defense)",
    "org": "amazon",
    "sources": [
     "https://www.washingtontechnology.com/companies/2026/08/amazon-web-services-dave-levy-departs-google/415365/",
@@ -64064,6 +64064,111 @@
    "type": "Role",
    "label": "Managing Partner, Shield Capital",
    "source": "https://www.businesswire.com/news/home/20220315005403/en"
+  },
+  {
+   "from": "ibm-federal",
+   "to": "ibm",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "IBM federal business",
+   "source": "https://newsroom.ibm.com/2026-02-05-ibm-to-support-missile-defense-agency-shield-contract"
+  },
+  {
+   "from": "rohde-schwarz-usa",
+   "to": "rohde-schwarz",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "US subsidiary",
+   "source": "https://www.rohde-schwarz.com/it/_229356-1619688.html"
+  },
+  {
+   "from": "peraton-hq",
+   "to": "peraton",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Parent company",
+   "source": "https://www.businesswire.com/news/home/20260212097652/en/Peraton-Appoints-Bob-Genter-as-President-and-COO"
+  },
+  {
+   "from": "nvidia-dc",
+   "to": "nvidia",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "NVIDIA public sector business",
+   "source": "https://www.govconwire.com/articles/christopher-george-nvidia-public-sector-vp"
+  },
+  {
+   "from": "palantir-dc",
+   "to": "palantir",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Palantir DC office",
+   "source": "https://www.costar.com/article/2145524298/palantir-to-expand-office-in-high-end-dc-neighborhood"
+  },
+  {
+   "from": "cisco-herndon",
+   "to": "cisco",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Cisco federal hub",
+   "source": "https://jobs.cisco.com/jobs/ProjectDetail/Federal-Defense-Regional-Manager/1444206"
+  },
+  {
+   "from": "intel-dc",
+   "to": "intel",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Intel DC office",
+   "source": "https://news.bgov.com/tech-and-telecom-law/intel-enlists-trump-official-to-oversee-government-affairs"
+  },
+  {
+   "from": "tmobile-dc",
+   "to": "tmobile",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "T-Mobile DC office",
+   "source": "https://lda.senate.gov/filings/public/filing/2ecef964-0b53-4683-ad08-b7009877b1f7/print/"
+  },
+  {
+   "from": "microsoft-federal",
+   "to": "microsoft",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Microsoft federal business",
+   "source": "https://virginiabusiness.com/government-contractors-technology-2026-carmen-krueger/"
+  },
+  {
+   "from": "viavi-germantown",
+   "to": "viavi",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "R&D site",
+   "source": "https://www.viavisolutions.com/en-us/corporate/about-us/our-locations"
+  },
+  {
+   "from": "bae-inc",
+   "to": "bae",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "US subsidiary",
+   "source": "https://virginiabusiness.com/government-contractors-technology-2026-tom-arseneault/"
+  },
+  {
+   "from": "qualcomm-dc",
+   "to": "qualcomm",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Qualcomm DC office",
+   "source": "https://www.qualcomm.com/company/corporate-responsibility/acting-responsibly/public-policy"
+  },
+  {
+   "from": "esri-dc",
+   "to": "esri",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Esri DC regional office",
+   "source": "https://www.esri.com/careers/associate-consultant-federal-civilian-5249809007"
+  },
+  {
+   "from": "viasat-germantown",
+   "to": "viasat",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "Viasat Maryland office",
+   "source": "https://www.viasat.com/news/latest-news/corporate/2022/viasats-germantown-office-celebrates-its-grand-opening/"
+  },
+  {
+   "from": "aws-wwps",
+   "to": "aws",
+   "type": "Testbed / Trial / Consortium project",
+   "label": "AWS public sector business",
+   "source": "https://virginiabusiness.com/government-contractors-technology-2026-david-levy/"
   }
  ]
 }
